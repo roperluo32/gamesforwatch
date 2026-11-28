@@ -1,0 +1,378 @@
+{
+  "trackId": "986212363",
+  "bundleId": "com.virtualgs.invaders",
+  "slug": "invaders-mini",
+  "path": "/apps/986212363-invaders-mini/",
+  "locales": {
+    "en": {
+      "trackName": "Invaders mini",
+      "description": "Invaders mini brings the excitement of retro arcade shooting to a new generation. Defend against waves of alien invaders, dodge incoming attacks, and blast your way through increasingly challenging formations.\n\nChoose between Retro Mode for a nostalgic, old-school arcade experience and Modern Mode for a fresh, updated visual style. Whether you love the charm of classic games or prefer a modern look, Invaders mini offers the best of both worlds.\n\nClassic arcade action, reimagined for today!",
+      "releaseNotes": "Rewrite the watch version.\nImproved game graphics.",
+      "trackViewUrl": "https://apps.apple.com/us/app/invaders-mini/id986212363?uo=4",
+      "formattedPrice": "$1.99",
+      "sellerName": "Thye Chean Lim",
+      "genres": [
+        "Games",
+        "Entertainment",
+        "Action",
+        "Casual"
+      ],
+      "languageCodesISO2A": [
+        "EN",
+        "JA",
+        "ZH",
+        "ZH"
+      ],
+      "subtitle": "Retro Arcade, Reimagined!"
+    },
+    "ja": {
+      "trackName": "Invaders mini",
+      "description": "『Invaders mini』は、レトロなアーケード・シューティングの興奮を、新しい世代にお届けします。次々と押し寄せるエイリアンの大群から地球を守り、迫りくる攻撃を回避しながら、難易度を増していく敵の編隊を打ち砕いて進みましょう。\n\n昔懐かしいアーケードの雰囲気を楽しめる「レトロモード」と、ビジュアルを一新した「モダンモード」の2種類から選択可能です。往年の名作の魅力を愛する方も、現代的なスタイルを好む方も、どちらの好みにも応える体験がここにあります。\n\nあの頃のアーケード・アクションが、現代版として鮮やかに蘇る！",
+      "releaseNotes": "ウォッチ版を書き直す。\nゲームデザインを改善する。",
+      "trackViewUrl": "https://apps.apple.com/jp/app/invaders-mini/id986212363?uo=4",
+      "formattedPrice": "¥300",
+      "sellerName": "Thye Chean Lim",
+      "genres": [
+        "ゲーム",
+        "エンターテインメント",
+        "アクション",
+        "カジュアル"
+      ],
+      "languageCodesISO2A": [
+        "EN",
+        "JA",
+        "ZH",
+        "ZH"
+      ],
+      "subtitle": ""
+    },
+    "de": {
+      "trackName": "Invaders mini",
+      "description": "Invaders mini brings the excitement of retro arcade shooting to a new generation. Defend against waves of alien invaders, dodge incoming attacks, and blast your way through increasingly challenging formations.\n\nChoose between Retro Mode for a nostalgic, old-school arcade experience and Modern Mode for a fresh, updated visual style. Whether you love the charm of classic games or prefer a modern look, Invaders mini offers the best of both worlds.\n\nClassic arcade action, reimagined for today!",
+      "releaseNotes": "Rewrite the watch version.\nImproved game graphics.",
+      "trackViewUrl": "https://apps.apple.com/de/app/invaders-mini/id986212363?uo=4",
+      "formattedPrice": "1,99 €",
+      "sellerName": "Thye Chean Lim",
+      "genres": [
+        "Spiele",
+        "Unterhaltung",
+        "Action",
+        "Gelegenheits­spiele"
+      ],
+      "languageCodesISO2A": [
+        "EN",
+        "JA",
+        "ZH",
+        "ZH"
+      ],
+      "subtitle": ""
+    }
+  },
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/42/07/7e4207c5-1837-7b29-7a88-89d18beb19f6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "averageUserRating": 1.57143,
+  "userRatingCount": 7,
+  "price": 1.99,
+  "fileSizeBytes": "12865536",
+  "contentAdvisoryRating": "4+",
+  "minimumOsVersion": "18.0",
+  "version": "7.2",
+  "currentVersionReleaseDate": "2026-11-24T14:13:43Z",
+  "releaseDate": "2015-05-09T08:13:16Z",
+  "artistId": 302652687,
+  "artistName": "Virtual GS",
+  "artistViewUrl": "https://apps.apple.com/de/developer/virtual-gs/id302652687?uo=4",
+  "sellerUrl": "https://virtual-gs.pages.dev/",
+  "isGameCenterEnabled": false,
+  "supportedDevices": [
+    "iPhone5s-iPhone5s",
+    "iPadAir-iPadAir",
+    "iPadAirCellular-iPadAirCellular",
+    "iPadMiniRetina-iPadMiniRetina",
+    "iPadMiniRetinaCellular-iPadMiniRetinaCellular",
+    "iPhone6-iPhone6",
+    "iPhone6Plus-iPhone6Plus",
+    "iPadAir2-iPadAir2",
+    "iPadAir2Cellular-iPadAir2Cellular",
+    "iPadMini3-iPadMini3",
+    "iPadMini3Cellular-iPadMini3Cellular",
+    "iPodTouchSixthGen-iPodTouchSixthGen",
+    "iPhone6s-iPhone6s",
+    "iPhone6sPlus-iPhone6sPlus",
+    "iPadMini4-iPadMini4",
+    "iPadMini4Cellular-iPadMini4Cellular",
+    "iPadPro-iPadPro",
+    "iPadProCellular-iPadProCellular",
+    "iPadPro97-iPadPro97",
+    "iPadPro97Cellular-iPadPro97Cellular",
+    "iPhoneSE-iPhoneSE",
+    "iPhone7-iPhone7",
+    "iPhone7Plus-iPhone7Plus",
+    "iPad611-iPad611",
+    "iPad612-iPad612",
+    "iPad71-iPad71",
+    "iPad72-iPad72",
+    "iPad73-iPad73",
+    "iPad74-iPad74",
+    "iPhone8-iPhone8",
+    "iPhone8Plus-iPhone8Plus",
+    "iPhoneX-iPhoneX",
+    "iPad75-iPad75",
+    "iPad76-iPad76",
+    "iPhoneXS-iPhoneXS",
+    "iPhoneXSMax-iPhoneXSMax",
+    "iPhoneXR-iPhoneXR",
+    "iPad812-iPad812",
+    "iPad834-iPad834",
+    "iPad856-iPad856",
+    "iPad878-iPad878",
+    "Watch4-Watch4",
+    "iPadMini5-iPadMini5",
+    "iPadMini5Cellular-iPadMini5Cellular",
+    "iPadAir3-iPadAir3",
+    "iPadAir3Cellular-iPadAir3Cellular",
+    "iPodTouchSeventhGen-iPodTouchSeventhGen",
+    "iPhone11-iPhone11",
+    "iPhone11Pro-iPhone11Pro",
+    "iPadSeventhGen-iPadSeventhGen",
+    "iPadSeventhGenCellular-iPadSeventhGenCellular",
+    "iPhone11ProMax-iPhone11ProMax",
+    "iPhoneSESecondGen-iPhoneSESecondGen",
+    "iPadProSecondGen-iPadProSecondGen",
+    "iPadProSecondGenCellular-iPadProSecondGenCellular",
+    "iPadProFourthGen-iPadProFourthGen",
+    "iPadProFourthGenCellular-iPadProFourthGenCellular",
+    "iPhone12Mini-iPhone12Mini",
+    "iPhone12-iPhone12",
+    "iPhone12Pro-iPhone12Pro",
+    "iPhone12ProMax-iPhone12ProMax",
+    "iPadAir4-iPadAir4",
+    "iPadAir4Cellular-iPadAir4Cellular",
+    "iPadEighthGen-iPadEighthGen",
+    "iPadEighthGenCellular-iPadEighthGenCellular",
+    "iPadProThirdGen-iPadProThirdGen",
+    "iPadProThirdGenCellular-iPadProThirdGenCellular",
+    "iPadProFifthGen-iPadProFifthGen",
+    "iPadProFifthGenCellular-iPadProFifthGenCellular",
+    "iPhone13Pro-iPhone13Pro",
+    "iPhone13ProMax-iPhone13ProMax",
+    "iPhone13Mini-iPhone13Mini",
+    "iPhone13-iPhone13",
+    "iPadMiniSixthGen-iPadMiniSixthGen",
+    "iPadMiniSixthGenCellular-iPadMiniSixthGenCellular",
+    "iPadNinthGen-iPadNinthGen",
+    "iPadNinthGenCellular-iPadNinthGenCellular",
+    "iPhoneSEThirdGen-iPhoneSEThirdGen",
+    "iPadAirFifthGen-iPadAirFifthGen",
+    "iPadAirFifthGenCellular-iPadAirFifthGenCellular",
+    "iPhone14-iPhone14",
+    "iPhone14Plus-iPhone14Plus",
+    "iPhone14Pro-iPhone14Pro",
+    "iPhone14ProMax-iPhone14ProMax",
+    "iPadTenthGen-iPadTenthGen",
+    "iPadTenthGenCellular-iPadTenthGenCellular",
+    "iPadPro11FourthGen-iPadPro11FourthGen",
+    "iPadPro11FourthGenCellular-iPadPro11FourthGenCellular",
+    "iPadProSixthGen-iPadProSixthGen",
+    "iPadProSixthGenCellular-iPadProSixthGenCellular",
+    "iPhone15-iPhone15",
+    "iPhone15Plus-iPhone15Plus",
+    "iPhone15Pro-iPhone15Pro",
+    "iPhone15ProMax-iPhone15ProMax",
+    "iPadAir11M2-iPadAir11M2",
+    "iPadAir11M2Cellular-iPadAir11M2Cellular",
+    "iPadAir13M2-iPadAir13M2",
+    "iPadAir13M2Cellular-iPadAir13M2Cellular",
+    "iPadPro11M4-iPadPro11M4",
+    "iPadPro11M4Cellular-iPadPro11M4Cellular",
+    "iPadPro13M4-iPadPro13M4",
+    "iPadPro13M4Cellular-iPadPro13M4Cellular",
+    "iPhone16-iPhone16",
+    "iPhone16Plus-iPhone16Plus",
+    "iPhone16Pro-iPhone16Pro",
+    "iPhone16ProMax-iPhone16ProMax",
+    "iPadMiniA17Pro-iPadMiniA17Pro",
+    "iPadMiniA17ProCellular-iPadMiniA17ProCellular",
+    "iPhone16e-iPhone16e",
+    "iPadA16-iPadA16",
+    "iPadA16Cellular-iPadA16Cellular",
+    "iPadAir11M3-iPadAir11M3",
+    "iPadAir11M3Cellular-iPadAir11M3Cellular",
+    "iPadAir13M3-iPadAir13M3",
+    "iPadAir13M3Cellular-iPadAir13M3Cellular",
+    "iPhone17Pro-iPhone17Pro",
+    "iPhone17ProMax-iPhone17ProMax",
+    "iPhone17-iPhone17",
+    "iPhoneAir-iPhoneAir",
+    "iPadPro11M5-iPadPro11M5",
+    "iPadPro11M5Cellular-iPadPro11M5Cellular",
+    "iPadPro13M5-iPadPro13M5",
+    "iPadPro13M5Cellular-iPadPro13M5Cellular",
+    "iPhone17e-iPhone17e",
+    "iPadAir11M4-iPadAir11M4",
+    "iPadAir11M4Cellular-iPadAir11M4Cellular",
+    "iPadAir13M4-iPadAir13M4",
+    "iPadAir13M4Cellular-iPadAir13M4Cellular",
+    "iPhone18Pro-iPhone18Pro",
+    "iPhone18ProMax-iPhone18ProMax",
+    "iPhoneDuo-iPhoneDuo",
+    "iPadMiniA20Pro-iPadMiniA20Pro",
+    "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
+  ],
+  "hasWatch": true,
+  "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/02/6a/e8026aba-5a67-3b6c-3af1-ed719dd90f8f/Screenshot_iPhone_Duo_24-11-2026_at_8.47.12_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/14/50/3f145093-6f31-99c6-e38d-6d8dd681297a/Screenshot_iPhone_Duo_24-11-2026_at_8.00.33_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/07/8e/ba078e0d-ff5d-b135-fa33-3b8829093b91/Screenshot_iPhone_Duo_24-11-2026_at_8.01.21_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/56/8b/fc568b8d-2764-4551-be20-275a3d74bcab/Screenshot_iPhone_Duo_24-11-2026_at_8.00.01_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/2e/24/0f2e24fe-f806-9eee-2df9-dbcb9dd4d2db/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_9.00.05_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/32/42/b032426e-4639-8e85-e3af-ce432c1e162e/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.20.03_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/c7/58/cfc75889-c790-197c-baa8-9b5064dd5fad/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.20.46_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/f6/40/15f64036-b766-e989-8792-5022e3969316/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.19.45_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/51/f1/7f51f115-8ef0-91e9-083e-aedf5e3fc6cb/Screenshot_iPhone_17_24-11-2026_at_8.53.37_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/93/01/30930134-f4d3-9a01-6026-e377aff3b6dc/Screenshot_iPhone_17_24-11-2026_at_8.08.41_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/0c/8e/210c8ef6-62c9-da3c-4a70-687ee98caa4d/Screenshot_iPhone_17_24-11-2026_at_8.10.02_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/86/90/dd869015-3fa4-b547-bd23-8dc1b76e5a66/Screenshot_iPhone_17_24-11-2026_at_8.08.10_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/51/f1/7f51f115-8ef0-91e9-083e-aedf5e3fc6cb/Screenshot_iPhone_17_24-11-2026_at_8.53.37_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/93/01/30930134-f4d3-9a01-6026-e377aff3b6dc/Screenshot_iPhone_17_24-11-2026_at_8.08.41_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/21/0c/8e/210c8ef6-62c9-da3c-4a70-687ee98caa4d/Screenshot_iPhone_17_24-11-2026_at_8.10.02_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/86/90/dd869015-3fa4-b547-bd23-8dc1b76e5a66/Screenshot_iPhone_17_24-11-2026_at_8.08.10_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/2e/24/0f2e24fe-f806-9eee-2df9-dbcb9dd4d2db/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_9.00.05_U202fPM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/32/42/b032426e-4639-8e85-e3af-ce432c1e162e/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.20.03_U202fPM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/c7/58/cfc75889-c790-197c-baa8-9b5064dd5fad/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.20.46_U202fPM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/f6/40/15f64036-b766-e989-8792-5022e3969316/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.19.45_U202fPM.png/360x480bb.jpg"
+  ],
+  "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/c4/9f/93c49f4f-c09d-0cd8-7fae-d7441193aa63/incoming-87F1E980-498E-4583-B94F-3C9D4157AC33.PNG/368x448bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/c6/50/6bc650b3-a096-4e93-e608-ac1bef12240a/incoming-A7590B63-55C3-4232-A0A0-D3BFE944F9F5.PNG/368x448bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/9b/fe/bf9bfe2a-35e9-e263-b73c-98ab423a95c0/incoming-FE88A43E-A29D-41A0-BA30-0C7195CD4DA6.PNG/368x448bb.png"
+  ],
+  "versionHistory": [
+    {
+      "version": "4.6",
+      "releaseNotes": "Improved game play.",
+      "seenAt": "2018-02-01T18:56:50Z"
+    },
+    {
+      "version": "4.7",
+      "releaseNotes": "Improved game play.",
+      "seenAt": "2018-02-07T23:09:45Z"
+    },
+    {
+      "version": "4.8",
+      "releaseNotes": "Apple Watch: \n• Speed setting for ship movement\n• Tap screen to fire",
+      "seenAt": "2018-04-11T21:23:09Z"
+    },
+    {
+      "version": "4.9",
+      "releaseNotes": "Added swipe control \n- swipe to move spaceship\n- tap to fire",
+      "seenAt": "2018-04-17T16:44:42Z"
+    },
+    {
+      "version": "5.0",
+      "releaseNotes": "Fix sound issue in Apple Watch.",
+      "seenAt": "2018-04-28T19:17:23Z"
+    },
+    {
+      "version": "5.1",
+      "releaseNotes": "Updated game design.",
+      "seenAt": "2018-09-14T17:24:42Z"
+    },
+    {
+      "version": "5.2",
+      "releaseNotes": "Supports Apple Watch Series 4!",
+      "seenAt": "2018-09-25T18:16:54Z"
+    },
+    {
+      "version": "5.3",
+      "releaseNotes": "Bug fixes.",
+      "seenAt": "2018-09-28T15:46:57Z"
+    },
+    {
+      "version": "5.4",
+      "releaseNotes": "Improved Apple Watch control.\nSupports Apple Watch Series 4 complications.",
+      "seenAt": "2019-01-19T20:59:02Z"
+    },
+    {
+      "version": "5.5",
+      "releaseNotes": "Supports Apple Watch Series 4 complications.",
+      "seenAt": "2019-01-23T23:28:24Z"
+    },
+    {
+      "version": "5.6",
+      "releaseNotes": "Show high score in Apple Watch Series 4 complication.",
+      "seenAt": "2019-01-28T02:01:36Z"
+    },
+    {
+      "version": "5.7",
+      "releaseNotes": "Improved Apple Watch complication.",
+      "seenAt": "2019-01-31T13:01:59Z"
+    },
+    {
+      "version": "5.8",
+      "releaseNotes": "Supports download from watch.",
+      "seenAt": "2020-01-09T16:04:37Z"
+    },
+    {
+      "version": "5.8.1",
+      "releaseNotes": "Bug fixes.",
+      "seenAt": "2021-07-22T17:58:51Z"
+    },
+    {
+      "version": "5.9",
+      "releaseNotes": "Supports Apple Watch Series 7.",
+      "seenAt": "2021-10-05T18:57:52Z"
+    },
+    {
+      "version": "6.0",
+      "releaseNotes": "Improved design.",
+      "seenAt": "2022-04-25T18:57:18Z"
+    },
+    {
+      "version": "6.1",
+      "releaseNotes": "Swipe up to change game design (new/retro).",
+      "seenAt": "2022-04-26T04:24:30Z"
+    },
+    {
+      "version": "6.1.1",
+      "releaseNotes": "Swipe up/down to toggle sound effect.\nSwipe left/right on title screen to change game graphics (new/retro).",
+      "seenAt": "2022-04-27T11:25:12Z"
+    },
+    {
+      "version": "6.2",
+      "releaseNotes": "Improved Apple Watch complications.",
+      "seenAt": "2022-05-14T10:35:36Z"
+    },
+    {
+      "version": "6.2.1",
+      "releaseNotes": "Improved Apple Watch complications.",
+      "seenAt": "2022-05-16T20:47:01Z"
+    },
+    {
+      "version": "6.2.2",
+      "releaseNotes": "Improved Apple Watch complication design.",
+      "seenAt": "2022-05-17T17:42:24Z"
+    },
+    {
+      "version": "6.3",
+      "releaseNotes": "Improved Apple Watch complication design.",
+      "seenAt": "2022-05-19T20:08:35Z"
+    },
+    {
+      "version": "7.0",
+      "releaseNotes": "New game play, new design!\nSupports iPad, iPhone, iPhone Duo and Apple Watch.",
+      "seenAt": "2026-11-21T14:15:23Z"
+    },
+    {
+      "version": "7.1",
+      "releaseNotes": "New game play, new design!\nWhen UFO destroyed will drop a shield.\nSupports iPad, iPhone, iPhone Duo and Apple Watch.",
+      "seenAt": "2026-11-22T10:38:55Z"
+    },
+    {
+      "version": "7.2",
+      "releaseNotes": "Rewrite the watch version.\nImproved game graphics.",
+      "seenAt": "2026-11-24T14:13:43Z"
+    }
+  ],
+  "updatedAt": "2026-11-28T15:56:34.748Z",
+  "isOwnApp": false
+}

@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Cut The Light",
-      "description": "In \"Cut The Light\", you're tasked to switch off all the lights on the board with the least moves possible.\nStart your journey with a 3x3 grid and progress to more complex levels up to a 5x5 board, each offering a unique challenge that will test your puzzle-solving prowess.\n\nFeatures:\n\n- Progressive Difficulty: Begin with a 3x3 board and advance through 4x4 to the challenging 5x5 grid.\n- Engaging Mechanics: Tap to toggle lights, affecting adjacent lights. Can you turn them all off?\n- Customizable Play: Choose your initial board size to match your desired difficulty.\n- Solve Function: Stuck on a level? Use the solve button for a hint without spoiling the fun.\n- No Interruptions: Enjoy uninterrupted playtime and resume where you left off – focus purely on your strategy.\n\nWhether you're a puzzle novice or a seasoned strategist, \"Cut The Light\" offers endless hours of brain-teasing fun. Celebrate your victories as you move from simple to complex levels, with a congratulatory showcase awaiting your success.\n\nReady to challenge your mind and cut all the lights?\n\nDownload now and immerse yourself in the quest for darkness!\n\nNo Distractions, Just Pure Puzzle Fun.",
-      "releaseNotes": "",
+      "description": "Turn off every light. In as few moves as possible.\n\nCut The Light is a minimalist logic puzzle with a simple challenge: switch off all the lights on the board.\nEvery move changes the puzzle, so think ahead, find the right sequence, and see how few taps you need to solve it.\n\nStart with small grids and work your way up to challenging 5×5 puzzles, or choose your preferred board size and play at your own pace.\n\nA little challenge, whenever you need one:\n\n- Simple, thoughtful gameplay: Easy to learn, with plenty of room to improve.\n- Different board sizes: From small introductory grids to challenging 5×5 puzzles.\n- Daily Puzzle: One new puzzle every day, the same for everyone.\n- Helpful hints: Get a suggestion for your next move when you're stuck.\n- Play at your own pace: No timers or pressure. Pick up where you left off.\n- Works offline: Play anywhere, without an internet connection.\n\nOptional one-time upgrades:\n- Larger boards from 6×6 up to 12×12 (up to 9×9 on Apple Watch)\n- A solver that shows the shortest solution in all situations\n\nCan you turn them all off? Ready to challenge your mind and cut all the lights?\n\nDownload the game now and immerse yourself in the quest for darkness.\n\nNo ads. No accounts. No data collection. No subscriptions.",
+      "releaseNotes": "Cut The Light comes to iPhone and iPad. A new daily puzzle every day, and a tiny board right in a widget.\n\n- Play on iPhone, iPad and Apple Watch. \n- Improved visualizations and haptic feedback.\n- Daily Puzzle: one new board every day, 3×3, 4×4 or 5×5 in turn, the same for everyone and free.\n- Quick Play widget: play a tiny board on your Home Screen or Lock Screen.\n- Boards from 1×1 to 5×5 for free, up to 9×9 with the Unlimited upgrade.\n- Hints and undo on iPhone and iPad, and a short playable introduction.\n- Play quick rounds using iPhone and iPad widgets from your home and lock screens.\n- Statistics and perfect solves, plus Game Center leaderboards and achievements on iPhone and iPad.\n- Your progress is saved after every move and you can resume where you left the game.",
       "trackViewUrl": "https://apps.apple.com/us/app/cut-the-light/id6475783765?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Layair GmbH",
@@ -17,14 +17,15 @@
         "Board"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "DE"
       ],
-      "subtitle": "Turn off lights in this game."
+      "subtitle": "Think. Tap. Lights off."
     },
     "ja": {
       "trackName": "Cut The Light",
-      "description": "In \"Cut The Light\", you're tasked to switch off all the lights on the board with the least moves possible.\nStart your journey with a 3x3 grid and progress to more complex levels up to a 5x5 board, each offering a unique challenge that will test your puzzle-solving prowess.\n\nFeatures:\n\n- Progressive Difficulty: Begin with a 3x3 board and advance through 4x4 to the challenging 5x5 grid.\n- Engaging Mechanics: Tap to toggle lights, affecting adjacent lights. Can you turn them all off?\n- Customizable Play: Choose your initial board size to match your desired difficulty.\n- Solve Function: Stuck on a level? Use the solve button for a hint without spoiling the fun.\n- No Interruptions: Enjoy uninterrupted playtime and resume where you left off – focus purely on your strategy.\n\nWhether you're a puzzle novice or a seasoned strategist, \"Cut The Light\" offers endless hours of brain-teasing fun. Celebrate your victories as you move from simple to complex levels, with a congratulatory showcase awaiting your success.\n\nReady to challenge your mind and cut all the lights?\n\nDownload now and immerse yourself in the quest for darkness!\n\nNo Distractions, Just Pure Puzzle Fun.",
-      "releaseNotes": "",
+      "description": "Turn off every light. In as few moves as possible.\n\nCut The Light is a minimalist logic puzzle with a simple challenge: switch off all the lights on the board.\nEvery move changes the puzzle, so think ahead, find the right sequence, and see how few taps you need to solve it.\n\nStart with small grids and work your way up to challenging 5×5 puzzles, or choose your preferred board size and play at your own pace.\n\nA little challenge, whenever you need one:\n\n- Simple, thoughtful gameplay: Easy to learn, with plenty of room to improve.\n- Different board sizes: From small introductory grids to challenging 5×5 puzzles.\n- Daily Puzzle: One new puzzle every day, the same for everyone.\n- Helpful hints: Get a suggestion for your next move when you're stuck.\n- Play at your own pace: No timers or pressure. Pick up where you left off.\n- Works offline: Play anywhere, without an internet connection.\n\nOptional one-time upgrades:\n- Larger boards from 6×6 up to 12×12 (up to 9×9 on Apple Watch)\n- A solver that shows the shortest solution in all situations\n\nCan you turn them all off? Ready to challenge your mind and cut all the lights?\n\nDownload the game now and immerse yourself in the quest for darkness.\n\nNo ads. No accounts. No data collection. No subscriptions.",
+      "releaseNotes": "Cut The Light comes to iPhone and iPad. A new daily puzzle every day, and a tiny board right in a widget.\n\n- Play on iPhone, iPad and Apple Watch. \n- Improved visualizations and haptic feedback.\n- Daily Puzzle: one new board every day, 3×3, 4×4 or 5×5 in turn, the same for everyone and free.\n- Quick Play widget: play a tiny board on your Home Screen or Lock Screen.\n- Boards from 1×1 to 5×5 for free, up to 9×9 with the Unlimited upgrade.\n- Hints and undo on iPhone and iPad, and a short playable introduction.\n- Play quick rounds using iPhone and iPad widgets from your home and lock screens.\n- Statistics and perfect solves, plus Game Center leaderboards and achievements on iPhone and iPad.\n- Your progress is saved after every move and you can resume where you left the game.",
       "trackViewUrl": "https://apps.apple.com/jp/app/cut-the-light/id6475783765?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Layair GmbH",
@@ -34,14 +35,15 @@
         "ボード"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "DE"
       ],
       "subtitle": ""
     },
     "de": {
       "trackName": "Cut The Light",
-      "description": "In \"Cut The Light\", you're tasked to switch off all the lights on the board with the least moves possible.\nStart your journey with a 3x3 grid and progress to more complex levels up to a 5x5 board, each offering a unique challenge that will test your puzzle-solving prowess.\n\nFeatures:\n\n- Progressive Difficulty: Begin with a 3x3 board and advance through 4x4 to the challenging 5x5 grid.\n- Engaging Mechanics: Tap to toggle lights, affecting adjacent lights. Can you turn them all off?\n- Customizable Play: Choose your initial board size to match your desired difficulty.\n- Solve Function: Stuck on a level? Use the solve button for a hint without spoiling the fun.\n- No Interruptions: Enjoy uninterrupted playtime and resume where you left off – focus purely on your strategy.\n\nWhether you're a puzzle novice or a seasoned strategist, \"Cut The Light\" offers endless hours of brain-teasing fun. Celebrate your victories as you move from simple to complex levels, with a congratulatory showcase awaiting your success.\n\nReady to challenge your mind and cut all the lights?\n\nDownload now and immerse yourself in the quest for darkness!\n\nNo Distractions, Just Pure Puzzle Fun.",
-      "releaseNotes": "",
+      "description": "Turn off every light. In as few moves as possible.\n\nCut The Light is a minimalist logic puzzle with a simple challenge: switch off all the lights on the board.\nEvery move changes the puzzle, so think ahead, find the right sequence, and see how few taps you need to solve it.\n\nStart with small grids and work your way up to challenging 5×5 puzzles, or choose your preferred board size and play at your own pace.\n\nA little challenge, whenever you need one:\n\n- Simple, thoughtful gameplay: Easy to learn, with plenty of room to improve.\n- Different board sizes: From small introductory grids to challenging 5×5 puzzles.\n- Daily Puzzle: One new puzzle every day, the same for everyone.\n- Helpful hints: Get a suggestion for your next move when you're stuck.\n- Play at your own pace: No timers or pressure. Pick up where you left off.\n- Works offline: Play anywhere, without an internet connection.\n\nOptional one-time upgrades:\n- Larger boards from 6×6 up to 12×12 (up to 9×9 on Apple Watch)\n- A solver that shows the shortest solution in all situations\n\nCan you turn them all off? Ready to challenge your mind and cut all the lights?\n\nDownload the game now and immerse yourself in the quest for darkness.\n\nNo ads. No accounts. No data collection. No subscriptions.",
+      "releaseNotes": "Cut The Light comes to iPhone and iPad. A new daily puzzle every day, and a tiny board right in a widget.\n\n- Play on iPhone, iPad and Apple Watch. \n- Improved visualizations and haptic feedback.\n- Daily Puzzle: one new board every day, 3×3, 4×4 or 5×5 in turn, the same for everyone and free.\n- Quick Play widget: play a tiny board on your Home Screen or Lock Screen.\n- Boards from 1×1 to 5×5 for free, up to 9×9 with the Unlimited upgrade.\n- Hints and undo on iPhone and iPad, and a short playable introduction.\n- Play quick rounds using iPhone and iPad widgets from your home and lock screens.\n- Statistics and perfect solves, plus Game Center leaderboards and achievements on iPhone and iPad.\n- Your progress is saved after every move and you can resume where you left the game.",
       "trackViewUrl": "https://apps.apple.com/de/app/cut-the-light/id6475783765?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Layair GmbH",
@@ -51,26 +53,27 @@
         "Brettspiele"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "DE"
       ],
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/55/f4/50/55f45082-6411-d97a-fb07-1bd0d4773ce3/AppIcon-1x_U007ewatch-0-85-220-0.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/1a/c4/341ac469-9380-fc9f-3a0c-0af284a948cf/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 5,
   "userRatingCount": 1,
   "price": 0,
-  "fileSizeBytes": "842752",
+  "fileSizeBytes": "4148224",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.0",
-  "currentVersionReleaseDate": "2024-03-02T02:12:48Z",
+  "version": "1.1",
+  "currentVersionReleaseDate": "2026-11-28T01:11:38Z",
   "releaseDate": "2024-03-01T08:00:00Z",
   "artistId": 1725174207,
   "artistName": "Layair GmbH",
   "artistViewUrl": "https://apps.apple.com/de/developer/layair-gmbh/id1725174207?uo=4",
-  "sellerUrl": "",
-  "isGameCenterEnabled": false,
+  "sellerUrl": "https://cut-the-light.com",
+  "isGameCenterEnabled": true,
   "supportedDevices": [
     "iPhone5s-iPhone5s",
     "iPadAir-iPadAir",
@@ -207,8 +210,27 @@
     "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
   ],
   "hasWatch": true,
-  "phoneScreenshots": [],
+  "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/98/3c/f9983c2a-92a0-2e1f-ff44-a6ac66f1941e/1-menu.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/10/c9/1410c9cc-5eb9-9530-43cc-c5570d57d6bc/6-tutorial-3x3.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/5f/d8/8f5fd86f-8a66-ca50-ffcb-2b519f36b28a/3-game-hint.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/7d/cd/437dcdd8-5b5f-4549-b122-bb573699d514/4-game-5x5.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/ef/36/a9ef3642-df89-8114-a7fe-fba355a3ba91/3-game-hint.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/99/62/8a996229-e0e1-78ef-2b23-a192c3b00711/1-menu.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/02/56/cf025699-4f8e-c5d4-7627-cc2864f02114/6-tutorial-3x3.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/ef/36/a9ef3642-df89-8114-a7fe-fba355a3ba91/3-game-hint.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/99/62/8a996229-e0e1-78ef-2b23-a192c3b00711/1-menu.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/02/56/cf025699-4f8e-c5d4-7627-cc2864f02114/6-tutorial-3x3.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/98/3c/f9983c2a-92a0-2e1f-ff44-a6ac66f1941e/1-menu.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/10/c9/1410c9cc-5eb9-9530-43cc-c5570d57d6bc/6-tutorial-3x3.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/5f/d8/8f5fd86f-8a66-ca50-ffcb-2b519f36b28a/3-game-hint.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/7d/cd/437dcdd8-5b5f-4549-b122-bb573699d514/4-game-5x5.png/360x480bb.jpg"
+  ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/a8/8c/06a88ce7-d9cd-56c8-4b5e-28f806a07a9c/2-game.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/93/45/879345ca-5f25-147e-a192-a4697ce118b1/1-menu.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/bf/e7/eabfe768-aacf-dd56-425e-9be997cf0404/3-intro.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/2c/ce/ed2cce12-b9ce-d9b0-7cd6-c2ed1439534d/4-congrats.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/2d/c5/a7/2dc5a78c-d5d3-b724-666e-a18a48096517/8ed3b859-95c2-433a-9b8c-9cf7a63b40dd_Untitled.jpg/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/08/6b/c8/086bc8a1-9a2c-ea61-7fb9-aa518267adfa/0048c805-b8c7-4d19-b55f-08dce3835d4b_Untitled_2.jpg/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/e6/55/e6/e655e6bd-af16-3308-b3a4-530864659d82/e3d57917-0486-4f1b-a272-e1b8a21c649b_Untitled_3.jpg/396x484bb.png",
@@ -219,8 +241,13 @@
       "version": "1.0",
       "releaseNotes": "",
       "seenAt": "2024-03-02T02:12:48Z"
+    },
+    {
+      "version": "1.1",
+      "releaseNotes": "Cut The Light comes to iPhone and iPad. A new daily puzzle every day, and a tiny board right in a widget.\n\n- Play on iPhone, iPad and Apple Watch. \n- Improved visualizations and haptic feedback.\n- Daily Puzzle: one new board every day, 3×3, 4×4 or 5×5 in turn, the same for everyone and free.\n- Quick Play widget: play a tiny board on your Home Screen or Lock Screen.\n- Boards from 1×1 to 5×5 for free, up to 9×9 with the Unlimited upgrade.\n- Hints and undo on iPhone and iPad, and a short playable introduction.\n- Play quick rounds using iPhone and iPad widgets from your home and lock screens.\n- Statistics and perfect solves, plus Game Center leaderboards and achievements on iPhone and iPad.\n- Your progress is saved after every move and you can resume where you left the game.",
+      "seenAt": "2026-11-28T01:11:38Z"
     }
   ],
-  "updatedAt": "2026-11-27T16:52:54.295Z",
+  "updatedAt": "2026-11-28T16:33:18.437Z",
   "isOwnApp": false
 }
