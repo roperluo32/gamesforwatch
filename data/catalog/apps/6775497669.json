@@ -6,7 +6,7 @@
   "locales": {
     "en": {
       "trackName": "Hueful: Daily Color Puzzle",
-      "description": "Every day, one new color to match.\n\nHueful is a quiet daily puzzle for your eyes. Each day brings three quick rounds: read a color, then mix it yourself with the sliders until your guess sits as close as you can get. The closer you land, the higher you score.\n\nHow a day plays\n\nRound one: match a single color with red, green, and blue.\nRound two: a subtler shade — the browns, sages, and mauves — using hue, saturation, and lightness.\nRound three: a two-color gradient, with both ends to match.\nYou're scored on how close you get — out of 100 each round, 300 for the day. Land near-perfect and you earn three stars. The whole thing takes about a minute.\n\nCome back tomorrow and your streak grows. Not a number that nags you — a palette of every color you've matched, filling in over time. Compare your daily score with players around the world on the Game Center leaderboard, and check today's status from the home screen widget or your Apple Watch.\n\nHueful Plus\nWant more than the daily three? Hueful Plus unlocks unlimited practice — any color, any difficulty, whenever you like — along with your full stats history and advanced color input (hex, RGB, HSL, and Lab). Available weekly, monthly, or yearly, or as a one-time lifetime unlock.\n\nNo accounts, no clutter. Just a calm minute of color, every day.\n\nHueful Plus subscriptions (weekly, monthly, or yearly) are auto-renewing. Payment is charged to your Apple Account at purchase. Your subscription renews automatically unless turned off at least 24 hours before the end of the current period; your account is charged for renewal within 24 hours before the period ends. You can manage or cancel anytime in your Apple Account settings. The Lifetime option is a one-time purchase, not a subscription. Prices are shown in the app before you buy.\n\nPrivacy Policy: https://hueful.app/privacy\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "description": "Every day, one new color to match.\n\nHueful is a quiet daily puzzle for your eyes. Each day brings three quick rounds: read a color, then mix it yourself with the sliders until your guess sits as close as you can get. The closer you land, the higher you score.\n\nHow a day plays\n\nRound one: match a single color with red, green, and blue.\nRound two: a subtler shade (the browns, sages, and mauves) using hue, saturation, and lightness.\nRound three: a two-color gradient, with both ends to match.\nYou're scored on how close you get: out of 100 each round, 300 for the day. Land near-perfect and you earn three stars. The whole thing takes about a minute.\n\nCome back tomorrow and your streak grows. Not a number that nags you: a palette of every color you've matched, filling in over time. Compare your daily score with players around the world on the Game Center leaderboard, and check today's status from the home screen widget or your Apple Watch.\n\nHueful Plus\nWant more than the daily three? Hueful Plus unlocks unlimited practice (any color, any difficulty, whenever you like) along with your full stats history and advanced color input (hex, RGB, HSL, and Lab). Available weekly, monthly, or yearly, or as a one-time lifetime unlock.\n\nNo accounts, no clutter. Just a calm minute of color, every day.\n\nHueful Plus subscriptions (weekly, monthly, or yearly) are auto-renewing. Payment is charged to your Apple Account at purchase. Your subscription renews automatically unless turned off at least 24 hours before the end of the current period; your account is charged for renewal within 24 hours before the period ends. You can manage or cancel anytime in your Apple Account settings. The Lifetime option is a one-time purchase, not a subscription. Prices are shown in the app before you buy.\n\nPrivacy Policy: https://hueful.app/privacy\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
       "releaseNotes": "Small improvements and fixes.",
       "trackViewUrl": "https://apps.apple.com/us/app/hueful-daily-color-puzzle/id6775497669?uo=4",
       "formattedPrice": "Free",
@@ -29,7 +29,7 @@
     },
     "ja": {
       "trackName": "Hueful：毎日の色パズル",
-      "description": "毎日、新しい色をひとつ。\n\nHuefulは、目のための静かな毎日のパズルです。1日3つのクイックラウンド：色をよく見て、スライダーで自分の手で混ぜ、できるだけ近づけます。近いほど高得点。\n\n1日の流れ\n\nラウンド1：赤・緑・青で1色を合わせる。\nラウンド2：より微妙なトーン — ブラウン、セージ、モーブ — を色相・彩度・明度で。\nラウンド3：2色のグラデーション。両端を合わせます。\nスコアは近さで決まります — 各ラウンド100点満点、1日で300点。ほぼ完璧なら星3つ。所要時間は約1分です。\n\n明日また戻れば、連続記録が育ちます。せかす数字ではなく、これまで合わせた色のパレットが少しずつ埋まっていきます。Game Centerのランキングで世界のプレイヤーとデイリースコアを比べたり、ホーム画面のウィジェットやApple Watchで今日の状況を確認したりできます。\n\nHueful Plus\n毎日の3ラウンドでは物足りない方へ。Hueful Plusなら無制限の練習（どんな色でも、どんな難易度でも、いつでも）に加え、すべての記録履歴と高度なカラー入力（Hex・RGB・HSL・Lab）が使えます。週間・月間・年間、または買い切りのライフタイムから選べます。\n\nアカウント不要、よけいなものなし。毎日、心静かな1分間の色との時間を。\n\nHueful Plusのサブスクリプション（週間・月間・年間）は自動更新されます。購入時にApple Accountに課金されます。現行期間終了の24時間以上前にオフにしない限り自動更新され、期間終了前24時間以内に更新料金が課金されます。Apple Accountの設定からいつでも管理・解約できます。ライフタイムは買い切りで、サブスクリプションではありません。価格は購入前にアプリ内に表示されます。\n\nプライバシーポリシー: https://hueful.app/privacy\n利用規約 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "description": "毎日、新しい色をひとつ。\n\nHuefulは、目のための静かな毎日のパズルです。1日3つのクイックラウンド：色をよく見て、スライダーで自分の手で混ぜ、できるだけ近づけます。近いほど高得点。\n\n1日の流れ\n\nラウンド1：赤・緑・青で1色を合わせる。\nラウンド2：より微妙なトーン（ブラウン、セージ、モーブ）を色相・彩度・明度で。\nラウンド3：2色のグラデーション。両端を合わせます。\nスコアは近さで決まります：各ラウンド100点満点、1日で300点。ほぼ完璧なら星3つ。所要時間は約1分です。\n\n明日また戻れば、連続記録が育ちます。せかす数字ではなく、これまで合わせた色のパレットが少しずつ埋まっていきます。Game Centerのランキングで世界のプレイヤーとデイリースコアを比べたり、ホーム画面のウィジェットやApple Watchで今日の状況を確認したりできます。\n\nHueful Plus\n毎日の3ラウンドでは物足りない方へ。Hueful Plusなら無制限の練習（どんな色でも、どんな難易度でも、いつでも）に加え、すべての記録履歴と高度なカラー入力（Hex・RGB・HSL・Lab）が使えます。週間・月間・年間、または買い切りのライフタイムから選べます。\n\nアカウント不要、よけいなものなし。毎日、心静かな1分間の色との時間を。\n\nHueful Plusのサブスクリプション（週間・月間・年間）は自動更新されます。購入時にApple Accountに課金されます。現行期間終了の24時間以上前にオフにしない限り自動更新され、期間終了前24時間以内に更新料金が課金されます。Apple Accountの設定からいつでも管理・解約できます。ライフタイムは買い切りで、サブスクリプションではありません。価格は購入前にアプリ内に表示されます。\n\nプライバシーポリシー: https://hueful.app/privacy\n利用規約 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
       "releaseNotes": "細かな改善と修正。",
       "trackViewUrl": "https://apps.apple.com/jp/app/hueful-%E6%AF%8E%E6%97%A5%E3%81%AE%E8%89%B2%E3%83%91%E3%82%BA%E3%83%AB/id6775497669?uo=4",
       "formattedPrice": "無料",
@@ -52,7 +52,7 @@
     },
     "de": {
       "trackName": "Hueful: Tägliches Farbrätsel",
-      "description": "Jeden Tag eine neue Farbe zu treffen.\n\nHueful ist ein ruhiges tägliches Rätsel für deine Augen. Jeder Tag bringt drei schnelle Runden: Sieh dir eine Farbe an und mische sie dann selbst mit den Reglern nach, bis dein Versuch so nah wie möglich sitzt. Je näher du landest, desto höher dein Punktestand.\n\nSo läuft ein Tag\n\nRunde eins: Triff eine einzelne Farbe mit Rot, Grün und Blau.\nRunde zwei: ein feinerer Ton — die Braun-, Salbei- und Mauvetöne — mit Farbton, Sättigung und Helligkeit.\nRunde drei: ein Verlauf aus zwei Farben, beide Enden zu treffen.\nBewertet wird, wie nah du kommst — bis zu 100 Punkte pro Runde, 300 am Tag. Landest du fast perfekt, gibt es drei Sterne. Das Ganze dauert etwa eine Minute.\n\nKomm morgen wieder und deine Serie wächst. Keine Zahl, die dich drängt — eine Palette aus allen Farben, die du getroffen hast, die sich mit der Zeit füllt. Vergleiche deinen Tagesscore mit Spielern weltweit über die Game-Center-Rangliste und sieh den heutigen Status im Home-Bildschirm-Widget oder auf deiner Apple Watch.\n\nHueful Plus\nMehr als die täglichen drei? Hueful Plus schaltet unbegrenztes Üben frei — jede Farbe, jede Schwierigkeit, wann immer du willst — dazu deinen vollen Statistik-Verlauf und erweiterte Farbeingabe (Hex, RGB, HSL und Lab). Erhältlich wöchentlich, monatlich oder jährlich, oder als einmaliger Lifetime-Kauf.\n\nKeine Konten, kein Ballast. Nur eine ruhige Minute Farbe, jeden Tag.\n\nHueful-Plus-Abonnements (wöchentlich, monatlich oder jährlich) verlängern sich automatisch. Die Zahlung wird beim Kauf über deinen Apple Account abgerechnet. Dein Abo verlängert sich automatisch, sofern es nicht mindestens 24 Stunden vor Ablauf des laufenden Zeitraums deaktiviert wird; die Verlängerung wird innerhalb von 24 Stunden vor Ablauf berechnet. Verwalten oder kündigen kannst du jederzeit in den Einstellungen deines Apple Accounts. Die Lifetime-Option ist ein Einmalkauf, kein Abonnement. Preise werden vor dem Kauf in der App angezeigt.\n\nDatenschutzrichtlinie: https://hueful.app/privacy\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "description": "Jeden Tag eine neue Farbe zu treffen.\n\nHueful ist ein ruhiges tägliches Rätsel für deine Augen. Jeder Tag bringt drei schnelle Runden: Sieh dir eine Farbe an und mische sie dann selbst mit den Reglern nach, bis dein Versuch so nah wie möglich sitzt. Je näher du landest, desto höher dein Punktestand.\n\nSo läuft ein Tag\n\nRunde eins: Triff eine einzelne Farbe mit Rot, Grün und Blau.\nRunde zwei: ein feinerer Ton (die Braun-, Salbei- und Mauvetöne) mit Farbton, Sättigung und Helligkeit.\nRunde drei: ein Verlauf aus zwei Farben, beide Enden zu treffen.\nBewertet wird, wie nah du kommst: bis zu 100 Punkte pro Runde, 300 am Tag. Landest du fast perfekt, gibt es drei Sterne. Das Ganze dauert etwa eine Minute.\n\nKomm morgen wieder und deine Serie wächst. Keine Zahl, die dich drängt: eine Palette aus allen Farben, die du getroffen hast, die sich mit der Zeit füllt. Vergleiche deinen Tagesscore mit Spielern weltweit über die Game-Center-Rangliste und sieh den heutigen Status im Home-Bildschirm-Widget oder auf deiner Apple Watch.\n\nHueful Plus\nMehr als die täglichen drei? Hueful Plus schaltet unbegrenztes Üben frei (jede Farbe, jede Schwierigkeit, wann immer du willst) dazu deinen vollen Statistik-Verlauf und erweiterte Farbeingabe (Hex, RGB, HSL und Lab). Erhältlich wöchentlich, monatlich oder jährlich, oder als einmaliger Lifetime-Kauf.\n\nKeine Konten, kein Ballast. Nur eine ruhige Minute Farbe, jeden Tag.\n\nHueful-Plus-Abonnements (wöchentlich, monatlich oder jährlich) verlängern sich automatisch. Die Zahlung wird beim Kauf über deinen Apple Account abgerechnet. Dein Abo verlängert sich automatisch, sofern es nicht mindestens 24 Stunden vor Ablauf des laufenden Zeitraums deaktiviert wird; die Verlängerung wird innerhalb von 24 Stunden vor Ablauf berechnet. Verwalten oder kündigen kannst du jederzeit in den Einstellungen deines Apple Accounts. Die Lifetime-Option ist ein Einmalkauf, kein Abonnement. Preise werden vor dem Kauf in der App angezeigt.\n\nDatenschutzrichtlinie: https://hueful.app/privacy\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
       "releaseNotes": "Kleine Verbesserungen und Fehlerbehebungen.",
       "trackViewUrl": "https://apps.apple.com/de/app/hueful-t%C3%A4gliches-farbr%C3%A4tsel/id6775497669?uo=4",
       "formattedPrice": "Gratis",
@@ -74,15 +74,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/ee/62/ffee6232-5e7e-7915-27fc-ee095b8bc231/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/b3/0c/06b30c9f-ce61-d622-ec3a-7c85092150b0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "31694848",
+  "fileSizeBytes": "31711232",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "17.0",
-  "version": "1.9.2",
-  "currentVersionReleaseDate": "2026-11-23T18:48:34Z",
+  "version": "1.9.3",
+  "currentVersionReleaseDate": "2026-11-28T22:07:03Z",
   "releaseDate": "2026-06-03T07:00:00Z",
   "artistId": 1895160810,
   "artistName": "J&B Creations LLC",
@@ -394,8 +394,13 @@
       "version": "1.9.2",
       "releaseNotes": "Small improvements and fixes.",
       "seenAt": "2026-11-23T18:48:34Z"
+    },
+    {
+      "version": "1.9.3",
+      "releaseNotes": "Small improvements and fixes.",
+      "seenAt": "2026-11-28T22:07:03Z"
     }
   ],
-  "updatedAt": "2026-11-28T16:04:55.123Z",
+  "updatedAt": "2026-11-29T16:05:54.430Z",
   "isOwnApp": false
 }

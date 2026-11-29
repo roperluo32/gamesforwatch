@@ -35,15 +35,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/b4/e0/8fb4e0f8-a508-f840-4c37-5048e2366f5a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/bb/94/6cbb946e-6b80-75e6-b751-be211fa47135/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
   "fileSizeBytes": "16180224",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "1.5",
-  "currentVersionReleaseDate": "2026-11-26T17:45:04Z",
+  "version": "1.6",
+  "currentVersionReleaseDate": "2026-11-28T18:02:00Z",
   "releaseDate": "2026-11-19T08:00:00Z",
   "artistId": 6807404786,
   "artistName": "Ningyue",
@@ -187,6 +187,28 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/74/f5/1e74f542-49e9-77f2-6e57-484d909c1b04/01-1398x2034.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/e4/79/abe479a7-55d9-5954-ff42-40149a7f2319/02-1398x2034.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/58/e2/1258e2b0-09c7-b21e-f975-9f3d93b60817/03-1398x2034.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/4e/92/414e927d-0dc1-6b86-d69f-c617e7d1aa8e/01-2064x2752.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/4e/66/084e6635-3fca-8343-4888-0c87ce84451b/02-2064x2752.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/75/05/46750566-e637-c7c8-4a32-215b69c3a262/03-2064x2752.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/33/30/f433303e-bf7c-09f5-11d6-d87fa6f306e5/WatchGames-3Games-Animated-1206x2622.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/b9/1b/95b91b30-8ade-7f01-ade6-6e2463038140/01-1206x2622.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/82/bb/3882bb7d-a54e-26f1-75bc-fbc1aec3e4d6/02-1206x2622.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/17/e3/ba17e343-9a4b-f45e-4756-352b7fce0233/03-1206x2622.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/eb/65/aceb65e8-02ec-1ed9-5aaa-1f9d71933b4e/01-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/9b/9c/b79b9cad-0dd2-0f43-3c12-8c871f8ef621/02-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/2a/dd/992addc7-d4b1-df8a-7e67-0277ef1afec5/03-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/15/e4/d715e4c4-f74a-f2ea-3467-1c46e4d30ef7/01-2064x2752.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/8b/97/b08b97f4-a483-86c5-2104-35450ad838c7/02-2064x2752.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/bd/04/2fbd04ce-92f3-1031-4fb0-25d0461b6693/03-2064x2752.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/b9/1b/95b91b30-8ade-7f01-ade6-6e2463038140/01-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/82/bb/3882bb7d-a54e-26f1-75bc-fbc1aec3e4d6/02-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/17/e3/ba17e343-9a4b-f45e-4756-352b7fce0233/03-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/4e/92/414e927d-0dc1-6b86-d69f-c617e7d1aa8e/01-2064x2752.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/4e/66/084e6635-3fca-8343-4888-0c87ce84451b/02-2064x2752.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/75/05/46750566-e637-c7c8-4a32-215b69c3a262/03-2064x2752.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/57/3a/08573acd-cfb1-f7fa-3b4d-8f944f726718/01-1398x2034.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/0c/c8/c90cc8ff-bb88-7aeb-4e9f-6976541a2cf3/02-1398x2034.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/77/a0/8677a047-482e-100d-842a-a235efd35395/03-1398x2034.png/1398x2034bb.png",
@@ -259,6 +281,11 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/6d/15/1e6d15d6-19d6-ab4a-ad0f-7d4bdfc3cee2/03.png/360x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/0b/bb/470bbb91-eb03-f0a3-5556-090d2873b55d/01-422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/b7/f4/abb7f4b4-732f-505a-4951-ccc0344a681b/02-422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/a9/24/81a92406-5e19-7a3f-ab26-fe58989ab756/03-422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/87/75/328775bf-e83d-6328-e965-9f97e63ec341/WatchGames-3Games-Animated-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/33/30/f433303e-bf7c-09f5-11d6-d87fa6f306e5/WatchGames-3Games-Animated-1206x2622.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/c3/63/b5c363a7-7b24-e77b-0897-750cbdbae891/01-422x514.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/3a/a9/463aa9c5-633c-0b3f-e10f-323af923d468/02-422x514.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/92/f3/a292f3b3-0fab-6370-33de-d6e99cd707f1/03-422x514.png/422x514bb.png",
@@ -301,8 +328,13 @@
       "version": "1.5",
       "releaseNotes": "Cat Basketball brings new challenges to your wrist!\n- Explore 32 levels with 1–6 obstacles each and varied layouts.\n- Take on progressively narrower hoops that reward precise charge control.\n- Enjoy expressive cat animations: effort while charging, a blink after each shot, a happy tail wag when you score, and disappointment after a miss.\n- Watch the rim react to impacts and the net stretch and bounce as the ball drops through.\nHold to charge and release to shoot. Five shots per level—one basket clears it!",
       "seenAt": "2026-11-26T17:45:04Z"
+    },
+    {
+      "version": "1.6",
+      "releaseNotes": "Cat Basketball brings new challenges to your wrist!\n- Explore 32 levels with 1–6 obstacles each and varied layouts.\n- Take on progressively narrower hoops that reward precise charge control.\n- Enjoy expressive cat animations: effort while charging, a blink after each shot, a happy tail wag when you score, and disappointment after a miss.\n- Watch the rim react to impacts and the net stretch and bounce as the ball drops through.\nHold to charge and release to shoot. Five shots per level—one basket clears it!",
+      "seenAt": "2026-11-28T18:02:00Z"
     }
   ],
-  "updatedAt": "2026-11-28T15:36:51.664Z",
+  "updatedAt": "2026-11-29T15:38:22.406Z",
   "isOwnApp": false
 }

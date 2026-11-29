@@ -89,6 +89,7 @@
   "sellerUrl": "http://bubblewars.app",
   "isGameCenterEnabled": true,
   "supportedDevices": [
+    "MacDesktop-MacDesktop",
     "iPhone5s-iPhone5s",
     "iPadAir-iPadAir",
     "iPadAirCellular-iPadAirCellular",
@@ -413,6 +414,6 @@
       "seenAt": "2026-11-24T20:14:00Z"
     }
   ],
-  "updatedAt": "2026-11-28T15:40:00.671Z",
+  "updatedAt": "2026-11-29T15:41:26.877Z",
   "isOwnApp": false
 }

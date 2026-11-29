@@ -93,15 +93,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/c7/c8/48c7c899-a532-9f6e-d17f-f2dc932cfc32/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/d8/21/19d82111-e1f4-2bb6-a572-8456196f5caf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "19143680",
+  "fileSizeBytes": "19160064",
   "contentAdvisoryRating": "9+",
   "minimumOsVersion": "16.0",
-  "version": "2.6",
-  "currentVersionReleaseDate": "2026-10-19T20:31:32Z",
+  "version": "2.7",
+  "currentVersionReleaseDate": "2026-11-28T18:02:24Z",
   "releaseDate": "2026-09-05T07:00:00Z",
   "artistId": 6807404786,
   "artistName": "Ningyue",
@@ -451,8 +451,13 @@
       "version": "2.6",
       "releaseNotes": "More natural crab movements on iPhone and Apple Watch, with alternating steps and gentle body motion.\nSmoother starts, stops, and turns for more fluid bead-carrying animations.\nAdded claw and lifting details when picking up beads, while keeping the one-bead-at-a-time gameplay.\nOptimized animation path calculations and improved Reduce Motion support.",
       "seenAt": "2026-10-19T20:31:32Z"
+    },
+    {
+      "version": "2.7",
+      "releaseNotes": "More natural crab movements on iPhone and Apple Watch, with alternating steps and gentle body motion.\nSmoother starts, stops, and turns for more fluid bead-carrying animations.\nAdded claw and lifting details when picking up beads, while keeping the one-bead-at-a-time gameplay.\nOptimized animation path calculations and improved Reduce Motion support.",
+      "seenAt": "2026-11-28T18:02:24Z"
     }
   ],
-  "updatedAt": "2026-11-28T15:39:17.897Z",
+  "updatedAt": "2026-11-29T16:10:30.201Z",
   "isOwnApp": false
 }
