@@ -51,7 +51,7 @@
       "description": "**Alien Breakout – Classic Breakout with an Alien Twist!**\nDefend against waves of invading aliens in this action-packed twist on the classic Breakout game! Slide your shield to bounce shots back at the aliens—but watch out, they fight back!\n\n**Play anywhere** on your iPad, iPhone, iPhone Duo or Apple Watch!\n\n- Intuitive controls using the Digital Crown or touchscreen.\n- Exciting power-ups to boost your defenses.\n- Multiple difficulty levels for players of all skills.\n\n**Bounce. Defend. Destroy!**",
       "releaseNotes": "Improve game design.",
       "trackViewUrl": "https://apps.apple.com/de/app/alien-breakout/id1549205320?uo=4",
-      "formattedPrice": "Gratis",
+      "formattedPrice": "1,99 €",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Spiele",
@@ -92,7 +92,7 @@
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/e5/2d/30e52dc7-7377-5744-f7af-e588ed9c39d6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
-  "price": 0,
+  "price": 1.99,
   "fileSizeBytes": "33901568",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
@@ -561,6 +561,6 @@
       "seenAt": "2026-11-25T19:14:31Z"
     }
   ],
-  "updatedAt": "2026-11-29T15:49:13.402Z",
+  "updatedAt": "2026-11-30T19:22:01.564Z",
   "isOwnApp": false
 }

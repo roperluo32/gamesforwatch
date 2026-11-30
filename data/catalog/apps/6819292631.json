@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/16/d8/c416d891-eb06-3461-7f17-126cb5484437/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/c0/1e/7ac01e8b-fc06-4805-e91c-6d49bd9e5bce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "86544384",
+  "fileSizeBytes": "87388160",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.6",
-  "version": "1.4.1",
-  "currentVersionReleaseDate": "2026-11-27T20:21:39Z",
+  "version": "1.4.2",
+  "currentVersionReleaseDate": "2026-11-30T16:54:10Z",
   "releaseDate": "2026-10-08T07:00:00Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -379,8 +379,13 @@
       "version": "1.4.1",
       "releaseNotes": "- Added new levels.\n- Enhanced visual effects.\n- Added Daily Challenges with a new challenge every day.",
       "seenAt": "2026-11-27T20:21:39Z"
+    },
+    {
+      "version": "1.4.2",
+      "releaseNotes": "- Added new levels.\n- Enhanced visual effects.\n- Added Daily Challenges with a new challenge every day.",
+      "seenAt": "2026-11-30T16:54:10Z"
     }
   ],
-  "updatedAt": "2026-11-29T15:47:24.666Z",
+  "updatedAt": "2026-11-30T19:17:06.544Z",
   "isOwnApp": false
 }

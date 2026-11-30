@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Pippet: Watch Pet Game",
       "description": "A tiny pet lives on your wrist.\n\nPippet is a virtual pet made for Apple Watch — not a phone game squeezed onto a\nsmall screen. Glance at your wrist and your pet is there, doing its own thing.\n\nSTROKE IT WITH THE DIGITAL CROWN\nTurn the crown slowly and feel every gentle tick in your wrist — like a purr you\ncan actually feel. Spin fast and it giggles.\n\nYOUR STEPS ARE ITS FOOD\nPippet feeds on your real activity. A good walk keeps your pet full and happy.\nOr lift a treat to its mouth with the crown and watch it chomp.\n\nALWAYS IN VIEW\nPut your pet on your watch face. It changes expression through the day all on\nits own — hungry at noon, curled up asleep at night.\n\nIT GROWS WITH YOU\nHatch a mystery egg, name your pet, and watch it grow through four life stages.\nThree species to discover, each with its own little plant crown.\n\nKIND BY DESIGN\nYour pet never dies. Neglect it and it just naps until you come back — one touch\nwakes it up. No guilt, no punishment. No subscription, no ads, no paid revivals.\nWhen you're ready for a new friend, your old one rests safely in your codex.",
-      "releaseNotes": "Bricks for the house now arrive on iPhone without opening the watch app, and days you skipped the app count too.",
+      "releaseNotes": "Small fixes, nicer eating sounds, and Pippet now speaks Spanish, Vietnamese and Turkish.",
       "trackViewUrl": "https://apps.apple.com/us/app/pippet-watch-pet-game/id6792042201?uo=4",
       "formattedPrice": "Free",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -22,7 +22,10 @@
         "KK",
         "RU",
         "ZH",
-        "ZH"
+        "ES",
+        "ZH",
+        "TR",
+        "VI"
       ],
       "subtitle": "Virtual Pet on Watch & iPhone"
     },
@@ -51,7 +54,7 @@
     "ja": {
       "trackName": "Pippet：歩いて育てるペット",
       "description": "きみの歩数で育つ、ちいさなドット絵のペット。\n\nPippetはお散歩やワークアウトでおなかいっぱいになる、やさしいバーチャルペット。iPhoneだけでも遊べて、Apple Watchがあれば手首の上でいつもいっしょ。\n\n歩数がごはんになる\n歩いたり、ワークアウトしたり、アクティビティリングを完成させると、ペットはおなかいっぱいでごきげんに。お散歩から小さなたからものを持ち帰ってくることも。\n\n毎日の目標とプレゼント\n歩数・ムーブリング・ワークアウトの3つの目標は、きみのふだんのペースに合わせて決まります。達成するとプレゼント。3つそろえば、新しいおもちゃや服が入った大きなプレゼント！通知もペナルティもありません。\n\nなでて、あそんで\niPhoneでは指で、Apple WatchではDigital Crownでなでなで。くまのぬいぐるみ、太鼓、たこ、シャボン玉、こま — おもちゃで自分からあそびます。ミニゲームは「おやつキャッチ」「ペア」「バブル」。\n\n一匹一匹にちがう性格\nねぼすけ、あそび好き、くいしんぼう、はずかしがり、好奇心旺盛。好きなおやつも、にがてなおやつも、それぞれちがいます。\n\n友だちのおうちへおでかけ\nリンクを送ると、ペットが友だちのおうちに1日遊びにいきます。2匹でボールあそびやダンスも。\n\nやさしい設計\nペットは死にません。お世話を忘れても、眠ってきみを待っているだけ。サブスクなし、広告なし。データはきみのiCloudに保存されます。",
-      "releaseNotes": "おうちのレンガがApple Watchを開かなくてもiPhoneに届くようになり、アプリを開かなかった日の分も数えます。",
+      "releaseNotes": "細かな修正と食べる音の改善に加え、スペイン語・ベトナム語・トルコ語に対応しました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/pippet-%E6%AD%A9%E3%81%84%E3%81%A6%E8%82%B2%E3%81%A6%E3%82%8B%E3%83%9A%E3%83%83%E3%83%88/id6792042201?uo=4",
       "formattedPrice": "無料",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -66,14 +69,17 @@
         "KK",
         "RU",
         "ZH",
-        "ZH"
+        "ES",
+        "ZH",
+        "TR",
+        "VI"
       ],
       "subtitle": ""
     },
     "de": {
       "trackName": "Pippet: Watch Pet Game",
       "description": "A tiny pet lives on your wrist.\n\nPippet is a virtual pet made for Apple Watch — not a phone game squeezed onto a\nsmall screen. Glance at your wrist and your pet is there, doing its own thing.\n\nSTROKE IT WITH THE DIGITAL CROWN\nTurn the crown slowly and feel every gentle tick in your wrist — like a purr you\ncan actually feel. Spin fast and it giggles.\n\nYOUR STEPS ARE ITS FOOD\nPippet feeds on your real activity. A good walk keeps your pet full and happy.\nOr lift a treat to its mouth with the crown and watch it chomp.\n\nALWAYS IN VIEW\nPut your pet on your watch face. It changes expression through the day all on\nits own — hungry at noon, curled up asleep at night.\n\nIT GROWS WITH YOU\nHatch a mystery egg, name your pet, and watch it grow through four life stages.\nThree species to discover, each with its own little plant crown.\n\nKIND BY DESIGN\nYour pet never dies. Neglect it and it just naps until you come back — one touch\nwakes it up. No guilt, no punishment. No subscription, no ads, no paid revivals.\nWhen you're ready for a new friend, your old one rests safely in your codex.",
-      "releaseNotes": "Bricks for the house now arrive on iPhone without opening the watch app, and days you skipped the app count too.",
+      "releaseNotes": "Small fixes, nicer eating sounds, and Pippet now speaks Spanish, Vietnamese and Turkish.",
       "trackViewUrl": "https://apps.apple.com/de/app/pippet-watch-pet-game/id6792042201?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -88,20 +94,23 @@
         "KK",
         "RU",
         "ZH",
-        "ZH"
+        "ES",
+        "ZH",
+        "TR",
+        "VI"
       ],
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/ae/af/33aeaf72-f23a-2245-6617-ea80dfea1df4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/60/6e/6a606eee-4b94-4295-1afc-6b6af5cab27d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "13267968",
+  "fileSizeBytes": "14449664",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.10.1",
-  "currentVersionReleaseDate": "2026-11-28T23:42:21Z",
+  "version": "1.10.2",
+  "currentVersionReleaseDate": "2026-11-30T15:24:59Z",
   "releaseDate": "2026-10-30T07:00:00Z",
   "artistId": 6789844568,
   "artistName": "VLADIMIR GONCHARUK",
@@ -267,6 +276,13 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/5b/c3/b15bc391-4666-cedc-7249-43438d983153/05_rare_hatch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/59/0d/ee590d4a-2cf4-0534-d1e0-35422b6ae306/07_streaks.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/ad/c4/26adc439-da6b-4092-99f7-19337c08658e/09_companion.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/0a/f9/d00af9d4-8bcf-7388-47a6-176daf9e20f2/17_winter_cabin.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/4a/c0/4f4ac023-bded-d27e-14c4-626991f9e4c3/20_pips_house.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/66/df/8c66df4d-ddbc-d486-f6d4-8c4921d4363a/04_goals.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/e9/fd/0ee9fd3c-9e05-63b9-b5cb-7115c370312f/07_visits.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/4f/a7/544fa720-5a07-418d-4912-e90b33bb3199/06_bubbles.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/94/7f/36947f45-5bba-5b6d-8184-ea0f83a76e1a/08_treasures.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/ab/32/ebab3236-e286-5078-602a-b5a30be9c9ec/16_seaside_looks.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/57/18/9a571898-ab2c-a235-8f99-aa5715f4277f/16_seaside_looks.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/0c/67/3b0c672c-7058-3516-1841-cd570a1a015d/20_pips_house.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/cd/b0/31cdb096-0a0e-1c73-05c4-562ffc640806/04_goals.png/320x480bb.jpg",
@@ -473,6 +489,9 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/18/0f/fa180f02-6ec8-078e-2d0a-4a158f8d0a21/19_winter_watch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/c2/31/66c2319f-0dbb-8929-aade-aca7d712c28c/12_bubbles_watch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/af/82/2caf82a8-4593-32ce-30c1-63c1a20ba44a/18_seaside_watch.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/4d/7f/1c4d7f85-b27b-1d82-4de9-582c459d8db5/19_winter_watch.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/a2/a3/3ea2a34c-9f18-87b5-2a24-491491726ddd/10_bubbles_watch.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/7b/18/ab7b1885-d62d-f77f-76d8-2bae31ed2c14/18_seaside_watch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/ba/b8/13bab82d-93cc-b371-587f-9c80a06579e0/19_winter_watch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/c3/7b/b9c37bff-91c3-0bbd-e8bd-639ac0834faa/10_bubbles_watch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/4d/87/a94d8700-d452-3052-2a80-20e1fd8f18f6/18_seaside_watch.png/320x480bb.jpg",
@@ -615,8 +634,13 @@
       "version": "1.10.1",
       "releaseNotes": "Bricks for the house now arrive on iPhone without opening the watch app, and days you skipped the app count too.",
       "seenAt": "2026-11-28T23:42:21Z"
+    },
+    {
+      "version": "1.10.2",
+      "releaseNotes": "Small fixes, nicer eating sounds, and Pippet now speaks Spanish, Vietnamese and Turkish.",
+      "seenAt": "2026-11-30T15:24:59Z"
     }
   ],
-  "updatedAt": "2026-11-29T16:05:01.025Z",
+  "updatedAt": "2026-11-30T19:36:33.728Z",
   "isOwnApp": false
 }

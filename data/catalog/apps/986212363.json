@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Invaders mini",
       "description": "Invaders mini brings the excitement of retro arcade shooting to a new generation. Defend against waves of alien invaders, dodge incoming attacks, and blast your way through increasingly challenging formations.\n\nChoose between Retro Mode for a nostalgic, old-school arcade experience and Modern Mode for a fresh, updated visual style. Whether you love the charm of classic games or prefer a modern look, Invaders mini offers the best of both worlds.\n\nClassic arcade action, reimagined for today!",
-      "releaseNotes": "Rewrite the watch version.\nImproved game graphics.",
+      "releaseNotes": "Implemented all levels with different strategies.\nGive the game a proper ending.\nImprove game design.",
       "trackViewUrl": "https://apps.apple.com/us/app/invaders-mini/id986212363?uo=4",
       "formattedPrice": "$1.99",
       "sellerName": "Thye Chean Lim",
@@ -28,7 +28,7 @@
     "ja": {
       "trackName": "Invaders mini",
       "description": "『Invaders mini』は、レトロなアーケード・シューティングの興奮を、新しい世代にお届けします。次々と押し寄せるエイリアンの大群から地球を守り、迫りくる攻撃を回避しながら、難易度を増していく敵の編隊を打ち砕いて進みましょう。\n\n昔懐かしいアーケードの雰囲気を楽しめる「レトロモード」と、ビジュアルを一新した「モダンモード」の2種類から選択可能です。往年の名作の魅力を愛する方も、現代的なスタイルを好む方も、どちらの好みにも応える体験がここにあります。\n\nあの頃のアーケード・アクションが、現代版として鮮やかに蘇る！",
-      "releaseNotes": "ウォッチ版を書き直す。\nゲームデザインを改善する。",
+      "releaseNotes": "すべてのレベルを、それぞれ異なる戦略で攻略できるように実装した。\nゲームにふさわしい結末を用意した。\nゲームデザインを改善した。",
       "trackViewUrl": "https://apps.apple.com/jp/app/invaders-mini/id986212363?uo=4",
       "formattedPrice": "¥300",
       "sellerName": "Thye Chean Lim",
@@ -49,7 +49,7 @@
     "de": {
       "trackName": "Invaders mini",
       "description": "Invaders mini brings the excitement of retro arcade shooting to a new generation. Defend against waves of alien invaders, dodge incoming attacks, and blast your way through increasingly challenging formations.\n\nChoose between Retro Mode for a nostalgic, old-school arcade experience and Modern Mode for a fresh, updated visual style. Whether you love the charm of classic games or prefer a modern look, Invaders mini offers the best of both worlds.\n\nClassic arcade action, reimagined for today!",
-      "releaseNotes": "Rewrite the watch version.\nImproved game graphics.",
+      "releaseNotes": "Implemented all levels with different strategies.\nGive the game a proper ending.\nImprove game design.",
       "trackViewUrl": "https://apps.apple.com/de/app/invaders-mini/id986212363?uo=4",
       "formattedPrice": "1,99 €",
       "sellerName": "Thye Chean Lim",
@@ -68,15 +68,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/42/07/7e4207c5-1837-7b29-7a88-89d18beb19f6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/e5/a1/c3e5a130-719a-150b-2459-d92d6b5b7058/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 1.57143,
   "userRatingCount": 7,
   "price": 1.99,
-  "fileSizeBytes": "12865536",
+  "fileSizeBytes": "19887104",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "7.2",
-  "currentVersionReleaseDate": "2026-11-24T14:13:43Z",
+  "version": "7.3",
+  "currentVersionReleaseDate": "2026-11-30T07:37:23Z",
   "releaseDate": "2015-05-09T08:13:16Z",
   "artistId": 302652687,
   "artistName": "Virtual GS",
@@ -220,6 +220,26 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/f4/be/35f4bec6-61fd-0f24-deb0-cc0faf66235a/Screenshot_iPhone_Duo_24-11-2026_at_8.47.12_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/4a/f7/d74af73e-b86b-43ca-f9af-f8ade94b68a2/Screenshot_iPhone_Duo_24-11-2026_at_8.00.33_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/90/b6/d190b60d-5a30-d12a-4fac-83623caa8467/Screenshot_iPhone_Duo_24-11-2026_at_8.01.21_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/59/b0/4e59b045-41ab-d8f7-2f49-697e978dd9d6/Screenshot_iPhone_Duo_27-11-2026_at_6.02.53_U202fAM.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/c8/83/69c8832e-1ec0-bb1d-9815-4cceb98b8bb5/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_9.00.05_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/98/05/40980536-9d49-e861-1d6a-12f411337061/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.20.03_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/68/6f/7a686fd4-f89c-d46e-b3d0-ae7e48949cf2/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.20.46_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/5a/ac/ab5aac40-5502-ce20-e5e1-74512ffaea42/Screenshot_iPad_Air_13-inch__U0028M4_U0029_27-11-2026_at_6.13.48_U202fAM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/a4/ad/c1a4ad9a-4ec9-7de7-9f96-8da9d5916545/Screenshot_iPhone_17_24-11-2026_at_8.53.37_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/f1/c4/68f1c477-cb22-7689-4457-98dd4fd7b401/Screenshot_iPhone_17_24-11-2026_at_8.08.41_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/f3/45/56f34589-e67f-fb05-0f07-566a19fb919d/Screenshot_iPhone_17_24-11-2026_at_8.10.02_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/6b/0c/b66b0c5b-9772-48e6-446d-a9d69c208351/Screenshot_iPhone_17_27-11-2026_at_6.08.45_U202fAM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/a4/ad/c1a4ad9a-4ec9-7de7-9f96-8da9d5916545/Screenshot_iPhone_17_24-11-2026_at_8.53.37_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/f1/c4/68f1c477-cb22-7689-4457-98dd4fd7b401/Screenshot_iPhone_17_24-11-2026_at_8.08.41_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/f3/45/56f34589-e67f-fb05-0f07-566a19fb919d/Screenshot_iPhone_17_24-11-2026_at_8.10.02_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/6b/0c/b66b0c5b-9772-48e6-446d-a9d69c208351/Screenshot_iPhone_17_27-11-2026_at_6.08.45_U202fAM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/c8/83/69c8832e-1ec0-bb1d-9815-4cceb98b8bb5/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_9.00.05_U202fPM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/98/05/40980536-9d49-e861-1d6a-12f411337061/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.20.03_U202fPM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/68/6f/7a686fd4-f89c-d46e-b3d0-ae7e48949cf2/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.20.46_U202fPM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/5a/ac/ab5aac40-5502-ce20-e5e1-74512ffaea42/Screenshot_iPad_Air_13-inch__U0028M4_U0029_27-11-2026_at_6.13.48_U202fAM.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/02/6a/e8026aba-5a67-3b6c-3af1-ed719dd90f8f/Screenshot_iPhone_Duo_24-11-2026_at_8.47.12_U202fPM.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/14/50/3f145093-6f31-99c6-e38d-6d8dd681297a/Screenshot_iPhone_Duo_24-11-2026_at_8.00.33_U202fPM.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/07/8e/ba078e0d-ff5d-b135-fa33-3b8829093b91/Screenshot_iPhone_Duo_24-11-2026_at_8.01.21_U202fPM.png/1398x2034bb.png",
@@ -242,6 +262,9 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/15/f6/40/15f64036-b766-e989-8792-5022e3969316/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.19.45_U202fPM.png/360x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/5f/0f/545f0ff4-6c55-2bc2-571e-554000e561d9/incoming-87F1E980-498E-4583-B94F-3C9D4157AC33.PNG/368x448bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/d4/10/ded410f0-c61e-c225-7c8f-64432824963c/incoming-A7590B63-55C3-4232-A0A0-D3BFE944F9F5.PNG/368x448bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/fc/4c/f2fc4c47-839b-74ca-938a-c07cee92044f/incoming-FE88A43E-A29D-41A0-BA30-0C7195CD4DA6.PNG/368x448bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/c4/9f/93c49f4f-c09d-0cd8-7fae-d7441193aa63/incoming-87F1E980-498E-4583-B94F-3C9D4157AC33.PNG/368x448bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/c6/50/6bc650b3-a096-4e93-e608-ac1bef12240a/incoming-A7590B63-55C3-4232-A0A0-D3BFE944F9F5.PNG/368x448bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/9b/fe/bf9bfe2a-35e9-e263-b73c-98ab423a95c0/incoming-FE88A43E-A29D-41A0-BA30-0C7195CD4DA6.PNG/368x448bb.png"
@@ -371,8 +394,13 @@
       "version": "7.2",
       "releaseNotes": "Rewrite the watch version.\nImproved game graphics.",
       "seenAt": "2026-11-24T14:13:43Z"
+    },
+    {
+      "version": "7.3",
+      "releaseNotes": "Implemented all levels with different strategies.\nGive the game a proper ending.\nImprove game design.",
+      "seenAt": "2026-11-30T07:37:23Z"
     }
   ],
-  "updatedAt": "2026-11-29T15:56:49.501Z",
+  "updatedAt": "2026-11-30T19:26:15.855Z",
   "isOwnApp": false
 }

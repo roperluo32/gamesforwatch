@@ -98,15 +98,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/d7/15/a9d715b2-e77f-5d6e-2a02-9300116bf491/AppIconPB-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/48/43/1f4843e2-1544-c171-c116-892450af6000/AppIconPB-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.5,
   "userRatingCount": 6,
   "price": 3.99,
-  "fileSizeBytes": "35671040",
+  "fileSizeBytes": "35580928",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "5.5",
-  "currentVersionReleaseDate": "2026-11-14T03:34:53Z",
+  "version": "5.6",
+  "currentVersionReleaseDate": "2026-11-30T00:10:14Z",
   "releaseDate": "2015-04-25T14:27:49Z",
   "artistId": 787326004,
   "artistName": "Valerii Andrusyk",
@@ -466,8 +466,13 @@
       "version": "5.5",
       "releaseNotes": "New look! A cozy 3D warehouse, glowing boxes, night mode and a smoothly animated little forklift that brings every push to life.\n\nPush Boxes now speaks 20 languages! New: Turkish and Vietnamese, plus Brazilian Portuguese, Mexican Spanish, Canadian French, and UK and Australian English.\n\nThanks for playing!",
       "seenAt": "2026-11-14T03:34:53Z"
+    },
+    {
+      "version": "5.6",
+      "releaseNotes": "New look! A cozy 3D warehouse, glowing boxes, night mode and a smoothly animated little forklift that brings every push to life.\n\nPush Boxes now speaks 20 languages! New: Turkish and Vietnamese, plus Brazilian Portuguese, Mexican Spanish, Canadian French, and UK and Australian English.\n\nThanks for playing!",
+      "seenAt": "2026-11-30T00:10:14Z"
     }
   ],
-  "updatedAt": "2026-11-29T16:07:17.637Z",
+  "updatedAt": "2026-11-30T19:39:39.110Z",
   "isOwnApp": false
 }
