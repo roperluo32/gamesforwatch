@@ -1,14 +1,14 @@
 {
   "trackId": "1350275788",
   "bundleId": "com.mobilegion.8ball",
-  "slug": "magic-8-ball-x-destiny-fantasy",
-  "path": "/apps/1350275788-magic-8-ball-x-destiny-fantasy/",
+  "slug": "magic-8-ball-yes-or-no-oracle",
+  "path": "/apps/1350275788-magic-8-ball-yes-or-no-oracle/",
   "locales": {
     "en": {
-      "trackName": "Magic 8 Ball x Destiny Fantasy",
+      "trackName": "Magic 8 Ball: Yes or No Oracle",
       "description": "Discover Your Destiny with Magic 8 Ball!\n\nAre you ready to unlock the mysteries of the universe? The Magic 8 Ball is here to guide you, offering answers to your most pressing yes/no questions. Simply ask, shake your phone, and let fate unfold. Whether you’re curious about love, work, or life’s big decisions, the Magic 8 Ball is your ultimate guide to the unknown!\n\nFeatures that make Magic 8 Ball magical:\n• 13 Unique Themes: Immerse yourself in a world of wonder with 13 distinctive themes, each bringing its own special background music and sound effects. Choose from options like Valentine’s Day, Christmas, Halloween, Football, Yin-Yang, Snowman, Galaxy, Disco Ball, 8-Bit, and more. Each theme adds its own magical touch to your experience!\n\n• Interactive Widgets: Want answers on the go? Add customizable widgets to your home screen and check your destiny without even opening the app!\n\n• WatchOS Experience: Take the mystery with you on your wrist. With Magic 8 Ball for Apple Watch, simply tap your watch’s screen to ask your question and receive an answer.\n\n• iMessage Fun: Share the magic with friends and loved ones! Send answers directly through iMessage, with the option to select from any of the app’s themes. Add a personal touch to your messages with fun and mystical answers!\n\nGet ready to make every decision with confidence, and let the Magic 8 Ball reveal your path! Whether you're pondering your next move or seeking cosmic guidance, this app has all the answers you need. Let the adventure begin!\n\nHave a suggestion, request or a feature you’d love to see in Magic 8 Ball?\n\nContact Us:\ninfo@mobilegion.com.tr\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy: https://www.mobilegion.com.tr/mobilegionapps.pdf",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nWidgets, WatchOS support, iMessage, and new theme music! Bug fixes and improvements. We improve 8 Ball regarding your feedback all the time. Keep letting us know about your new wishes!",
-      "trackViewUrl": "https://apps.apple.com/us/app/magic-8-ball-x-destiny-fantasy/id1350275788?uo=4",
+      "releaseNotes": "• Fully compatible with iOS 27: 8 Ball runs smoothly on the latest iOS.\n• Interactive widgets are here: tap the ball on your widget to get a new answer right there, without opening the app (iOS 17 and later).\n• On iPad, the layout adapts as you resize the window.\nThanks for your feedback, keep sharing your suggestions!",
+      "trackViewUrl": "https://apps.apple.com/us/app/magic-8-ball-yes-or-no-oracle/id1350275788?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Mobilegion Yazılım Tasarım Ve Bilisim Sanayi Ticaret Limited Sirketi",
       "genres": [
@@ -46,13 +46,13 @@
         "TR",
         "VI"
       ],
-      "subtitle": "Ask AI Answer Astro Bit Pool 2"
+      "subtitle": "Fortune Teller & Crystal Ball"
     },
     "ja": {
-      "trackName": "マジック 8 ボール: 運命、フォーチュン x ホロスコープ",
+      "trackName": "マジック 8 ボール：占い・運命・フォーチュン・ホロスコープ",
       "description": "Magic 8 Ballで運命を発見しよう！\n\n宇宙の謎を解き明かす準備はできていますか？Magic 8 Ballがあなたのガイドとなり、一番気になる「はい/いいえ」の質問に答えを提供します。質問をして、スマホを振って、運命の展開を楽しみましょう。恋愛、仕事、人生の大きな決断など、Magic 8 Ballが未知の世界への究極のガイドです！\n\nMagic 8 Ballを特別にする特徴:\n• 13種類のユニークなテーマ： 13の個性的なテーマで驚きの世界に浸りましょう。それぞれ特別な背景音楽と効果音を備えたテーマが選べます。バレンタインデー、クリスマス、ハロウィン、フットボール、陰陽、スノーマン、銀河、ディスコボール、8ビットなど、多彩なテーマがあなたの体験に魔法のタッチを加えます！\n\n• インタラクティブなウィジェット： いつでもどこでも答えを知りたいですか？ホーム画面にカスタマイズ可能なウィジェットを追加して、アプリを開かなくても運命をチェックできます！\n\n• WatchOSでの体験： 謎をあなたの手首に携えて。Apple Watch版Magic 8 Ballなら、画面をタップするだけで質問をして答えを受け取れます。\n\n• iMessageの楽しみ： 友達や家族と魔法を共有しましょう！iMessageを通じて直接答えを送信できます。アプリ内のテーマを自由に選んで、楽しく神秘的な回答でメッセージを個性的に彩りましょう！\n\nすべての決断に自信を持てるように準備を整え、Magic 8 Ballがあなたの道を示します！次の一手に迷っている時でも、宇宙のガイダンスを求めている時でも、このアプリは必要なすべての答えを持っています。冒険を始めましょう！\n\nMagic 8 Ballで追加してほしい機能やリクエストはありますか？\n\nお問い合わせ：\ninfo@mobilegion.com.tr\n利用規約： https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシー： https://www.mobilegion.com.tr/mobilegionapps.pdf",
-      "releaseNotes": "このアプリは、watchOS 27との互換性を持たせるために、Appleによって更新されました。新機能は含まれていません。\n\n私達はあなたのフィードバックに関して8 Ballを常に改善します。 あなたの新しい願いを私たちに知らせてください！",
-      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF-8-%E3%83%9C%E3%83%BC%E3%83%AB-%E9%81%8B%E5%91%BD-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%81%E3%83%A5%E3%83%B3-x-%E3%83%9B%E3%83%AD%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97/id1350275788?uo=4",
+      "releaseNotes": "• iOS 27に完全対応：最新のiOSで8 Ballが快適に動作します。\n• インタラクティブなウィジェットが登場：ウィジェットのボールをタップすると、アプリを開かずにその場で新しい答えが表示されます（iOS 17以降）。\n• iPadでは、ウィンドウのサイズを変えるとレイアウトが合わせて調整されます。\nご意見ありがとうございます。今後もご提案をお寄せください！",
+      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF-8-%E3%83%9C%E3%83%BC%E3%83%AB-%E5%8D%A0%E3%81%84-%E9%81%8B%E5%91%BD-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%81%E3%83%A5%E3%83%B3-%E3%83%9B%E3%83%AD%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97/id1350275788?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Mobilegion Yazılım Tasarım Ve Bilisim Sanayi Ticaret Limited Sirketi",
       "genres": [
@@ -93,10 +93,10 @@
       "subtitle": ""
     },
     "de": {
-      "trackName": "Magische 8 Ball Schicksal Poll",
+      "trackName": "Magischer 8 Ball: Ja oder Nein",
       "description": "Entdecken Sie Ihr Schicksal mit Magic 8 Ball!\n\nSind Sie bereit, die Geheimnisse des Universums zu lüften? Der Magic 8 Ball steht Ihnen zur Seite, um Ihre drängendsten Ja/Nein-Fragen zu beantworten. Stellen Sie eine Frage, schütteln Sie Ihr Telefon, und lassen Sie das Schicksal seinen Lauf nehmen. Egal ob Liebe, Arbeit oder wichtige Lebensentscheidungen – der Magic 8 Ball ist Ihr ultimativer Führer ins Unbekannte!\n\nMagische Funktionen von Magic 8 Ball:\n• 13 Einzigartige Themen: Tauchen Sie ein in eine Welt voller Wunder mit 13 einzigartigen Themen, jedes mit eigener Hintergrundmusik und Soundeffekten. Wählen Sie aus Optionen wie Valentinstag, Weihnachten, Halloween, Fußball, Yin-Yang, Schneemann, Galaxie, Discokugel, 8-Bit und mehr. Jedes Thema verleiht Ihrem Erlebnis eine besondere magische Note!\n\n• Interaktive Widgets: Antworten immer griffbereit? Fügen Sie anpassbare Widgets zu Ihrem Startbildschirm hinzu und entdecken Sie Ihr Schicksal, ohne die App zu öffnen!\n\n• Erlebnis auf der Apple Watch: Nehmen Sie das Geheimnis mit an Ihr Handgelenk. Mit Magic 8 Ball für die Apple Watch können Sie einfach auf den Bildschirm tippen, eine Frage stellen und eine Antwort erhalten.\n\n• iMessage-Spaß: Teilen Sie die Magie mit Freunden und Familie! Senden Sie Antworten direkt über iMessage und wählen Sie dabei aus allen Themen der App. Verleihen Sie Ihren Nachrichten mit lustigen und mystischen Antworten eine persönliche Note!\n\nBereiten Sie sich darauf vor, jede Entscheidung mit Zuversicht zu treffen, und lassen Sie den Magic 8 Ball Ihren Weg enthüllen! Ob Sie über Ihren nächsten Schritt nachdenken oder kosmische Führung suchen – diese App hat alle Antworten, die Sie brauchen. Lassen Sie das Abenteuer beginnen!\n\nHaben Sie eine Idee oder einen Vorschlag für Magic 8 Ball?\n\nKontaktieren Sie uns:\ninfo@mobilegion.com.tr\nNutzungsbedingungen: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutzrichtlinie: https://www.mobilegion.com.tr/mobilegionapps.pdf",
-      "releaseNotes": "Diese App wurde von Apple aktualisiert, um ihre Kompatibilität mit watchOS 27 sicherzu­stellen. Es sind keine neuen Funktionen enthalten.\n\nWir verbessern 8 Ball immer in Bezug auf Ihr Feedback. Teilen Sie uns Ihre neuen Wünsche mit!",
-      "trackViewUrl": "https://apps.apple.com/de/app/magische-8-ball-schicksal-poll/id1350275788?uo=4",
+      "releaseNotes": "• Voll kompatibel mit iOS 27: 8 Ball läuft reibungslos auf der neuesten iOS-Version.\n• Interaktive Widgets sind da: Tippen Sie im Widget auf die Kugel und erhalten Sie direkt dort eine neue Antwort, ohne die App zu öffnen (ab iOS 17).\n• Auf dem iPad passt sich das Layout an, wenn Sie die Fenstergröße ändern.\nVielen Dank für Ihr Feedback. Teilen Sie uns gerne weiter Ihre Vorschläge mit!",
+      "trackViewUrl": "https://apps.apple.com/de/app/magischer-8-ball-ja-oder-nein/id1350275788?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Mobilegion Yazılım Tasarım Ve Bilisim Sanayi Ticaret Limited Sirketi",
       "genres": [
@@ -137,15 +137,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/fc/1b/65fc1bbd-61a3-6978-7c0d-31d5ffd861e8/AppIcon-1x_U007emarketing-0-7-0-0-85-220-0.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/2b/b3/e72bb323-43bf-5a46-2db0-bab984301d42/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 3.375,
   "userRatingCount": 8,
   "price": 0,
-  "fileSizeBytes": "96261120",
+  "fileSizeBytes": "86148096",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "12.0",
-  "version": "2.1.2",
-  "currentVersionReleaseDate": "2025-03-28T08:35:52Z",
+  "minimumOsVersion": "15.0",
+  "version": "2.2.0",
+  "currentVersionReleaseDate": "2026-12-01T21:37:15Z",
   "releaseDate": "2018-02-23T07:21:48Z",
   "artistId": 1165588752,
   "artistName": "Mobilegion Yazılım Tasarım Ve Bilisim Sanayi Ticaret Limited Sirketi",
@@ -474,8 +474,13 @@
       "version": "2.1.2",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nWidgets, WatchOS support, iMessage, and new theme music! Bug fixes and improvements. We improve 8 Ball regarding your feedback all the time. Keep letting us know about your new wishes!",
       "seenAt": "2025-03-28T08:35:52Z"
+    },
+    {
+      "version": "2.2.0",
+      "releaseNotes": "• Fully compatible with iOS 27: 8 Ball runs smoothly on the latest iOS.\n• Interactive widgets are here: tap the ball on your widget to get a new answer right there, without opening the app (iOS 17 and later).\n• On iPad, the layout adapts as you resize the window.\nThanks for your feedback, keep sharing your suggestions!",
+      "seenAt": "2026-12-01T21:37:15Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:30:12.083Z",
+  "updatedAt": "2026-12-02T03:01:10.209Z",
   "isOwnApp": false
 }

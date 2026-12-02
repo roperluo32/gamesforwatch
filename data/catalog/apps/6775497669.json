@@ -74,15 +74,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/b3/0c/06b30c9f-ce61-d622-ec3a-7c85092150b0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/04/7e/8c047e5c-d8dd-96c5-05a2-b1d2b811db04/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "31711232",
+  "fileSizeBytes": "32242688",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "17.0",
-  "version": "1.9.3",
-  "currentVersionReleaseDate": "2026-11-28T22:07:03Z",
+  "version": "1.9.5",
+  "currentVersionReleaseDate": "2026-12-01T19:20:25Z",
   "releaseDate": "2026-06-03T07:00:00Z",
   "artistId": 1895160810,
   "artistName": "J&B Creations LLC",
@@ -399,8 +399,13 @@
       "version": "1.9.3",
       "releaseNotes": "Small improvements and fixes.",
       "seenAt": "2026-11-28T22:07:03Z"
+    },
+    {
+      "version": "1.9.5",
+      "releaseNotes": "Small improvements and fixes.",
+      "seenAt": "2026-12-01T19:20:25Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:36:38.277Z",
+  "updatedAt": "2026-12-02T02:35:14.701Z",
   "isOwnApp": false
 }

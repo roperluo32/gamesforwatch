@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Magic 8 bit 8 ball",
       "description": "The Magic 8-bit 8 Ball — the ultimate fortune teller. Shake for instant yes or no answers to any question.\n\nIn 1983 a potent mixture of dark magic, sorcery, voodoo, and star anise was all captured in an 8-ball which then gained the power to grant answers to questions that were stated in a very specific way. With a near 100% success rate people found love, jobs, good places to eat, and the 8-ball gained mythical status. Unfortunately, the 8-ball was then lost forever...\n\n...until now (obviously)! Luckily for you, we've captured all the dark energy from the original artefact, and have injected it into the app you are now downloading.\n\nTypical valid questions include:\n- Does [person x] love me?\n- Will time travel be possible one day?\n- Should I go out for pizza tonight?\n- Should I download this app?\n\nTypical invalid questions include:\n- How dangerous are bears?\n- How can I fly this helicopter?\n- Quickly, they're coming!\n- Oh no, *gurgling sound*\n\nTry out the magic 8-bit ball widget!",
-      "releaseNotes": "Updated sharing! Streaks if you like - for extra magic. More magic. Wow. 100 % more magic.",
+      "releaseNotes": "Finally Duo support - Magic!",
       "trackViewUrl": "https://apps.apple.com/us/app/magic-8-bit-8-ball/id1071800677?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Richard Shilton",
@@ -38,7 +38,7 @@
     "ja": {
       "trackName": "Magic 8 bit 8 ball",
       "description": "The Magic 8-bit 8 Ball — the ultimate fortune teller. Shake for instant yes or no answers to any question.\n\nIn 1983 a potent mixture of dark magic, sorcery, voodoo, and star anise was all captured in an 8-ball which then gained the power to grant answers to questions that were stated in a very specific way. With a near 100% success rate people found love, jobs, good places to eat, and the 8-ball gained mythical status. Unfortunately, the 8-ball was then lost forever...\n\n...until now (obviously)! Luckily for you, we've captured all the dark energy from the original artefact, and have injected it into the app you are now downloading.\n\nTypical valid questions include:\n- Does [person x] love me?\n- Will time travel be possible one day?\n- Should I go out for pizza tonight?\n- Should I download this app?\n\nTypical invalid questions include:\n- How dangerous are bears?\n- How can I fly this helicopter?\n- Quickly, they're coming!\n- Oh no, *gurgling sound*\n\nTry out the magic 8-bit ball widget!",
-      "releaseNotes": "Updated sharing! Streaks if you like - for extra magic. More magic. Wow. 100 % more magic.",
+      "releaseNotes": "Finally Duo support - Magic!",
       "trackViewUrl": "https://apps.apple.com/jp/app/magic-8-bit-8-ball/id1071800677?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Richard Shilton",
@@ -69,7 +69,7 @@
     "de": {
       "trackName": "Magic 8 bit 8 ball",
       "description": "The Magic 8-bit 8 Ball — the ultimate fortune teller. Shake for instant yes or no answers to any question.\n\nIn 1983 a potent mixture of dark magic, sorcery, voodoo, and star anise was all captured in an 8-ball which then gained the power to grant answers to questions that were stated in a very specific way. With a near 100% success rate people found love, jobs, good places to eat, and the 8-ball gained mythical status. Unfortunately, the 8-ball was then lost forever...\n\n...until now (obviously)! Luckily for you, we've captured all the dark energy from the original artefact, and have injected it into the app you are now downloading.\n\nTypical valid questions include:\n- Does [person x] love me?\n- Will time travel be possible one day?\n- Should I go out for pizza tonight?\n- Should I download this app?\n\nTypical invalid questions include:\n- How dangerous are bears?\n- How can I fly this helicopter?\n- Quickly, they're coming!\n- Oh no, *gurgling sound*\n\nTry out the magic 8-bit ball widget!",
-      "releaseNotes": "Updated sharing! Streaks if you like - for extra magic. More magic. Wow. 100 % more magic.",
+      "releaseNotes": "Finally Duo support - Magic!",
       "trackViewUrl": "https://apps.apple.com/de/app/magic-8-bit-8-ball/id1071800677?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Richard Shilton",
@@ -98,15 +98,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/6c/7d/286c7d3f-ccf9-ded1-059f-7e1e3a84f122/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/7e/1a/1c7e1acb-3be8-057e-19b3-91b2bc702330/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.26667,
   "userRatingCount": 15,
   "price": 0,
-  "fileSizeBytes": "9211904",
+  "fileSizeBytes": "10121216",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "2.14.0",
-  "currentVersionReleaseDate": "2026-07-20T20:32:58Z",
+  "version": "2.15.0",
+  "currentVersionReleaseDate": "2026-12-01T00:36:30Z",
   "releaseDate": "2016-01-11T18:25:09Z",
   "artistId": 1021935442,
   "artistName": "Richard Shilton",
@@ -417,8 +417,13 @@
       "version": "2.14.0",
       "releaseNotes": "Updated sharing! Streaks if you like - for extra magic. More magic. Wow. 100 % more magic.",
       "seenAt": "2026-07-20T20:32:58Z"
+    },
+    {
+      "version": "2.15.0",
+      "releaseNotes": "Finally Duo support - Magic!",
+      "seenAt": "2026-12-01T00:36:30Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:22:41.530Z",
+  "updatedAt": "2026-12-02T02:20:17.208Z",
   "isOwnApp": false
 }

@@ -7,7 +7,7 @@
     "en": {
       "trackName": "PetBox: Virtual Pet Companion",
       "description": "Build a daily routine with your own virtual pet in PetBox.\n\nFeed, clean, pet and rest together while caring for fullness, cleanliness, mood and energy. Open Star Boxes, discover eight original companions and their growth forms, and complete daily tasks.\n\nDecorate your room and explore Companion Life. Room themes, conversations and sound change with the time of day. Chat with your pet through the AI companion in your home.\n\nCheck and care for your companion on Apple Watch, and keep pet status close with widgets. The interface supports English, Simplified and Traditional Chinese, Japanese, Korean, French, German and Spanish. Unsupported interface languages use English. Player-entered pet nicknames and saved conversations keep their original text.\n\nStart with a guest profile or use Sign in with Apple and profile recovery. In-app purchases use Apple StoreKit. Randomized content displays its probabilities and guarantee rules before purchase.\n\nAI companion replies are for entertainment. Please do not enter passwords, payment information or other sensitive data.\n\nTerms of Use (Apple Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "Adds French, German and Spanish interfaces, completes eight-language store localizations, and localizes Watch and widget copy. Known bundled themed-box and species names now follow the interface language. Existing pet names, conversations, odds, purchases and progress are preserved.",
+      "releaseNotes": "• Find Full Unlock on the Starbox page and when you are short on currency.\n• See the App Store price for your region.\n• Improved purchase recovery and retrying interrupted transactions.\n• Fixed a launch crash affecting companion voice input.",
       "trackViewUrl": "https://apps.apple.com/us/app/petbox-virtual-pet-companion/id6790362436?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Beijing XingheBit Science & Technology Development Co., Ltd.",
@@ -29,7 +29,7 @@
     "ja": {
       "trackName": "PetBox：バーチャルペット",
       "description": "PetBox のバーチャルペットと、毎日のお世話を楽しみましょう。\n\nごはん、おそうじ、なでる、休む。満腹度、清潔さ、気分、元気を見ながら過ごします。星ボックスで8種のオリジナルの仲間や成長形態を見つけ、毎日のタスクに挑戦できます。\n\n部屋を飾り、仲間との生活を広げましょう。朝・昼・夕方・夜に応じてテーマ、会話、音が変化。おうちで AI のペット会話も楽しめます。\n\nApple Watch で状態の確認やお世話、ウィジェットでの状態表示に対応。画面は英語、簡体字・繁体字中国語、日本語、韓国語、フランス語、ドイツ語、スペイン語に対応し、未対応の言語は英語になります。自分で入力した名前や保存済みの会話は保持されます。\n\nゲストプロフィール、Apple でサインイン、端末間の復元が使えます。アプリ内購入は Apple StoreKit を使用し、ランダムな内容の確率と保証ルールは購入前に表示します。\n\nAI の返信は娯楽用です。パスワード、決済情報などの機密情報を入力しないでください。\n\n利用規約: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nプライバシー: https://petbox.xinghebit.com/privacy",
-      "releaseNotes": "フランス語、ドイツ語、スペイン語の画面と、8言語のストア情報を追加。Watch とウィジェットの表示、内蔵テーマボックスや種の名前も対応しました。既存の名前、会話、確率、購入、進行状況は保持されます。",
+      "releaseNotes": "• スターボックス画面に「フルアンロック」を追加。一度の購入ですべてのボックスを引けます\n• スタージェムが足りないときも、そのままフルアンロックを選べます\n• プロフィールの購入項目を「フルアンロック」に変更し、見つけやすくしました\n• 存在しない補給センターへ案内する表示を修正",
       "trackViewUrl": "https://apps.apple.com/jp/app/petbox-%E3%83%90%E3%83%BC%E3%83%81%E3%83%A3%E3%83%AB%E3%83%9A%E3%83%83%E3%83%88/id6790362436?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Beijing XingheBit Science & Technology Development Co., Ltd.",
@@ -51,7 +51,7 @@
     "de": {
       "trackName": "PetBox: Virtuelles Haustier",
       "description": "Baue mit deinem virtuellen Haustier in PetBox eine tägliche Pflegeroutine auf.\n\nFüttere, säubere und streichle deinen Begleiter und lass ihn ruhen. Achte auf Sättigung, Sauberkeit, Stimmung und Energie. Öffne Sternenboxen, entdecke acht eigene Begleiter mit ihren Entwicklungsformen und erledige tägliche Aufgaben.\n\nDekoriere dein Zimmer und erkunde das Begleiterleben. Raumthemen, Gespräche und Klänge ändern sich mit der Tageszeit. Sprich zu Hause mit dem AI-Begleiter.\n\nPrüfe den Zustand und pflege dein Haustier auf der Apple Watch. Widgets zeigen den Zustand auf einen Blick. Die Oberfläche unterstützt Englisch, vereinfachtes und traditionelles Chinesisch, Japanisch, Koreanisch, Französisch, Deutsch und Spanisch. Andere Sprachen verwenden Englisch. Eigene Namen und gespeicherte Gespräche bleiben unverändert.\n\nStarte als Gast oder nutze Mit Apple anmelden und die Profilwiederherstellung. In-App-Käufe verwenden Apple StoreKit. Zufallsinhalte zeigen ihre Wahrscheinlichkeiten und Garantieregeln vor dem Kauf.\n\nAI-Antworten dienen der Unterhaltung. Gib keine Passwörter, Zahlungsdaten oder andere vertrauliche Angaben ein.\n\nNutzungsbedingungen: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutz: https://petbox.xinghebit.com/privacy",
-      "releaseNotes": "Französisch, Deutsch und Spanisch ergänzt; Store, Watch und Widgets unterstützen acht Sprachen. Integrierte Box- und Artennamen folgen der Oberfläche. Eigene Namen, Gespräche, Wahrscheinlichkeiten, Käufe und Fortschritt bleiben erhalten.",
+      "releaseNotes": "• Die Starbox-Seite bietet jetzt die Vollversion: ein Kauf öffnet alle Starboxen\n• Fehlen Sternjuwelen, kannst du direkt die Vollversion wählen\n• Im Profil heißt der Kaufeintrag jetzt Vollversion und ist leichter zu finden\n• Hinweis auf ein nicht vorhandenes Versorgungszentrum korrigiert",
       "trackViewUrl": "https://apps.apple.com/de/app/petbox-virtuelles-haustier/id6790362436?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Beijing XingheBit Science & Technology Development Co., Ltd.",
@@ -71,15 +71,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/98/88/669888db-6f20-adb6-aa6c-de71a41775de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/99/04/539904b6-5e69-0cea-5077-b01629c8893d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "25612288",
+  "fileSizeBytes": "25669632",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.0.12",
-  "currentVersionReleaseDate": "2026-10-31T00:02:03Z",
+  "version": "1.0.14",
+  "currentVersionReleaseDate": "2026-12-01T15:26:19Z",
   "releaseDate": "2026-07-20T07:00:00Z",
   "artistId": 1882505330,
   "artistName": "Beijing XingheBit Science & Technology Development Co., Ltd.",
@@ -371,8 +371,13 @@
       "version": "1.0.12",
       "releaseNotes": "Adds French, German and Spanish interfaces, completes eight-language store localizations, and localizes Watch and widget copy. Known bundled themed-box and species names now follow the interface language. Existing pet names, conversations, odds, purchases and progress are preserved.",
       "seenAt": "2026-10-31T00:02:03Z"
+    },
+    {
+      "version": "1.0.14",
+      "releaseNotes": "• Find Full Unlock on the Starbox page and when you are short on currency.\n• See the App Store price for your region.\n• Improved purchase recovery and retrying interrupted transactions.\n• Fixed a launch crash affecting companion voice input.",
+      "seenAt": "2026-12-01T15:26:19Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:20:37.380Z",
+  "updatedAt": "2026-12-02T02:17:51.251Z",
   "isOwnApp": false
 }

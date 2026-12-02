@@ -95,15 +95,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/83/bc/4983bc24-667a-d8fc-13c2-c67655248232/AppIconPro-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/f1/b5/bdf1b502-a28b-45ec-5e81-a818e6c11481/AppIconPro-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
   "averageUserRating": 4.49754,
   "userRatingCount": 203,
   "price": 7.99,
-  "fileSizeBytes": "407168000",
+  "fileSizeBytes": "406853632",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "3.398.0",
-  "currentVersionReleaseDate": "2026-11-29T00:07:03Z",
+  "version": "3.398.2",
+  "currentVersionReleaseDate": "2026-12-01T19:11:14Z",
   "releaseDate": "2013-11-06T12:52:48Z",
   "artistId": 286461525,
   "artistName": "Etermax",
@@ -573,8 +573,18 @@
       "version": "3.398.0",
       "releaseNotes": "We listened to you and made important improvements. We fixed some bugs in the app. Thanks to everyone for the suggestions and feedback!",
       "seenAt": "2026-11-29T00:07:03Z"
+    },
+    {
+      "version": "3.398.1",
+      "releaseNotes": "We listened to you and made important improvements. We fixed some bugs in the app. Thanks to everyone for the suggestions and feedback!",
+      "seenAt": "2026-11-30T23:50:58Z"
+    },
+    {
+      "version": "3.398.2",
+      "releaseNotes": "We listened to you and made important improvements. We fixed some bugs in the app. Thanks to everyone for the suggestions and feedback!",
+      "seenAt": "2026-12-01T19:11:14Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:00:00.557Z",
+  "updatedAt": "2026-12-02T01:58:43.039Z",
   "isOwnApp": false
 }

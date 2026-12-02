@@ -6,10 +6,10 @@
   "locales": {
     "en": {
       "trackName": "NeonFlip: Space Reversi",
-      "description": "Battle for galactic domination in a futuristic space-themed Reversi game!\nCommand your fleet and conquer the galaxy on iPad, iPhone (including Duo) and Apple Watch.\n\nChallenge a friend or battle the AI with 3 difficulty levels. Supports multiple languages!",
-      "releaseNotes": "Improve design and performance.",
+      "description": "Experience classic Reversi reimagined in a futuristic cosmic adventure! \nCommand your fleet, outsmart your opponents, and turn the tide of battle with every strategic move.\n\nChallenge a friend or test your skills against the AI with three difficulty levels.\nConquer the galaxy on iPhone (including Duo), iPad, and Apple Watch. Supports multiple languages.",
+      "releaseNotes": "Improve design and performance.\nImprove the smartness of AI.",
       "trackViewUrl": "https://apps.apple.com/us/app/neonflip-space-reversi/id6761420728?uo=4",
-      "formattedPrice": "$0.99",
+      "formattedPrice": "Free",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Games",
@@ -29,9 +29,9 @@
     "ja": {
       "trackName": "NeonFlip: Reversi Game",
       "description": "近未来の宇宙を舞台にしたリバーシゲームで、銀河の覇権を懸けて戦おう！\niPad、iPhone（Duoを含む）、Apple Watchで艦隊を指揮し、銀河を征服せよ。\n\n友達と対戦したり、3段階の難易度から選べるAIと戦ったりすることができます。多言語対応！",
-      "releaseNotes": "デザインと性能を向上させる。",
+      "releaseNotes": "デザインと性能を向上させる。\nAIの賢さを向上させる。",
       "trackViewUrl": "https://apps.apple.com/jp/app/neonflip-reversi-game/id6761420728?uo=4",
-      "formattedPrice": "¥150",
+      "formattedPrice": "無料",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "ゲーム",
@@ -51,9 +51,9 @@
     "de": {
       "trackName": "NeonFlip: Reversi Game",
       "description": "Kämpfe um die galaktische Vorherrschaft in einem futuristischen Reversi-Spiel im Weltraum-Setting!\nBefehlige deine Flotte und erobere die Galaxie – auf iPad, iPhone (einschließlich Duo-Modus) und Apple Watch.\n\nFordere einen Freund heraus oder tritt gegen die KI an, die über drei Schwierigkeitsgrade verfügt. Unterstützt mehrere Sprachen!",
-      "releaseNotes": "Design und Leistung verbessern.",
+      "releaseNotes": "Design und Leistung verbessern.\nDie Intelligenz der KI verbessern.",
       "trackViewUrl": "https://apps.apple.com/de/app/neonflip-reversi-game/id6761420728?uo=4",
-      "formattedPrice": "0,99 €",
+      "formattedPrice": "Gratis",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Spiele",
@@ -73,7 +73,7 @@
     "zh": {
       "trackName": "星际黑白棋",
       "description": "在这款以太空为背景的黑白棋游戏中，争夺银河系的统治权！\n您可以在 iPad、iPhone（含 Duo）及 Apple Watch 上指挥舰队，征服银河系。\n\n既可与好友对弈，也能挑战设有 3 种难度等级的 AI。支持多种语言！",
-      "releaseNotes": "改进设计与性能。",
+      "releaseNotes": "改进设计与性能。\n提升人工智能的智能水平。",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E6%98%9F%E9%99%85%E9%BB%91%E7%99%BD%E6%A3%8B/id6761420728?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Thye Chean Lim",
@@ -93,15 +93,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/39/c0/2339c0d8-e94c-46c8-9eb4-7cf25cfbc45c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/03/e1/2803e1f6-f0f3-c5dd-84b1-2f5bb4f7308a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
-  "price": 0.99,
-  "fileSizeBytes": "24464384",
+  "price": 0,
+  "fileSizeBytes": "29462528",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "3.4",
-  "currentVersionReleaseDate": "2026-11-17T20:38:42Z",
+  "version": "3.5",
+  "currentVersionReleaseDate": "2026-12-01T15:05:51Z",
   "releaseDate": "2026-04-02T07:00:00Z",
   "artistId": 302652687,
   "artistName": "Virtual GS",
@@ -245,6 +245,24 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/53/12/3d5312c0-be84-1df7-af11-cccce47b5322/Screenshot_iPhone_Duo_01-12-2026_at_11.19.53_U202fAM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/66/6c/43666c59-e8e7-24ae-941b-10f620a83d74/Screenshot_iPhone_Duo_01-12-2026_at_11.20.37_U202fAM.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/70/fc/9470fce6-c2ef-03bd-b319-2327cecc6392/Screenshot_iPhone_Duo_01-12-2026_at_11.21.19_U202fAM.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/ea/a9/6ceaa961-1bb7-4735-2582-810f00d0cbf0/Screenshot_iPad_Air_13-inch__U0028M4_U0029_01-12-2026_at_11.31.25_U202fAM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/1c/32/881c32da-a5c9-4f2e-5f01-ab6fafc2f75c/Screenshot_iPad_Air_13-inch__U0028M4_U0029_01-12-2026_at_11.31.46_U202fAM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/27/a5/a827a585-367d-00c2-423d-9dca489c130d/Screenshot_iPad_Air_13-inch__U0028M4_U0029_01-12-2026_at_11.32.11_U202fAM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/13/d2/de13d21b-c60f-a706-9de2-e494af4c68a3/iPhone.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a9/1e/a0/a91ea087-d622-bef7-246e-66b134e97275/IMG_1996.jpg/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/eb/1f/b3eb1fdc-ef54-107d-7802-d9bedef96529/IMG_1995.jpg/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/72/ee/9272eece-1a88-abfc-75b8-87368ad58745/Screenshot_iPhone_17_01-12-2026_at_11.25.55_U202fAM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/74/08/8774085e-bfe9-65ab-8977-a92232363fd7/Screenshot_iPhone_17_01-12-2026_at_11.26.14_U202fAM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/7a/c7/d87ac740-4fb5-e29e-e2c0-154571835eef/Screenshot_iPhone_17_01-12-2026_at_11.26.30_U202fAM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/72/ee/9272eece-1a88-abfc-75b8-87368ad58745/Screenshot_iPhone_17_01-12-2026_at_11.25.55_U202fAM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/74/08/8774085e-bfe9-65ab-8977-a92232363fd7/Screenshot_iPhone_17_01-12-2026_at_11.26.14_U202fAM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/7a/c7/d87ac740-4fb5-e29e-e2c0-154571835eef/Screenshot_iPhone_17_01-12-2026_at_11.26.30_U202fAM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/ea/a9/6ceaa961-1bb7-4735-2582-810f00d0cbf0/Screenshot_iPad_Air_13-inch__U0028M4_U0029_01-12-2026_at_11.31.25_U202fAM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/1c/32/881c32da-a5c9-4f2e-5f01-ab6fafc2f75c/Screenshot_iPad_Air_13-inch__U0028M4_U0029_01-12-2026_at_11.31.46_U202fAM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/27/a5/a827a585-367d-00c2-423d-9dca489c130d/Screenshot_iPad_Air_13-inch__U0028M4_U0029_01-12-2026_at_11.32.11_U202fAM.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/1a/4c/b51a4c90-2d23-44a9-98b0-93787e552be6/duo1.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/df/7f6ddf84-2557-9069-78ee-4349ef7b2a2c/duo2.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/5f/70/be5f70b5-51ff-d9fa-e61f-123da8fa4062/duo3.png/2853x2007bb.png",
@@ -353,6 +371,8 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/6d/40/2b6d4064-1932-614f-c050-c0d8188bce73/Simulator_Screenshot_-_iPad_Air_13-inch__U0028M4_U0029_-_2026-05-01_at_18.02.31.png/360x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/cd/41/f0cd41cb-b3ea-6c13-7013-6c103af760bd/incoming-A5818964-4C86-4123-9679-513B10A5F1DA.jpg/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/52/be/9d52be28-a3a1-d9a2-b3d3-6aa7e9762678/incoming-774A0B1A-50A2-410D-9F9D-137B048E113E.jpg/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/6f/ea/f36fea23-2524-5b6b-ee0d-52f195710630/incoming-A5818964-4C86-4123-9679-513B10A5F1DA.jpg/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/55/98/0f559816-5ffd-72e9-3dab-48eee0e36ec6/incoming-774A0B1A-50A2-410D-9F9D-137B048E113E.jpg/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/c8/30/5bc83001-b805-1ed2-fc75-25aa53e961d6/incoming-A5818964-4C86-4123-9679-513B10A5F1DA.jpg/410x502bb.png",
@@ -453,8 +473,13 @@
       "version": "3.4",
       "releaseNotes": "Improve design and performance.",
       "seenAt": "2026-11-17T20:38:42Z"
+    },
+    {
+      "version": "3.5",
+      "releaseNotes": "Improve design and performance.\nImprove the smartness of AI.",
+      "seenAt": "2026-12-01T15:05:51Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:32:00.477Z",
+  "updatedAt": "2026-12-02T02:37:15.870Z",
   "isOwnApp": false
 }

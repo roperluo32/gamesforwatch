@@ -9,7 +9,7 @@
       "description": "Crazy Cows is a one-tap game with a nice cartoon graphics and relaxing nature sounds in which you must build the highest possible tower from flying cows. In this game you have to tap the screen when a cow flies over the cows below to land on them. This way you create a tower of cows. The higher you go the more points you get.",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nMinor UI adjustments.",
       "trackViewUrl": "https://apps.apple.com/us/app/crazy-cows-tower-builder/id1434036141?uo=4",
-      "formattedPrice": "Free",
+      "formattedPrice": "$1.99",
       "sellerName": "Leszek Szary",
       "genres": [
         "Games",
@@ -45,7 +45,7 @@
       "description": "Crazy Cows is a one-tap game with a nice cartoon graphics and relaxing nature sounds in which you must build the highest possible tower from flying cows. In this game you have to tap the screen when a cow flies over the cows below to land on them. This way you create a tower of cows. The higher you go the more points you get.",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nMinor UI adjustments.",
       "trackViewUrl": "https://apps.apple.com/jp/app/crazy-cows-tower-builder/id1434036141?uo=4",
-      "formattedPrice": "無料",
+      "formattedPrice": "¥300",
       "sellerName": "Leszek Szary",
       "genres": [
         "ゲーム",
@@ -63,7 +63,7 @@
       "description": "Crazy Cows is a one-tap game with a nice cartoon graphics and relaxing nature sounds in which you must build the highest possible tower from flying cows. In this game you have to tap the screen when a cow flies over the cows below to land on them. This way you create a tower of cows. The higher you go the more points you get.",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nMinor UI adjustments.",
       "trackViewUrl": "https://apps.apple.com/de/app/crazy-cows-tower-builder/id1434036141?uo=4",
-      "formattedPrice": "Gratis",
+      "formattedPrice": "1,99 €",
       "sellerName": "Leszek Szary",
       "genres": [
         "Spiele",
@@ -80,7 +80,7 @@
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/7f/76/377f768c-7d76-9f70-7013-b4fce349e4a6/AppIcon1-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.66667,
   "userRatingCount": 3,
-  "price": 0,
+  "price": 1.99,
   "fileSizeBytes": "48611328",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "12.0",
@@ -280,6 +280,6 @@
       "seenAt": "2025-05-15T17:33:18Z"
     }
   ],
-  "updatedAt": "2026-11-30T19:08:16.229Z",
+  "updatedAt": "2026-12-02T03:00:06.226Z",
   "isOwnApp": false
 }
