@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "WristTacToe",
-      "description": "WristTacToe, TicTacToe on your wrist.",
-      "releaseNotes": "",
+      "description": "Tic tac toe made for your Apple Watch. Play the watch, or pass it to a friend.\n\nPLAY THE WATCH\nEasy plays loose, so it's good for a quick win.\nMedium wins and blocks, but you can still trick it.\nHard never loses. Can you hold a draw? (Pro)\n\nPASS THE WATCH\nTwo players on one watch. X and O take turns and the score keeps count.\n\nMADE FOR THE WRIST\nBig cells that are easy to tap, even on the smallest watches.\nTurn the Digital Crown to pick a cell, then tap Place. On supported watches, double tap works too.\nHaptics for every move, win and draw.\nAn animated line through every win.\nA running score for each level.\n\nWRISTTACTOE PRO\nA one-off purchase that unlocks hard mode and four colour themes: Neon, Sunset, Mint and Mono. No subscription and no ads.\n\nNeeds watchOS 9 or later.",
+      "releaseNotes": "WristTacToe has been rebuilt from scratch.\nPlay the watch on easy, medium or hard.\nPass the watch for two-player games.\nScore tally, haptics and Digital Crown control.\nBigger cells that work on every watch size.\nWristTacToe Pro: hard mode and four colour themes, one-off purchase.",
       "trackViewUrl": "https://apps.apple.com/us/app/wristtactoe/id1639968082?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Susie Camejo",
@@ -18,12 +18,12 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "TicTacToe on your wrist"
+      "subtitle": "Tic tac toe for Apple Watch"
     },
     "zh": {
       "trackName": "WristTacToe",
-      "description": "WristTacToe, TicTacToe on your wrist.",
-      "releaseNotes": "",
+      "description": "Tic tac toe made for your Apple Watch. Play the watch, or pass it to a friend.\n\nPLAY THE WATCH\nEasy plays loose, so it's good for a quick win.\nMedium wins and blocks, but you can still trick it.\nHard never loses. Can you hold a draw? (Pro)\n\nPASS THE WATCH\nTwo players on one watch. X and O take turns and the score keeps count.\n\nMADE FOR THE WRIST\nBig cells that are easy to tap, even on the smallest watches.\nTurn the Digital Crown to pick a cell, then tap Place. On supported watches, double tap works too.\nHaptics for every move, win and draw.\nAn animated line through every win.\nA running score for each level.\n\nWRISTTACTOE PRO\nA one-off purchase that unlocks hard mode and four colour themes: Neon, Sunset, Mint and Mono. No subscription and no ads.\n\nNeeds watchOS 9 or later.",
+      "releaseNotes": "WristTacToe has been rebuilt from scratch.\nPlay the watch on easy, medium or hard.\nPass the watch for two-player games.\nScore tally, haptics and Digital Crown control.\nBigger cells that work on every watch size.\nWristTacToe Pro: hard mode and four colour themes, one-off purchase.",
       "trackViewUrl": "https://apps.apple.com/cn/app/wristtactoe/id1639968082?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Susie Camejo",
@@ -38,8 +38,8 @@
     },
     "ja": {
       "trackName": "WristTacToe",
-      "description": "WristTacToe, TicTacToe on your wrist.",
-      "releaseNotes": "",
+      "description": "Tic tac toe made for your Apple Watch. Play the watch, or pass it to a friend.\n\nPLAY THE WATCH\nEasy plays loose, so it's good for a quick win.\nMedium wins and blocks, but you can still trick it.\nHard never loses. Can you hold a draw? (Pro)\n\nPASS THE WATCH\nTwo players on one watch. X and O take turns and the score keeps count.\n\nMADE FOR THE WRIST\nBig cells that are easy to tap, even on the smallest watches.\nTurn the Digital Crown to pick a cell, then tap Place. On supported watches, double tap works too.\nHaptics for every move, win and draw.\nAn animated line through every win.\nA running score for each level.\n\nWRISTTACTOE PRO\nA one-off purchase that unlocks hard mode and four colour themes: Neon, Sunset, Mint and Mono. No subscription and no ads.\n\nNeeds watchOS 9 or later.",
+      "releaseNotes": "WristTacToe has been rebuilt from scratch.\nPlay the watch on easy, medium or hard.\nPass the watch for two-player games.\nScore tally, haptics and Digital Crown control.\nBigger cells that work on every watch size.\nWristTacToe Pro: hard mode and four colour themes, one-off purchase.",
       "trackViewUrl": "https://apps.apple.com/jp/app/wristtactoe/id1639968082?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Susie Camejo",
@@ -54,8 +54,8 @@
     },
     "de": {
       "trackName": "WristTacToe",
-      "description": "WristTacToe, TicTacToe on your wrist.",
-      "releaseNotes": "",
+      "description": "Tic tac toe made for your Apple Watch. Play the watch, or pass it to a friend.\n\nPLAY THE WATCH\nEasy plays loose, so it's good for a quick win.\nMedium wins and blocks, but you can still trick it.\nHard never loses. Can you hold a draw? (Pro)\n\nPASS THE WATCH\nTwo players on one watch. X and O take turns and the score keeps count.\n\nMADE FOR THE WRIST\nBig cells that are easy to tap, even on the smallest watches.\nTurn the Digital Crown to pick a cell, then tap Place. On supported watches, double tap works too.\nHaptics for every move, win and draw.\nAn animated line through every win.\nA running score for each level.\n\nWRISTTACTOE PRO\nA one-off purchase that unlocks hard mode and four colour themes: Neon, Sunset, Mint and Mono. No subscription and no ads.\n\nNeeds watchOS 9 or later.",
+      "releaseNotes": "WristTacToe has been rebuilt from scratch.\nPlay the watch on easy, medium or hard.\nPass the watch for two-player games.\nScore tally, haptics and Digital Crown control.\nBigger cells that work on every watch size.\nWristTacToe Pro: hard mode and four colour themes, one-off purchase.",
       "trackViewUrl": "https://apps.apple.com/de/app/wristtactoe/id1639968082?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Susie Camejo",
@@ -69,15 +69,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/ba/be/c1/babec1ce-4e84-9711-5a40-9a7a02569512/AppIcon-1x_U007emarketing-0-13-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/97/35/3d973502-d044-2b50-b25f-44bb9fe108c3/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "1056768",
+  "fileSizeBytes": "1076224",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "13.0",
-  "version": "1.0",
-  "currentVersionReleaseDate": "2022-08-18T15:55:34Z",
+  "minimumOsVersion": "16.0",
+  "version": "1.1",
+  "currentVersionReleaseDate": "2026-12-02T17:15:15Z",
   "releaseDate": "2022-08-18T07:00:00Z",
   "artistId": 1602307410,
   "artistName": "Susie Camejo",
@@ -230,8 +230,13 @@
       "version": "1.0",
       "releaseNotes": "",
       "seenAt": "2022-08-18T15:55:34Z"
+    },
+    {
+      "version": "1.1",
+      "releaseNotes": "WristTacToe has been rebuilt from scratch.\nPlay the watch on easy, medium or hard.\nPass the watch for two-player games.\nScore tally, haptics and Digital Crown control.\nBigger cells that work on every watch size.\nWristTacToe Pro: hard mode and four colour themes, one-off purchase.",
+      "seenAt": "2026-12-02T17:15:15Z"
     }
   ],
-  "updatedAt": "2026-12-02T03:04:51.186Z",
+  "updatedAt": "2026-12-03T07:58:19.424Z",
   "isOwnApp": false
 }

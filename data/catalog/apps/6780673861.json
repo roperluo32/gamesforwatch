@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Wrist Leisure",
       "description": "This is a pixel-style casual entertainment app for Apple Watch. Use light interactions to unwind in a busy moment, or to pass a little time during the day. It includes puzzles, board and card activities, everyday scenes, stories, and simple interactions you can start by raising your wrist. The interface is clean and opens as soon as you raise your wrist. On a paired iPhone, you can check your progress and use the virtual balance and companion features.",
-      "releaseNotes": "1.Home Screen widgets support gradient backgrounds\n2.Bug fixes",
+      "releaseNotes": "1. Reworked Pachinko\n2. Fixed known issues",
       "trackViewUrl": "https://apps.apple.com/us/app/wrist-leisure/id6780673861?uo=4",
       "formattedPrice": "Free",
       "sellerName": "晓维 吴",
@@ -26,7 +26,7 @@
     "zh": {
       "trackName": "手表休闲资讯",
       "description": "本应用是面向 Apple Watch 的像素风格休闲娱乐应用。 在忙碌间隙，用轻量互动放松片刻，也适合作为日常随手打发时间的小伙伴。 内含解谜、棋类与牌类、生活场景、故事阅读，以及抬腕即可参与的轻互动。界面简洁，抬腕即开。 可在配对的 iPhone 上查看进度，并使用虚拟余额与配套功能。",
-      "releaseNotes": "1.桌面小组件支持渐变底色\n2.修复已知问题",
+      "releaseNotes": "1. 重做柏青哥\n2. 修复已知问题",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E6%89%8B%E8%A1%A8%E4%BC%91%E9%97%B2%E8%B5%84%E8%AE%AF/id6780673861?uo=4",
       "formattedPrice": "免费",
       "sellerName": "晓维 吴",
@@ -45,7 +45,7 @@
     "ja": {
       "trackName": "手首レジャー",
       "description": "手首レジャーは、Apple Watch で遊べる手描きカジュアルゲーム集です。iPhone がなくても、腕を上げてすぐ始められます。\n\n【こんなときに】\n・待ち時間や移動のすきま\n・休憩の30秒\n・プールや外出先でスマホを出せないとき\n\n【できること】\n・パズル・リラックス・音遊び・育成など、多彩なミニゲーム\n・Watch 単体でプレイ、成績はペアリングした iPhone でも確認\n・ノートの方眼紙＋手描きアイコンのやさしい見た目\n・言語切り替え、コイン／ショップ、フィードバックなど便利機能\n\n手首の上の、軽いレジャーをどうぞ。",
-      "releaseNotes": "1.ホーム画面ウィジェットのグラデーション背景対応\n2.既知の不具合を修正",
+      "releaseNotes": "1. パチンコを作り直し\n2. 既知の問題を修正",
       "trackViewUrl": "https://apps.apple.com/jp/app/%E6%89%8B%E9%A6%96%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC/id6780673861?uo=4",
       "formattedPrice": "無料",
       "sellerName": "晓维 吴",
@@ -64,7 +64,7 @@
     "de": {
       "trackName": "手表休闲资讯",
       "description": "本应用是面向 Apple Watch 的像素风格休闲娱乐应用。 在忙碌间隙，用轻量互动放松片刻，也适合作为日常随手打发时间的小伙伴。 内含解谜、棋类与牌类、生活场景、故事阅读，以及抬腕即可参与的轻互动。界面简洁，抬腕即开。 可在配对的 iPhone 上查看进度，并使用虚拟余额与配套功能。",
-      "releaseNotes": "1.桌面小组件支持渐变底色\n2.修复已知问题",
+      "releaseNotes": "1. 重做柏青哥\n2. 修复已知问题",
       "trackViewUrl": "https://apps.apple.com/de/app/%E6%89%8B%E8%A1%A8%E4%BC%91%E9%97%B2%E8%B5%84%E8%AE%AF/id6780673861?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "晓维 吴",
@@ -81,15 +81,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/67/53/90675321-c329-39d4-5781-f40d170b17b4/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/d4/ed/1cd4eda2-d0c2-82be-a927-413a383d6b08/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "136648704",
+  "fileSizeBytes": "99821568",
   "contentAdvisoryRating": "17+",
   "minimumOsVersion": "18.6",
-  "version": "2.0.11",
-  "currentVersionReleaseDate": "2026-12-01T15:27:00Z",
+  "version": "2.0.12",
+  "currentVersionReleaseDate": "2026-12-02T17:25:14Z",
   "releaseDate": "2026-07-28T07:00:00Z",
   "artistId": 1887145600,
   "artistName": "晓维 吴",
@@ -537,8 +537,13 @@
       "version": "2.0.11",
       "releaseNotes": "1.Home Screen widgets support gradient backgrounds\n2.Bug fixes",
       "seenAt": "2026-12-01T15:27:00Z"
+    },
+    {
+      "version": "2.0.12",
+      "releaseNotes": "1. Reworked Pachinko\n2. Fixed known issues",
+      "seenAt": "2026-12-02T17:25:14Z"
     }
   ],
-  "updatedAt": "2026-12-02T02:34:31.404Z",
+  "updatedAt": "2026-12-03T07:28:10.008Z",
   "isOwnApp": false
 }

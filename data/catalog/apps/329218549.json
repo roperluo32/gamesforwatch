@@ -212,15 +212,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/50/16/44501639-a95d-ce17-6336-1627dc9e8de7/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-  "averageUserRating": 4.72938,
-  "userRatingCount": 109692,
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/e5/96/75e596b3-e8fd-ce9f-4fd9-47319b7cd63c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+  "averageUserRating": 4.72954,
+  "userRatingCount": 110656,
   "price": 0,
-  "fileSizeBytes": "499599360",
+  "fileSizeBytes": "489460736",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "4.10.40",
-  "currentVersionReleaseDate": "2026-11-27T10:39:44Z",
+  "version": "4.10.41",
+  "currentVersionReleaseDate": "2026-12-03T01:23:11Z",
   "releaseDate": "2009-10-29T03:18:55Z",
   "artistId": 329218552,
   "artistName": "Chess.com",
@@ -829,8 +829,13 @@
       "version": "4.10.40",
       "releaseNotes": "Hi chess fans! Today's new version improves app quality, removing a couple of bugs that could cause the app to crash. We hope you enjoy it! Thank you.",
       "seenAt": "2026-11-27T10:39:44Z"
+    },
+    {
+      "version": "4.10.41",
+      "releaseNotes": "Hi chess fans! Today's new version improves app quality, removing a couple of bugs that could cause the app to crash. We hope you enjoy it! Thank you.",
+      "seenAt": "2026-12-03T01:23:11Z"
     }
   ],
-  "updatedAt": "2026-12-02T02:35:41.028Z",
+  "updatedAt": "2026-12-03T07:30:00.550Z",
   "isOwnApp": false
 }

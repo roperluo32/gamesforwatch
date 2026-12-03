@@ -7,7 +7,7 @@
     "en": {
       "trackName": "GALAXIA: Arcade Game",
       "description": "What happens when Space Invaders meets Galaxian? Welcome to Galaxia!\nJump into the cockpit, blast waves of aliens, dodge enemy fire, and grab power-ups along the way. Enjoy the fun of classic arcade shooters with a fresh new look!\n\n• Fast and fun arcade action.\n• Beautiful 3D space backgrounds.\n• Switch between modern and retro styles.\n• Collect exciting power-ups.\n• 3 difficulty levels to suit your skills.\n• Play on iPhone, iPhone Duo, iPad, and Apple Watch.\n\nReady to blast through the galaxy!",
-      "releaseNotes": "Improved game play and design.\nAdd background music.\nRewrite Apple Watch version.",
+      "releaseNotes": "Optimized for iPhone Duo.\nImproved performance (try 120Hz).\nImproved game design.",
       "trackViewUrl": "https://apps.apple.com/us/app/galaxia-arcade-game/id1153954222?uo=4",
       "formattedPrice": "$1.99",
       "sellerName": "Thye Chean Lim",
@@ -28,7 +28,7 @@
     "ja": {
       "trackName": "GALAXIA 銀河戦機",
       "description": "『スペースインベーダー』と『ギャラクシアン』が融合したらどうなるか？現代のAppleデバイス向けに再構築された、往年のアーケード・スペースシューティングを体験しよう！\n次々と押し寄せるエイリアンの軍勢を撃破し、攻撃を回避し、強力なボーナスを集めて激戦を生き残れ。\n\n特徴：\n• 往年のアーケード・シューティング・アクション\n• 美しい3Dの宇宙背景\n• モダンとレトロを融合させたビジュアルスタイル\n• 多彩なパワーアップ要素\n• 3段階の難易度設定\n• iPhone（Duoモデルを含む）、iPad、Apple Watchに対応\n\nさあ、銀河を駆け抜け、敵を撃ちまくれ！",
-      "releaseNotes": "ゲームプレイとデザインを改善。\nBGMを追加。\nApple Watch版を再構築。",
+      "releaseNotes": "iPhone Duo向けに最適化。\nパフォーマンスの向上（120Hzをお試しください）。\nゲームデザインの改善。",
       "trackViewUrl": "https://apps.apple.com/jp/app/galaxia-%E9%8A%80%E6%B2%B3%E6%88%A6%E6%A9%9F/id1153954222?uo=4",
       "formattedPrice": "¥300",
       "sellerName": "Thye Chean Lim",
@@ -49,7 +49,7 @@
     "de": {
       "trackName": "GALAXIA: Arcade Game",
       "description": "What happens when Space Invaders meets Galaxian? Welcome to Galaxia!\nJump into the cockpit, blast waves of aliens, dodge enemy fire, and grab power-ups along the way. Enjoy the fun of classic arcade shooters with a fresh new look!\n\n• Fast and fun arcade action.\n• Beautiful 3D space backgrounds.\n• Switch between modern and retro styles.\n• Collect exciting power-ups.\n• 3 difficulty levels to suit your skills.\n• Play on iPhone, iPhone Duo, iPad, and Apple Watch.\n\nReady to blast through the galaxy!",
-      "releaseNotes": "Improved game play and design.\nAdd background music.\nRewrite Apple Watch version.",
+      "releaseNotes": "Optimized for iPhone Duo.\nImproved performance (try 120Hz).\nImproved game design.",
       "trackViewUrl": "https://apps.apple.com/de/app/galaxia-arcade-game/id1153954222?uo=4",
       "formattedPrice": "1,99 €",
       "sellerName": "Thye Chean Lim",
@@ -89,15 +89,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/d0/55/ded05578-95a1-4255-fe1a-365867b2434a/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/46/b8/f146b889-e20e-d59f-c64c-e2851e1ba1b9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 2.8,
   "userRatingCount": 10,
   "price": 1.99,
-  "fileSizeBytes": "16387072",
+  "fileSizeBytes": "28232704",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "7.3",
-  "currentVersionReleaseDate": "2026-11-30T18:56:00Z",
+  "version": "7.4",
+  "currentVersionReleaseDate": "2026-12-02T09:44:35Z",
   "releaseDate": "2016-09-18T08:55:08Z",
   "artistId": 302652687,
   "artistName": "Virtual GS",
@@ -241,6 +241,25 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/ee/24/61ee248f-3778-1d00-6db4-dba8f436fec1/Screenshot_iPhone_Duo_02-12-2026_at_12.49.43_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/c0/d0/47c0d0ed-ca1d-bde6-6214-1bb9af977356/Screenshot_iPhone_Duo_02-12-2026_at_10.39.51_U202fAM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/58/1b/a0581bdf-389d-7570-654f-88dd9c428c53/Screenshot_iPhone_Duo_02-12-2026_at_10.42.12_U202fAM.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/d6/93/47d69368-bcd0-4a71-0759-cb1b5b538ad0/Screenshot_iPhone_Duo_02-12-2026_at_10.44.20_U202fAM.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/45/d5/a445d5b6-cdfa-65ec-b9b7-a8169c3c8408/Screenshot_iPhone_Duo_02-12-2026_at_10.43.40_U202fAM.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/1c/10/da1c1020-5df0-492e-8f0b-42ad5764e7c7/Screenshot_iPad_Air_13-inch__U0028M4_U0029_02-12-2026_at_1.01.30_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/2e/34/aa2e348c-2695-19a5-9c20-d0adecc45dbb/Screenshot_iPad_Air_13-inch__U0028M4_U0029_02-12-2026_at_10.59.27_U202fAM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/c4/d8/59c4d845-7b81-1bb0-2d89-a81bf8e0fcf7/Screenshot_iPad_Air_13-inch__U0028M4_U0029_25-11-2026_at_9.05.09_U202fAM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/a5/3e/a8a53ec4-aaf7-5957-7d3f-3d73be680637/Screenshot_iPhone_17_02-12-2026_at_12.57.30_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/e6/00/91e6006d-8e61-077a-e0da-257a613b762e/Screenshot_iPhone_17_02-12-2026_at_10.49.52_U202fAM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/c8/97/98c89749-7f52-bd3d-4ab3-95617c8eb33a/Screenshot_iPhone_17_02-12-2026_at_10.51.11_U202fAM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/2a/88/7c2a88f8-397b-e34c-d1fe-5465626f8cc8/Screenshot_iPhone_17_02-12-2026_at_10.49.00_U202fAM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/a5/3e/a8a53ec4-aaf7-5957-7d3f-3d73be680637/Screenshot_iPhone_17_02-12-2026_at_12.57.30_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/e6/00/91e6006d-8e61-077a-e0da-257a613b762e/Screenshot_iPhone_17_02-12-2026_at_10.49.52_U202fAM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/c8/97/98c89749-7f52-bd3d-4ab3-95617c8eb33a/Screenshot_iPhone_17_02-12-2026_at_10.51.11_U202fAM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/2a/88/7c2a88f8-397b-e34c-d1fe-5465626f8cc8/Screenshot_iPhone_17_02-12-2026_at_10.49.00_U202fAM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/1c/10/da1c1020-5df0-492e-8f0b-42ad5764e7c7/Screenshot_iPad_Air_13-inch__U0028M4_U0029_02-12-2026_at_1.01.30_U202fPM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/2e/34/aa2e348c-2695-19a5-9c20-d0adecc45dbb/Screenshot_iPad_Air_13-inch__U0028M4_U0029_02-12-2026_at_10.59.27_U202fAM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/c4/d8/59c4d845-7b81-1bb0-2d89-a81bf8e0fcf7/Screenshot_iPad_Air_13-inch__U0028M4_U0029_25-11-2026_at_9.05.09_U202fAM.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/80/cd/b580cd2f-4780-d4aa-bf45-4cd383398741/Screenshot_iPhone_Duo_25-11-2026_at_8.42.49_U202fAM.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/e0/be/51e0be3a-4fd7-d752-4fa3-fd19b9985e2c/Screenshot_iPhone_Duo_25-11-2026_at_8.43.57_U202fAM.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/7c/b5/827cb522-2da9-fbcc-19a8-7c23e51c3516/Screenshot_iPhone_Duo_25-11-2026_at_8.44.43_U202fAM.png/1398x2034bb.png",
@@ -386,6 +405,10 @@
     "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/2f/78/882f78cf-d23a-bc35-8c7d-c0eaca6db2a1/pr_source.png/1242x2688bb.png"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/17/f2/5e17f26c-2a95-efc8-87d2-56664fed18c2/incoming-820FA5D5-877E-43E7-9EA8-439CA737567D.PNG/368x448bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/e8/a0/93e8a008-fc4e-1bc6-19fb-2e085f17ecc3/incoming-34CC6841-8CD6-451A-BE88-7DCB40AA0C6A.PNG/368x448bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/55/13/b35513d6-3136-28b0-bf83-616fec7086cf/incoming-D64BD405-DA54-4038-AAF9-C2D4AED52F9E.PNG/368x448bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/b3/27/87b327fe-8051-6364-b3e3-936b2e59551b/incoming-309B42CB-0215-4B64-B10F-056AC892FB30.PNG/368x448bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/9b/09/8a9b090e-30e2-a77e-9af7-a8ff8f7e4fa2/incoming-820FA5D5-877E-43E7-9EA8-439CA737567D.PNG/368x448bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/33/51/5633519d-1d78-16da-66ca-054bde194c8e/incoming-34CC6841-8CD6-451A-BE88-7DCB40AA0C6A.PNG/368x448bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/bf/9c/05bf9cdd-12fe-3976-fbee-91de9f42b8fc/incoming-D64BD405-DA54-4038-AAF9-C2D4AED52F9E.PNG/368x448bb.png",
@@ -567,8 +590,13 @@
       "version": "7.3",
       "releaseNotes": "Improved game play and design.\nAdd background music.\nRewrite Apple Watch version.",
       "seenAt": "2026-11-30T18:56:00Z"
+    },
+    {
+      "version": "7.4",
+      "releaseNotes": "Optimized for iPhone Duo.\nImproved performance (try 120Hz).\nImproved game design.",
+      "seenAt": "2026-12-02T09:44:35Z"
     }
   ],
-  "updatedAt": "2026-12-02T02:34:22.249Z",
+  "updatedAt": "2026-12-03T07:29:04.395Z",
   "isOwnApp": false
 }
