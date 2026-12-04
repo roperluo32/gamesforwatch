@@ -1,24 +1,26 @@
 {
   "trackId": "6740014272",
   "bundleId": "com.ztyuu.com.FruitMerge-Watch",
-  "slug": "fruit-merge-watch-game",
-  "path": "/apps/6740014272-fruit-merge-watch-game/",
+  "slug": "fruit-merge-orchard-orders",
+  "path": "/apps/6740014272-fruit-merge-orchard-orders/",
   "locales": {
     "en": {
-      "trackName": "Fruit Merge - Watch Game",
-      "description": "FruitMerge is a unique puzzle game designed exclusively for Apple Watch, bringing you a fresh fruit-merging experience right on your wrist!\n\n\nImportant Note: This app can only be downloaded from the App Store on Apple Watch. Here's how:\n1. Press the Digital Crown on your watch to open the app list\n2. Find and open the App Store\n3. Scroll to the bottom and tap [Account]\n4. Find [Purchased] to download the app\n\nKey Features\n\nWatch Optimized Design\n- Perfectly sized for Watch screen\n- Optimized touch controls\n- Smooth gameplay animations\n\nEasy to Play\n- Simple tap controls\n- Merge matching fruits\n- Create larger fruits\n\nCasual Challenge\n- Beat your high score\n- Strategic merging\n- Test your skills\n\nGame Features\n- Original fruit designs\n- Satisfying merge effects\n- Engaging gameplay\n\nHighlights\n- No internet required\n- No advertisements\n- Completely free\n\nChallenge yourself with this Watch-exclusive fruit merging puzzle!\n\nRequirements\nRequires watchOS 8.0 or later",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Optimize the user experience",
-      "trackViewUrl": "https://apps.apple.com/us/app/fruit-merge-watch-game/id6740014272?uo=4",
+      "trackName": "Fruit Merge: Orchard Orders",
+      "description": "Grow a little fruit orchard on your Apple Watch.\n\nORCHARD ORDERS\nSix handcrafted orders turn fruit merging into a limited-drop placement puzzle. Each order has a target fruit, a harvest quantity, a fixed fruit queue and a drop budget. Merge the requested fruit to harvest it: it leaves the board and frees space for the next basket. Finish an order to unlock the next one, and replay to earn up to three stars with fewer drops.\n\nAIM WITH THE DIGITAL CROWN\nTurn the crown to choose a drop position, then tap Drop. You can also drag across the board and release. The next-fruit preview helps you plan your placement.\n\nYOUR FRUIT JOURNAL\nDiscover eleven illustrated fruit stages by dropping and merging. Your discoveries and order stars are saved on your watch between games.\n\nTWO MORE WAYS TO PLAY\nClassic mode lets you build a high score without a countdown. Three Minutes challenges you to score before the active-play timer runs out. Each mode keeps its own best score.\n\nMADE FOR SHORT WATCH SESSIONS\nThe game pauses when it becomes inactive. Tap Resume to continue. Play offline, with optional sound and haptic feedback and no advertising.\n\nThis is a standalone Apple Watch game. Requires watchOS 9.0 or later.\n\nPrivacy Policy & Terms: https://sites.google.com/view/fruitmerge-app\nStandard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nSupport: i@ztyuu.com",
+      "releaseNotes": "Six Orchard Orders add limited drops, target harvests that clear space, saved stars and a fruit journal. Aim with the Digital Crown. Improved pause and restart behavior.",
+      "trackViewUrl": "https://apps.apple.com/us/app/fruit-merge-orchard-orders/id6740014272?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "太宇 左",
       "genres": [
-        "Entertainment"
+        "Games",
+        "Puzzle",
+        "Strategy"
       ],
       "languageCodesISO2A": [
         "EN",
         "ZH"
       ],
-      "subtitle": "Fruit Puzzle for Watch"
+      "subtitle": "Plan drops. Complete harvests."
     },
     "zh": {
       "trackName": "水果合成 - 手表游戏",
@@ -37,14 +39,16 @@
       "subtitle": ""
     },
     "ja": {
-      "trackName": "Fruit Merge - Watch Game",
-      "description": "FruitMerge is a unique puzzle game designed exclusively for Apple Watch, bringing you a fresh fruit-merging experience right on your wrist!\n\n\nImportant Note: This app can only be downloaded from the App Store on Apple Watch. Here's how:\n1. Press the Digital Crown on your watch to open the app list\n2. Find and open the App Store\n3. Scroll to the bottom and tap [Account]\n4. Find [Purchased] to download the app\n\nKey Features\n\nWatch Optimized Design\n- Perfectly sized for Watch screen\n- Optimized touch controls\n- Smooth gameplay animations\n\nEasy to Play\n- Simple tap controls\n- Merge matching fruits\n- Create larger fruits\n\nCasual Challenge\n- Beat your high score\n- Strategic merging\n- Test your skills\n\nGame Features\n- Original fruit designs\n- Satisfying merge effects\n- Engaging gameplay\n\nHighlights\n- No internet required\n- No advertisements\n- Completely free\n\nChallenge yourself with this Watch-exclusive fruit merging puzzle!\n\nRequirements\nRequires watchOS 8.0 or later",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Optimize the user experience",
-      "trackViewUrl": "https://apps.apple.com/jp/app/fruit-merge-watch-game/id6740014272?uo=4",
+      "trackName": "Fruit Merge: Orchard Orders",
+      "description": "Grow a little fruit orchard on your Apple Watch.\n\nORCHARD ORDERS\nSix handcrafted orders turn fruit merging into a limited-drop placement puzzle. Each order has a target fruit, a harvest quantity, a fixed fruit queue and a drop budget. Merge the requested fruit to harvest it: it leaves the board and frees space for the next basket. Finish an order to unlock the next one, and replay to earn up to three stars with fewer drops.\n\nAIM WITH THE DIGITAL CROWN\nTurn the crown to choose a drop position, then tap Drop. You can also drag across the board and release. The next-fruit preview helps you plan your placement.\n\nYOUR FRUIT JOURNAL\nDiscover eleven illustrated fruit stages by dropping and merging. Your discoveries and order stars are saved on your watch between games.\n\nTWO MORE WAYS TO PLAY\nClassic mode lets you build a high score without a countdown. Three Minutes challenges you to score before the active-play timer runs out. Each mode keeps its own best score.\n\nMADE FOR SHORT WATCH SESSIONS\nThe game pauses when it becomes inactive. Tap Resume to continue. Play offline, with optional sound and haptic feedback and no advertising.\n\nThis is a standalone Apple Watch game. Requires watchOS 9.0 or later.\n\nPrivacy Policy & Terms: https://sites.google.com/view/fruitmerge-app\nStandard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nSupport: i@ztyuu.com",
+      "releaseNotes": "Six Orchard Orders add limited drops, target harvests that clear space, saved stars and a fruit journal. Aim with the Digital Crown. Improved pause and restart behavior.",
+      "trackViewUrl": "https://apps.apple.com/jp/app/fruit-merge-orchard-orders/id6740014272?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "太宇 左",
       "genres": [
-        "エンターテインメント"
+        "ゲーム",
+        "パズル",
+        "ストラテジー"
       ],
       "languageCodesISO2A": [
         "EN",
@@ -53,14 +57,16 @@
       "subtitle": ""
     },
     "de": {
-      "trackName": "Fruit Merge - Watch Game",
-      "description": "FruitMerge is a unique puzzle game designed exclusively for Apple Watch, bringing you a fresh fruit-merging experience right on your wrist!\n\n\nImportant Note: This app can only be downloaded from the App Store on Apple Watch. Here's how:\n1. Press the Digital Crown on your watch to open the app list\n2. Find and open the App Store\n3. Scroll to the bottom and tap [Account]\n4. Find [Purchased] to download the app\n\nKey Features\n\nWatch Optimized Design\n- Perfectly sized for Watch screen\n- Optimized touch controls\n- Smooth gameplay animations\n\nEasy to Play\n- Simple tap controls\n- Merge matching fruits\n- Create larger fruits\n\nCasual Challenge\n- Beat your high score\n- Strategic merging\n- Test your skills\n\nGame Features\n- Original fruit designs\n- Satisfying merge effects\n- Engaging gameplay\n\nHighlights\n- No internet required\n- No advertisements\n- Completely free\n\nChallenge yourself with this Watch-exclusive fruit merging puzzle!\n\nRequirements\nRequires watchOS 8.0 or later",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Optimize the user experience",
-      "trackViewUrl": "https://apps.apple.com/de/app/fruit-merge-watch-game/id6740014272?uo=4",
+      "trackName": "Fruit Merge: Orchard Orders",
+      "description": "Grow a little fruit orchard on your Apple Watch.\n\nORCHARD ORDERS\nSix handcrafted orders turn fruit merging into a limited-drop placement puzzle. Each order has a target fruit, a harvest quantity, a fixed fruit queue and a drop budget. Merge the requested fruit to harvest it: it leaves the board and frees space for the next basket. Finish an order to unlock the next one, and replay to earn up to three stars with fewer drops.\n\nAIM WITH THE DIGITAL CROWN\nTurn the crown to choose a drop position, then tap Drop. You can also drag across the board and release. The next-fruit preview helps you plan your placement.\n\nYOUR FRUIT JOURNAL\nDiscover eleven illustrated fruit stages by dropping and merging. Your discoveries and order stars are saved on your watch between games.\n\nTWO MORE WAYS TO PLAY\nClassic mode lets you build a high score without a countdown. Three Minutes challenges you to score before the active-play timer runs out. Each mode keeps its own best score.\n\nMADE FOR SHORT WATCH SESSIONS\nThe game pauses when it becomes inactive. Tap Resume to continue. Play offline, with optional sound and haptic feedback and no advertising.\n\nThis is a standalone Apple Watch game. Requires watchOS 9.0 or later.\n\nPrivacy Policy & Terms: https://sites.google.com/view/fruitmerge-app\nStandard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nSupport: i@ztyuu.com",
+      "releaseNotes": "Six Orchard Orders add limited drops, target harvests that clear space, saved stars and a fruit journal. Aim with the Digital Crown. Improved pause and restart behavior.",
+      "trackViewUrl": "https://apps.apple.com/de/app/fruit-merge-orchard-orders/id6740014272?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "太宇 左",
       "genres": [
-        "Unterhaltung"
+        "Spiele",
+        "Puzzle",
+        "Strategie"
       ],
       "languageCodesISO2A": [
         "EN",
@@ -69,15 +75,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/96/e7/5996e7ba-92b7-9142-04d9-eabad1fd51ad/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/2d/f1/1c2df161-700e-6483-4cc2-9ac9b09bd9bd/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
-  "fileSizeBytes": "1805312",
+  "fileSizeBytes": "11154432",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "13.0",
-  "version": "1.0.2",
-  "currentVersionReleaseDate": "2025-02-10T08:33:27Z",
+  "minimumOsVersion": "15.0",
+  "version": "1.0.3",
+  "currentVersionReleaseDate": "2026-12-03T14:58:35Z",
   "releaseDate": "2025-01-07T08:00:00Z",
   "artistId": 1545635894,
   "artistName": "太宇 左",
@@ -215,11 +221,16 @@
     "iPadAir13M4Cellular-iPadAir13M4Cellular",
     "iPhone18Pro-iPhone18Pro",
     "iPhone18ProMax-iPhone18ProMax",
-    "iPhoneDuo-iPhoneDuo"
+    "iPhoneDuo-iPhoneDuo",
+    "iPadMiniA20Pro-iPadMiniA20Pro",
+    "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
   ],
   "hasWatch": true,
   "phoneScreenshots": [],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/3d/c6/ff3dc625-f7fe-d857-daf8-38e34ca75bde/01-order.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/f9/ba/def9ba0d-13de-fce6-29cf-ed4e79d4ff95/02-orders.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/f1/f9/c6f1f9c8-0ec2-3517-0d6c-b8e1843921b8/03-home.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/b9/47/80b94733-56d1-bc02-2255-8a98cc9eb66b/Simulator_Screenshot_-_Apple_Watch_Ultra_2__U002849mm_U0029_-_2025-02-09_at_23.15.29.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/88/c4/3688c407-dc12-e2fa-b0ce-c3e48a1862b2/Simulator_Screenshot_-_Apple_Watch_Ultra_2__U002849mm_U0029_-_2025-02-09_at_23.16.01.png/410x502bb.png"
   ],
@@ -238,8 +249,13 @@
       "version": "1.0.2",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Optimize the user experience",
       "seenAt": "2025-02-10T08:33:27Z"
+    },
+    {
+      "version": "1.0.3",
+      "releaseNotes": "Six Orchard Orders add limited drops, target harvests that clear space, saved stars and a fruit journal. Aim with the Digital Crown. Improved pause and restart behavior.",
+      "seenAt": "2026-12-03T14:58:35Z"
     }
   ],
-  "updatedAt": "2026-10-29T13:02:03.771Z",
+  "updatedAt": "2026-12-04T14:54:57.470Z",
   "isOwnApp": false
 }

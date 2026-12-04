@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Jigsaw Girls: puzzle for Watch",
       "description": "Looking for a new jigsaw gameplay? Try Jigsaw Watch now! All Jigsaw puzzles in the game are ANIMATED. In addition, the Low Fi music is relaxing and chilling to the core. The levels are various from lovely princesses to adorable explorers... They are amazing but not so easy to solve.\nJigsaw Watch runs well on phone or smartwatch. New levels are crafted and added everyday. It's so easy to start with and have load of fun right away. Get the game to enjoy!\n\nMusic:\nWish You Were Mine · Sarcastic Sounds",
-      "releaseNotes": "Improved performance.",
+      "releaseNotes": "Improved events and update for iPhone Duo.",
       "trackViewUrl": "https://apps.apple.com/us/app/jigsaw-girls-puzzle-for-watch/id6760379038?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Gosiha Pte. Ltd.",
@@ -25,7 +25,7 @@
     "zh": {
       "trackName": "Jigsaw Girls: puzzle for Watch",
       "description": "Looking for a new jigsaw gameplay? Try Jigsaw Watch now! All Jigsaw puzzles in the game are ANIMATED. In addition, the Low Fi music is relaxing and chilling to the core. The levels are various from lovely princesses to adorable explorers... They are amazing but not so easy to solve.\nJigsaw Watch runs well on phone or smartwatch. New levels are crafted and added everyday. It's so easy to start with and have load of fun right away. Get the game to enjoy!\n\nMusic:\nWish You Were Mine · Sarcastic Sounds",
-      "releaseNotes": "Improved performance.",
+      "releaseNotes": "Improved events and update for iPhone Duo.",
       "trackViewUrl": "https://apps.apple.com/cn/app/jigsaw-girls-puzzle-for-watch/id6760379038?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Gosiha Pte. Ltd.",
@@ -42,8 +42,8 @@
     },
     "ja": {
       "trackName": "Jigsaw Girls: puzzle for Watch",
-      "description": "Looking for a new jigsaw gameplay? Try Jigsaw Watch now! All Jigsaw puzzles in the game are ANIMATED. In addition, the Low Fi music is relaxing and chilling to the core. The levels are various from lovely princesses to adorable explorers... They are amazing but not so easy to solve.\nJigsaw Watch runs well on phone or smartwatch. New levels are crafted and added everyday. It's so easy to start with and have load of fun right away. Get the game to enjoy!\n\nMusic:\nWish You Were Mine · Sarcastic Sounds",
-      "releaseNotes": "Improved performance.",
+      "description": "新感覚のジグソーパズルをお探しですか？  \n「Jigsaw Watch」をぜひプレイしてみてください！\n\nゲーム内のジグソーパズルは、すべてアニメーション付き！  \nさらに、心までリラックスできるLo-Fiミュージックが、ゆったりとした癒しの時間を届けます。\n\nかわいいプリンセスから愛らしい冒険家まで、さまざまなテーマのステージが登場します。どれも魅力的ですが、完成させるのは意外と難しいかも……？\n\n「Jigsaw Watch」はスマートフォンでもスマートウォッチでも快適にプレイできます。新しいステージも毎日追加！\n\n遊び方はとっても簡単。すぐに始めて、楽しいパズルの世界に夢中になろう！\n\n今すぐダウンロードして、ジグソーパズルを楽しもう！\n\n**Music:**  \nWish You Were Mine · Sarcastic Sounds",
+      "releaseNotes": "イベントの改善とiPhone Duo向けのアップデートを行いました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/jigsaw-girls-puzzle-for-watch/id6760379038?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Gosiha Pte. Ltd.",
@@ -61,7 +61,7 @@
     "de": {
       "trackName": "Jigsaw Girls: puzzle for Watch",
       "description": "Looking for a new jigsaw gameplay? Try Jigsaw Watch now! All Jigsaw puzzles in the game are ANIMATED. In addition, the Low Fi music is relaxing and chilling to the core. The levels are various from lovely princesses to adorable explorers... They are amazing but not so easy to solve.\nJigsaw Watch runs well on phone or smartwatch. New levels are crafted and added everyday. It's so easy to start with and have load of fun right away. Get the game to enjoy!\n\nMusic:\nWish You Were Mine · Sarcastic Sounds",
-      "releaseNotes": "Improved performance.",
+      "releaseNotes": "Improved events and update for iPhone Duo.",
       "trackViewUrl": "https://apps.apple.com/de/app/jigsaw-girls-puzzle-for-watch/id6760379038?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Gosiha Pte. Ltd.",
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/d7/b9/32d7b957-e692-ccda-384d-c559f5edb127/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/eb/13/fceb13b5-b08b-ab52-94de-e71b35b59cf5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 5,
   "userRatingCount": 1,
   "price": 0,
-  "fileSizeBytes": "102303744",
+  "fileSizeBytes": "97490944",
   "contentAdvisoryRating": "17+",
   "minimumOsVersion": "15.0",
-  "version": "1.44",
-  "currentVersionReleaseDate": "2026-11-20T18:35:23Z",
+  "version": "1.45",
+  "currentVersionReleaseDate": "2026-12-03T14:10:05Z",
   "releaseDate": "2026-03-17T07:00:00Z",
   "artistId": 1452132143,
   "artistName": "Gosiha Pte. Ltd",
@@ -757,8 +757,13 @@
       "version": "1.44",
       "releaseNotes": "Improved performance.",
       "seenAt": "2026-11-20T18:35:23Z"
+    },
+    {
+      "version": "1.45",
+      "releaseNotes": "Improved events and update for iPhone Duo.",
+      "seenAt": "2026-12-03T14:10:05Z"
     }
   ],
-  "updatedAt": "2026-12-03T07:18:42.699Z",
+  "updatedAt": "2026-12-04T15:09:08.341Z",
   "isOwnApp": false
 }

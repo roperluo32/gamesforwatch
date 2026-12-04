@@ -117,8 +117,8 @@
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/1a/a1/941aa1de-b6e4-bd13-0139-cb8a91b1b490/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-  "averageUserRating": 3.02439,
-  "userRatingCount": 41,
+  "averageUserRating": 3.07143,
+  "userRatingCount": 42,
   "price": 0,
   "fileSizeBytes": "1855698944",
   "contentAdvisoryRating": "4+",
@@ -453,6 +453,6 @@
       "seenAt": "2026-10-28T15:11:19Z"
     }
   ],
-  "updatedAt": "2026-12-03T07:21:24.171Z",
+  "updatedAt": "2026-12-04T15:11:17.699Z",
   "isOwnApp": false
 }

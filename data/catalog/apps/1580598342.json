@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Watch Line: Rings Challenge",
-      "description": "Quick game. React fast to go through all the rings. 30 seconds per level!\n\nSimple gameplay. For iPhone:\n- touch the left part of the ball to go left\n- touch the right part of the ball to go right\n\nFor Apple Watch:\n- Move the digital crown wheel\n\n25 levels. Each level more difficult. If you manage to reach level 25, please leave us a comment and we will add more levels!",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Updated dependencies\n- Bugs fixed",
+      "description": "30 seconds. 25 levels. Pure reflexes.\n\nDive into a colorful, fast-paced arcade challenge designed for quick gaming sessions anywhere. Guide the ball through every glowing ring before time runs out—easy to learn, thrilling to master.\n\nPlay on iPhone & Apple Watch:\n• iPhone: Tap the left or right side of the ball to steer with precision.\n• Apple Watch: Spin the Digital Crown for smooth, instant control right from your wrist.\n\nGame Features:\n• Quick 30-Second Levels: The ultimate time killer while waiting in line or commuting.\n• 25 Progressive Challenges: Every level ramps up the speed and difficulty.\n• Game Center Leaderboards: Compete against friends and players worldwide on both iPhone and Apple Watch.\n• Play Anytime: No complex tutorials—just instant arcade action.\n\nThink you have what it takes to beat Level 25? Leave us a review when you make it, and we’ll add even more levels!",
+      "releaseNotes": "- Updated dependencies\n- Bugs fixed",
       "trackViewUrl": "https://apps.apple.com/us/app/watch-line-rings-challenge/id1580598342?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "Tocapp Games S.L.",
@@ -20,12 +20,12 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "Quick Reflexes"
+      "subtitle": "Fast Reflexes & Arcade Game"
     },
     "ja": {
       "trackName": "Watch Line: Rings Challenge",
-      "description": "Quick game. React fast to go through all the rings. 30 seconds per level!\n\nSimple gameplay. For iPhone:\n- touch the left part of the ball to go left\n- touch the right part of the ball to go right\n\nFor Apple Watch:\n- Move the digital crown wheel\n\n25 levels. Each level more difficult. If you manage to reach level 25, please leave us a comment and we will add more levels!",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Updated dependencies\n- Bugs fixed",
+      "description": "30 seconds. 25 levels. Pure reflexes.\n\nDive into a colorful, fast-paced arcade challenge designed for quick gaming sessions anywhere. Guide the ball through every glowing ring before time runs out—easy to learn, thrilling to master.\n\nPlay on iPhone & Apple Watch:\n• iPhone: Tap the left or right side of the ball to steer with precision.\n• Apple Watch: Spin the Digital Crown for smooth, instant control right from your wrist.\n\nGame Features:\n• Quick 30-Second Levels: The ultimate time killer while waiting in line or commuting.\n• 25 Progressive Challenges: Every level ramps up the speed and difficulty.\n• Game Center Leaderboards: Compete against friends and players worldwide on both iPhone and Apple Watch.\n• Play Anytime: No complex tutorials—just instant arcade action.\n\nThink you have what it takes to beat Level 25? Leave us a review when you make it, and we’ll add even more levels!",
+      "releaseNotes": "- Updated dependencies\n- Bugs fixed",
       "trackViewUrl": "https://apps.apple.com/jp/app/watch-line-rings-challenge/id1580598342?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "Tocapp Games S.L.",
@@ -42,8 +42,8 @@
     },
     "de": {
       "trackName": "Watch Line: Rings Challenge",
-      "description": "Quick game. React fast to go through all the rings. 30 seconds per level!\n\nSimple gameplay. For iPhone:\n- touch the left part of the ball to go left\n- touch the right part of the ball to go right\n\nFor Apple Watch:\n- Move the digital crown wheel\n\n25 levels. Each level more difficult. If you manage to reach level 25, please leave us a comment and we will add more levels!",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Updated dependencies\n- Bugs fixed",
+      "description": "30 seconds. 25 levels. Pure reflexes.\n\nDive into a colorful, fast-paced arcade challenge designed for quick gaming sessions anywhere. Guide the ball through every glowing ring before time runs out—easy to learn, thrilling to master.\n\nPlay on iPhone & Apple Watch:\n• iPhone: Tap the left or right side of the ball to steer with precision.\n• Apple Watch: Spin the Digital Crown for smooth, instant control right from your wrist.\n\nGame Features:\n• Quick 30-Second Levels: The ultimate time killer while waiting in line or commuting.\n• 25 Progressive Challenges: Every level ramps up the speed and difficulty.\n• Game Center Leaderboards: Compete against friends and players worldwide on both iPhone and Apple Watch.\n• Play Anytime: No complex tutorials—just instant arcade action.\n\nThink you have what it takes to beat Level 25? Leave us a review when you make it, and we’ll add even more levels!",
+      "releaseNotes": "- Updated dependencies\n- Bugs fixed",
       "trackViewUrl": "https://apps.apple.com/de/app/watch-line-rings-challenge/id1580598342?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "Tocapp Games S.L.",
@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/fa/18/7e/fa187e01-7953-3ea9-ec0f-9adf1431a46a/AppIcon-1x_U007emarketing-0-7-0-0-85-220-0.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/7e/43/ab7e43f7-1f5a-03d7-13e2-67d6d1490133/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
-  "fileSizeBytes": "15888384",
+  "fileSizeBytes": "6103040",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "12.0",
-  "version": "1.0.2",
-  "currentVersionReleaseDate": "2024-01-26T08:01:02Z",
+  "minimumOsVersion": "15.6",
+  "version": "1.0.3",
+  "currentVersionReleaseDate": "2026-12-04T13:56:49Z",
   "releaseDate": "2022-05-12T07:00:00Z",
   "artistId": 1382683382,
   "artistName": "Tocapp Games S.L.",
@@ -278,8 +278,13 @@
       "version": "1.0.2",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Updated dependencies\n- Bugs fixed",
       "seenAt": "2024-01-26T08:01:02Z"
+    },
+    {
+      "version": "1.0.3",
+      "releaseNotes": "- Updated dependencies\n- Bugs fixed",
+      "seenAt": "2026-12-04T13:56:49Z"
     }
   ],
-  "updatedAt": "2026-12-03T07:07:07.029Z",
+  "updatedAt": "2026-12-04T14:57:45.277Z",
   "isOwnApp": false
 }

@@ -84,6 +84,33 @@
         "VI"
       ],
       "subtitle": ""
+    },
+    "zh": {
+      "trackName": "手表修仙模拟器：修仙传手表游戏",
+      "description": "云海深处，若君山上。打开《手表修仙模拟器》，在手腕上开始你的修仙之旅。\n\n选一位修士，打坐聚集灵气，从凡人一路修到仙尊。二十个境界各有造型，修为抵达当前境界巅峰时，便要亲历一场雷光交错的天劫。\n\n• 养成灵宠，从九尾灵狐到少阳青龙，陪你在云海间修行。\n• 合成同阶法宝，开炉炼丹，为下次突破积蓄力量。\n• 在 45 格山河路线掷骰云游，开宝箱、访地标，看看下一站有什么奇遇。\n• 迎战圣兽，在限时挑战里轻点或划动出招，打出暴击。\n• 回来领取离线修炼所得，转生之后再向更高境界进发。\n\n游戏在兼容手表上运行，界面支持简体中文、繁体中文和英文。",
+      "releaseNotes": "",
+      "trackViewUrl": "https://apps.apple.com/cn/app/%E6%89%8B%E8%A1%A8%E4%BF%AE%E4%BB%99%E6%A8%A1%E6%8B%9F%E5%99%A8-%E4%BF%AE%E4%BB%99%E4%BC%A0%E6%89%8B%E8%A1%A8%E6%B8%B8%E6%88%8F/id6761057388?uo=4",
+      "formattedPrice": "¥8.00",
+      "sellerName": "玥铮 李",
+      "genres": [
+        "娱乐"
+      ],
+      "languageCodesISO2A": [
+        "EN",
+        "FR",
+        "DE",
+        "ID",
+        "JA",
+        "KO",
+        "PT",
+        "RU",
+        "ZH",
+        "ES",
+        "TH",
+        "ZH",
+        "VI"
+      ],
+      "subtitle": ""
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/ba/88/39ba88df-14e7-6a37-ee36-d7769799b57e/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
@@ -257,6 +284,6 @@
       "seenAt": "2026-11-29T14:40:15Z"
     }
   ],
-  "updatedAt": "2026-12-03T06:59:19.191Z",
+  "updatedAt": "2026-12-04T15:03:23.481Z",
   "isOwnApp": false
 }

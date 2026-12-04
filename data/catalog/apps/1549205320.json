@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Alien Breakout",
       "description": "**Alien Breakout – Classic Breakout with an Alien Twist!**\nDefend against waves of invading aliens in this action-packed twist on the classic Breakout game! Slide your shield to bounce shots back at the aliens—but watch out, they fight back!\n\n**Play anywhere** on your iPad, iPhone, iPhone Duo or Apple Watch!\n\n- Intuitive controls using the Digital Crown or touchscreen.\n- Exciting power-ups to boost your defenses.\n- Multiple difficulty levels for players of all skills.\n\n**Bounce. Defend. Destroy!**",
-      "releaseNotes": "Improved game levels. \nAdded background music",
+      "releaseNotes": "New story, and new levels!",
       "trackViewUrl": "https://apps.apple.com/us/app/alien-breakout/id1549205320?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Thye Chean Lim",
@@ -28,9 +28,9 @@
     "ja": {
       "trackName": "Alien Breakout",
       "description": "**『Alien Breakout』 – 名作ブロック崩しにエイリアンの要素をプラス！**\n次々と襲来するエイリアンから身を守れ！名作ブロック崩しをベースにした、アクション満載のゲームが登場。シールドをスライドさせて攻撃を跳ね返し、エイリアンに反撃しよう。ただし、相手も黙ってはいないぞ！\n\niPad、iPhone、iPhone Duo、Apple Watchなど、**どこでもプレイ可能！**\n\n- デジタルクラウンやタッチスクリーンを使った直感的な操作。\n- 防御を強化する、刺激的なパワーアップアイテム。\n- 初心者から上級者まで楽しめる、多彩な難易度設定。\n\n**跳ね返せ。守り抜け。そして撃破せよ！**",
-      "releaseNotes": "ゲームレベルを改善。\nBGMを追加。",
+      "releaseNotes": "新しいストーリー、そして新しいレベル！",
       "trackViewUrl": "https://apps.apple.com/jp/app/alien-breakout/id1549205320?uo=4",
-      "formattedPrice": "¥150",
+      "formattedPrice": "無料",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "ゲーム",
@@ -49,9 +49,9 @@
     "de": {
       "trackName": "Alien Breakout",
       "description": "**Alien Breakout – Classic Breakout with an Alien Twist!**\nDefend against waves of invading aliens in this action-packed twist on the classic Breakout game! Slide your shield to bounce shots back at the aliens—but watch out, they fight back!\n\n**Play anywhere** on your iPad, iPhone, iPhone Duo or Apple Watch!\n\n- Intuitive controls using the Digital Crown or touchscreen.\n- Exciting power-ups to boost your defenses.\n- Multiple difficulty levels for players of all skills.\n\n**Bounce. Defend. Destroy!**",
-      "releaseNotes": "Improved game levels. \nAdded background music",
+      "releaseNotes": "New story, and new levels!",
       "trackViewUrl": "https://apps.apple.com/de/app/alien-breakout/id1549205320?uo=4",
-      "formattedPrice": "0,99 €",
+      "formattedPrice": "Gratis",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Spiele",
@@ -70,7 +70,7 @@
     "zh": {
       "trackName": "异星突围",
       "description": "** 异星突围 — 经典打砖块游戏的外星变体！**\n在这款充满动作元素的经典打砖块变体游戏中，抵御一波又一波外星入侵者！滑动你的护盾，将攻击弹回给外星人 — 但要小心，它们也会反击！\n\n**随时随地畅玩** — 支持 iPad、iPhone、iPhone Duo 及 Apple Watch！\n\n- 直观的操控方式：使用数码表冠 (Digital Crown) 或触摸屏即可轻松游玩。\n- 丰富的强力道具，助你强化防御。\n- 多种难度等级，适合各类水平的玩家。\n\n**弹射。防御。摧毁！**",
-      "releaseNotes": "优化了游戏关卡。\n添加了背景音乐。",
+      "releaseNotes": "全新故事 — 全新关卡！",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E5%BC%82%E6%98%9F%E7%AA%81%E5%9B%B4/id1549205320?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Thye Chean Lim",
@@ -89,15 +89,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/9f/f6/6d9ff603-ce67-76c4-c08d-4b8bf83f60b0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/e0/a4/78e0a4be-b379-7051-14f1-ddd243d89776/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
-  "price": 0.99,
-  "fileSizeBytes": "32558080",
+  "price": 0,
+  "fileSizeBytes": "32623616",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "4.7",
-  "currentVersionReleaseDate": "2026-12-01T20:17:37Z",
+  "version": "5.0",
+  "currentVersionReleaseDate": "2026-12-03T12:54:31Z",
   "releaseDate": "2021-01-19T08:00:00Z",
   "artistId": 302652687,
   "artistName": "Virtual GS",
@@ -241,6 +241,26 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/5c/a4/f25ca47a-d4e7-f2f9-68c4-5f42d60939cd/Screenshot_iPhone_Duo_25-11-2026_at_6.18.58_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/2d/8a/b52d8a1f-937a-fdc3-5819-32ff552d0334/Screenshot_iPhone_Duo_25-11-2026_at_4.30.54_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/24/ac/e724ac60-49e4-2ff3-cfdb-3631121df115/Screenshot_iPhone_Duo_25-11-2026_at_4.31.57_U202fPM.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/4d/fe/444dfeaf-c3f5-62e3-b6c7-11ca5600c8e4/Screenshot_iPhone_Duo_01-12-2026_at_7.25.10_U202fPM.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/51/5a/da515a89-0132-2101-3d8c-35a7a85ba7cc/Screenshot_iPad_Air_13-inch__U0028M4_U0029_25-11-2026_at_6.43.15_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/3e/da/dc3eda83-c334-c3cd-73f7-6683acf2bf65/Screenshot_iPad_Air_13-inch__U0028M4_U0029_25-11-2026_at_4.46.19_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/8f/47/1f8f474c-c60f-6b72-5478-42c9389ef02f/Screenshot_iPad_Air_13-inch__U0028M4_U0029_25-11-2026_at_4.46.54_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/95/f6/8a95f6e5-3d02-0210-7c56-0d5f5f59dc03/Screenshot_iPad_Air_13-inch__U0028M4_U0029_25-11-2026_at_4.46.02_U202fPM.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/a3/fa/c3a3fa4c-594c-022b-36b8-e8449c50e125/Screenshot_iPhone_17_25-11-2026_at_6.35.42_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/ce/0d/3fce0dcb-7eb1-625d-effc-8920d33d8592/Screenshot_iPhone_17_25-11-2026_at_4.38.08_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/f5/88/fdf58826-7b39-5be1-9bf4-3b23f1b21362/Screenshot_iPhone_17_25-11-2026_at_4.39.40_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/a2/73/2fa27322-c895-73af-c76c-db309c1bddc6/Screenshot_iPhone_17_25-11-2026_at_4.37.37_U202fPM.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/a3/fa/c3a3fa4c-594c-022b-36b8-e8449c50e125/Screenshot_iPhone_17_25-11-2026_at_6.35.42_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/ce/0d/3fce0dcb-7eb1-625d-effc-8920d33d8592/Screenshot_iPhone_17_25-11-2026_at_4.38.08_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/f5/88/fdf58826-7b39-5be1-9bf4-3b23f1b21362/Screenshot_iPhone_17_25-11-2026_at_4.39.40_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/a2/73/2fa27322-c895-73af-c76c-db309c1bddc6/Screenshot_iPhone_17_25-11-2026_at_4.37.37_U202fPM.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/51/5a/da515a89-0132-2101-3d8c-35a7a85ba7cc/Screenshot_iPad_Air_13-inch__U0028M4_U0029_25-11-2026_at_6.43.15_U202fPM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/3e/da/dc3eda83-c334-c3cd-73f7-6683acf2bf65/Screenshot_iPad_Air_13-inch__U0028M4_U0029_25-11-2026_at_4.46.19_U202fPM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/8f/47/1f8f474c-c60f-6b72-5478-42c9389ef02f/Screenshot_iPad_Air_13-inch__U0028M4_U0029_25-11-2026_at_4.46.54_U202fPM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/95/f6/8a95f6e5-3d02-0210-7c56-0d5f5f59dc03/Screenshot_iPad_Air_13-inch__U0028M4_U0029_25-11-2026_at_4.46.02_U202fPM.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/85/9f/ab859f94-b43f-b961-9583-fffb03ee4959/Screenshot_iPhone_Duo_25-11-2026_at_6.18.58_U202fPM.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/dc/03/62dc0312-26fd-7e36-bc8a-67441d8cc5a9/Screenshot_iPhone_Duo_25-11-2026_at_4.30.54_U202fPM.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/82/b8/1082b8db-e123-307c-0b18-c07f2d8745f3/Screenshot_iPhone_Duo_25-11-2026_at_4.31.57_U202fPM.png/1398x2034bb.png",
@@ -399,6 +419,9 @@
     "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/ce/ab/29ceabb7-55e7-657a-e412-7acf78954dd0/b85d0da5-2620-472a-b096-0c61f776aae1_Simulator_Screen_Shot_-_iPad_Pro__U002812.9-inch_U0029__U00284th_generation_U0029_-_2021-02-18_at_16.41.25.png/552x414bb.png"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/ac/a9/a5aca943-38cb-64df-791d-ea945ec16e2c/884141b3-3b4f-41be-8879-0e70a1fd383d_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2022-06-09_at_09.55.27.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/c5/45/c7c54548-426c-a55c-17f0-c2d14de0a0b5/watch2.PNG/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/a3/76/dca37628-4197-6093-2a4b-bde8174705c6/f289de46-fe65-4c29-b5ef-23881cfe9943_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2022-06-09_at_09.57.40.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/6a/7d/fa6a7de2-57da-a674-170e-41be44b64121/884141b3-3b4f-41be-8879-0e70a1fd383d_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2022-06-09_at_09.55.27.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/92/3d/24923d32-46bf-51ec-f45f-cea6ff176964/watch2.PNG/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/4d/40/5c4d40b3-702d-1a7e-35b6-fdad4358a13b/f289de46-fe65-4c29-b5ef-23881cfe9943_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2022-06-09_at_09.57.40.png/396x484bb.png",
@@ -588,8 +611,13 @@
       "version": "4.7",
       "releaseNotes": "Improved game levels. \nAdded background music",
       "seenAt": "2026-12-01T20:17:37Z"
+    },
+    {
+      "version": "5.0",
+      "releaseNotes": "New story, and new levels!",
+      "seenAt": "2026-12-03T12:54:31Z"
     }
   ],
-  "updatedAt": "2026-12-03T07:13:42.597Z",
+  "updatedAt": "2026-12-04T15:04:28.542Z",
   "isOwnApp": false
 }

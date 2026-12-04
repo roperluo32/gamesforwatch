@@ -93,15 +93,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/e2/8f/59e28ff1-9fc7-fcb3-1439-ac82c7b0fc14/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/04/bd/b204bd1b-234e-1105-c174-8dc0eda62171/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.64815,
   "userRatingCount": 54,
   "price": 0,
-  "fileSizeBytes": "212429824",
+  "fileSizeBytes": "214395904",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "17.0",
-  "version": "2.9.0",
-  "currentVersionReleaseDate": "2026-12-02T19:08:22Z",
+  "version": "2.9.2",
+  "currentVersionReleaseDate": "2026-12-03T19:08:10Z",
   "releaseDate": "2025-02-04T08:00:00Z",
   "artistId": 1545635894,
   "artistName": "太宇 左",
@@ -613,8 +613,18 @@
       "version": "2.9.0",
       "releaseNotes": "Fixed known issues and improved stability and gameplay experience. If you run into a problem or have feedback, go to Settings → Contact Us.",
       "seenAt": "2026-12-02T19:08:22Z"
+    },
+    {
+      "version": "2.9.1",
+      "releaseNotes": "Fixed known issues and improved stability and gameplay experience. If you run into a problem or have feedback, go to Settings → Contact Us.",
+      "seenAt": "2026-12-03T09:33:14Z"
+    },
+    {
+      "version": "2.9.2",
+      "releaseNotes": "Fixed known issues and improved stability and gameplay experience. If you run into a problem or have feedback, go to Settings → Contact Us.",
+      "seenAt": "2026-12-03T19:08:10Z"
     }
   ],
-  "updatedAt": "2026-12-03T07:00:03.237Z",
+  "updatedAt": "2026-12-04T14:50:17.730Z",
   "isOwnApp": false
 }

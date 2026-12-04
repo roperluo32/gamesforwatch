@@ -78,8 +78,8 @@
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/fe/f0/fffef045-0e1c-8a61-1eec-219dca1fef55/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-  "averageUserRating": 0,
-  "userRatingCount": 0,
+  "averageUserRating": 5,
+  "userRatingCount": 1,
   "price": 0,
   "fileSizeBytes": "41325568",
   "contentAdvisoryRating": "4+",
@@ -258,6 +258,6 @@
       "seenAt": "2026-11-19T23:45:54Z"
     }
   ],
-  "updatedAt": "2026-12-03T06:51:16.178Z",
+  "updatedAt": "2026-12-04T14:41:32.241Z",
   "isOwnApp": false
 }

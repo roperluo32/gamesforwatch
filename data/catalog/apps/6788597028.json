@@ -69,15 +69,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/90/03/7a900312-19c5-b5cf-d969-7b3844441280/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/3d/6a/273d6abe-4c72-971f-2010-290e18702358/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "78445568",
+  "fileSizeBytes": "78703616",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "1.6.4",
-  "currentVersionReleaseDate": "2026-12-02T03:33:30Z",
+  "version": "1.6.5",
+  "currentVersionReleaseDate": "2026-12-03T19:20:20Z",
   "releaseDate": "2026-07-12T07:00:00Z",
   "artistId": 1713227230,
   "artistName": "若辰 卢",
@@ -352,8 +352,13 @@
       "version": "1.6.4",
       "releaseNotes": "fix ui problem, revart some games ui",
       "seenAt": "2026-12-02T03:33:30Z"
+    },
+    {
+      "version": "1.6.5",
+      "releaseNotes": "fix ui problem, revart some games ui",
+      "seenAt": "2026-12-03T19:20:20Z"
     }
   ],
-  "updatedAt": "2026-12-03T06:58:51.626Z",
+  "updatedAt": "2026-12-04T14:48:55.201Z",
   "isOwnApp": false
 }

@@ -7,7 +7,7 @@
     "en": {
       "trackName": "WristJoy: 70+ Watch Games",
       "description": "73 games. One Apple Watch. Endless quick breaks.\n\nWristJoy turns your watch into a pocket arcade with puzzle, action, board, card, sports and relaxing games built for your wrist.\n\nWHY YOU'LL LOVE WRISTJOY\n• 73 games in one compact collection\n• Play offline—no Wi-Fi or mobile data needed\n• Quick sessions for commutes, queues and coffee breaks\n• Touch, Digital Crown and haptic controls designed for Apple Watch\n• Game Center leaderboards in selected games\n\nFIND YOUR NEXT FAVORITE\nTrain your brain with Sudoku, 2048, Minesweeper, Sokoban, Water Sort and maze puzzles. Chase high scores in Snake, Breakout, Space Shooter and endless runners. Slow things down with Chess, Reversi, Mahjong, Spider Solitaire, billiards and more.\n\nLeave your phone in your pocket and start a game right from your wrist.\n\nPrivacy Policy: https://gameboxwatch.com/wristjoy/privacy/\nTerms of Service: https://sites.google.com/view/termsofserviceforwristjoy\nSupport: i@ztyuu.com",
-      "releaseNotes": "Free players may see banner ads in select iPhone games. You can manage your ad privacy choices in Settings where available.",
+      "releaseNotes": "In select iPhone games, you can now watch an optional video to get extra hints, undos or shuffles.",
       "trackViewUrl": "https://apps.apple.com/us/app/wristjoy-70-watch-games/id6749552596?uo=4",
       "formattedPrice": "Free",
       "sellerName": "太宇 左",
@@ -25,7 +25,7 @@
     "ja": {
       "trackName": "WristJoy：Apple Watchゲーム70種以上",
       "description": "Apple Watchひとつで、73種類のゲームをいつでも。\n\nWristJoyは、パズル、アクション、ボード、カード、スポーツ、リラックス系ゲームを手首で楽しめるゲームコレクションです。\n\nWRISTJOYの特長\n• 73種類のゲームをひとつに収録\n• Wi‑Fiやモバイル通信なしでオフラインプレイ\n• 通勤、待ち時間、休憩にぴったりの短時間プレイ\n• タッチ、Digital Crown、触覚フィードバックに最適化\n• 一部ゲームはGame Centerランキングに対応\n\n数独、2048、マインスイーパ、倉庫番、ウォーターソート、迷路で脳トレ。スネーク、ブロック崩し、スペースシューター、ランゲームでハイスコアに挑戦。チェス、リバーシ、麻雀、ソリティア、ビリヤードなども楽しめます。\n\nスマホをポケットに入れたまま、手首からすぐにゲームを始めましょう。\n\nプライバシーポリシー：https://gameboxwatch.com/wristjoy/privacy/\n利用規約：https://sites.google.com/view/termsofserviceforwristjoy\nサポート：i@ztyuu.com",
-      "releaseNotes": "無料版では、一部のiPhone向けゲームにバナー広告が表示されることがあります。対応地域では、設定から広告のプライバシー設定を変更できます。",
+      "releaseNotes": "一部のiPhone向けゲームで、希望する場合に動画を視聴して、ヒントや取り消し、シャッフルの回数を増やせるようになりました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/wristjoy-apple-watch%E3%82%B2%E3%83%BC%E3%83%A070%E7%A8%AE%E4%BB%A5%E4%B8%8A/id6749552596?uo=4",
       "formattedPrice": "無料",
       "sellerName": "太宇 左",
@@ -43,7 +43,7 @@
     "de": {
       "trackName": "WristJoy: 70+ Watch-Spiele",
       "description": "73 Spiele auf deiner Apple Watch. WristJoy vereint Puzzle, Action, Brett-, Karten-, Sport- und Entspannungsspiele für kurze Pausen.\n\nDARUM WIRST DU WRISTJOY LIEBEN\n• 73 Spiele in einer kompakten Sammlung\n• Offline ohne WLAN oder mobile Daten spielen\n• Für Touch, Digital Crown und Haptik optimiert\n• Game Center-Bestenlisten in ausgewählten Spielen\n\nFINDE DEIN NÄCHSTES LIEBLINGSSPIEL\nMit dabei sind Sudoku, 2048, Minesweeper, Snake, Schach, Mahjong, Solitär, Billard, Water Sort, Labyrinthe und Space Shooter.\n\nLass dein iPhone in der Tasche und starte direkt am Handgelenk.\n\nPrivacy Policy: https://gameboxwatch.com/wristjoy/privacy/\nTerms of Service: https://sites.google.com/view/termsofserviceforwristjoy\nSupport: i@ztyuu.com",
-      "releaseNotes": "In der kostenlosen Version können in ausgewählten iPhone-Spielen Banneranzeigen erscheinen. Die Datenschutzeinstellungen für Werbung lassen sich, sofern verfügbar, in den Einstellungen verwalten.",
+      "releaseNotes": "In ausgewählten iPhone-Spielen kannst du dir jetzt freiwillig ein Video ansehen, um zusätzliche Hinweise zu erhalten, Züge rückgängig zu machen oder neu zu mischen.",
       "trackViewUrl": "https://apps.apple.com/de/app/wristjoy-70-watch-spiele/id6749552596?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "太宇 左",
@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/80/ec/2680ec2f-81c5-61e6-f0eb-0c5a82ccc471/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/1c/5d/771c5d88-d4de-fa15-35e6-719ff44ea1b5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.3,
   "userRatingCount": 10,
   "price": 0,
-  "fileSizeBytes": "205003776",
+  "fileSizeBytes": "205052928",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.2.7",
-  "currentVersionReleaseDate": "2026-12-03T01:38:59Z",
+  "version": "1.2.8",
+  "currentVersionReleaseDate": "2026-12-03T16:56:46Z",
   "releaseDate": "2025-08-13T07:00:00Z",
   "artistId": 1545635894,
   "artistName": "太宇 左",
@@ -394,8 +394,13 @@
       "version": "1.2.7",
       "releaseNotes": "Free players may see banner ads in select iPhone games. You can manage your ad privacy choices in Settings where available.",
       "seenAt": "2026-12-03T01:38:59Z"
+    },
+    {
+      "version": "1.2.8",
+      "releaseNotes": "In select iPhone games, you can now watch an optional video to get extra hints, undos or shuffles.",
+      "seenAt": "2026-12-03T16:56:46Z"
     }
   ],
-  "updatedAt": "2026-12-03T06:50:23.615Z",
+  "updatedAt": "2026-12-04T14:40:35.443Z",
   "isOwnApp": false
 }

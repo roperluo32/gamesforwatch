@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Hit The Island－Fun Arcade Game",
       "description": "As simple as it sounds, Hit The Island with the ball and score points.\nBut wait, there is a catch!\nThe ball speeds up.\nIt can get cloned.\nThen the paddle shrinks!?\nSurprise Power-Ups?!\n\nEasy peasy, huh?\n\nNEW Levels modes: jump up, aim, break bricks, shooter.\n\nTry your skills now and share your high score today!\nLet's see how it goes :)\n\nWhat is your high score? \nWhich power up is your favorite?\nDo you like the new Levels? \n\nLet us know :D\n\nP.S. \nNotch devices are also supported!",
-      "releaseNotes": "Added support for iPhone Duo\nUI improvements\nSmall fixes and improvements",
+      "releaseNotes": "Small fixes and improvements",
       "trackViewUrl": "https://apps.apple.com/us/app/hit-the-island-fun-arcade-game/id1644376309?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Funn Media, LLC",
@@ -38,7 +38,7 @@
     "ja": {
       "trackName": "Hit The Island－Fun Arcade Game",
       "description": "As simple as it sounds, Hit The Island with the ball and score points.\nBut wait, there is a catch!\nThe ball speeds up.\nIt can get cloned.\nThen the paddle shrinks!?\nSurprise Power-Ups?!\n\nEasy peasy, huh?\n\nNEW Levels modes: jump up, aim, break bricks, shooter.\n\nTry your skills now and share your high score today!\nLet's see how it goes :)\n\nWhat is your high score? \nWhich power up is your favorite?\nDo you like the new Levels? \n\nLet us know :D\n\nP.S. \nNotch devices are also supported!",
-      "releaseNotes": "Added support for iPhone Duo\nUI improvements\nSmall fixes and improvements",
+      "releaseNotes": "Small fixes and improvements",
       "trackViewUrl": "https://apps.apple.com/jp/app/hit-the-island-fun-arcade-game/id1644376309?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Funn Media, LLC",
@@ -69,7 +69,7 @@
     "de": {
       "trackName": "Hit The Island－Fun Arcade Game",
       "description": "As simple as it sounds, Hit The Island with the ball and score points.\nBut wait, there is a catch!\nThe ball speeds up.\nIt can get cloned.\nThen the paddle shrinks!?\nSurprise Power-Ups?!\n\nEasy peasy, huh?\n\nNEW Levels modes: jump up, aim, break bricks, shooter.\n\nTry your skills now and share your high score today!\nLet's see how it goes :)\n\nWhat is your high score? \nWhich power up is your favorite?\nDo you like the new Levels? \n\nLet us know :D\n\nP.S. \nNotch devices are also supported!",
-      "releaseNotes": "Added support for iPhone Duo\nUI improvements\nSmall fixes and improvements",
+      "releaseNotes": "Small fixes and improvements",
       "trackViewUrl": "https://apps.apple.com/de/app/hit-the-island-fun-arcade-game/id1644376309?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Funn Media, LLC",
@@ -98,15 +98,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/9a/7f/749a7fe9-7dd8-bd38-b653-5019709b4467/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/dc/71/7edc712e-e597-5d35-25a9-9c13c35c8d1a/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.42644,
   "userRatingCount": 1407,
   "price": 0,
-  "fileSizeBytes": "396940288",
+  "fileSizeBytes": "397603840",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "4.0.2",
-  "currentVersionReleaseDate": "2026-10-26T13:36:25Z",
+  "version": "4.0.3",
+  "currentVersionReleaseDate": "2026-12-03T20:35:14Z",
   "releaseDate": "2022-09-16T07:00:00Z",
   "artistId": 646811578,
   "artistName": "Funn Media, LLC",
@@ -544,8 +544,13 @@
       "version": "4.0.2",
       "releaseNotes": "Added support for iPhone Duo\nUI improvements\nSmall fixes and improvements",
       "seenAt": "2026-10-26T13:36:25Z"
+    },
+    {
+      "version": "4.0.3",
+      "releaseNotes": "Small fixes and improvements",
+      "seenAt": "2026-12-03T20:35:14Z"
     }
   ],
-  "updatedAt": "2026-12-03T06:52:07.249Z",
+  "updatedAt": "2026-12-04T14:42:29.456Z",
   "isOwnApp": false
 }
