@@ -1,8 +1,8 @@
 {
   "trackId": "1626250521",
   "bundleId": "com.jiang.studyanswer.swiftandflutter",
-  "slug": "app",
-  "path": "/apps/1626250521-app/",
+  "slug": "offline-games-n-in-1",
+  "path": "/apps/1626250521-offline-games-n-in-1/",
   "locales": {
     "zh": {
       "trackName": "经典怀旧掌机方块小游戏 - 俄罗斯益智方块",
@@ -51,6 +51,22 @@
         "ZH"
       ],
       "subtitle": ""
+    },
+    "en": {
+      "trackName": "Offline Games - N in 1",
+      "description": "Remember turning a falling block at the last second to clear a line? Offline Games brings that handheld favorite and 21 other games to your iPhone. Play a quick round on the train or settle in for a longer game at home. You can play solo offline, with no account to set up.\n\nGive your next move some thought. Push crates onto their targets, slide the largest block through the exit in a sliding puzzle, or find a way to make 24 from four numbers. For a quieter challenge, fill in a Sudoku grid or uncover safe squares in Minesweeper.\n\nPull up a chair for Go, flip a whole line of discs in Reversi, or challenge a nearby friend to Chinese Chess over a local network. If you feel like playing cards, deal yourself a hand of Klondike, Spider Solitaire, or FreeCell.\n\nTap the heart on a game to keep it in Favorites, or find it again in Recently Played. On Apple Watch, swipe matching tiles together in 2048, repeat a color sequence from memory, or work your way through an arrow puzzle right on your wrist.\n\nFor help or feedback, email tangnanus@gmail.com.",
+      "releaseNotes": "fix some issues",
+      "trackViewUrl": "https://apps.apple.com/us/app/offline-games-n-in-1/id1626250521?uo=4",
+      "formattedPrice": "Free",
+      "sellerName": "楠 唐",
+      "genres": [
+        "Entertainment"
+      ],
+      "languageCodesISO2A": [
+        "EN",
+        "ZH"
+      ],
+      "subtitle": "Offline Games - No Wifi Games"
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/b9/01/1bb901e1-b21e-2606-3dcd-7ef6201678db/AppIcon-0-0-1x_U007emarketing-0-0-0-6-0-0-85-220.png/512x512bb.jpg",
@@ -205,6 +221,16 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/34/80/a33480a3-a52a-d782-bb28-d8572fc0c7e4/6f9233af-b10a-4530-91bb-3deeaf382db7_Simulator_Screen_Shot_-_iPhone_12_Pro_Max_-_2022-06-06_at_13.26.50.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/58/bb/ab58bb78-558d-52ec-2da7-0ea990ea5d29/_U638c_U673a_U65b9_U5757-2.2-_U6e38_U620f_U5e93-1242x2688.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/71/bb/2071bb64-1f11-a527-8b3c-1650f27432e4/IMG_3670.PNG/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/e7/68/f0e76829-e484-c7e0-20f1-f5e5653e42e3/IMG_3671.PNG/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/8c/d4/1b8cd438-8e65-0ab0-8c83-0ec3f76ece90/IMG_3627.PNG/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/a8/98/64a8982f-b1f3-8cf9-89cb-12af099c7d36/IMG_BB7A196B1DEE-1.jpeg/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/b1/3b/0eb13b36-d1c0-0098-57c5-4da322badcf1/cacdd373-e8ab-4d66-b831-a2e8d8ea1f7f_Simulator_Screen_Shot_-_iPhone_13_Pro_Max_-_2022-06-01_at_22.47.07.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/e7/0f/5ee70faf-9a36-b6b0-830b-29f08d75dc7f/IMG_3672.PNG/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/a4/17/b3a41737-d5fb-90fa-fc65-c074668a9545/feca0048-3178-4f99-9fe3-2154825bcc66_Simulator_Screen_Shot_-_iPhone_13_Pro_Max_-_2022-05-29_at_20.41.10.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/2f/a6/c62fa684-60e0-bb6b-abdc-41526740a1d7/IMG_3662.PNG/1242x2688bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/34/80/a33480a3-a52a-d782-bb28-d8572fc0c7e4/6f9233af-b10a-4530-91bb-3deeaf382db7_Simulator_Screen_Shot_-_iPhone_12_Pro_Max_-_2022-06-06_at_13.26.50.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/58/bb/ab58bb78-558d-52ec-2da7-0ea990ea5d29/_U638c_U673a_U65b9_U5757-2.2-_U6e38_U620f_U5e93-1242x2688.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/71/bb/2071bb64-1f11-a527-8b3c-1650f27432e4/IMG_3670.PNG/320x480bb.jpg",
@@ -231,24 +257,82 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/5a/9f/625a9f4c-1e94-a6f0-167f-d0d4bab3f2e4/0de1df62-b660-4ad3-95dc-e6e538c55490_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-06-01_at_22.46.13.png/392x696bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/66/fa/dc66faee-f01d-06bc-5489-58611dcd19b2/bc2eb995-623c-4a1d-966a-c1bb2ad3bf61_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-05-29_at_09.04.29.png/392x696bb.png"
   ],
-  "watchScreenshots": [],
+  "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/37/81/5e378148-6257-8ebb-4e5e-ba07a455c4d1/Simulator_Screenshot_-_Apple_Watch_Ultra_2__U002849mm_U0029_-_2025-02-16_at_22.41.43.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/94/cf/8894cff1-755e-7f66-47d5-464159a49ff7/Simulator_Screenshot_-_Apple_Watch_Ultra_2__U002849mm_U0029_-_2025-02-22_at_11.02.55.png/410x502bb.png"
+  ],
   "versionHistory": [
     {
+      "version": "1.0",
+      "releaseNotes": "",
+      "seenAt": "2022-05-30T11:08:04Z"
+    },
+    {
+      "version": "1.1",
+      "releaseNotes": "1.修复bug",
+      "seenAt": "2022-06-08T20:04:11Z"
+    },
+    {
+      "version": "1.2",
+      "releaseNotes": "1.修复已知问题",
+      "seenAt": "2022-11-02T17:22:16Z"
+    },
+    {
+      "version": "1.3",
+      "releaseNotes": "1.fix some issues",
+      "seenAt": "2025-01-10T14:40:40Z"
+    },
+    {
+      "version": "1.4",
+      "releaseNotes": "add new game",
+      "seenAt": "2025-01-13T00:38:31Z"
+    },
+    {
+      "version": "1.5",
+      "releaseNotes": "add some new games",
+      "seenAt": "2025-01-20T06:54:10Z"
+    },
+    {
+      "version": "1.6",
+      "releaseNotes": "1.fix some issues",
+      "seenAt": "2025-02-09T08:22:05Z"
+    },
+    {
+      "version": "1.7",
+      "releaseNotes": "1. fix the game not open",
+      "seenAt": "2025-02-09T14:22:21Z"
+    },
+    {
+      "version": "1.8",
+      "releaseNotes": "add watch games",
+      "seenAt": "2025-02-17T14:18:34Z"
+    },
+    {
+      "version": "1.9",
+      "releaseNotes": "add watch games",
+      "seenAt": "2025-02-23T12:45:05Z"
+    },
+    {
+      "version": "2.0",
+      "releaseNotes": "fix some issues",
+      "seenAt": "2025-03-21T03:53:58Z"
+    },
+    {
       "version": "2.1",
-      "releaseNotes": "1.修复已知问题\n2.增加推箱子答案",
+      "releaseNotes": "\nfix some issues",
       "seenAt": "2026-01-06T02:05:42Z"
     },
     {
       "version": "2.2",
-      "releaseNotes": "1.新增围棋、象棋、飞行棋、数独游戏等\n2.修复已知问题",
+      "releaseNotes": "\nfix some issues",
       "seenAt": "2026-12-02T15:04:46Z"
     },
     {
       "version": "2.3",
-      "releaseNotes": "1.箭头消除游戏\n2.修复已知问题",
+      "releaseNotes": "fix some issues",
       "seenAt": "2026-12-03T23:40:32Z"
     }
   ],
-  "updatedAt": "2026-12-04T14:50:30.344Z",
+  "updatedAt": "2026-12-05T15:42:31.309Z",
   "isOwnApp": false
 }

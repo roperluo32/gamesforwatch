@@ -7,7 +7,7 @@
     "en": {
       "trackName": "STAR Ace: Space Shooter",
       "description": "STAR Ace is a fast arcade space shooter for iPhone and Apple Watch. Join Cosmo, the bravest otter pilot in the galaxy, and fly his starfighter through a full story of sectors and bosses, then take on a second galaxy.\n\nFEATURES\n- Rail-shooter action made for touch: drag to fly, hold to charge and lock on up to 6 targets, release to fire homing missiles.\n- Barrel rolls, boost, bombs and elemental weapons: water, lightning, fire, ice and wind.\n- Huge bosses that lose parts as you fight them, each with its own attacks and music.\n- Varied worlds: stormy seas, asteroid belts, a 3D magma tunnel, frozen nebulae, sky fortresses and the black-hole Devourer.\n- 2D anime cutscenes and a full story with Cosmo and his squadron.\n- Missions mode to replay any stage and beat your high score.\n- Versus and Co-op for 2 to 4 pilots, online with Game Center or on the same Wi-Fi.\n- Your progress syncs through iCloud between your devices.\n\nPLAY ANYWHERE\nOn iPhone with smooth high-frame-rate 3D graphics, or right on your wrist with Apple Watch and the Digital Crown.\n\nFree to download: try the first stages for free and unlock the full game with a single one-time purchase.",
-      "releaseNotes": "Fixed the intro video of the Magma stage, which was showing the wrong boss video. Smoother stage cinematics.",
+      "releaseNotes": "Big gameplay update: you control every shot. Tap to fire bursts, hold still to charge. Visible power-ups: x2, x3, RAPID, PLASMA and new HOMING MISSILES. Calmer early stages, tougher final bosses. 3 free sectors now, a 48 h welcome offer, and the new Game Center Galaxy Score leaderboard!",
       "trackViewUrl": "https://apps.apple.com/us/app/star-ace-space-shooter/id6821445432?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Julio Aris Serey",
@@ -32,7 +32,7 @@
     "ja": {
       "trackName": "STAR Ace: Space Shooter",
       "description": "STAR Ace is a fast arcade space shooter for iPhone and Apple Watch. Join Cosmo, the bravest otter pilot in the galaxy, and fly his starfighter through a full story of sectors and bosses, then take on a second galaxy.\n\nFEATURES\n- Rail-shooter action made for touch: drag to fly, hold to charge and lock on up to 6 targets, release to fire homing missiles.\n- Barrel rolls, boost, bombs and elemental weapons: water, lightning, fire, ice and wind.\n- Huge bosses that lose parts as you fight them, each with its own attacks and music.\n- Varied worlds: stormy seas, asteroid belts, a 3D magma tunnel, frozen nebulae, sky fortresses and the black-hole Devourer.\n- 2D anime cutscenes and a full story with Cosmo and his squadron.\n- Missions mode to replay any stage and beat your high score.\n- Versus and Co-op for 2 to 4 pilots, online with Game Center or on the same Wi-Fi.\n- Your progress syncs through iCloud between your devices.\n\nPLAY ANYWHERE\nOn iPhone with smooth high-frame-rate 3D graphics, or right on your wrist with Apple Watch and the Digital Crown.\n\nFree to download: try the first stages for free and unlock the full game with a single one-time purchase.",
-      "releaseNotes": "Fixed the intro video of the Magma stage, which was showing the wrong boss video. Smoother stage cinematics.",
+      "releaseNotes": "Big gameplay update: you control every shot. Tap to fire bursts, hold still to charge. Visible power-ups: x2, x3, RAPID, PLASMA and new HOMING MISSILES. Calmer early stages, tougher final bosses. 3 free sectors now, a 48 h welcome offer, and the new Game Center Galaxy Score leaderboard!",
       "trackViewUrl": "https://apps.apple.com/jp/app/star-ace-space-shooter/id6821445432?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Julio Aris Serey",
@@ -57,7 +57,7 @@
     "de": {
       "trackName": "STAR Ace: Space Shooter",
       "description": "STAR Ace is a fast arcade space shooter for iPhone and Apple Watch. Join Cosmo, the bravest otter pilot in the galaxy, and fly his starfighter through a full story of sectors and bosses, then take on a second galaxy.\n\nFEATURES\n- Rail-shooter action made for touch: drag to fly, hold to charge and lock on up to 6 targets, release to fire homing missiles.\n- Barrel rolls, boost, bombs and elemental weapons: water, lightning, fire, ice and wind.\n- Huge bosses that lose parts as you fight them, each with its own attacks and music.\n- Varied worlds: stormy seas, asteroid belts, a 3D magma tunnel, frozen nebulae, sky fortresses and the black-hole Devourer.\n- 2D anime cutscenes and a full story with Cosmo and his squadron.\n- Missions mode to replay any stage and beat your high score.\n- Versus and Co-op for 2 to 4 pilots, online with Game Center or on the same Wi-Fi.\n- Your progress syncs through iCloud between your devices.\n\nPLAY ANYWHERE\nOn iPhone with smooth high-frame-rate 3D graphics, or right on your wrist with Apple Watch and the Digital Crown.\n\nFree to download: try the first stages for free and unlock the full game with a single one-time purchase.",
-      "releaseNotes": "Fixed the intro video of the Magma stage, which was showing the wrong boss video. Smoother stage cinematics.",
+      "releaseNotes": "Big gameplay update: you control every shot. Tap to fire bursts, hold still to charge. Visible power-ups: x2, x3, RAPID, PLASMA and new HOMING MISSILES. Calmer early stages, tougher final bosses. 3 free sectors now, a 48 h welcome offer, and the new Game Center Galaxy Score leaderboard!",
       "trackViewUrl": "https://apps.apple.com/de/app/star-ace-space-shooter/id6821445432?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Julio Aris Serey",
@@ -80,21 +80,21 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/02/f1/b702f141-5142-89e5-422a-1aafe459f303/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/40/8e/e1408ef5-9e31-14d0-cf17-4f348fcebfde/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "148962304",
+  "fileSizeBytes": "149027840",
   "contentAdvisoryRating": "9+",
   "minimumOsVersion": "17.0",
-  "version": "1.2.7",
-  "currentVersionReleaseDate": "2026-11-22T01:22:03Z",
+  "version": "1.2.8",
+  "currentVersionReleaseDate": "2026-12-05T00:42:26Z",
   "releaseDate": "2026-10-13T07:00:00Z",
   "artistId": 6806903578,
   "artistName": "Julio Aris Serey",
   "artistViewUrl": "https://apps.apple.com/de/developer/julio-aris-serey/id6806903578?uo=4",
   "sellerUrl": "https://ariagames.dev",
-  "isGameCenterEnabled": false,
+  "isGameCenterEnabled": true,
   "supportedDevices": [
     "iPhone5s-iPhone5s",
     "iPadAir-iPadAir",
@@ -352,8 +352,13 @@
       "version": "1.2.7",
       "releaseNotes": "Fixed the intro video of the Magma stage, which was showing the wrong boss video. Smoother stage cinematics.",
       "seenAt": "2026-11-22T01:22:03Z"
+    },
+    {
+      "version": "1.2.8",
+      "releaseNotes": "Big gameplay update: you control every shot. Tap to fire bursts, hold still to charge. Visible power-ups: x2, x3, RAPID, PLASMA and new HOMING MISSILES. Calmer early stages, tougher final bosses. 3 free sectors now, a 48 h welcome offer, and the new Game Center Galaxy Score leaderboard!",
+      "seenAt": "2026-12-05T00:42:26Z"
     }
   ],
-  "updatedAt": "2026-12-04T15:20:33.361Z",
+  "updatedAt": "2026-12-05T16:14:07.334Z",
   "isOwnApp": false
 }

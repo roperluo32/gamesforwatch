@@ -7,15 +7,14 @@
     "en": {
       "trackName": "Ball Of Questions",
       "description": "Everyone knows how to use one of these. Just ask or think of your question and click the ball. The answer will be revealed immediately. The app will help you make easy decisions and choose your moves wisely.\n\nIn the latest update lucky starts will show you your fortune in different aspects of the day. Just swipe left to reveal your stars. The data updates every day.\n\nPut the ball widget on your home screen to get your answers as fast as possible!\nPut the ball app on your watch to get your answers as fast as possible!\n\nAttention! Do not rely on this app to make very important decisions!",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Apple Watch support\n- minor fixes",
+      "releaseNotes": "- bug fixes and optimizations",
       "trackViewUrl": "https://apps.apple.com/us/app/ball-of-questions/id1403507148?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Tihomir Radev",
       "genres": [
         "Entertainment",
         "Simulation",
-        "Games",
-        "Casual"
+        "Games"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -25,15 +24,14 @@
     "zh": {
       "trackName": "Ball Of Questions",
       "description": "Everyone knows how to use one of these. Just ask or think of your question and click the ball. The answer will be revealed immediately. The app will help you make easy decisions and choose your moves wisely.\n\nIn the latest update lucky starts will show you your fortune in different aspects of the day. Just swipe left to reveal your stars. The data updates every day.\n\nPut the ball widget on your home screen to get your answers as fast as possible!\nPut the ball app on your watch to get your answers as fast as possible!\n\nAttention! Do not rely on this app to make very important decisions!",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Apple Watch support\n- minor fixes",
+      "releaseNotes": "- bug fixes and optimizations",
       "trackViewUrl": "https://apps.apple.com/cn/app/ball-of-questions/id1403507148?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Tihomir Radev",
       "genres": [
         "娱乐",
         "模拟",
-        "游戏",
-        "休闲"
+        "游戏"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -43,15 +41,14 @@
     "ja": {
       "trackName": "Ball Of Questions",
       "description": "Everyone knows how to use one of these. Just ask or think of your question and click the ball. The answer will be revealed immediately. The app will help you make easy decisions and choose your moves wisely.\n\nIn the latest update lucky starts will show you your fortune in different aspects of the day. Just swipe left to reveal your stars. The data updates every day.\n\nPut the ball widget on your home screen to get your answers as fast as possible!\nPut the ball app on your watch to get your answers as fast as possible!\n\nAttention! Do not rely on this app to make very important decisions!",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Apple Watch support\n- minor fixes",
+      "releaseNotes": "- bug fixes and optimizations",
       "trackViewUrl": "https://apps.apple.com/jp/app/ball-of-questions/id1403507148?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Tihomir Radev",
       "genres": [
         "エンターテインメント",
         "シミュレーション",
-        "ゲーム",
-        "カジュアル"
+        "ゲーム"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -61,15 +58,14 @@
     "de": {
       "trackName": "Ball Of Questions",
       "description": "Everyone knows how to use one of these. Just ask or think of your question and click the ball. The answer will be revealed immediately. The app will help you make easy decisions and choose your moves wisely.\n\nIn the latest update lucky starts will show you your fortune in different aspects of the day. Just swipe left to reveal your stars. The data updates every day.\n\nPut the ball widget on your home screen to get your answers as fast as possible!\nPut the ball app on your watch to get your answers as fast as possible!\n\nAttention! Do not rely on this app to make very important decisions!",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Apple Watch support\n- minor fixes",
+      "releaseNotes": "- bug fixes and optimizations",
       "trackViewUrl": "https://apps.apple.com/de/app/ball-of-questions/id1403507148?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Tihomir Radev",
       "genres": [
         "Unterhaltung",
         "Simulation",
-        "Spiele",
-        "Gelegenheits­spiele"
+        "Spiele"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -77,15 +73,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/61/e9/c561e924-a18a-dd80-47ac-03566ba58cd6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/b3/35/f0b335a0-cd76-e99f-2473-4c52933af72d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "7319552",
+  "fileSizeBytes": "9793536",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "13.0",
-  "version": "4.1",
-  "currentVersionReleaseDate": "2024-08-07T00:42:22Z",
+  "minimumOsVersion": "17.0",
+  "version": "4.2",
+  "currentVersionReleaseDate": "2026-12-04T20:24:31Z",
   "releaseDate": "2018-07-28T04:18:50Z",
   "artistId": 1403507147,
   "artistName": "Tihomir Radev",
@@ -229,6 +225,30 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/27/df/c227df2d-c638-c38a-6aec-b6378622d719/Screenshot_iPhone_Duo_04.12.2026_at_18.43.08.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/eb/52/92eb52c6-11e5-ed9a-a60e-0e2a718b7df7/Screenshot_iPhone_Duo_04.12.2026_at_18.43.23.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/4a/3b/364a3b53-60b2-7252-e07f-0804a8cccd7c/Screenshot_iPhone_Duo_04.12.2026_at_18.43.13.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/75/d1/9275d11c-42a8-3a1c-755f-c6029589b284/Screenshot_iPhone_Duo_04.12.2026_at_18.43.19.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/67/fa/d667faec-b50f-944a-a754-77eba056be64/pr_source.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/46/c1/ee46c1df-fdfb-a5e0-c029-fc3311cb7729/pr_source.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/25/e7/9225e757-61a3-ba37-885a-08aa3eb9856c/pr_source.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/24/92/db2492cd-2c03-2f56-6518-1467839cf903/pr_source.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/5e/b3/f85eb306-63d0-37b0-87c4-65f38b05b7c4/pr_source.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/21/e9/ed21e928-c229-9ca5-a551-cf0784b05e28/pr_source.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/fd/b7/23fdb7df-a827-95e4-3345-cfa330b074ab/pr_source.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/ba/d3/dabad3fc-765b-fbed-b907-559b3801af00/pr_source.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/16/03/1d1603ed-c9ec-79e8-c6c8-a4f3ce8ce9bf/pr_source.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/68/d7/2f68d7df-c767-20e5-27b1-9433bab3be29/pr_source.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/21/e9/ed21e928-c229-9ca5-a551-cf0784b05e28/pr_source.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/fd/b7/23fdb7df-a827-95e4-3345-cfa330b074ab/pr_source.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/ba/d3/dabad3fc-765b-fbed-b907-559b3801af00/pr_source.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/16/03/1d1603ed-c9ec-79e8-c6c8-a4f3ce8ce9bf/pr_source.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/68/d7/2f68d7df-c767-20e5-27b1-9433bab3be29/pr_source.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/67/fa/d667faec-b50f-944a-a754-77eba056be64/pr_source.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/46/c1/ee46c1df-fdfb-a5e0-c029-fc3311cb7729/pr_source.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/25/e7/9225e757-61a3-ba37-885a-08aa3eb9856c/pr_source.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/24/92/db2492cd-2c03-2f56-6518-1467839cf903/pr_source.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/5e/b3/f85eb306-63d0-37b0-87c4-65f38b05b7c4/pr_source.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/76/45/4f76454a-b22c-7113-14e0-e12f2a606812/pr_source.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/b0/5a/02b05ab5-cbc4-fef9-a7d1-2d0d930648f0/pr_source.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/65/71/2d6571db-08a4-c70f-9b41-908a13294b81/pr_source.png/2048x2732bb.png",
@@ -261,6 +281,10 @@
     "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/d9/bd/17d9bd19-dfdb-8a80-5c68-33c8092897f4/pr_source.png/576x768bb.png"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/22/86/5f228679-3671-4e7b-6098-9815fca624e1/41513375-f033-43bd-b7ea-9aed7f9296da_Simulator_Screenshot_-_Apple_Watch_Series_9__U002845mm_U0029_-_2024-08-06_at_17.32.22.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/21/7a/e0217a7b-be1d-b5ce-bb18-07789d75d94f/deb9bc3e-8b54-44cd-8f35-65d01d230e82_Simulator_Screenshot_-_Apple_Watch_Series_9__U002845mm_U0029_-_2024-08-06_at_17.32.28.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/65/0f/87650f82-a243-b3bd-9c99-cf1d4e02d4b2/e96f3fb5-0c80-4a31-8329-a0c38c0366ad_Simulator_Screenshot_-_Apple_Watch_Series_9__U002845mm_U0029_-_2024-08-06_at_17.32.26.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/8c/02/1b8c0201-6ff8-a46a-6f37-35a3fcca4e53/903db977-3963-4804-8430-deac160e411f_Simulator_Screenshot_-_Apple_Watch_Series_9__U002845mm_U0029_-_2024-08-06_at_17.32.24.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/9e/5f/b19e5f54-629f-4f09-8a3d-7dd251f40780/41513375-f033-43bd-b7ea-9aed7f9296da_Simulator_Screenshot_-_Apple_Watch_Series_9__U002845mm_U0029_-_2024-08-06_at_17.32.22.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/6d/58/8c6d587e-3d35-0fec-494a-b04acdb8feee/deb9bc3e-8b54-44cd-8f35-65d01d230e82_Simulator_Screenshot_-_Apple_Watch_Series_9__U002845mm_U0029_-_2024-08-06_at_17.32.28.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/d4/aa/2fd4aaba-c1ab-cda0-d99f-a28447544210/e96f3fb5-0c80-4a31-8329-a0c38c0366ad_Simulator_Screenshot_-_Apple_Watch_Series_9__U002845mm_U0029_-_2024-08-06_at_17.32.26.png/396x484bb.png",
@@ -296,8 +320,13 @@
       "version": "4.1",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Apple Watch support\n- minor fixes",
       "seenAt": "2024-08-07T00:42:22Z"
+    },
+    {
+      "version": "4.2",
+      "releaseNotes": "- bug fixes and optimizations",
+      "seenAt": "2026-12-04T20:24:31Z"
     }
   ],
-  "updatedAt": "2026-12-04T15:16:28.117Z",
+  "updatedAt": "2026-12-05T16:08:59.843Z",
   "isOwnApp": false
 }

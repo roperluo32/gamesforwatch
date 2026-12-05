@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Pippet: Watch Pet Game",
       "description": "A tiny pet lives on your wrist.\n\nPippet is a virtual pet made for Apple Watch — not a phone game squeezed onto a\nsmall screen. Glance at your wrist and your pet is there, doing its own thing.\n\nSTROKE IT WITH THE DIGITAL CROWN\nTurn the crown slowly and feel every gentle tick in your wrist — like a purr you\ncan actually feel. Spin fast and it giggles.\n\nYOUR STEPS ARE ITS FOOD\nPippet feeds on your real activity. A good walk keeps your pet full and happy.\nOr lift a treat to its mouth with the crown and watch it chomp.\n\nALWAYS IN VIEW\nPut your pet on your watch face. It changes expression through the day all on\nits own — hungry at noon, curled up asleep at night.\n\nIT GROWS WITH YOU\nHatch a mystery egg, name your pet, and watch it grow through four life stages.\nThree species to discover, each with its own little plant crown.\n\nKIND BY DESIGN\nYour pet never dies. Neglect it and it just naps until you come back — one touch\nwakes it up. No guilt, no punishment. No subscription, no ads, no paid revivals.\nWhen you're ready for a new friend, your old one rests safely in your codex.",
-      "releaseNotes": "Small fix",
+      "releaseNotes": "• Call a resting friend home: open the Codex and tap Call home. It's free, any time. The pet at home goes to rest in its place, and nobody is ever lost.",
       "trackViewUrl": "https://apps.apple.com/us/app/pippet-watch-pet-game/id6792042201?uo=4",
       "formattedPrice": "Free",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -54,7 +54,7 @@
     "ja": {
       "trackName": "Pippet：歩いて育てるペット",
       "description": "きみの歩数で育つ、ちいさなドット絵のペット。\n\nPippetはお散歩やワークアウトでおなかいっぱいになる、やさしいバーチャルペット。iPhoneだけでも遊べて、Apple Watchがあれば手首の上でいつもいっしょ。\n\n歩数がごはんになる\n歩いたり、ワークアウトしたり、アクティビティリングを完成させると、ペットはおなかいっぱいでごきげんに。お散歩から小さなたからものを持ち帰ってくることも。\n\n毎日の目標とプレゼント\n歩数・ムーブリング・ワークアウトの3つの目標は、きみのふだんのペースに合わせて決まります。達成するとプレゼント。3つそろえば、新しいおもちゃや服が入った大きなプレゼント！通知もペナルティもありません。\n\nなでて、あそんで\niPhoneでは指で、Apple WatchではDigital Crownでなでなで。くまのぬいぐるみ、太鼓、たこ、シャボン玉、こま — おもちゃで自分からあそびます。ミニゲームは「おやつキャッチ」「ペア」「バブル」。\n\n一匹一匹にちがう性格\nねぼすけ、あそび好き、くいしんぼう、はずかしがり、好奇心旺盛。好きなおやつも、にがてなおやつも、それぞれちがいます。\n\n友だちのおうちへおでかけ\nリンクを送ると、ペットが友だちのおうちに1日遊びにいきます。2匹でボールあそびやダンスも。\n\nやさしい設計\nペットは死にません。お世話を忘れても、眠ってきみを待っているだけ。サブスクなし、広告なし。データはきみのiCloudに保存されます。",
-      "releaseNotes": "細かな修正",
+      "releaseNotes": "• 図鑑でおやすみ中の友だちを、おうちによべるようになりました。「おうちへ」をタップするだけ。いつでも無料です。いまおうちにいる子がかわりにおやすみするので、だれもいなくなりません。",
       "trackViewUrl": "https://apps.apple.com/jp/app/pippet-%E6%AD%A9%E3%81%84%E3%81%A6%E8%82%B2%E3%81%A6%E3%82%8B%E3%83%9A%E3%83%83%E3%83%88/id6792042201?uo=4",
       "formattedPrice": "無料",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -79,7 +79,7 @@
     "de": {
       "trackName": "Pippet: Watch Pet Game",
       "description": "A tiny pet lives on your wrist.\n\nPippet is a virtual pet made for Apple Watch — not a phone game squeezed onto a\nsmall screen. Glance at your wrist and your pet is there, doing its own thing.\n\nSTROKE IT WITH THE DIGITAL CROWN\nTurn the crown slowly and feel every gentle tick in your wrist — like a purr you\ncan actually feel. Spin fast and it giggles.\n\nYOUR STEPS ARE ITS FOOD\nPippet feeds on your real activity. A good walk keeps your pet full and happy.\nOr lift a treat to its mouth with the crown and watch it chomp.\n\nALWAYS IN VIEW\nPut your pet on your watch face. It changes expression through the day all on\nits own — hungry at noon, curled up asleep at night.\n\nIT GROWS WITH YOU\nHatch a mystery egg, name your pet, and watch it grow through four life stages.\nThree species to discover, each with its own little plant crown.\n\nKIND BY DESIGN\nYour pet never dies. Neglect it and it just naps until you come back — one touch\nwakes it up. No guilt, no punishment. No subscription, no ads, no paid revivals.\nWhen you're ready for a new friend, your old one rests safely in your codex.",
-      "releaseNotes": "Small fix",
+      "releaseNotes": "• Call a resting friend home: open the Codex and tap Call home. It's free, any time. The pet at home goes to rest in its place, and nobody is ever lost.",
       "trackViewUrl": "https://apps.apple.com/de/app/pippet-watch-pet-game/id6792042201?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -102,15 +102,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/90/9b/9e909bf6-7c34-cc37-4fef-f3292d899d69/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/45/09/ff450966-5af4-dd88-c7fe-641488cfb8ee/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "14531584",
+  "fileSizeBytes": "14846976",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.10.3",
-  "currentVersionReleaseDate": "2026-12-01T07:14:48Z",
+  "version": "1.10.4",
+  "currentVersionReleaseDate": "2026-12-04T17:52:20Z",
   "releaseDate": "2026-10-30T07:00:00Z",
   "artistId": 6789844568,
   "artistName": "VLADIMIR GONCHARUK",
@@ -644,8 +644,13 @@
       "version": "1.10.3",
       "releaseNotes": "Small fix",
       "seenAt": "2026-12-01T07:14:48Z"
+    },
+    {
+      "version": "1.10.4",
+      "releaseNotes": "• Call a resting friend home: open the Codex and tap Call home. It's free, any time. The pet at home goes to rest in its place, and nobody is ever lost.",
+      "seenAt": "2026-12-04T17:52:20Z"
     }
   ],
-  "updatedAt": "2026-12-04T14:44:24.466Z",
+  "updatedAt": "2026-12-05T16:12:00.502Z",
   "isOwnApp": false
 }

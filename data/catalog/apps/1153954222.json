@@ -7,9 +7,9 @@
     "en": {
       "trackName": "GALAXIA: Arcade Game",
       "description": "What happens when Space Invaders meets Galaxian? Welcome to Galaxia!\nJump into the cockpit, blast waves of aliens, dodge enemy fire, and grab power-ups along the way. Enjoy the fun of classic arcade shooters with a fresh new look!\n\n• Fast and fun arcade action.\n• Beautiful 3D space backgrounds.\n• Switch between modern and retro styles.\n• Collect exciting power-ups.\n• 3 difficulty levels to suit your skills.\n• Play on iPhone, iPhone Duo, iPad, and Apple Watch.\n\nReady to blast through the galaxy!",
-      "releaseNotes": "Optimized for iPhone Duo.\nImproved performance (try 120Hz).\nImproved game design.",
+      "releaseNotes": "Improved boss levels.\nAdded a new powerup - drone!\nThe game can now be completed with a victory screen.",
       "trackViewUrl": "https://apps.apple.com/us/app/galaxia-arcade-game/id1153954222?uo=4",
-      "formattedPrice": "$1.99",
+      "formattedPrice": "Free",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Games",
@@ -28,7 +28,7 @@
     "ja": {
       "trackName": "GALAXIA 銀河戦機",
       "description": "『スペースインベーダー』と『ギャラクシアン』が融合したらどうなるか？現代のAppleデバイス向けに再構築された、往年のアーケード・スペースシューティングを体験しよう！\n次々と押し寄せるエイリアンの軍勢を撃破し、攻撃を回避し、強力なボーナスを集めて激戦を生き残れ。\n\n特徴：\n• 往年のアーケード・シューティング・アクション\n• 美しい3Dの宇宙背景\n• モダンとレトロを融合させたビジュアルスタイル\n• 多彩なパワーアップ要素\n• 3段階の難易度設定\n• iPhone（Duoモデルを含む）、iPad、Apple Watchに対応\n\nさあ、銀河を駆け抜け、敵を撃ちまくれ！",
-      "releaseNotes": "iPhone Duo向けに最適化。\nパフォーマンスの向上（120Hzをお試しください）。\nゲームデザインの改善。",
+      "releaseNotes": "ボスステージを改善しました。\n新たなパワーアップアイテム「ドローン」を追加しました！\nゲームを最後までプレイし、勝利画面に到達できるようになりました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/galaxia-%E9%8A%80%E6%B2%B3%E6%88%A6%E6%A9%9F/id1153954222?uo=4",
       "formattedPrice": "¥300",
       "sellerName": "Thye Chean Lim",
@@ -49,9 +49,9 @@
     "de": {
       "trackName": "GALAXIA: Arcade Game",
       "description": "What happens when Space Invaders meets Galaxian? Welcome to Galaxia!\nJump into the cockpit, blast waves of aliens, dodge enemy fire, and grab power-ups along the way. Enjoy the fun of classic arcade shooters with a fresh new look!\n\n• Fast and fun arcade action.\n• Beautiful 3D space backgrounds.\n• Switch between modern and retro styles.\n• Collect exciting power-ups.\n• 3 difficulty levels to suit your skills.\n• Play on iPhone, iPhone Duo, iPad, and Apple Watch.\n\nReady to blast through the galaxy!",
-      "releaseNotes": "Optimized for iPhone Duo.\nImproved performance (try 120Hz).\nImproved game design.",
+      "releaseNotes": "Improved boss levels.\nAdded a new powerup - drone!\nThe game can now be completed with a victory screen.",
       "trackViewUrl": "https://apps.apple.com/de/app/galaxia-arcade-game/id1153954222?uo=4",
-      "formattedPrice": "1,99 €",
+      "formattedPrice": "Gratis",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Spiele",
@@ -89,15 +89,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/46/b8/f146b889-e20e-d59f-c64c-e2851e1ba1b9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/93/61/df9361a3-f97b-3978-1e9f-15aac8e7ff88/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 2.8,
   "userRatingCount": 10,
-  "price": 1.99,
-  "fileSizeBytes": "28232704",
+  "price": 0,
+  "fileSizeBytes": "30542848",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "7.4",
-  "currentVersionReleaseDate": "2026-12-02T09:44:35Z",
+  "version": "7.5",
+  "currentVersionReleaseDate": "2026-12-04T17:11:49Z",
   "releaseDate": "2016-09-18T08:55:08Z",
   "artistId": 302652687,
   "artistName": "Virtual GS",
@@ -595,8 +595,13 @@
       "version": "7.4",
       "releaseNotes": "Optimized for iPhone Duo.\nImproved performance (try 120Hz).\nImproved game design.",
       "seenAt": "2026-12-02T09:44:35Z"
+    },
+    {
+      "version": "7.5",
+      "releaseNotes": "Improved boss levels.\nAdded a new powerup - drone!\nThe game can now be completed with a victory screen.",
+      "seenAt": "2026-12-04T17:11:49Z"
     }
   ],
-  "updatedAt": "2026-12-04T15:17:45.603Z",
+  "updatedAt": "2026-12-05T16:11:14.030Z",
   "isOwnApp": false
 }

@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Wrist Leisure",
-      "description": "This is a pixel-style casual entertainment app for Apple Watch. Use light interactions to unwind in a busy moment, or to pass a little time during the day. It includes puzzles, board and card activities, everyday scenes, stories, and simple interactions you can start by raising your wrist. The interface is clean and opens as soon as you raise your wrist. On a paired iPhone, you can check your progress and use the virtual balance and companion features.",
-      "releaseNotes": "1. Added new maps\n2. Fixed known issues",
+      "description": "Wrist Leisure is a collection of hand-drawn mini-games for Apple Watch, with a companion app on iPhone for managing watch faces and settings.\n\nNo phone? No problem. Every game runs right on your wrist, so you can play between sets, while waiting in line, or during a lunch break. Each round takes seconds to a few minutes.\n\n[Watch Mini-Games]\n• Tide Line, Square Rush: stage-based challenges that get more fun as you go\n• Green Putt: holiday winter green with random courses, sink the putt\n• Watch Marbles, Watch Pachinko, Neon Table: small challenges for your fingers and wrist\n• Parcel Desk: a quick-paced parcel handling game\n• Watch Mahjong, Watch Dou Dizhu, Xiangqi: classic card and board games, anytime\n• Paw Diary: a little pet to look after, just raise your wrist\n• More mini-games coming soon\n\n[Doodle Watch Faces]\n• Customize hand-drawn watch faces with activity rings, heart rate, calendar, weather, and more\n• Stress widget: estimates stress level from heart rate variability (HRV). For reference only; not a medical diagnosis or health advice.\n\n[Privacy]\nGame data stays on your iPhone and paired Watch. With your permission, activity rings and heart-rate data are read from Health only to display on watch faces. Nothing is uploaded to our servers.\n\nSuggestions or issues? Tell us in the app under Settings → Feedback.",
+      "releaseNotes": "1. New Tide Line map.\n2. New Stress Watch complication.\n3. Fixed known issues.",
       "trackViewUrl": "https://apps.apple.com/us/app/wrist-leisure/id6780673861?uo=4",
       "formattedPrice": "Free",
       "sellerName": "晓维 吴",
@@ -25,8 +25,8 @@
     },
     "zh": {
       "trackName": "手表休闲资讯",
-      "description": "本应用是面向 Apple Watch 的像素风格休闲娱乐应用。 在忙碌间隙，用轻量互动放松片刻，也适合作为日常随手打发时间的小伙伴。 内含解谜、棋类与牌类、生活场景、故事阅读，以及抬腕即可参与的轻互动。界面简洁，抬腕即开。 可在配对的 iPhone 上查看进度，并使用虚拟余额与配套功能。",
-      "releaseNotes": "1. 新增部分地图\n2. 修复已知问题",
+      "description": "手表休闲资讯是一款 Apple Watch 小游戏合集，iPhone 端作为配套应用，用于管理表盘与设置。\n\n抬腕就能玩，没带手机也能在手表上独立开玩。每局几秒到几分钟，适合运动间隙、排队等待或午休放松。\n\n【手表小游戏】\n· 赶潮、方块冲刺：闯关挑战，越玩越顺手\n· 果岭推杆：圣诞冬季果岭，随机地图，推杆入洞\n· 手表弹珠、手表柏青、斯诺克大师：指尖与手腕的小挑战\n· 腕上驿站：处理包裹的节奏小游戏\n· 手表麻将、斗地主、象棋：经典牌局与棋类，随时开一局\n· 爪印日记：小宠物陪伴，抬腕照看\n· 更多小游戏持续更新\n\n【涂鸦表盘】\n· 手绘风格自定义表盘，可添加活动环、心率、日历、天气等组件\n· 压力组件：依据心率变异性（HRV）估算压力等级，仅供参考，不构成医疗诊断或健康建议\n\n【隐私】\n游戏数据保存在本机与配对手表。经您授权后，才会读取「健康」中的活动环、心率等数据，仅用于表盘展示，不上传我们的服务器。\n\n有建议或问题？请在应用「设置 → 意见反馈」告诉我们。",
+      "releaseNotes": "1. 新增赶潮地图。\n2. 新增压力 Watch 小组件。\n3. 修改已知问题。",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E6%89%8B%E8%A1%A8%E4%BC%91%E9%97%B2%E8%B5%84%E8%AE%AF/id6780673861?uo=4",
       "formattedPrice": "免费",
       "sellerName": "晓维 吴",
@@ -44,8 +44,8 @@
     },
     "ja": {
       "trackName": "手首レジャー",
-      "description": "手首レジャーは、Apple Watch で遊べる手描きカジュアルゲーム集です。iPhone がなくても、腕を上げてすぐ始められます。\n\n【こんなときに】\n・待ち時間や移動のすきま\n・休憩の30秒\n・プールや外出先でスマホを出せないとき\n\n【できること】\n・パズル・リラックス・音遊び・育成など、多彩なミニゲーム\n・Watch 単体でプレイ、成績はペアリングした iPhone でも確認\n・ノートの方眼紙＋手描きアイコンのやさしい見た目\n・言語切り替え、コイン／ショップ、フィードバックなど便利機能\n\n手首の上の、軽いレジャーをどうぞ。",
-      "releaseNotes": "1. 一部のマップを追加\n2. 既知の問題を修正",
+      "description": "手首レジャーは、Apple Watch で遊べる手描きタッチのミニゲーム集です。iPhone 版はコンパニオンアプリとして、文字盤や設定の管理に使えます。\n\nスマホがなくても、手首だけで遊べます。1 回は数秒から数分。運動の合間や待ち時間、お昼休みのちょっとした息抜きに。\n\n【ウォッチ用ミニゲーム】\n・タイドライン、スクエアラッシュ：ステージに挑戦して腕を磨こう\n・グリーンパット：冬のクリスマスグリーンでランダムコース、カップインを狙え\n・ウォッチ弾球、ウォッチパチンコ、ネオンビリヤード：指先と手首の小さなチャレンジ\n・ウォッチ宅配所：荷物をさばくテンポの良いゲーム\n・ウォッチ麻雀、ウォッチ闘地主、象棋：定番のカードゲームとボードゲームをいつでも\n・あしあと日記：小さなペットのお世話。手首を上げるだけ\n・新しいミニゲームも順次追加予定\n\n【手描き文字盤】\n・活動リング、心拍、カレンダー、天気などを手描き風の文字盤にカスタマイズ\n・ストレスウィジェット：心拍変動（HRV）からストレスレベルを推定します。参考情報であり、医療上の診断や健康アドバイスではありません。\n\n【プライバシー】\nゲームのデータはお使いの iPhone と連携した Apple Watch に保存されます。許可いただいた場合のみ「ヘルスケア」から活動リングや心拍データを読み取り、文字盤の表示にのみ使用します。データを当社のサーバーにアップロードすることはありません。\n\nご意見・ご要望は、アプリの「設定 → 意見反馈」からお寄せください。",
+      "releaseNotes": "1. 「タイドライン」マップを追加しました。\n2. Watch用ストレスウィジェットを追加しました。\n3. 既知の不具合を修正しました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/%E6%89%8B%E9%A6%96%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC/id6780673861?uo=4",
       "formattedPrice": "無料",
       "sellerName": "晓维 吴",
@@ -63,8 +63,8 @@
     },
     "de": {
       "trackName": "手表休闲资讯",
-      "description": "本应用是面向 Apple Watch 的像素风格休闲娱乐应用。 在忙碌间隙，用轻量互动放松片刻，也适合作为日常随手打发时间的小伙伴。 内含解谜、棋类与牌类、生活场景、故事阅读，以及抬腕即可参与的轻互动。界面简洁，抬腕即开。 可在配对的 iPhone 上查看进度，并使用虚拟余额与配套功能。",
-      "releaseNotes": "1. 新增部分地图\n2. 修复已知问题",
+      "description": "手表休闲资讯是一款 Apple Watch 小游戏合集，iPhone 端作为配套应用，用于管理表盘与设置。\n\n抬腕就能玩，没带手机也能在手表上独立开玩。每局几秒到几分钟，适合运动间隙、排队等待或午休放松。\n\n【手表小游戏】\n· 赶潮、方块冲刺：闯关挑战，越玩越顺手\n· 果岭推杆：圣诞冬季果岭，随机地图，推杆入洞\n· 手表弹珠、手表柏青、斯诺克大师：指尖与手腕的小挑战\n· 腕上驿站：处理包裹的节奏小游戏\n· 手表麻将、斗地主、象棋：经典牌局与棋类，随时开一局\n· 爪印日记：小宠物陪伴，抬腕照看\n· 更多小游戏持续更新\n\n【涂鸦表盘】\n· 手绘风格自定义表盘，可添加活动环、心率、日历、天气等组件\n· 压力组件：依据心率变异性（HRV）估算压力等级，仅供参考，不构成医疗诊断或健康建议\n\n【隐私】\n游戏数据保存在本机与配对手表。经您授权后，才会读取「健康」中的活动环、心率等数据，仅用于表盘展示，不上传我们的服务器。\n\n有建议或问题？请在应用「设置 → 意见反馈」告诉我们。",
+      "releaseNotes": "1. 新增赶潮地图。\n2. 新增压力 Watch 小组件。\n3. 修改已知问题。",
       "trackViewUrl": "https://apps.apple.com/de/app/%E6%89%8B%E8%A1%A8%E4%BC%91%E9%97%B2%E8%B5%84%E8%AE%AF/id6780673861?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "晓维 吴",
@@ -81,15 +81,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/95/c4/6395c462-0ade-20c6-9e6b-f21e57558e7c/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/1b/08/3a1b089d-306f-0ef3-caaa-e82238a9598a/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "100632576",
+  "fileSizeBytes": "108697600",
   "contentAdvisoryRating": "17+",
   "minimumOsVersion": "18.6",
-  "version": "2.0.13",
-  "currentVersionReleaseDate": "2026-12-03T22:18:49Z",
+  "version": "2.0.14",
+  "currentVersionReleaseDate": "2026-12-04T23:16:16Z",
   "releaseDate": "2026-07-28T07:00:00Z",
   "artistId": 1887145600,
   "artistName": "晓维 吴",
@@ -547,8 +547,13 @@
       "version": "2.0.13",
       "releaseNotes": "1. Added new maps\n2. Fixed known issues",
       "seenAt": "2026-12-03T22:18:49Z"
+    },
+    {
+      "version": "2.0.14",
+      "releaseNotes": "1. New Tide Line map.\n2. New Stress Watch complication.\n3. Fixed known issues.",
+      "seenAt": "2026-12-04T23:16:16Z"
     }
   ],
-  "updatedAt": "2026-12-04T15:17:36.718Z",
+  "updatedAt": "2026-12-05T16:10:28.125Z",
   "isOwnApp": false
 }
