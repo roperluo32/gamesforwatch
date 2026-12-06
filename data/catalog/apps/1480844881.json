@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Mini Chess on Watch",
-      "description": "Mini Chess is a simplified, modern variant of the classic Chess. Played on a 5 x 5 board, with fewer pieces (one rook, knight and bishop and 5 pawns), each game can be played in minutes. Castling and pawn double-move are not allowed. Players have the option to face off against AI with 3 levels of difficulty.  The game combines the fun and convenience of other play-while-you-wait games with intellectual stimulation of real Chess and is also a great way to introduce kids to the basics of Chess.  This fast paced game is a perfect take on the timeless classic for our fast paced world.",
-      "releaseNotes": "- General update for watchOS 11\n- Improved user interface\n- Streamlined difficulty selection with stars\n- Added board color options\n- New app icon",
+      "description": "Mini Chess is a simplified, modern variant of the classic Chess. Played on a 5 x 5 board, with fewer pieces (one rook, knight and bishop and 5 pawns), each game can be played in minutes. Castling and pawn double-move are not allowed. Players can play against the computer with three levels of difficulty. The game combines the fun and convenience of other play-while-you-wait games with intellectual stimulation of real Chess and is also a great way to introduce kids to the basics of Chess.  This fast paced game is a perfect take on the timeless classic for our fast paced world.",
+      "releaseNotes": "Added the option to play as either White or Black.",
       "trackViewUrl": "https://apps.apple.com/us/app/mini-chess-on-watch/id1480844881?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "Golmium Software Inc.",
@@ -22,8 +22,8 @@
     },
     "ja": {
       "trackName": "Mini Chess on Watch",
-      "description": "Mini Chess is a simplified, modern variant of the classic Chess. Played on a 5 x 5 board, with fewer pieces (one rook, knight and bishop and 5 pawns), each game can be played in minutes. Castling and pawn double-move are not allowed. Players have the option to face off against AI with 3 levels of difficulty.  The game combines the fun and convenience of other play-while-you-wait games with intellectual stimulation of real Chess and is also a great way to introduce kids to the basics of Chess.  This fast paced game is a perfect take on the timeless classic for our fast paced world.",
-      "releaseNotes": "- General update for watchOS 11\n- Improved user interface\n- Streamlined difficulty selection with stars\n- Added board color options\n- New app icon",
+      "description": "Mini Chess is a simplified, modern variant of the classic Chess. Played on a 5 x 5 board, with fewer pieces (one rook, knight and bishop and 5 pawns), each game can be played in minutes. Castling and pawn double-move are not allowed. Players can play against the computer with three levels of difficulty. The game combines the fun and convenience of other play-while-you-wait games with intellectual stimulation of real Chess and is also a great way to introduce kids to the basics of Chess.  This fast paced game is a perfect take on the timeless classic for our fast paced world.",
+      "releaseNotes": "Added the option to play as either White or Black.",
       "trackViewUrl": "https://apps.apple.com/jp/app/mini-chess-on-watch/id1480844881?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "Golmium Software Inc.",
@@ -38,8 +38,8 @@
     },
     "de": {
       "trackName": "Mini Chess on Watch",
-      "description": "Mini Chess is a simplified, modern variant of the classic Chess. Played on a 5 x 5 board, with fewer pieces (one rook, knight and bishop and 5 pawns), each game can be played in minutes. Castling and pawn double-move are not allowed. Players have the option to face off against AI with 3 levels of difficulty.  The game combines the fun and convenience of other play-while-you-wait games with intellectual stimulation of real Chess and is also a great way to introduce kids to the basics of Chess.  This fast paced game is a perfect take on the timeless classic for our fast paced world.",
-      "releaseNotes": "- General update for watchOS 11\n- Improved user interface\n- Streamlined difficulty selection with stars\n- Added board color options\n- New app icon",
+      "description": "Mini Chess is a simplified, modern variant of the classic Chess. Played on a 5 x 5 board, with fewer pieces (one rook, knight and bishop and 5 pawns), each game can be played in minutes. Castling and pawn double-move are not allowed. Players can play against the computer with three levels of difficulty. The game combines the fun and convenience of other play-while-you-wait games with intellectual stimulation of real Chess and is also a great way to introduce kids to the basics of Chess.  This fast paced game is a perfect take on the timeless classic for our fast paced world.",
+      "releaseNotes": "Added the option to play as either White or Black.",
       "trackViewUrl": "https://apps.apple.com/de/app/mini-chess-on-watch/id1480844881?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "Golmium Software Inc.",
@@ -53,15 +53,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/f8/3a/33f83ad0-618a-3e7b-ae86-250a5d76f552/AppIcon-0-0-1x_U007ewatch-0-1-85-220.jpeg/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/e2/19/cbe21913-c841-ce6e-3fd1-b46c9edb5145/AppIcon-0-0-1x_U007ewatch-0-1-85-220.jpeg/512x512bb.jpg",
   "averageUserRating": 3.16667,
   "userRatingCount": 6,
   "price": 0.99,
-  "fileSizeBytes": "1399808",
+  "fileSizeBytes": "1103872",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "3.0",
-  "currentVersionReleaseDate": "2025-10-30T14:37:40Z",
+  "version": "4.0",
+  "currentVersionReleaseDate": "2026-12-06T02:00:36Z",
   "releaseDate": "2019-09-26T07:00:00Z",
   "artistId": 887238485,
   "artistName": "Golmium",
@@ -206,6 +206,15 @@
   "hasWatch": true,
   "phoneScreenshots": [],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/4d/f6/8b4df65d-a974-f00f-d4a2-82917c54b96e/1.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/0a/ff/490aff2b-d1a0-e6af-a788-bc56ff51da88/2.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/17/26/d7172658-1c6d-4576-330c-4305c8e89c82/4.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/cd/7a/5ecd7a36-ab46-927a-dfea-74292f4b3e8c/3.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/68/6e/8b686e63-1257-7fa6-579c-6c843c4b8125/5.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/c5/da/a7c5daf1-5aa2-3ee7-b2df-07a60b7aab7c/6.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/e9/8c/3be98c79-ab94-17c2-f65b-d8164f4814a4/8.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/ac/dd/67acdd62-dbd9-f45b-bcb1-cfc97c61bdb9/10.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/95/d2/1795d2cb-9264-0106-f6ba-28cb829110a7/9.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/e2/d4/8ee2d4da-b338-751e-415b-3d4bc6fca2a3/1.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/32/0a/18320a3f-e041-9d72-1ba1-7d7d0ed4a6df/2.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/20/6e/b5206e6e-41b0-7c3c-7688-9923291ac427/3.png/422x514bb.png",
@@ -232,8 +241,13 @@
       "version": "3.0",
       "releaseNotes": "- General update for watchOS 11\n- Improved user interface\n- Streamlined difficulty selection with stars\n- Added board color options\n- New app icon\n",
       "seenAt": "2025-10-30T14:37:40Z"
+    },
+    {
+      "version": "4.0",
+      "releaseNotes": "Added the option to play as either White or Black.",
+      "seenAt": "2026-12-06T02:00:36Z"
     }
   ],
-  "updatedAt": "2026-12-05T16:36:12.677Z",
+  "updatedAt": "2026-12-06T16:36:27.039Z",
   "isOwnApp": false
 }

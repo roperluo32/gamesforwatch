@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Crux: Daily Games & Puzzles",
       "description": "Find a favorite in today's set. Work through a mini crossword, hunt for hidden words or sort clues into four groups. Place crowns on a logic grid, clear rows in a block puzzle or see how far you get up the trivia ladder. There's geography and mental math, too.\n\nPlay one round or make an evening of it. Keep your daily streak going and compare results with friends. When you want another go, try the arcade.\n\nTerms of Use (https://crux.quest/terms)\nPrivacy Policy (https://crux.quest/privacy)",
-      "releaseNotes": "Crux now lists its supported languages on the App Store. This update also fixes a rare crash during play and makes games run more smoothly.",
+      "releaseNotes": "Updates now usually install as Crux opens, instead of on your next launch. This version also fixes crashes when switching apps and when searching for games, and stops some results from going missing on a slow connection. Enjoy your daily puzzles, word games, logic puzzles, brain games and arcade challenges.",
       "trackViewUrl": "https://apps.apple.com/us/app/crux-daily-games-puzzles/id6815674578?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Pizzart Pte. Ltd.",
@@ -42,7 +42,7 @@
     "ja": {
       "trackName": "Crux: 毎日の脳トレ",
       "description": "マスに隠れた単語を探したり、ヒントを四つずつの仲間に分けたり。王冠が隣り合わないように置く問題もあれば、ブロックで一列を埋めて消すゲームもあります。国旗や首都のクイズ、暗算、色の並べ替えにも挑戦できます。\n\n遊べる問題は毎日入れ替わります。自分のペースで連続記録を伸ばし、友達と結果を見せ合いましょう。もう一戦ならアーケードへ。\n\n利用規約 (https://crux.quest/terms)\nプライバシーポリシー (https://crux.quest/privacy)",
-      "releaseNotes": "App StoreでCruxの対応言語が確認できるようになりました。また、プレイ中にまれに起きるクラッシュを修正し、ゲームの動作がよりスムーズになりました。",
+      "releaseNotes": "アップデートは次回の起動を待たず、通常はCruxを開いたときにインストールされるようになりました。また、アプリの切り替え時やゲームの検索時に起きていたクラッシュを修正し、通信が遅いときに一部の結果が失われる問題も解消しました。毎日のパズル、言葉遊び、ロジックパズル、脳トレ、アーケードゲームをお楽しみください。",
       "trackViewUrl": "https://apps.apple.com/jp/app/crux-%E6%AF%8E%E6%97%A5%E3%81%AE%E8%84%B3%E3%83%88%E3%83%AC/id6815674578?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Pizzart Pte. Ltd.",
@@ -77,7 +77,7 @@
     "de": {
       "trackName": "Crux: Tägliche Rätsel",
       "description": "Gönn dir eine Rätselpause. Such versteckte Wörter, ordne Hinweise in Vierergruppen oder setz die Kronen so, dass sie sich nicht berühren. Lege Blöcke zu vollen Reihen, sortiere Farbtöne oder rate Flaggen und Hauptstädte.\n\nJeden Tag gibt es eine neue Auswahl. Spiele in deinem Tempo, halte deine Serie am Laufen und vergleiche deine Ergebnisse mit Freunden. In der Arcade wartet noch eine Runde auf dich.\n\nNutzungsbedingungen (https://crux.quest/terms)\nDatenschutz (https://crux.quest/privacy)",
-      "releaseNotes": "Im App Store siehst du jetzt, welche Sprachen Crux unterstützt. Außerdem behebt dieses Update einen seltenen Absturz beim Spielen und macht die Spiele flüssiger.",
+      "releaseNotes": "Updates werden jetzt meist direkt beim Öffnen von Crux installiert und nicht erst beim nächsten Start. Außerdem behebt diese Version Abstürze beim Wechseln zwischen Apps und bei der Suche nach Spielen und verhindert, dass bei langsamer Verbindung manche Ergebnisse verloren gehen. Viel Spaß mit deinen täglichen Rätseln, Wortspielen, Logikrätseln, Denkspielen und Arcade-Herausforderungen.",
       "trackViewUrl": "https://apps.apple.com/de/app/crux-t%C3%A4gliche-r%C3%A4tsel/id6815674578?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Pizzart Pte. Ltd.",
@@ -110,15 +110,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/ff/2e/7bff2e59-abb6-3e9f-c998-48199a453587/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/ff/c0/3cffc00e-5af5-fee4-78ae-7150cbbbefc4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "256594944",
+  "fileSizeBytes": "267570176",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "15.1",
-  "version": "1.0.15",
-  "currentVersionReleaseDate": "2026-12-03T16:50:01Z",
+  "version": "1.0.16",
+  "currentVersionReleaseDate": "2026-12-05T18:08:44Z",
   "releaseDate": "2026-11-03T08:00:00Z",
   "artistId": 6815674580,
   "artistName": "Pizzart",
@@ -407,8 +407,13 @@
       "version": "1.0.15",
       "releaseNotes": "Crux now lists its supported languages on the App Store. This update also fixes a rare crash during play and makes games run more smoothly.",
       "seenAt": "2026-12-03T16:50:01Z"
+    },
+    {
+      "version": "1.0.16",
+      "releaseNotes": "Updates now usually install as Crux opens, instead of on your next launch. This version also fixes crashes when switching apps and when searching for games, and stops some results from going missing on a slow connection. Enjoy your daily puzzles, word games, logic puzzles, brain games and arcade challenges.",
+      "seenAt": "2026-12-05T18:08:44Z"
     }
   ],
-  "updatedAt": "2026-12-05T16:10:32.168Z",
+  "updatedAt": "2026-12-06T16:12:59.711Z",
   "isOwnApp": false
 }

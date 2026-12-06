@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Skaty Watch",
-      "description": "A board, your finger, a tiny park on your wrist. Pull down to crouch, flick to pop and spin the board, tap to catch it — land flat for Perfect. Miss the catch and you bail.\n\nPLAY\n- Tutorial: every trick's gesture drawn on screen — trace it\n- Free Run: practice, score the air\n- Timed: 60 seconds, chase your best\n- Arcade: named callouts, one life, no hints\n\nTRICKS\n- Ollie, nollie, manuals, shove-its\n- Kickflips, heelflips, varials, hardflips, 360 flips\n- Flick harder for faster spins — catch late for doubles and triples\n- Regular or goofy stance, Switch after a revert\n\nFEEL\n- You catch the spin — that's the timing\n- Deeper crouch and faster flicks mean bigger air\n- Six grounds under the wheels — pier wood to empty pool\n- Chain tricks and manuals into combos, up to ×10\n- Clear 10 goals to earn decks, paints and grounds\n- Haptics, no ads, nothing leaves your wrist\n\nSkaty Watch is a small game with real skate timing. Give it a try.",
-      "releaseNotes": "New camera: ride right behind your board. Steer by holding, then sliding your thumb. The menu glides straight into every mode, and Customize zooms to each part.",
+      "description": "A board, your finger, a tiny park on your wrist. Pull down to crouch, flick to pop and spin the board, tap to catch it — land flat for Perfect. Miss the catch and you bail.\n\nPLAY\n- Tutorial: every trick's gesture drawn on screen — trace it\n- Free Run: practice, score the air\n- Timed: 60 seconds, chase your best\n- Arcade: named callouts, one life, no hints\n\nTRICKS\n- Ollie, nollie, manuals, shove-its\n- Kickflips, heelflips, varials, hardflips, 360 flips\n- Flick harder for faster spins — catch late for doubles and triples\n- Regular or goofy stance, Switch after a revert\n\nFEEL\n- You catch the spin — that's the timing\n- Deeper crouch and faster flicks mean bigger air\n- Six grounds under the wheels — pier wood to empty pool\n- Chain tricks and manuals into combos, up to ×10\n- Clear 10 goals to earn decks, paints and grounds\n- Haptics, no ads, nothing leaves your wrist\n\nFeaturing Diony Shop Osnabrück: ride their deck graphics, from the local skate shop in Osnabrück, Germany.\n\nSkaty Watch is a small game with real skate timing. Give it a try.",
+      "releaseNotes": "Every ground is now a place: a sunset pier, a night street, a backyard pool and more. Shiny metal trucks, new ground textures and Diony Shop Osnabrück decks. Varial vs 360 flip: fixed.",
       "trackViewUrl": "https://apps.apple.com/us/app/skaty-watch/id6449743798?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Andrei Achziger",
@@ -45,8 +45,8 @@
     },
     "zh": {
       "trackName": "Skaty Watch",
-      "description": "A board, your finger, a tiny park on your wrist. Pull down to crouch, flick to pop and spin the board, tap to catch it — land flat for Perfect. Miss the catch and you bail.\n\nPLAY\n- Tutorial: every trick's gesture drawn on screen — trace it\n- Free Run: practice, score the air\n- Timed: 60 seconds, chase your best\n- Arcade: named callouts, one life, no hints\n\nTRICKS\n- Ollie, nollie, manuals, shove-its\n- Kickflips, heelflips, varials, hardflips, 360 flips\n- Flick harder for faster spins — catch late for doubles and triples\n- Regular or goofy stance, Switch after a revert\n\nFEEL\n- You catch the spin — that's the timing\n- Deeper crouch and faster flicks mean bigger air\n- Six grounds under the wheels — pier wood to empty pool\n- Chain tricks and manuals into combos, up to ×10\n- Clear 10 goals to earn decks, paints and grounds\n- Haptics, no ads, nothing leaves your wrist\n\nSkaty Watch is a small game with real skate timing. Give it a try.",
-      "releaseNotes": "New camera: ride right behind your board. Steer by holding, then sliding your thumb. The menu glides straight into every mode, and Customize zooms to each part.",
+      "description": "A board, your finger, a tiny park on your wrist. Pull down to crouch, flick to pop and spin the board, tap to catch it — land flat for Perfect. Miss the catch and you bail.\n\nPLAY\n- Tutorial: every trick's gesture drawn on screen — trace it\n- Free Run: practice, score the air\n- Timed: 60 seconds, chase your best\n- Arcade: named callouts, one life, no hints\n\nTRICKS\n- Ollie, nollie, manuals, shove-its\n- Kickflips, heelflips, varials, hardflips, 360 flips\n- Flick harder for faster spins — catch late for doubles and triples\n- Regular or goofy stance, Switch after a revert\n\nFEEL\n- You catch the spin — that's the timing\n- Deeper crouch and faster flicks mean bigger air\n- Six grounds under the wheels — pier wood to empty pool\n- Chain tricks and manuals into combos, up to ×10\n- Clear 10 goals to earn decks, paints and grounds\n- Haptics, no ads, nothing leaves your wrist\n\nFeaturing Diony Shop Osnabrück: ride their deck graphics, from the local skate shop in Osnabrück, Germany.\n\nSkaty Watch is a small game with real skate timing. Give it a try.",
+      "releaseNotes": "Every ground is now a place: a sunset pier, a night street, a backyard pool and more. Shiny metal trucks, new ground textures and Diony Shop Osnabrück decks. Varial vs 360 flip: fixed.",
       "trackViewUrl": "https://apps.apple.com/cn/app/skaty-watch/id6449743798?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Andrei Achziger",
@@ -84,8 +84,8 @@
     },
     "ja": {
       "trackName": "Skaty Watch",
-      "description": "ボードと指、手首の上の小さなパーク。下に引いてしゃがみ、フリックで飛んで回し、タップでキャッチ。水平に着地すればPerfect、外せばbail。\n\n遊ぶ\n- Tutorial: 技のジェスチャーを画面に描画 — なぞるだけ\n- Free Run: 練習してスコアを稼ぐ\n- タイムアタック: 60秒でベストを更新\n- Arcade: 技名でお題、ライフ1、ヒントなし\n\nトリック\n- Ollie、Nollie、マニュアル、ショービット\n- キックフリップ、ヒールフリップ、バリアル、ハードフリップ、360フリップ\n- 強くフリック=速く回る — 遅めキャッチでダブル・トリプル\n- RegularかGoofy、revert後はSwitch\n\nフィール\n- 回転をキャッチするのは自分 — それがタイミング\n- 深くしゃがんで速くフリック=より高く\n- 6種類の地面 — 桟橋の木から水抜きプールまで\n- トリックとマニュアルをつないでコンボ、最大×10\n- 10個のゴールでデッキ・カラー・地面を解放\n- 触覚フィードバック、広告なし、データは手首から出ない\n\nSkaty Watchは本物のスケートタイミングの小さなゲーム。ぜひお試しを。",
-      "releaseNotes": "新カメラ: ボードのすぐ後ろから滑ろう。長押ししてから親指をスライドでステア。メニューから各モードへそのまま移動し、カスタマイズは各パーツにズーム。",
+      "description": "ボードと指、手首の上の小さなパーク。下に引いてしゃがみ、フリックで飛んで回し、タップでキャッチ。水平に着地すればPerfect、外せばbail。\n\n遊ぶ\n- Tutorial: 技のジェスチャーを画面に描画 — なぞるだけ\n- Free Run: 練習してスコアを稼ぐ\n- タイムアタック: 60秒でベストを更新\n- Arcade: 技名でお題、ライフ1、ヒントなし\n\nトリック\n- Ollie、Nollie、マニュアル、ショービット\n- キックフリップ、ヒールフリップ、バリアル、ハードフリップ、360フリップ\n- 強くフリック=速く回る — 遅めキャッチでダブル・トリプル\n- RegularかGoofy、revert後はSwitch\n\nフィール\n- 回転をキャッチするのは自分 — それがタイミング\n- 深くしゃがんで速くフリック=より高く\n- 6種類の地面 — 桟橋の木から水抜きプールまで\n- トリックとマニュアルをつないでコンボ、最大×10\n- 10個のゴールでデッキ・カラー・地面を解放\n- 触覚フィードバック、広告なし、データは手首から出ない\n\nDiony Shop Osnabrückとコラボ:ドイツ・オスナブリュックの地元スケートショップのデッキグラフィックで滑ろう。\n\nSkaty Watchは本物のスケートタイミングの小さなゲーム。ぜひお試しを。",
+      "releaseNotes": "どの地面も「場所」に:夕焼けの桟橋、夜の街、裏庭のプールなど。輝くメタルのトラック、新しい地面テクスチャ、Diony Shop Osnabrückのデッキ。バリアルと360フリップの判定を修正。",
       "trackViewUrl": "https://apps.apple.com/jp/app/skaty-watch/id6449743798?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Andrei Achziger",
@@ -123,8 +123,8 @@
     },
     "de": {
       "trackName": "Skaty Watch",
-      "description": "Ein Board, dein Finger, ein winziger Park am Handgelenk. Zieh nach unten zum Anhocken, flick zum Abspringen und Drehen, tipp zum Fangen — flach landen = Perfect. Verpasst = Bail.\n\nSPIELEN\n- Tutorial: jede Trick-Geste wird vorgezeichnet — zieh sie nach\n- Free Run: ueben, Punkte fuer die Luft\n- Auf Zeit: 60 Sekunden, jag deinen Bestwert\n- Arcade: angesagte Tricks, ein Leben, keine Hilfen\n\nTRICKS\n- Ollie, Nollie, Manuals, Shove-its\n- Kickflips, Heelflips, Varials, Hardflips, 360 Flips\n- Haerter flicken = schnellere Drehung — spaeter fangen = Double und Triple\n- Stance Regular oder Goofy, Switch nach dem Revert\n\nGEFUEHL\n- Du faengst den Spin — das ist das Timing\n- Tiefer anhocken und schneller flicken = mehr Airtime\n- Sechs Untergruende — von Stegholz bis leerem Pool\n- Tricks und Manuals zu Kombos verketten, bis x10\n- 10 Ziele schaffen und Decks, Farben und Untergruende freischalten\n- Haptik, keine Werbung, nichts verlaesst dein Handgelenk\n\nSkaty Watch ist klein, das Timing ist echt. Probier's aus.",
-      "releaseNotes": "Neue Kamera: fahr direkt hinter deinem Board. Lenken: halten, dann den Daumen seitlich ziehen. Das Menue gleitet direkt in jeden Modus, Anpassen zoomt auf jedes Teil.",
+      "description": "Ein Board, dein Finger, ein winziger Park am Handgelenk. Zieh nach unten zum Anhocken, flick zum Abspringen und Drehen, tipp zum Fangen — flach landen = Perfect. Verpasst = Bail.\n\nSPIELEN\n- Tutorial: jede Trick-Geste wird vorgezeichnet — zieh sie nach\n- Free Run: ueben, Punkte fuer die Luft\n- Auf Zeit: 60 Sekunden, jag deinen Bestwert\n- Arcade: angesagte Tricks, ein Leben, keine Hilfen\n\nTRICKS\n- Ollie, Nollie, Manuals, Shove-its\n- Kickflips, Heelflips, Varials, Hardflips, 360 Flips\n- Haerter flicken = schnellere Drehung — spaeter fangen = Double und Triple\n- Stance Regular oder Goofy, Switch nach dem Revert\n\nGEFUEHL\n- Du faengst den Spin — das ist das Timing\n- Tiefer anhocken und schneller flicken = mehr Airtime\n- Sechs Untergruende — von Stegholz bis leerem Pool\n- Tricks und Manuals zu Kombos verketten, bis x10\n- 10 Ziele schaffen und Decks, Farben und Untergruende freischalten\n- Haptik, keine Werbung, nichts verlaesst dein Handgelenk\n\nFeaturing Diony Shop Osnabrueck: fahr ihre Deck-Grafiken, vom Skateshop aus Osnabrueck.\n\nSkaty Watch ist klein, das Timing ist echt. Probier's aus.",
+      "releaseNotes": "Jeder Untergrund ist jetzt ein Ort: Steg im Sonnenuntergang, Strasse bei Nacht, Pool im Garten und mehr. Glaenzende Achsen, neue Boeden und Decks von Diony Shop Osnabrueck. Varial vs 360 Flip: behoben.",
       "trackViewUrl": "https://apps.apple.com/de/app/skaty-watch/id6449743798?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Andrei Achziger",
@@ -161,15 +161,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/84/b5/8f84b5da-631e-b13b-bdf0-015f0273b614/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/85/52/c7855237-05cb-4c7a-5bd8-25c6d5bb0aa5/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "8911872",
+  "fileSizeBytes": "8311808",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.6",
-  "version": "1.0.4",
-  "currentVersionReleaseDate": "2026-09-29T00:44:18Z",
+  "version": "1.0.5",
+  "currentVersionReleaseDate": "2026-12-05T19:25:22Z",
   "releaseDate": "2026-09-08T07:00:00Z",
   "artistId": 1411891455,
   "artistName": "Andrei Achziger",
@@ -314,6 +314,20 @@
   "hasWatch": true,
   "phoneScreenshots": [],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/4b/27/fe4b271c-ae87-ccd8-2111-59b03b55d1be/01_kickflip_pier.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/d0/fa/66d0fa9f-f89a-6f79-ded3-c2fb4e9663d4/02_night_street.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/7c/f2/7b7cf2a6-d0b8-ab40-5e91-342ade19add1/03_pool.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/d2/63/25d263da-928f-28a3-371f-41f0f23b1f66/04_combo_old_town.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/76/fa/a876fa9f-5b51-e651-89c7-d5d1be0896a7/05_diony_deck.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/2e/86/2d2e868a-5beb-3bc7-1db8-c65e4fc7a99a/06_tutorial_skatepark.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/c0/fa/e0c0fa3d-b059-a18e-6e24-fbbb92ee3a94/07_menu.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/14/2f/f5142f27-8cb7-0ab1-2ff3-0a742ea76b7f/01_kickflip_pier.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/8f/e4/758fe47d-69b2-cd5e-ee75-0f02a15438c3/02_night_street.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/1d/9c/461d9cec-8062-0d27-5f57-8cde2b57fc7e/03_pool.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/94/00/a69400e1-e22d-6def-71e4-a273e23c5f59/04_combo_old_town.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/3d/8a/933d8a46-9457-2f6b-fbc0-bb9d37fb2497/05_diony_deck.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/ec/77/5bec77ad-2a26-3500-57b2-54f0a424e7a5/06_tutorial_skatepark.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/e3/78/1ae37899-9866-37d8-5dae-44b60fadfba0/07_menu.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/72/15/d772154c-1fe7-788d-1309-4244541ac210/01_menu_free_run.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/45/8f/12458f2a-5351-bebb-6212-62a57ae68fff/02_kickflip.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/26/be/2326bede-fd89-08a0-bbbd-b18bf39f4768/03_combo.png/410x502bb.png",
@@ -354,8 +368,13 @@
       "version": "1.0.4",
       "releaseNotes": "New camera: ride right behind your board. Steer by holding, then sliding your thumb. The menu glides straight into every mode, and Customize zooms to each part.",
       "seenAt": "2026-09-29T00:44:18Z"
+    },
+    {
+      "version": "1.0.5",
+      "releaseNotes": "Every ground is now a place: a sunset pier, a night street, a backyard pool and more. Shiny metal trucks, new ground textures and Diony Shop Osnabrück decks. Varial vs 360 flip: fixed.",
+      "seenAt": "2026-12-05T19:25:22Z"
     }
   ],
-  "updatedAt": "2026-12-05T16:03:07.337Z",
+  "updatedAt": "2026-12-06T16:21:57.571Z",
   "isOwnApp": false
 }

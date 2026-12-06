@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Cookie Tapper!",
       "description": "Cookie Tapper - The iconic cookie-clicking experience, now on your wrist!\n\nThis super polished and fully optimized for Apple Watch app brings the iconic game to your wrist. Enjoy the following features:\n\n- Satisfying click animations\n- Tons of upgrades to buy\n- Variety of cookie skins\n- Global leaderboard\n- Support for 7 languages\n- Constant updates and bug fixes\n- Friendly community\n\nDownload now and start tapping cookies!",
-      "releaseNotes": "Minor app improvements & bug fixes. Thanks for playing Cookie Tapper!",
+      "releaseNotes": "New skins, widgets, minor app improvements, and bug fixes. Thanks for playing Cookie Tapper!",
       "trackViewUrl": "https://apps.apple.com/us/app/cookie-tapper/id6737437161?uo=4",
       "formattedPrice": "$1.99",
       "sellerName": "Nils Steffmann",
@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/ae/e9/32aee91f-88d5-b4db-f964-e7caffc50820/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.jpeg/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/b5/13/a2b51397-51e2-3394-87c4-316069029612/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.jpeg/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 1.99,
-  "fileSizeBytes": "55362560",
+  "fileSizeBytes": "55743488",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "1.6.4",
-  "currentVersionReleaseDate": "2026-11-23T19:52:22Z",
+  "version": "1.6.5",
+  "currentVersionReleaseDate": "2026-12-05T19:32:37Z",
   "releaseDate": "2024-11-01T07:00:00Z",
   "artistId": 1729068286,
   "artistName": "Nils Steffmann",
@@ -381,8 +381,13 @@
       "version": "1.6.4",
       "releaseNotes": "Minor app improvements & bug fixes. Thanks for playing Cookie Tapper!",
       "seenAt": "2026-11-23T19:52:22Z"
+    },
+    {
+      "version": "1.6.5",
+      "releaseNotes": "New skins, widgets, minor app improvements, and bug fixes. Thanks for playing Cookie Tapper!",
+      "seenAt": "2026-12-05T19:32:37Z"
     }
   ],
-  "updatedAt": "2026-12-05T16:13:51.185Z",
+  "updatedAt": "2026-12-06T16:15:37.234Z",
   "isOwnApp": false
 }

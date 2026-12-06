@@ -1,14 +1,14 @@
 {
   "trackId": "6781498222",
   "bundleId": "com.hemal.watchRetro",
-  "slug": "watchretro-watch-games",
-  "path": "/apps/6781498222-watchretro-watch-games/",
+  "slug": "retro-game-for-watch",
+  "path": "/apps/6781498222-retro-game-for-watch/",
   "locales": {
     "en": {
-      "trackName": "WatchRetro: Watch Games",
+      "trackName": "Retro: Game For Watch",
       "description": "WatchRetro is a pocket arcade for Apple Watch: 26 quick games you can start in a second and finish in under a minute. Free, no ads, no account, and it plays offline with no iPhone nearby.\n\nTHE GAMES\nCoil (snake), Breaker (brick breaker), Volley (ping pong), Merge (2048), Drop (block puzzle), Mines (minesweeper), Three Up (tic tac toe against the watch), Putt (mini golf), Pairs (memory match), Salvo (space shooter), Rocks (asteroid shooter), Dash (endless runner), Dodge, Glide (tap to fly), Echo (pattern repeat), Reflex (reaction time test), Pop Up (whack a mole), Digits (mini sudoku), Stack (tower stack), Lander (lunar lander), Juggle, Tint (color match), Lights, Orbit, Slide (sliding puzzle) and Hoop (basketball).\n\nMADE FOR THE WRIST\nEvery game tells you its control before you start: turn the Digital Crown, tap or swipe. Lower your wrist and the run pauses right where you left it. Hits, bounces and near misses land as taps on your wrist.\n\nSCORES THAT STAY\nYour best score for every game is saved on the watch. A Smart Stack widget shows your best at a glance, and Siri can start a game or pick a random one for you.\n\nON IPHONE AND IPAD\nThe companion app has the full library with a how-to-play page for every game, your records and 12 medals to earn, and it keeps scores and colors in sync with your watch. Six games also play on iPhone and iPad: Coil, Breaker, Merge, Drop, Glide and Stack.\n\nPlay every game in its own color, or repaint the whole arcade in one phosphor: amber, mint, ice, coral, lemon or lilac.\n\nNo data collected. Just games.",
-      "releaseNotes": "WatchRetro 2.0 is rebuilt from scratch. 26 games including snake, brick breaker, ping pong, 2048, minesweeper and mini golf, a new phosphor look, a Smart Stack widget, Siri shortcuts, and a new iPhone and iPad app with six playable games, your records and medals.",
-      "trackViewUrl": "https://apps.apple.com/us/app/watchretro-watch-games/id6781498222?uo=4",
+      "releaseNotes": "WatchRetro is now called Retro: Game For Watch. Same 26 games, and your best scores, medals and settings stay as they are.",
+      "trackViewUrl": "https://apps.apple.com/us/app/retro-game-for-watch/id6781498222?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "Hemal Modi",
       "genres": [
@@ -28,7 +28,7 @@
         "ZH",
         "ES"
       ],
-      "subtitle": "Retro Arcade for Apple Watch"
+      "subtitle": "Arcade Games for Apple Watch"
     },
     "zh": {
       "trackName": "WatchRetro: Watch Games Arcade",
@@ -57,10 +57,10 @@
       "subtitle": ""
     },
     "ja": {
-      "trackName": "WatchRetro: ウォッチゲーム",
+      "trackName": "Retro: ウォッチゲーム",
       "description": "WatchRetroは、Apple Watchで遊べるポケットサイズのアーケードです。1秒で始められて、1分以内に終わる短いゲームが26本。無料で広告なし、アカウント不要。近くにiPhoneがなくてもオフラインで遊べます。\n\n収録ゲーム\nCoil（スネーク）、Breaker（ブロック崩し）、Volley（ピンポン）、Merge（2048）、Drop（ブロックパズル）、Mines（マインスイーパー）、Three Up（Apple Watchと対戦する三目並べ）、Putt（ミニゴルフ）、Pairs（神経衰弱）、Salvo（スペースシューティング）、Rocks（アステロイドシューティング）、Dash（エンドレスランナー）、Dodge、Glide（タップで飛ぶ）、Echo（パターン再現）、Reflex（反応速度テスト）、Pop Up（もぐらたたき）、Digits（ミニ数独）、Stack（タワー積み）、Lander（月面着陸）、Juggle、Tint（色合わせ）、Lights、Orbit、Slide（スライドパズル）、Hoop（バスケットボール）。\n\n手首のための操作\nどのゲームも、始める前に操作方法を表示します。Digital Crownを回す、タップする、スワイプする。手首を下ろすと、プレイはその場で一時停止します。ヒットやバウンド、ギリギリのミスは、手首へのタップで伝わります。\n\nハイスコアはずっと残る\nゲームごとのベストスコアはApple Watchに保存されます。スマートスタックのウィジェットで、ベストスコアをひと目で確認できます。\n\niPhoneとiPad\nコンパニオンアプリには、全ゲームのライブラリ、ゲームごとの遊び方ページ、あなたの記録、獲得できる12個のメダルがあり、スコアと色はApple Watchと同期されます。Coil、Breaker、Merge、Drop、Glide、StackはiPhoneとiPadでも遊べます。\n\nゲームごとの色で遊ぶことも、アーケード全体を1つの蛍光色に塗り替えることもできます。アンバー、ミント、アイス、コーラル、レモン、ライラックから選べます。\n\n収集するデータはありません。ゲームだけです。",
-      "releaseNotes": "WatchRetro 2.0は、ゼロから作り直しました。スネーク、ブロック崩し、ピンポン、2048、マインスイーパー、ミニゴルフを含む26本のゲーム、新しい蛍光色のデザイン、スマートスタックのウィジェット、6本のゲームと記録とメダルを備えた新しいiPhone・iPadアプリ。",
-      "trackViewUrl": "https://apps.apple.com/jp/app/watchretro-%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E3%82%B2%E3%83%BC%E3%83%A0/id6781498222?uo=4",
+      "releaseNotes": "WatchRetroは「Retro: ウォッチゲーム」に名前が変わりました。26種類のゲームはそのままで、ベストスコア、メダル、設定も引き継がれます。",
+      "trackViewUrl": "https://apps.apple.com/jp/app/retro-%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E3%82%B2%E3%83%BC%E3%83%A0/id6781498222?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "Hemal Modi",
       "genres": [
@@ -83,10 +83,10 @@
       "subtitle": ""
     },
     "de": {
-      "trackName": "WatchRetro: Watch-Spiele",
+      "trackName": "Retro: Watch-Spiele",
       "description": "WatchRetro ist ein Taschen-Arcade für die Apple Watch: 26 kurze Spiele, die du in einer Sekunde startest und in unter einer Minute beendest. Kostenlos, ohne Werbung, ohne Account, und es läuft offline, auch ohne iPhone in der Nähe.\n\nDIE SPIELE\nCoil (Snake), Breaker (Brick Breaker), Volley (Tischtennis), Merge (2048), Drop (Blockpuzzle), Mines (Minesweeper), Three Up (Tic-Tac-Toe gegen die Uhr), Putt (Minigolf), Pairs (Memory), Salvo (Weltraum-Shooter), Rocks (Asteroiden-Shooter), Dash (Endlos-Läufer), Dodge, Glide (Tippen zum Fliegen), Echo (Muster nachspielen), Reflex (Reaktionstest), Pop Up (Maulwurf-Klopfen), Digits (Mini-Sudoku), Stack (Turm stapeln), Lander (Mondlandung), Juggle, Tint (Farben abgleichen), Lights, Orbit, Slide (Schiebepuzzle) und Hoop (Basketball).\n\nFÜRS HANDGELENK GEMACHT\nJedes Spiel nennt dir vor dem Start seine Steuerung: Digital Crown drehen, tippen oder wischen. Senkst du das Handgelenk, pausiert der Durchgang genau dort, wo du aufgehört hast. Treffer, Abpraller und knappe Fehlschläge spürst du als Tippen am Handgelenk.\n\nPUNKTE, DIE BLEIBEN\nDeine Bestleistung in jedem Spiel wird auf der Uhr gespeichert. Ein Smart-Stack-Widget zeigt sie auf einen Blick.\n\nAUF IPHONE UND IPAD\nDie Begleit-App bietet die komplette Bibliothek mit einer Spielanleitung zu jedem Spiel, deinen Rekorden und 12 Medaillen zum Verdienen. Punktestände und Farben bleiben mit deiner Uhr synchron. Sechs Spiele laufen auch auf iPhone und iPad: Coil, Breaker, Merge, Drop, Glide und Stack.\n\nSpiele jedes Spiel in seiner eigenen Farbe oder färbe das ganze Arcade in einem Phosphorton ein: Bernstein, Minze, Eis, Koralle, Zitrone oder Flieder.\n\nKeine Daten gesammelt. Nur Spiele.",
-      "releaseNotes": "WatchRetro 2.0 ist von Grund auf neu gebaut. 26 Spiele, darunter Snake, Brick Breaker, Tischtennis, 2048, Minesweeper und Minigolf, ein neuer Phosphor-Look, ein Smart-Stack-Widget und eine neue iPhone- und iPad-App mit sechs spielbaren Spielen, deinen Rekorden und Medaillen.",
-      "trackViewUrl": "https://apps.apple.com/de/app/watchretro-watch-spiele/id6781498222?uo=4",
+      "releaseNotes": "WatchRetro heißt jetzt Retro: Watch-Spiele. Dieselben 26 Spiele, und deine Bestwerte, Medaillen und Einstellungen bleiben erhalten.",
+      "trackViewUrl": "https://apps.apple.com/de/app/retro-watch-spiele/id6781498222?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "Hemal Modi",
       "genres": [
@@ -109,15 +109,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/46/ec/4746ec2f-87a2-c223-7222-d5d6a654f6ef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/f3/51/23f351f7-c461-d9ec-8e0e-42c0273f8962/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
   "fileSizeBytes": "5120000",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "2.0",
-  "currentVersionReleaseDate": "2026-12-04T01:25:33Z",
+  "version": "2.0.1",
+  "currentVersionReleaseDate": "2026-12-05T22:05:41Z",
   "releaseDate": "2026-07-01T07:00:00Z",
   "artistId": 1522352514,
   "artistName": "Hemal Modi",
@@ -398,8 +398,13 @@
       "version": "2.0",
       "releaseNotes": "WatchRetro 2.0 is rebuilt from scratch. 26 games including snake, brick breaker, ping pong, 2048, minesweeper and mini golf, a new phosphor look, a Smart Stack widget, Siri shortcuts, and a new iPhone and iPad app with six playable games, your records and medals.",
       "seenAt": "2026-12-04T01:25:33Z"
+    },
+    {
+      "version": "2.0.1",
+      "releaseNotes": "WatchRetro is now called Retro: Game For Watch. Same 26 games, and your best scores, medals and settings stay as they are.",
+      "seenAt": "2026-12-05T22:05:41Z"
     }
   ],
-  "updatedAt": "2026-12-05T16:10:23.256Z",
+  "updatedAt": "2026-12-06T16:12:55.752Z",
   "isOwnApp": false
 }
