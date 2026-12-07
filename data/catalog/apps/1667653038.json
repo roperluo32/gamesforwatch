@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Chess Cats",
       "description": "Welcome to \"Chess Cats\" - the ultimate chess experience with cats! Go on a journey to rediscover the beauty of chess as you challenge our adorable cats, each with their own unique look and personality. Dive into a world of strategy and intellect, where you'll not only improve your chess game but also make some furry friends along the way!\n\nFeatures:\n\n* Play against a variety of charming cats\n* Solve engaging chess puzzles to sharpen your skills\n* Get access to video tutorials on the fundamentals of chess\n\nGet ready to pounce on the opportunity of a lifetime - download \"Chess Cats\" today and let the whiskered games begin!",
-      "releaseNotes": "Chess Cats now takes up less storage space",
+      "releaseNotes": "- Choose your pawn promotion: Pick Queen, Rook, Bishop, or Knight when promoting a pawn instead of auto-promoting to a Queen.\n- Better layout for larger & foldable screens: Improved adaptive layouts for iPhone Duo, iPad, and landscape play.\n- Daily puzzle widget: The Home Screen widget now shows a fresh daily chess puzzle.\n- Smoother puzzle & game flow: Added a \"Next puzzle\" button after solving, \"Copied!\" confirmation when copying PGNs, and lighter haptics on moves.",
       "trackViewUrl": "https://apps.apple.com/us/app/chess-cats/id1667653038?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Thomas Schranz",
@@ -25,7 +25,7 @@
     "zh": {
       "trackName": "Chess Cats",
       "description": "Welcome to \"Chess Cats\" - the ultimate chess experience with cats! Go on a journey to rediscover the beauty of chess as you challenge our adorable cats, each with their own unique look and personality. Dive into a world of strategy and intellect, where you'll not only improve your chess game but also make some furry friends along the way!\n\nFeatures:\n\n* Play against a variety of charming cats\n* Solve engaging chess puzzles to sharpen your skills\n* Get access to video tutorials on the fundamentals of chess\n\nGet ready to pounce on the opportunity of a lifetime - download \"Chess Cats\" today and let the whiskered games begin!",
-      "releaseNotes": "Chess Cats now takes up less storage space",
+      "releaseNotes": "- Choose your pawn promotion: Pick Queen, Rook, Bishop, or Knight when promoting a pawn instead of auto-promoting to a Queen.\n- Better layout for larger & foldable screens: Improved adaptive layouts for iPhone Duo, iPad, and landscape play.\n- Daily puzzle widget: The Home Screen widget now shows a fresh daily chess puzzle.\n- Smoother puzzle & game flow: Added a \"Next puzzle\" button after solving, \"Copied!\" confirmation when copying PGNs, and lighter haptics on moves.",
       "trackViewUrl": "https://apps.apple.com/cn/app/chess-cats/id1667653038?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Thomas Schranz",
@@ -43,7 +43,7 @@
     "ja": {
       "trackName": "Chess Cats",
       "description": "Welcome to \"Chess Cats\" - the ultimate chess experience with cats! Go on a journey to rediscover the beauty of chess as you challenge our adorable cats, each with their own unique look and personality. Dive into a world of strategy and intellect, where you'll not only improve your chess game but also make some furry friends along the way!\n\nFeatures:\n\n* Play against a variety of charming cats\n* Solve engaging chess puzzles to sharpen your skills\n* Get access to video tutorials on the fundamentals of chess\n\nGet ready to pounce on the opportunity of a lifetime - download \"Chess Cats\" today and let the whiskered games begin!",
-      "releaseNotes": "Chess Cats now takes up less storage space",
+      "releaseNotes": "- Choose your pawn promotion: Pick Queen, Rook, Bishop, or Knight when promoting a pawn instead of auto-promoting to a Queen.\n- Better layout for larger & foldable screens: Improved adaptive layouts for iPhone Duo, iPad, and landscape play.\n- Daily puzzle widget: The Home Screen widget now shows a fresh daily chess puzzle.\n- Smoother puzzle & game flow: Added a \"Next puzzle\" button after solving, \"Copied!\" confirmation when copying PGNs, and lighter haptics on moves.",
       "trackViewUrl": "https://apps.apple.com/jp/app/chess-cats/id1667653038?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Thomas Schranz",
@@ -61,7 +61,7 @@
     "de": {
       "trackName": "Chess Cats",
       "description": "Welcome to \"Chess Cats\" - the ultimate chess experience with cats! Go on a journey to rediscover the beauty of chess as you challenge our adorable cats, each with their own unique look and personality. Dive into a world of strategy and intellect, where you'll not only improve your chess game but also make some furry friends along the way!\n\nFeatures:\n\n* Play against a variety of charming cats\n* Solve engaging chess puzzles to sharpen your skills\n* Get access to video tutorials on the fundamentals of chess\n\nGet ready to pounce on the opportunity of a lifetime - download \"Chess Cats\" today and let the whiskered games begin!",
-      "releaseNotes": "Chess Cats now takes up less storage space",
+      "releaseNotes": "- Choose your pawn promotion: Pick Queen, Rook, Bishop, or Knight when promoting a pawn instead of auto-promoting to a Queen.\n- Better layout for larger & foldable screens: Improved adaptive layouts for iPhone Duo, iPad, and landscape play.\n- Daily puzzle widget: The Home Screen widget now shows a fresh daily chess puzzle.\n- Smoother puzzle & game flow: Added a \"Next puzzle\" button after solving, \"Copied!\" confirmation when copying PGNs, and lighter haptics on moves.",
       "trackViewUrl": "https://apps.apple.com/de/app/chess-cats/id1667653038?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Thomas Schranz",
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/b0/8a/90b08ac8-7f5a-d51f-4cc8-ed84b515ca4e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/74/1d/16741d42-7981-35d9-e8e3-3f176e72ea74/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
   "averageUserRating": 5,
   "userRatingCount": 3,
   "price": 0,
-  "fileSizeBytes": "3552256",
+  "fileSizeBytes": "3625984",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "1.2.14",
-  "currentVersionReleaseDate": "2026-09-14T17:54:03Z",
+  "version": "1.2.15",
+  "currentVersionReleaseDate": "2026-12-07T06:16:10Z",
   "releaseDate": "2023-04-19T07:00:00Z",
   "artistId": 1663503739,
   "artistName": "Thomas Schranz",
@@ -229,6 +229,31 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/f6/5f/2af65f4f-5af5-61dc-c7b7-149810fdb33f/ipad13_1_home.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/ce/c2/5ccec24d-ab6a-5a45-20ff-10d08864c3de/ipad13_2_game.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/3c/56/4e3c5669-33ba-a4f0-9630-5b06d9305a44/ipad13_3_promotion.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/64/c1/6d64c18b-1c78-cb07-7b63-d6a204e25357/ipad13_4_puzzle.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/72/c1/3b72c1ea-1622-a10e-f9d9-a0827f7a6f88/1810d2c8-c2b1-4835-96a1-135230bab1b3_app_store_SE3_image3.png/1242x2208bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/09/9c/d2099c90-4eea-6a4f-9857-8965427d6754/7f50e830-8bc9-46d0-ab27-6bca9cb6a7b8_app_store_SE3_image6.png/1242x2208bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/c2/74/e1c274a3-67c0-9387-cbde-58aec4aceb1f/6b54006a-faae-459c-ae8f-34ccdc176bbe_app_store_SE3_image4.png/1242x2208bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/da/c9/dadac93a-5ef6-6ade-4bfb-e0b17f7424b3/f333abdc-2ff4-4c16-b816-45807849bc8f_app_store_SE3_image2.png/1242x2208bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f0/ed/30f0ed28-e3e6-9468-0097-d0b5ec18d86a/b06ecc65-4104-4403-a17f-7c44339f7424_app_store_SE3_image1.png/1242x2208bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/46/cb/8146cb73-9c36-324b-cae4-770dbd7b6bfb/3c2b9cdf-3f80-43df-90cc-aa272e0c8d4d_app_store_SE3_image5.png/1242x2208bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/0b/94/130b9406-9539-074f-6b45-0f4ded8d2068/8bf74265-4c61-43e3-816f-13f2df7261e7_app_store_image3.png/1290x2796bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/97/83/b097837c-976d-ff54-c67a-b99a5d1023db/85d33a8c-7cd3-4bf8-a81a-f6b35fb4b853_app_store_image4.png/1290x2796bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/45/ee/1e45ee2a-f16c-ed92-450b-60cf7edec08a/34570920-8912-42a5-b9a3-d4dcfba491ea_app_store_image2.png/1290x2796bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/36/93/c03693cc-f0a4-f5de-ae1b-f29710a85536/30ab5725-245d-4f45-b5a9-75aaec87b7ce_app_store_image1.png/1290x2796bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/9b/4a/839b4a0f-aad3-a712-73b4-c31e174e1436/381b52d3-9ee9-43ee-8d54-a387736a23cc_app_store_image5_2.png/1290x2796bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/72/c1/3b72c1ea-1622-a10e-f9d9-a0827f7a6f88/1810d2c8-c2b1-4835-96a1-135230bab1b3_app_store_SE3_image3.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/09/9c/d2099c90-4eea-6a4f-9857-8965427d6754/7f50e830-8bc9-46d0-ab27-6bca9cb6a7b8_app_store_SE3_image6.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/c2/74/e1c274a3-67c0-9387-cbde-58aec4aceb1f/6b54006a-faae-459c-ae8f-34ccdc176bbe_app_store_SE3_image4.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/da/c9/dadac93a-5ef6-6ade-4bfb-e0b17f7424b3/f333abdc-2ff4-4c16-b816-45807849bc8f_app_store_SE3_image2.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/f0/ed/30f0ed28-e3e6-9468-0097-d0b5ec18d86a/b06ecc65-4104-4403-a17f-7c44339f7424_app_store_SE3_image1.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/46/cb/8146cb73-9c36-324b-cae4-770dbd7b6bfb/3c2b9cdf-3f80-43df-90cc-aa272e0c8d4d_app_store_SE3_image5.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/f6/5f/2af65f4f-5af5-61dc-c7b7-149810fdb33f/ipad13_1_home.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/ce/c2/5ccec24d-ab6a-5a45-20ff-10d08864c3de/ipad13_2_game.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/3c/56/4e3c5669-33ba-a4f0-9630-5b06d9305a44/ipad13_3_promotion.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/64/c1/6d64c18b-1c78-cb07-7b63-d6a204e25357/ipad13_4_puzzle.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/ab/8f/01ab8fc7-18c2-fb67-9d63-19577b6aac72/1810d2c8-c2b1-4835-96a1-135230bab1b3_app_store_SE3_image3.png/1242x2208bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/5d/e0/605de087-60d0-af06-cab9-1d555be4deef/7f50e830-8bc9-46d0-ab27-6bca9cb6a7b8_app_store_SE3_image6.png/1242x2208bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/2a/bf/512abfd7-70d4-5e8d-052f-be8793884537/6b54006a-faae-459c-ae8f-34ccdc176bbe_app_store_SE3_image4.png/1242x2208bb.png",
@@ -248,6 +273,10 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/4e/82/ab4e82e6-3312-52c3-c2c3-ac95398a3118/3c2b9cdf-3f80-43df-90cc-aa272e0c8d4d_app_store_SE3_image5.png/392x696bb.png"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/2c/0b/f72c0bfb-9fce-15fa-e7a4-d741c4ca2b9e/01-home.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/c6/a5/66c6a567-f3ae-2b93-5564-f952912150bc/04-puzzle.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/08/ed/4408ed01-b503-4b50-fdd6-7fcf1f328b4a/03-puzzles-menu.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/cf/4e/9acf4e1e-77e2-06b5-b4a1-630c82a170a3/02-game.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/ab/de/6aabdeab-c049-ebd6-981b-e4014c191505/01-home.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/45/95/44459516-531a-8c44-d02d-a3d5896c975f/04-puzzle.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/7d/aa/897daa6a-0da9-ad25-e3da-43e8eff07f5f/03-puzzles-menu.png/422x514bb.png",
@@ -318,8 +347,13 @@
       "version": "1.2.14",
       "releaseNotes": "Chess Cats now takes up less storage space",
       "seenAt": "2026-09-14T17:54:03Z"
+    },
+    {
+      "version": "1.2.15",
+      "releaseNotes": "- Choose your pawn promotion: Pick Queen, Rook, Bishop, or Knight when promoting a pawn instead of auto-promoting to a Queen.\n- Better layout for larger & foldable screens: Improved adaptive layouts for iPhone Duo, iPad, and landscape play.\n- Daily puzzle widget: The Home Screen widget now shows a fresh daily chess puzzle.\n- Smoother puzzle & game flow: Added a \"Next puzzle\" button after solving, \"Copied!\" confirmation when copying PGNs, and lighter haptics on moves.",
+      "seenAt": "2026-12-07T06:16:10Z"
     }
   ],
-  "updatedAt": "2026-12-06T16:22:45.198Z",
+  "updatedAt": "2026-12-07T19:52:20.322Z",
   "isOwnApp": false
 }

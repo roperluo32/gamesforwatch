@@ -51,7 +51,7 @@
       "description": "What happens when Space Invaders meets Galaxian? Welcome to Galaxia!\nJump into the cockpit, blast waves of aliens, dodge enemy fire, and grab power-ups along the way. Enjoy the fun of classic arcade shooters with a fresh new look!\n\n• Fast and fun arcade action.\n• Beautiful 3D space backgrounds.\n• Switch between modern and retro styles.\n• Collect exciting power-ups.\n• 3 difficulty levels to suit your skills.\n• Play on iPhone, iPhone Duo, iPad, and Apple Watch.\n\nReady to blast through the galaxy!",
       "releaseNotes": "Improved boss levels.\nAdded a new powerup - drone!\nThe game can now be completed with a victory screen.",
       "trackViewUrl": "https://apps.apple.com/de/app/galaxia-arcade-game/id1153954222?uo=4",
-      "formattedPrice": "Gratis",
+      "formattedPrice": "1,99 €",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Spiele",
@@ -92,7 +92,7 @@
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/93/61/df9361a3-f97b-3978-1e9f-15aac8e7ff88/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 2.8,
   "userRatingCount": 10,
-  "price": 0,
+  "price": 1.99,
   "fileSizeBytes": "30542848",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
@@ -602,6 +602,6 @@
       "seenAt": "2026-12-04T17:11:49Z"
     }
   ],
-  "updatedAt": "2026-12-06T16:12:51.775Z",
+  "updatedAt": "2026-12-07T19:42:05.296Z",
   "isOwnApp": false
 }

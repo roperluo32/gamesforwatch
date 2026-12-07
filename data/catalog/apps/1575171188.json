@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Perfect Balance Watch & Phone",
       "description": "Perfect Balance - play on your Watch & Phone:\n  - Unique gameplay: drop and balance objects without toppling the tower.\n  - Multiple themes: from kitchenware chaos to juicy fruit stacks.\n  - Easy to play, hard to master with tricky physics.\n  - Exciting surprises on every level.",
-      "releaseNotes": "- Update game balance.",
+      "releaseNotes": "- Enhanced graphics with brighter, more polished visuals\n- Added new levels to keep the puzzle fun and challenging",
       "trackViewUrl": "https://apps.apple.com/us/app/perfect-balance-watch-phone/id1575171188?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Diem Le",
@@ -15,17 +15,17 @@
         "Games",
         "Entertainment",
         "Puzzle",
-        "Casual"
+        "Simulation"
       ],
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "Physical Puzzle game on Watch"
+      "subtitle": "Drop, Stack & Slice Puzzles"
     },
     "zh": {
       "trackName": "Perfect Balance Watch & Phone",
       "description": "Perfect Balance - play on your Watch & Phone:\n  - Unique gameplay: drop and balance objects without toppling the tower.\n  - Multiple themes: from kitchenware chaos to juicy fruit stacks.\n  - Easy to play, hard to master with tricky physics.\n  - Exciting surprises on every level.",
-      "releaseNotes": "- Update game balance.",
+      "releaseNotes": "- Enhanced graphics with brighter, more polished visuals\n- Added new levels to keep the puzzle fun and challenging",
       "trackViewUrl": "https://apps.apple.com/cn/app/perfect-balance-watch-phone/id1575171188?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Diem Le",
@@ -33,7 +33,7 @@
         "游戏",
         "娱乐",
         "益智解谜",
-        "休闲"
+        "模拟"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -43,7 +43,7 @@
     "ja": {
       "trackName": "Perfect Balance Watch & Phone",
       "description": "Perfect Balance - play on your Watch & Phone:\n  - Unique gameplay: drop and balance objects without toppling the tower.\n  - Multiple themes: from kitchenware chaos to juicy fruit stacks.\n  - Easy to play, hard to master with tricky physics.\n  - Exciting surprises on every level.",
-      "releaseNotes": "- Update game balance.",
+      "releaseNotes": "- Enhanced graphics with brighter, more polished visuals\n- Added new levels to keep the puzzle fun and challenging",
       "trackViewUrl": "https://apps.apple.com/jp/app/perfect-balance-watch-phone/id1575171188?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Diem Le",
@@ -51,7 +51,7 @@
         "ゲーム",
         "エンターテインメント",
         "パズル",
-        "カジュアル"
+        "シミュレーション"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -61,7 +61,7 @@
     "de": {
       "trackName": "Perfect Balance Watch & Phone",
       "description": "Perfect Balance - play on your Watch & Phone:\n  - Unique gameplay: drop and balance objects without toppling the tower.\n  - Multiple themes: from kitchenware chaos to juicy fruit stacks.\n  - Easy to play, hard to master with tricky physics.\n  - Exciting surprises on every level.",
-      "releaseNotes": "- Update game balance.",
+      "releaseNotes": "- Enhanced graphics with brighter, more polished visuals\n- Added new levels to keep the puzzle fun and challenging",
       "trackViewUrl": "https://apps.apple.com/de/app/perfect-balance-watch-phone/id1575171188?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Diem Le",
@@ -69,7 +69,7 @@
         "Spiele",
         "Unterhaltung",
         "Puzzle",
-        "Gelegenheits­spiele"
+        "Simulation"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/26/34/6c26346c-3afc-acd9-ea9f-a31483eeab26/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/b6/9b/63b69b0b-52c4-1a1e-b4ae-0c58107d5fa2/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
   "averageUserRating": 5,
   "userRatingCount": 1,
   "price": 0,
-  "fileSizeBytes": "62994432",
+  "fileSizeBytes": "42585088",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.6",
-  "version": "2.3.2",
-  "currentVersionReleaseDate": "2026-04-07T16:51:07Z",
+  "version": "2.4.0",
+  "currentVersionReleaseDate": "2026-12-06T19:48:23Z",
   "releaseDate": "2021-07-06T07:00:00Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -229,6 +229,21 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/0f/c0/d70fc0fe-c4f8-702b-4933-591fd37fc75a/01-drop-time-your-drop.png/2007x2853bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/06/0c/b2060c56-95e7-cf48-aa81-23da62bb3b1f/02-tower-stack-it-higher.png/2007x2853bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/fc/8f/26fc8f9c-77cd-3811-b812-053f848b388e/03-cut-it-even.png/2007x2853bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/f1/33/b8f13331-c3f2-e7ba-7072-52ca3c9fc87a/drop-01-time-your-drop.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/f1/b1/a1f1b1a6-8dae-450c-930c-a71155a4120e/tower-01-higher.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/e7/56/74e756ab-3094-b79f-f003-f855ece6374b/cut-02-percent-large.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/05/bf/9f05bf9f-c6eb-97f1-8b2f-d542bec13ba9/drop-01-time-your-drop.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/4e/42/894e427e-38fa-c00c-41da-78af6da807a7/tower-01-higher.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/64/97/df64977c-be6c-1210-ebfd-fc9eab1262da/cut-02-percent-large.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/05/bf/9f05bf9f-c6eb-97f1-8b2f-d542bec13ba9/drop-01-time-your-drop.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/4e/42/894e427e-38fa-c00c-41da-78af6da807a7/tower-01-higher.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/64/97/df64977c-be6c-1210-ebfd-fc9eab1262da/cut-02-percent-large.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/f1/33/b8f13331-c3f2-e7ba-7072-52ca3c9fc87a/drop-01-time-your-drop.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/f1/b1/a1f1b1a6-8dae-450c-930c-a71155a4120e/tower-01-higher.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/e7/56/74e756ab-3094-b79f-f003-f855ece6374b/cut-02-percent-large.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/67/02/bb670288-5919-eb30-aa21-991ce6b341f8/ipad1.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/4f/00/8f4f00e4-9061-1b97-9af9-975b86ed0b6d/ipad2.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/cd/96/77cd9638-5f66-5ddc-f72b-e3d1b7124bda/ipad3.png/2048x2732bb.png",
@@ -243,6 +258,9 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/cd/96/77cd9638-5f66-5ddc-f72b-e3d1b7124bda/ipad3.png/360x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/81/39/3881397e-167b-364e-bdfe-0fe291287281/w1-drop.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/a6/f6/60a6f602-cd1c-d34a-b761-31945bbd8bb3/w3-tower.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/8e/ee/a38eee2f-d64f-68b4-6417-5257f4360b2c/w2-cut.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/f5/5f/4cf55f96-fd60-9135-8a12-7b2e3c4f941e/w_1.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/04/a3/dc04a31f-53a7-30d7-16f0-759b6a212c06/w_2.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/bb/b4/8cbbb47e-a0c3-470d-3462-15c018b10705/w_3.png/410x502bb.png"
@@ -372,8 +390,13 @@
       "version": "2.3.2",
       "releaseNotes": "- Update game balance.",
       "seenAt": "2026-04-07T16:51:07Z"
+    },
+    {
+      "version": "2.4.0",
+      "releaseNotes": "- Enhanced graphics with brighter, more polished visuals\n- Added new levels to keep the puzzle fun and challenging",
+      "seenAt": "2026-12-06T19:48:23Z"
     }
   ],
-  "updatedAt": "2026-12-06T15:41:03.766Z",
+  "updatedAt": "2026-12-07T19:15:22.695Z",
   "isOwnApp": false
 }
