@@ -1,14 +1,14 @@
 {
   "trackId": "6817405040",
   "bundleId": "com.kevin.watchpet",
-  "slug": "watchpet-virtual-pet-game",
-  "path": "/apps/6817405040-watchpet-virtual-pet-game/",
+  "slug": "watch-pet-virtual-pet-game",
+  "path": "/apps/6817405040-watch-pet-virtual-pet-game/",
   "locales": {
     "en": {
-      "trackName": "WatchPet - Virtual Pet game",
+      "trackName": "Watch Pet - Virtual Pet game",
       "description": "Bring your pet along for daily movement and adventure. WatchPet is a virtual pet game for iPhone and Apple Watch.\nFeatures:\n• Hatch a companion: Receive a pet egg, choose a name, and watch your new friend hatch.\n• Care every day: Feed, train, clean, and treat your pet as it grows.\n• Discover new forms: Follow your pet through multiple evolutionary forms all the way to Mega.\n• Battle with skills: Take on encounters and enjoy animated attacks and powerful skills.\n• Turn movement into adventure: Optionally read steps and activity from Apple Health to trigger encounters and earn in-game activity rewards.\n• Stay together across devices: Care for the same pet on iPhone and a paired Apple Watch.\n• Shop and keep a journal: Find items, manage supplies, and revisit your pet’s growth and adventures.\n\n\n---- Privacy Policy:https://app.notion.com/p/WatchPet-Privacy-Policy-3ebe7d9dabe981458f07d6afc9f8fe4f\n---- USER LICENSE AGREEMENT:https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "-Home Screen widgets.\n-Pet alerts on the Dynamic Island and Lock Screen. Alerts are on by default and can be turned off in the game settings.\n-Higher step rewards. Earn 2 coins per 1,000 steps. Reach 3,000 steps to claim your first 6 coins of the day.\n-More coins for members. Monthly and annual members automatically receive 300 coins each month, and lifetime members receive 500 coins each month.",
-      "trackViewUrl": "https://apps.apple.com/us/app/watchpet-virtual-pet-game/id6817405040?uo=4",
+      "releaseNotes": "-Skip training and battle animations on iPhone and Apple Watch to see your results and rewards right away.\n-Updated HP bars and round indicators. You can still see both sides’ remaining HP and each round’s outcome after skipping.\n-Fixed training scenes appearing off-center and the Skip button sometimes not responding on Apple Watch. Improved incubation countdowns and hunger reminders on the Dynamic Island and Lock Screen.",
+      "trackViewUrl": "https://apps.apple.com/us/app/watch-pet-virtual-pet-game/id6817405040?uo=4",
       "formattedPrice": "Free",
       "sellerName": "佳文 陈",
       "genres": [
@@ -21,12 +21,12 @@
         "ZH",
         "ZH"
       ],
-      "subtitle": "A pet on your watch or phone"
+      "subtitle": "Adopt a pet & live widgets"
     },
     "zh": {
       "trackName": "Watch Petmon-你的电子宠物 手表游戏",
       "description": "让宠物陪你运动，让每天都有新的冒险。WatchPet 是一款适用于 iPhone 和 Apple Watch 的电子宠物游戏。\n主要功能：\n• 孵化宠物：领取宠物蛋，为伙伴取名，等待它破壳而出。\n• 日常照护：喂养、训练、清洁和治疗宠物，关注它的状态与成长。\n• 多种进化形态：陪伴宠物逐步成长，见证它进化至究极体。\n• 战斗与技能：参加遭遇战，体验不同形态的攻击动作和强力技能。\n• 运动与冒险：授权读取 Apple 健康中的步数和活动数据，让步数触发遭遇战，并获得游戏内运动奖励。\n• 双设备陪伴：在 iPhone 和配对的 Apple Watch 上照顾同一只宠物。\n• 商城与日志：选购道具、管理物品，回顾宠物的成长和冒险记录。\n\n\n---- Privacy Policy:https://app.notion.com/p/WatchPet-Privacy-Policy-3ebe7d9dabe981458f07d6afc9f8fe4f\n---- USER LICENSE AGREEMENT:https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "- 新增 iPhone 主屏幕小组件。\n- 灵动岛与锁屏宠物提醒。默认开启，可在游戏设置中关闭。\n- 步数奖励提高：每走 1,000 步可获得 2 枚金币。走满 3,000 步即可领取当天首批 6 枚。\n- 会员金币增加：月度和年度会员每月自动获得 300 枚金币，终身会员每月自动获得 500 枚。",
+      "releaseNotes": "-iPhone 和 Apple Watch 上的训练与战斗现在可以跳过动画，直接查看结算和奖励。\n-更新了战斗血条和回合指示。跳过动画后，仍可查看双方剩余生命值和各回合结果。\n-修复了 Apple Watch 上训练画面偏移和跳过按钮无响应的问题，并改善了灵动岛和锁定屏幕上的孵化倒计时与饥饿提醒。",
       "trackViewUrl": "https://apps.apple.com/cn/app/watch-petmon-%E4%BD%A0%E7%9A%84%E7%94%B5%E5%AD%90%E5%AE%A0%E7%89%A9-%E6%89%8B%E8%A1%A8%E6%B8%B8%E6%88%8F/id6817405040?uo=4",
       "formattedPrice": "免费",
       "sellerName": "佳文 陈",
@@ -43,10 +43,10 @@
       "subtitle": ""
     },
     "ja": {
-      "trackName": "WatchPet-ペット育成孵化",
+      "trackName": "Watch Pet-ペット育成孵化",
       "description": "ペットと一緒に体を動かし、毎日を冒険に変えましょう。WatchPet は iPhone と Apple Watch で楽しめるバーチャルペットゲームです。\n主な機能：\n• ペットを孵化：卵を受け取り、名前を付けて、新しい相棒の誕生を待ちます。\n• 毎日のお世話：エサやり、トレーニング、掃除、治療をしながら成長を見守ります。\n• 多彩な進化形態：段階ごとの変化を楽しみ、究極体まで育てます。\n• バトルとスキル：遭遇バトルに挑み、攻撃アニメーションや強力なスキルを楽しめます。\n• 運動が冒険に：Apple ヘルスケアの歩数と活動データを任意で読み取り、歩数に応じたバトルやゲーム内報酬につなげます。\n• 2つのデバイスで一緒に：iPhone とペアリングした Apple Watch で同じペットをお世話できます。\n• ショップと記録：アイテムを選び、持ち物を管理し、成長や冒険の履歴を振り返れます。\n\n\n---- Privacy Policy:https://app.notion.com/p/WatchPet-Privacy-Policy-3ebe7d9dabe981458f07d6afc9f8fe4f\n---- USER LICENSE AGREEMENT:https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "iPhoneのホーム画面ウィジェットを追加しました。\nDynamic Islandとロック画面にペットのお知らせを表示します。 初期設定ではオンになっており、ゲーム内の設定でオフにできます。\n歩数報酬がアップしました。 1,000歩ごとに2コイン貯まり、3,000歩でその日最初の6コインを受け取れます。\nメンバー特典のコインが増えました。 月額・年額メンバーには毎月300コイン、買い切りメンバーには毎月500コインを自動で付与します。",
-      "trackViewUrl": "https://apps.apple.com/jp/app/watchpet-%E3%83%9A%E3%83%83%E3%83%88%E8%82%B2%E6%88%90%E5%AD%B5%E5%8C%96/id6817405040?uo=4",
+      "releaseNotes": "- iPhone と Apple Watch で、トレーニングやバトルのアニメーションをスキップし、結果と報酬をすぐに確認できるようになりました。\n- HP ゲージとラウンド表示を更新しました。スキップ後も、双方の残り HP と各ラウンドの結果を確認できます。\n- Apple Watch でトレーニング画面がずれたり、スキップボタンが反応しなかったりする問題を修正しました。Dynamic Island とロック画面の孵化カウントダウンや空腹のお知らせも改善しました。",
+      "trackViewUrl": "https://apps.apple.com/jp/app/watch-pet-%E3%83%9A%E3%83%83%E3%83%88%E8%82%B2%E6%88%90%E5%AD%B5%E5%8C%96/id6817405040?uo=4",
       "formattedPrice": "無料",
       "sellerName": "佳文 陈",
       "genres": [
@@ -62,10 +62,10 @@
       "subtitle": ""
     },
     "de": {
-      "trackName": "WatchPet - Virtual Pet game",
+      "trackName": "Watch Pet - Virtual Pet game",
       "description": "Bring your pet along for daily movement and adventure. WatchPet is a virtual pet game for iPhone and Apple Watch.\nFeatures:\n• Hatch a companion: Receive a pet egg, choose a name, and watch your new friend hatch.\n• Care every day: Feed, train, clean, and treat your pet as it grows.\n• Discover new forms: Follow your pet through multiple evolutionary forms all the way to Mega.\n• Battle with skills: Take on encounters and enjoy animated attacks and powerful skills.\n• Turn movement into adventure: Optionally read steps and activity from Apple Health to trigger encounters and earn in-game activity rewards.\n• Stay together across devices: Care for the same pet on iPhone and a paired Apple Watch.\n• Shop and keep a journal: Find items, manage supplies, and revisit your pet’s growth and adventures.\n\n\n---- Privacy Policy:https://app.notion.com/p/WatchPet-Privacy-Policy-3ebe7d9dabe981458f07d6afc9f8fe4f\n---- USER LICENSE AGREEMENT:https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "-Home Screen widgets.\n-Pet alerts on the Dynamic Island and Lock Screen. Alerts are on by default and can be turned off in the game settings.\n-Higher step rewards. Earn 2 coins per 1,000 steps. Reach 3,000 steps to claim your first 6 coins of the day.\n-More coins for members. Monthly and annual members automatically receive 300 coins each month, and lifetime members receive 500 coins each month.",
-      "trackViewUrl": "https://apps.apple.com/de/app/watchpet-virtual-pet-game/id6817405040?uo=4",
+      "releaseNotes": "-Skip training and battle animations on iPhone and Apple Watch to see your results and rewards right away.\n-Updated HP bars and round indicators. You can still see both sides’ remaining HP and each round’s outcome after skipping.\n-Fixed training scenes appearing off-center and the Skip button sometimes not responding on Apple Watch. Improved incubation countdowns and hunger reminders on the Dynamic Island and Lock Screen.",
+      "trackViewUrl": "https://apps.apple.com/de/app/watch-pet-virtual-pet-game/id6817405040?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "佳文 陈",
       "genres": [
@@ -81,15 +81,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/85/6b/25856b06-30fa-6e06-e7e5-e0728ceee7e9/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/d2/bb/7bd2bba5-ab6f-b56b-236d-e5263bc2a2b7/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "573631488",
+  "fileSizeBytes": "573705216",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.0.8",
-  "currentVersionReleaseDate": "2026-12-01T00:05:29Z",
+  "version": "1.0.9",
+  "currentVersionReleaseDate": "2026-12-08T13:20:30Z",
   "releaseDate": "2026-10-04T07:00:00Z",
   "artistId": 6809271618,
   "artistName": "佳文 陈",
@@ -316,8 +316,13 @@
       "version": "1.0.8",
       "releaseNotes": "-Home Screen widgets.\n-Pet alerts on the Dynamic Island and Lock Screen. Alerts are on by default and can be turned off in the game settings.\n-Higher step rewards. Earn 2 coins per 1,000 steps. Reach 3,000 steps to claim your first 6 coins of the day.\n-More coins for members. Monthly and annual members automatically receive 300 coins each month, and lifetime members receive 500 coins each month.",
       "seenAt": "2026-12-01T00:05:29Z"
+    },
+    {
+      "version": "1.0.9",
+      "releaseNotes": "-Skip training and battle animations on iPhone and Apple Watch to see your results and rewards right away.\n-Updated HP bars and round indicators. You can still see both sides’ remaining HP and each round’s outcome after skipping.\n-Fixed training scenes appearing off-center and the Skip button sometimes not responding on Apple Watch. Improved incubation countdowns and hunger reminders on the Dynamic Island and Lock Screen.",
+      "seenAt": "2026-12-08T13:20:30Z"
     }
   ],
-  "updatedAt": "2026-12-07T19:14:48.771Z",
+  "updatedAt": "2026-12-08T18:14:32.439Z",
   "isOwnApp": false
 }

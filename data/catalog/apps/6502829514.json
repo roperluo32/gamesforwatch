@@ -129,15 +129,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/dd/06/61dd06a1-77f9-26ae-c2c2-cdaf2444ea99/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/4f/75/e04f75fc-43b8-9086-20ac-63b5660b62c6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4,
   "userRatingCount": 15,
   "price": 0,
   "fileSizeBytes": "128604160",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "18.6",
-  "version": "3.3.1",
-  "currentVersionReleaseDate": "2026-12-04T19:42:41Z",
+  "version": "3.3.2",
+  "currentVersionReleaseDate": "2026-12-08T08:04:32Z",
   "releaseDate": "2024-07-28T07:00:00Z",
   "artistId": 1507818664,
   "artistName": "Marcos Sabaris",
@@ -451,8 +451,13 @@
       "version": "3.3.1",
       "releaseNotes": "- Bug fixes",
       "seenAt": "2026-12-04T19:42:41Z"
+    },
+    {
+      "version": "3.3.2",
+      "releaseNotes": "- Bug fixes",
+      "seenAt": "2026-12-08T08:04:32Z"
     }
   ],
-  "updatedAt": "2026-12-07T19:41:48.283Z",
+  "updatedAt": "2026-12-08T18:44:06.995Z",
   "isOwnApp": false
 }

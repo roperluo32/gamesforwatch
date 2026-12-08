@@ -56,15 +56,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/e3/b1/0ce3b1da-ef00-803e-8fff-678c9a63f792/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/5f/25/945f25f7-244c-f5df-2936-431ab4aea9f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "6847488",
+  "fileSizeBytes": "6917120",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.2",
-  "currentVersionReleaseDate": "2026-12-07T03:57:58Z",
+  "version": "1.2.1",
+  "currentVersionReleaseDate": "2026-12-08T08:02:58Z",
   "releaseDate": "2026-11-20T08:00:00Z",
   "artistId": 6829904284,
   "artistName": "Kindwell Apps",
@@ -393,8 +393,13 @@
       "version": "1.2",
       "releaseNotes": "New games to play:\n- Bricks: bounce Momo into the wall and clear every level\n- Pairs: flip cards and find every match\n- Pixel: use the number clues to reveal a hidden picture\n- Slide: put the tiles back in order before time runs out\n- Bop: tap as many Momos as you can in 30 seconds\n- Dodge: steer clear of what's falling and catch the stars\n- Tilt: tip your wrist or phone to roll Momo through the maze\n\nAlso improved:\n- Pong now has goals and levels. Get 3 past the computer to move up.\n- Sweep shows you the bomb you hit before the round ends.\n- Long how-to instructions now scroll on Apple Watch.\n- Leaderboards are now viewed on iPhone and iPad.",
       "seenAt": "2026-12-07T03:57:58Z"
+    },
+    {
+      "version": "1.2.1",
+      "releaseNotes": "New games to play:\n- Bricks: bounce Momo into the wall and clear every level\n- Pairs: flip cards and find every match\n- Pixel: use the number clues to reveal a hidden picture\n- Slide: put the tiles back in order before time runs out\n- Bop: tap as many Momos as you can in 30 seconds\n- Dodge: steer clear of what's falling and catch the stars\n- Tilt: tip your wrist or phone to roll Momo through the maze\n\nAlso improved:\n- Pong now has goals and levels. Get 3 past the computer to move up.\n- Sweep shows you the bomb you hit before the round ends.\n- Long how-to instructions now scroll on Apple Watch.\n- Leaderboards are now viewed on iPhone and iPad.",
+      "seenAt": "2026-12-08T08:02:58Z"
     }
   ],
-  "updatedAt": "2026-12-07T19:01:57.846Z",
+  "updatedAt": "2026-12-08T18:04:57.564Z",
   "isOwnApp": false
 }

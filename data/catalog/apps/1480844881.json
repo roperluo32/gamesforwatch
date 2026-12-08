@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Mini Chess on Watch",
-      "description": "Mini Chess is a simplified, modern variant of the classic Chess. Played on a 5 x 5 board, with fewer pieces (one rook, knight and bishop and 5 pawns), each game can be played in minutes. Castling and pawn double-move are not allowed. Players have the option to face off against AI with 3 levels of difficulty.  The game combines the fun and convenience of other play-while-you-wait games with intellectual stimulation of real Chess and is also a great way to introduce kids to the basics of Chess.  This fast paced game is a perfect take on the timeless classic for our fast paced world.",
-      "releaseNotes": "- General update for watchOS 11\n- Improved user interface\n- Streamlined difficulty selection with stars\n- Added board color options\n- New app icon",
+      "description": "Mini Chess is a simplified, modern variant of the classic Chess. Played on a 5 x 5 board, with fewer pieces (one rook, knight and bishop and 5 pawns), each game can be played in minutes. Castling and pawn double-move are not allowed. Players can play against the computer with three levels of difficulty. The game combines the fun and convenience of other play-while-you-wait games with intellectual stimulation of real Chess and is also a great way to introduce kids to the basics of Chess.  This fast paced game is a perfect take on the timeless classic for our fast paced world.",
+      "releaseNotes": "Added the option to play as either White or Black.",
       "trackViewUrl": "https://apps.apple.com/us/app/mini-chess-on-watch/id1480844881?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "Golmium Software Inc.",
@@ -248,6 +248,6 @@
       "seenAt": "2026-12-06T02:00:36Z"
     }
   ],
-  "updatedAt": "2026-12-07T19:40:55.129Z",
+  "updatedAt": "2026-12-08T18:43:22.164Z",
   "isOwnApp": false
 }

@@ -101,15 +101,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/49/1f/db491fa0-ea7e-9a7d-d7d1-c5708c335be3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/37/28/4a37287e-d800-1ccc-5fdf-34b4855626b2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.57143,
   "userRatingCount": 77,
   "price": 0,
-  "fileSizeBytes": "239911936",
+  "fileSizeBytes": "236023808",
   "contentAdvisoryRating": "17+",
-  "minimumOsVersion": "14.1",
-  "version": "1.294",
-  "currentVersionReleaseDate": "2026-11-11T22:21:20Z",
+  "minimumOsVersion": "15.0",
+  "version": "1.295",
+  "currentVersionReleaseDate": "2026-12-07T19:19:39Z",
   "releaseDate": "2021-10-22T07:00:00Z",
   "artistId": 1399165844,
   "artistName": "Meow Studios",
@@ -428,8 +428,13 @@
       "version": "1.294",
       "releaseNotes": "New Bingo Mastery Update:\n- bug fixes\n- Thanksgiving Event from 25th of November until 30th of November\n- watch companion app",
       "seenAt": "2026-11-11T22:21:20Z"
+    },
+    {
+      "version": "1.295",
+      "releaseNotes": "New Bingo Mastery Update:\n- bug fixes\n- Thanksgiving Event from 25th of November until 30th of November\n- watch companion app",
+      "seenAt": "2026-12-07T19:19:39Z"
     }
   ],
-  "updatedAt": "2026-12-07T19:09:52.898Z",
+  "updatedAt": "2026-12-08T18:13:28.883Z",
   "isOwnApp": false
 }

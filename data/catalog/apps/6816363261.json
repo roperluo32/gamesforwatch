@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Fishing Kitty: Watch Game",
       "description": "Fishing Kitty is a cute cat fishing game for Apple Watch. Fish with your kitty at a tiny pond on your wrist, then flip through a pixel-art field guide on your iPhone.\n\n■ Fish on your Watch\n• Press and hold, then let go to cast\n• Wait while the float nibbles, tap when it sinks!\n• Turn the Digital Crown to keep the fish inside the green zone\n• New to fishing? A guided first catch shows you each step\n\n■ 178 fish and 40 duck dolls\n• Pond, reservoir, shallows and open sea: swipe to change spots\n• Morning, day and night each bring different scenery and fish\n• From everyday carp to shining mythic fish, the pricier the fish, the harder it fights\n• Collect 10 different duck dolls and… something special might happen?!\n\n■ Dress up and upgrade on iPhone\n• Your catches fill a page-turning pixel field guide\n• Pick rods, floats and 100 clothes, hats, shoes and glasses in the little fishing shop\n• Upgrade rods and floats at the workbench for a wider zone and a tougher line\n• The outfit you choose shows up on your Watch too\n\n■ Free to play, or go full version\n• Your first 10 catches are free. After that, you can still catch up to 5 fish a day for free\n• Buy the full version once to fish with no daily limit and remove the iPhone banner and app-open ads\n• Turn on Watch notifications to hear when today's fish are back\n\n■ Privacy\n• No account needed\n• To improve the game we send gameplay records (fishing, collection, purchase status, errors) with a random identifier. We never send your name, email, Apple ID or receipts\n• iPhone screen recording only happens if you turn it on yourself, and you can turn it off anytime\n\nFishing happens on Apple Watch. The iPhone app alone can't be used to fish.",
-      "releaseNotes": "• The full version is here. Buy once to fish with no daily limit and remove banner and app-open ads.\n• You can still fish for free every day without it.\n• New watch notifications let you know when today's fish are back. You can turn them off in Settings.",
+      "releaseNotes": "• Fixed the full version price sometimes not loading on Apple Watch.\n• The watch purchase screen now has \"Buy on iPhone\". Tap it to get the full version in the iPhone app.",
       "trackViewUrl": "https://apps.apple.com/us/app/fishing-kitty-watch-game/id6816363261?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Kyungok Koo",
@@ -41,7 +41,7 @@
     "ja": {
       "trackName": "낚시냥: 워치 낚시 게임",
       "description": "낚시냥은 Apple Watch에서 즐기는 귀여운 고양이 낚시 게임이에요. 손목 위 작은 물가에서 고양이와 함께 물고기를 낚고, 아이폰에서는 도트 그림 도감을 한 장씩 넘겨 보세요.\n\n■ 워치에서 낚시\n• 화면을 꾹 눌렀다 떼서 찌를 던져요\n• 찌가 톡톡 움직이면 기다리고, 쏙 잠기면 탭!\n• Digital Crown을 돌려 물고기를 초록 칸 안에 붙잡아요\n• 처음이라면 첫 낚시 따라하기가 하나씩 알려 줘요\n\n■ 178종의 물고기와 40종의 오리인형\n• 연못·저수지·얕은 바다·먼 바다, 화면을 옆으로 밀어 장소를 바꿔요\n• 아침·낮·밤마다 풍경도, 나오는 물고기도 달라요\n• 흔한 붕어부터 반짝이는 신화 물고기까지, 비싼 물고기일수록 사납게 버텨요\n• 서로 다른 오리인형을 10종 모을 때마다 특별한 일이 생길지도?!\n\n■ 아이폰에서 꾸미고 강화하기\n• 책장을 넘기는 도트 도감에 잡은 물고기가 차곡차곡 쌓여요\n• 작은 낚시 상점에서 낚싯대와 찌, 옷·모자·신발·안경 100가지를 골라요\n• 강화대에서 낚싯대와 찌를 강화해 더 넓은 칸, 더 질긴 줄로!\n• 고양이에게 입힌 옷은 워치에서도 그대로 보여요\n\n■ 무료로 즐기고, 정식판으로 마음껏\n• 처음 10마리는 무료예요. 그 뒤로도 하루 5마리까지 무료로 낚시할 수 있어요\n• 정식판은 한 번만 사면 돼요. 하루 제한 없이 낚시하고, 아이폰의 배너 광고와 앱을 열 때 나오는 광고가 사라져요\n• 워치 알림을 켜면 오늘치 물고기가 다시 채워질 때 알려 드려요\n\n■ 개인정보\n• 계정 없이 바로 시작해요\n• 앱 개선을 위해 임의 식별자로 게임 이용 기록(낚시·수집·구매 여부·오류)을 보내요. 이름·이메일·Apple ID·결제 영수증은 보내지 않아요\n• 아이폰 화면 기록은 직접 동의한 경우에만 하며, 언제든 끌 수 있어요\n\n낚시는 Apple Watch에서 해요. 아이폰 앱만으로는 낚시할 수 없어요.",
-      "releaseNotes": "• 정식판이 나왔어요. 한 번 사면 하루 제한 없이 낚시할 수 있고, 배너 광고와 앱을 열 때 나오는 광고가 사라져요.\n• 정식판 없이도 매일 무료로 낚시할 수 있어요.\n• 워치 알림이 생겼어요. 오늘치 물고기가 다시 채워지면 알려 드려요. 설정에서 끌 수 있어요.",
+      "releaseNotes": "• 워치에서 정식판 가격이 가끔 안 뜨던 문제를 고쳤어요.\n• 워치 결제 화면에 \"아이폰에서 사기\"가 생겼어요. 누르면 아이폰 낚시냥에서 바로 정식판을 살 수 있어요.",
       "trackViewUrl": "https://apps.apple.com/jp/app/%EB%82%9A%EC%8B%9C%EB%83%A5-%EC%9B%8C%EC%B9%98-%EB%82%9A%EC%8B%9C-%EA%B2%8C%EC%9E%84/id6816363261?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Kyungok Koo",
@@ -58,7 +58,7 @@
     "de": {
       "trackName": "낚시냥: 워치 낚시 게임",
       "description": "낚시냥은 Apple Watch에서 즐기는 귀여운 고양이 낚시 게임이에요. 손목 위 작은 물가에서 고양이와 함께 물고기를 낚고, 아이폰에서는 도트 그림 도감을 한 장씩 넘겨 보세요.\n\n■ 워치에서 낚시\n• 화면을 꾹 눌렀다 떼서 찌를 던져요\n• 찌가 톡톡 움직이면 기다리고, 쏙 잠기면 탭!\n• Digital Crown을 돌려 물고기를 초록 칸 안에 붙잡아요\n• 처음이라면 첫 낚시 따라하기가 하나씩 알려 줘요\n\n■ 178종의 물고기와 40종의 오리인형\n• 연못·저수지·얕은 바다·먼 바다, 화면을 옆으로 밀어 장소를 바꿔요\n• 아침·낮·밤마다 풍경도, 나오는 물고기도 달라요\n• 흔한 붕어부터 반짝이는 신화 물고기까지, 비싼 물고기일수록 사납게 버텨요\n• 서로 다른 오리인형을 10종 모을 때마다 특별한 일이 생길지도?!\n\n■ 아이폰에서 꾸미고 강화하기\n• 책장을 넘기는 도트 도감에 잡은 물고기가 차곡차곡 쌓여요\n• 작은 낚시 상점에서 낚싯대와 찌, 옷·모자·신발·안경 100가지를 골라요\n• 강화대에서 낚싯대와 찌를 강화해 더 넓은 칸, 더 질긴 줄로!\n• 고양이에게 입힌 옷은 워치에서도 그대로 보여요\n\n■ 무료로 즐기고, 정식판으로 마음껏\n• 처음 10마리는 무료예요. 그 뒤로도 하루 5마리까지 무료로 낚시할 수 있어요\n• 정식판은 한 번만 사면 돼요. 하루 제한 없이 낚시하고, 아이폰의 배너 광고와 앱을 열 때 나오는 광고가 사라져요\n• 워치 알림을 켜면 오늘치 물고기가 다시 채워질 때 알려 드려요\n\n■ 개인정보\n• 계정 없이 바로 시작해요\n• 앱 개선을 위해 임의 식별자로 게임 이용 기록(낚시·수집·구매 여부·오류)을 보내요. 이름·이메일·Apple ID·결제 영수증은 보내지 않아요\n• 아이폰 화면 기록은 직접 동의한 경우에만 하며, 언제든 끌 수 있어요\n\n낚시는 Apple Watch에서 해요. 아이폰 앱만으로는 낚시할 수 없어요.",
-      "releaseNotes": "• 정식판이 나왔어요. 한 번 사면 하루 제한 없이 낚시할 수 있고, 배너 광고와 앱을 열 때 나오는 광고가 사라져요.\n• 정식판 없이도 매일 무료로 낚시할 수 있어요.\n• 워치 알림이 생겼어요. 오늘치 물고기가 다시 채워지면 알려 드려요. 설정에서 끌 수 있어요.",
+      "releaseNotes": "• 워치에서 정식판 가격이 가끔 안 뜨던 문제를 고쳤어요.\n• 워치 결제 화면에 \"아이폰에서 사기\"가 생겼어요. 누르면 아이폰 낚시냥에서 바로 정식판을 살 수 있어요.",
       "trackViewUrl": "https://apps.apple.com/de/app/%EB%82%9A%EC%8B%9C%EB%83%A5-%EC%9B%8C%EC%B9%98-%EB%82%9A%EC%8B%9C-%EA%B2%8C%EC%9E%84/id6816363261?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Kyungok Koo",
@@ -73,15 +73,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/dd/4e/dcdd4e3a-26da-2308-d524-02cc6a1dbbf5/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/48/0f/c1480f43-a3ee-24dc-d961-20bc51ce3169/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "25587712",
+  "fileSizeBytes": "25812992",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "1.3.0",
-  "currentVersionReleaseDate": "2026-12-03T11:00:42Z",
+  "version": "1.3.1",
+  "currentVersionReleaseDate": "2026-12-08T13:28:41Z",
   "releaseDate": "2026-10-07T07:00:00Z",
   "artistId": 6838182482,
   "artistName": "Kyungok Koo",
@@ -356,8 +356,13 @@
       "version": "1.3.0",
       "releaseNotes": "• The full version is here. Buy once to fish with no daily limit and remove banner and app-open ads.\n• You can still fish for free every day without it.\n• New watch notifications let you know when today's fish are back. You can turn them off in Settings.",
       "seenAt": "2026-12-03T11:00:42Z"
+    },
+    {
+      "version": "1.3.1",
+      "releaseNotes": "• Fixed the full version price sometimes not loading on Apple Watch.\n• The watch purchase screen now has \"Buy on iPhone\". Tap it to get the full version in the iPhone app.",
+      "seenAt": "2026-12-08T13:28:41Z"
     }
   ],
-  "updatedAt": "2026-12-07T19:04:01.672Z",
+  "updatedAt": "2026-12-08T18:07:02.169Z",
   "isOwnApp": false
 }
