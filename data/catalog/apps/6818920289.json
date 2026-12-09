@@ -79,7 +79,7 @@
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/e8/48/bae8481d-1e96-82e7-f93c-7826356372f7/AppIcon-iOS-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 5,
-  "userRatingCount": 2,
+  "userRatingCount": 1,
   "price": 0,
   "fileSizeBytes": "5972992",
   "contentAdvisoryRating": "4+",
@@ -266,6 +266,6 @@
       "seenAt": "2026-10-15T20:59:52Z"
     }
   ],
-  "updatedAt": "2026-12-08T18:10:04.246Z",
+  "updatedAt": "2026-12-09T20:34:21.072Z",
   "isOwnApp": false
 }

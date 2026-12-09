@@ -19,21 +19,69 @@
         "EN"
       ],
       "subtitle": "Daily word guessing game"
+    },
+    "zh": {
+      "trackName": "WindDown - Daily Word Game",
+      "description": "Wind Down: Daily Word Puzzle.  Relaxing word games for mindful brain training\nEscape daily stress with Wind Down, the calming word puzzle game that combines brain training with mindfulness. Perfect for Wordle fans seeking a more peaceful gaming experience.\n\nWhat Makes Wind Down Special:\nDaily word puzzles in 3 difficulty levels (4, 5, 6 letters)\nMindful design that reduces anxiety and promotes focus\nApple Watch support for quick mental breaks\n\nFeatures That Matter:\nStreak tracking and personal statistics\nMonthly challenge modes with bonus puzzles\nComplete puzzle archive - never miss a day\nOne-tap sharing to compare with friends\n\nPerfect For:\nWord game enthusiasts\nAnyone seeking mindful screen time\nDaily brain training and vocabulary building\nStress relief and mental wellness\n\nDownload free today - no subscription required.\n\nPatent Pending July 1st, 2025",
+      "releaseNotes": "New puzzles and small bug fixes.",
+      "trackViewUrl": "https://apps.apple.com/cn/app/winddown-daily-word-game/id6741785933?uo=4",
+      "formattedPrice": "免费",
+      "sellerName": "Mobile Inspired Solutions LLC",
+      "genres": [
+        "游戏",
+        "字谜"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": ""
+    },
+    "ja": {
+      "trackName": "WindDown - Daily Word Game",
+      "description": "Wind Down: Daily Word Puzzle.  Relaxing word games for mindful brain training\nEscape daily stress with Wind Down, the calming word puzzle game that combines brain training with mindfulness. Perfect for Wordle fans seeking a more peaceful gaming experience.\n\nWhat Makes Wind Down Special:\nDaily word puzzles in 3 difficulty levels (4, 5, 6 letters)\nMindful design that reduces anxiety and promotes focus\nApple Watch support for quick mental breaks\n\nFeatures That Matter:\nStreak tracking and personal statistics\nMonthly challenge modes with bonus puzzles\nComplete puzzle archive - never miss a day\nOne-tap sharing to compare with friends\n\nPerfect For:\nWord game enthusiasts\nAnyone seeking mindful screen time\nDaily brain training and vocabulary building\nStress relief and mental wellness\n\nDownload free today - no subscription required.\n\nPatent Pending July 1st, 2025",
+      "releaseNotes": "New puzzles and small bug fixes.",
+      "trackViewUrl": "https://apps.apple.com/jp/app/winddown-daily-word-game/id6741785933?uo=4",
+      "formattedPrice": "無料",
+      "sellerName": "Mobile Inspired Solutions LLC",
+      "genres": [
+        "ゲーム",
+        "単語"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": ""
+    },
+    "de": {
+      "trackName": "WindDown - Daily Word Game",
+      "description": "Wind Down: Daily Word Puzzle.  Relaxing word games for mindful brain training\nEscape daily stress with Wind Down, the calming word puzzle game that combines brain training with mindfulness. Perfect for Wordle fans seeking a more peaceful gaming experience.\n\nWhat Makes Wind Down Special:\nDaily word puzzles in 3 difficulty levels (4, 5, 6 letters)\nMindful design that reduces anxiety and promotes focus\nApple Watch support for quick mental breaks\n\nFeatures That Matter:\nStreak tracking and personal statistics\nMonthly challenge modes with bonus puzzles\nComplete puzzle archive - never miss a day\nOne-tap sharing to compare with friends\n\nPerfect For:\nWord game enthusiasts\nAnyone seeking mindful screen time\nDaily brain training and vocabulary building\nStress relief and mental wellness\n\nDownload free today - no subscription required.\n\nPatent Pending July 1st, 2025",
+      "releaseNotes": "New puzzles and small bug fixes.",
+      "trackViewUrl": "https://apps.apple.com/de/app/winddown-daily-word-game/id6741785933?uo=4",
+      "formattedPrice": "Gratis",
+      "sellerName": "Mobile Inspired Solutions LLC",
+      "genres": [
+        "Spiele",
+        "Wortspiele"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": ""
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/07/36/be0736cf-8292-3f2a-9b66-83217f643169/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
-  "averageUserRating": 5,
-  "userRatingCount": 8,
+  "averageUserRating": 0,
+  "userRatingCount": 0,
   "price": 0,
   "fileSizeBytes": "19391488",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.6",
   "version": "1.2.4",
-  "currentVersionReleaseDate": "2025-10-02T21:28:09Z",
-  "releaseDate": "2025-02-12T08:00:00Z",
+  "currentVersionReleaseDate": "2026-12-09T08:00:00Z",
+  "releaseDate": "2026-12-09T08:00:00Z",
   "artistId": 1301414701,
   "artistName": "Mobile Inspired Solutions LLC",
-  "artistViewUrl": "https://apps.apple.com/us/developer/mobile-inspired-solutions-llc/id1301414701?uo=4",
+  "artistViewUrl": "https://apps.apple.com/de/developer/mobile-inspired-solutions-llc/id1301414701?uo=4",
   "sellerUrl": "https://mobileinspiredsolutions.com",
   "isGameCenterEnabled": true,
   "supportedDevices": [
@@ -251,6 +299,6 @@
       "seenAt": "2025-10-02T21:28:09Z"
     }
   ],
-  "updatedAt": "2026-12-08T19:09:30.029Z",
+  "updatedAt": "2026-12-09T21:34:39.003Z",
   "isOwnApp": false
 }

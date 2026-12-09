@@ -14,8 +14,8 @@
       "genres": [
         "Games",
         "Simulation",
-        "Entertainment",
-        "Roleplaying"
+        "Roleplaying",
+        "Entertainment"
       ],
       "languageCodesISO2A": [
         "EN",
@@ -42,8 +42,8 @@
       "genres": [
         "ゲーム",
         "シミュレーション",
-        "エンターテインメント",
-        "ロールプレイング"
+        "ロールプレイング",
+        "エンターテインメント"
       ],
       "languageCodesISO2A": [
         "EN",
@@ -70,8 +70,8 @@
       "genres": [
         "Spiele",
         "Simulation",
-        "Unterhaltung",
-        "Rollenspiel"
+        "Rollenspiel",
+        "Unterhaltung"
       ],
       "languageCodesISO2A": [
         "EN",
@@ -89,15 +89,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/32/c2/d932c2d2-cfb2-9af3-cb73-b68258d9c720/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/0c/2e/4d0c2ea8-9c6f-f077-898f-349479c949f0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.18519,
   "userRatingCount": 54,
   "price": 0,
-  "fileSizeBytes": "169096192",
+  "fileSizeBytes": "169165824",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "6.29.1",
-  "currentVersionReleaseDate": "2026-10-10T02:45:12Z",
+  "version": "6.32.1",
+  "currentVersionReleaseDate": "2026-12-08T21:13:39Z",
   "releaseDate": "2011-03-17T03:00:42Z",
   "artistId": 425135293,
   "artistName": "x2line.com LLC",
@@ -242,6 +242,54 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/52/96/275296d4-c8f7-c7d9-eb12-953a4e4810c2/Nono_Duo_Unfolded_screen8.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/f9/3b/80f93b87-39a8-9be3-a7ad-e10b24269096/Nono_Duo_Unfolded_screen26.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/9a/c1/309ac1de-7319-8943-cf85-10d0c3172d08/Nono_Duo_Unfolded_screen16.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/a9/d8/dba9d857-9ad0-9115-c72a-00a6497aa70b/Nono_Duo_Unfolded_screen2.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/f2/c7/72f2c749-d013-c047-6f9a-cd9949f013e6/Nono_Duo_Unfolded_screen12.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/19/78/20197865-3456-384c-949e-a12e57903bf5/Nono_Duo_Unfolded_screen17.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/db/6f/addb6f7c-e9a2-d2bb-52c8-6e55716af588/Nono_Duo_Unfolded_screen19.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/83/bc/b783bc3f-e259-5b51-d0b3-cef89dc46903/ed2b63e2-4bfa-47c2-8c9b-74e37890235a_baby3.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/d9/31/55d93131-be35-87f9-e1d9-725e4f297c26/pr_source.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/0c/83/390c834e-6e90-c211-c84c-c613c5c7ad6c/pr_source.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/26/3a/50263a0d-6939-6fa5-53fa-b11803728b8c/pr_source.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/4f/dc/d44fdcca-fe27-58e7-2d78-d5de1037a9a5/pr_source.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/5d/14/695d14dd-3880-39e9-0871-759a4d81063b/pr_source.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/0d/0c/a10d0c2e-7f0c-9d3b-cb94-169bcad2910c/pr_source.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/9b/a4/e59ba4ba-86e9-2c4c-45dd-9978bfe847aa/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_12-07-2026_at_15.12.55.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/b6/38/cfb63862-950a-ff8a-17ed-efabdbb04bff/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_12-07-2026_at_15.30.57.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/6f/46/2f6f46d9-4e91-60fb-b647-ae93632284ef/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_12-07-2026_at_15.21.11.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/16/a5/8016a5da-1f46-eb6d-b083-59771a6f718e/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_12-07-2026_at_15.22.05.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/c0/ce/fbc0cec6-30f7-493e-9222-80cae113c30f/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_12-07-2026_at_15.14.34.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/a7/b3/d0a7b3d2-03dc-64cd-1ea1-8ca238a2db86/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_12-07-2026_at_15.20.15.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/b3/b9/d9b3b907-95fa-7cc0-122b-893dcde992f3/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_12-07-2026_at_15.22.53.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/03/af/8d03af21-12f1-796f-53bc-be425e824edd/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_12-07-2026_at_15.21.31.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/cf/1d/a8cf1d59-a6a0-f853-8121-a6a550fc34e8/Screenshot_iPad_Pro_13-inch__U0028M5_U0029_12-07-2026_at_15.22.34.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/f4/ec/3ef4ece8-4489-c46c-b0f4-eb7d7e85cc34/Screenshot_iPhone_18_Pro_12-07-2026_at_18.47.17.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/1e/db/ee1edb1a-24bd-84ab-00ca-d100a58e3e01/Screenshot_iPhone_18_Pro_12-07-2026_at_18.50.55.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/c0/e8/10c0e834-d83c-d4b3-d09e-f55684c60afe/Screenshot_iPhone_18_Pro_12-07-2026_at_18.53.22.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/f5/7e/5df57e88-c743-2e9f-3715-bff625611093/Screenshot_iPhone_18_Pro_12-07-2026_at_18.53.01.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/1f/4a/3e1f4a1d-1e93-3553-d117-92fe17e0ed82/Screenshot_iPhone_18_Pro_12-07-2026_at_18.50.47.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/ed/11/eaed11c3-0d09-feed-1385-8480ef222f1e/Screenshot_iPhone_18_Pro_12-07-2026_at_18.54.45.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/cb/a2/77cba284-73bf-68ba-d44f-f5367499e30e/Screenshot_iPhone_18_Pro_12-07-2026_at_18.53.42.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/ae/6f/cbae6f1a-7f5a-7ee6-f376-9463cef8f496/Screenshot_iPhone_18_Pro_12-07-2026_at_18.54.02.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/b1/aa/e6b1aa67-e01b-9a4c-c06d-3cba0e79a29a/Screenshot_iPhone_18_Pro_12-07-2026_at_18.54.26.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/f4/ec/3ef4ece8-4489-c46c-b0f4-eb7d7e85cc34/Screenshot_iPhone_18_Pro_12-07-2026_at_18.47.17.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/1e/db/ee1edb1a-24bd-84ab-00ca-d100a58e3e01/Screenshot_iPhone_18_Pro_12-07-2026_at_18.50.55.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/c0/e8/10c0e834-d83c-d4b3-d09e-f55684c60afe/Screenshot_iPhone_18_Pro_12-07-2026_at_18.53.22.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/f5/7e/5df57e88-c743-2e9f-3715-bff625611093/Screenshot_iPhone_18_Pro_12-07-2026_at_18.53.01.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/1f/4a/3e1f4a1d-1e93-3553-d117-92fe17e0ed82/Screenshot_iPhone_18_Pro_12-07-2026_at_18.50.47.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/ed/11/eaed11c3-0d09-feed-1385-8480ef222f1e/Screenshot_iPhone_18_Pro_12-07-2026_at_18.54.45.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/cb/a2/77cba284-73bf-68ba-d44f-f5367499e30e/Screenshot_iPhone_18_Pro_12-07-2026_at_18.53.42.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/ae/6f/cbae6f1a-7f5a-7ee6-f376-9463cef8f496/Screenshot_iPhone_18_Pro_12-07-2026_at_18.54.02.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/b1/aa/e6b1aa67-e01b-9a4c-c06d-3cba0e79a29a/Screenshot_iPhone_18_Pro_12-07-2026_at_18.54.26.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/83/bc/b783bc3f-e259-5b51-d0b3-cef89dc46903/ed2b63e2-4bfa-47c2-8c9b-74e37890235a_baby3.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/d9/31/55d93131-be35-87f9-e1d9-725e4f297c26/pr_source.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/0c/83/390c834e-6e90-c211-c84c-c613c5c7ad6c/pr_source.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/26/3a/50263a0d-6939-6fa5-53fa-b11803728b8c/pr_source.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/4f/dc/d44fdcca-fe27-58e7-2d78-d5de1037a9a5/pr_source.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/5d/14/695d14dd-3880-39e9-0871-759a4d81063b/pr_source.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/0d/0c/a10d0c2e-7f0c-9d3b-cb94-169bcad2910c/pr_source.png/552x414bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/b0/1c/a5/b01ca5f9-a7bb-5221-c481-d0fd389371d2/ed2b63e2-4bfa-47c2-8c9b-74e37890235a_baby3.png/2732x2048bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/65/a4/a5/65a4a554-1c4e-9aef-fb35-b38dc5fe37b7/pr_source.png/2732x2048bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/bf/41/b1/bf41b179-77f4-b3ae-6760-f945697f314a/pr_source.png/2732x2048bb.png",
@@ -284,6 +332,8 @@
     "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/cd/d4/56/cdd456fe-b83a-2a24-35e4-f5cf2be8a527/pr_source.png/552x414bb.png"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/94/4d/b7944d82-d3da-85b4-e827-f0aa18278408/a3377261-1e71-4125-aece-8457bcd720f8_Simulator_Screen_Shot_-_Apple_Watch_Series_7__U002845mm_U0029_-_2022-12-31_at_23.14.21.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/a8/9d/76a89dc9-901e-28c3-16f3-4104e6457a7c/111fd70f-51a1-40fb-903d-bb5214f4f00e_Simulator_Screen_Shot_-_Apple_Watch_Series_7__U002845mm_U0029_-_2022-12-31_at_23.14.44.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/9b/c7/9d/9bc79d95-eb03-0a37-e20d-1f04df147538/a3377261-1e71-4125-aece-8457bcd720f8_Simulator_Screen_Shot_-_Apple_Watch_Series_7__U002845mm_U0029_-_2022-12-31_at_23.14.21.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/c1/a1/6b/c1a16b54-3f54-c787-b07d-33c3c5d8de10/111fd70f-51a1-40fb-903d-bb5214f4f00e_Simulator_Screen_Shot_-_Apple_Watch_Series_7__U002845mm_U0029_-_2022-12-31_at_23.14.44.png/396x484bb.png"
   ],
@@ -422,8 +472,13 @@
       "version": "6.29.1",
       "releaseNotes": "Welcome to the latest update of Baby Adopter! We made necessary updates to support OS 27. We've addressed issues, implemented fixes, and made additional improvements for an enhanced experience. Stay connected by liking us on Facebook. https://www.facebook.com/baby.adopter\n\nWe regularly release updates featuring improved graphics, animations, and overall gameplay comfort. Additionally, we frequently introduce new items to collections, features, and game locations. Thank you for choosing Baby Adopter!",
       "seenAt": "2026-10-10T02:45:12Z"
+    },
+    {
+      "version": "6.32.1",
+      "releaseNotes": "Welcome to the latest update of Baby Adopter! We made necessary updates to support OS 27. We've addressed issues, implemented fixes, and made additional improvements for an enhanced experience. Stay connected by liking us on Facebook. https://www.facebook.com/baby.adopter\n\nWe regularly release updates featuring improved graphics, animations, and overall gameplay comfort. Additionally, we frequently introduce new items to collections, features, and game locations. Thank you for choosing Baby Adopter!",
+      "seenAt": "2026-12-08T21:13:39Z"
     }
   ],
-  "updatedAt": "2026-12-08T18:52:54.541Z",
+  "updatedAt": "2026-12-09T21:18:08.921Z",
   "isOwnApp": false
 }

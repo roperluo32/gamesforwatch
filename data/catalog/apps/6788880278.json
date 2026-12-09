@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Wrist Racer: Watch Racing",
-      "description": "Wrist Racer is played on Apple Watch; the iPhone app is the companion (garage, store, stats). To test: install both apps — the game runs standalone on the Watch. IAPs are on the iPhone Store screen. A paired Apple Watch (Series 4+, watchOS 9+) is required to experience the core game.",
-      "releaseNotes": "New achievements: endurance runs, score milestones, and coin-collector tiers — 13 new challenges with coin rewards. Already a high scorer? Score tiers you've beaten unlock and pay out automatically on first launch. Plus a new Game Center leaderboard: most achievements earned.",
+      "description": "Dodge traffic and chase your high score in Wrist Racer, a retro arcade racer you play on Apple Watch. Turn the Digital Crown to change lanes and tap Boost when you need a burst of speed.\n\nUse the iPhone companion to pick a car in the Garage, collect daily rewards, browse the Store and check your stats and leaderboards.\n\nRacing requires a paired Apple Watch. Install Wrist Racer on both your iPhone and Apple Watch to play. In-app purchases are available in the iPhone app.",
+      "releaseNotes": "A new first-race tutorial shows how to change lanes with the Digital Crown and where to tap for Boost. The Boost tap area is bigger without covering the road.\n\nClaim the free Azure Roadster on iPhone and select it in the Garage. We’ve also improved the Home and Garage layouts on iPhone Duo and made the Daily Reward easier to reach on iPhone.\n\nThe iPhone companion app is now required for Apple Watch play.",
       "trackViewUrl": "https://apps.apple.com/us/app/wrist-racer-watch-racing/id6788880278?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Luna & Friends Ltd",
@@ -23,8 +23,8 @@
     },
     "ja": {
       "trackName": "Wrist Racer: Watch Racing",
-      "description": "Wrist Racer is played on Apple Watch; the iPhone app is the companion (garage, store, stats). To test: install both apps — the game runs standalone on the Watch. IAPs are on the iPhone Store screen. A paired Apple Watch (Series 4+, watchOS 9+) is required to experience the core game.",
-      "releaseNotes": "New achievements: endurance runs, score milestones, and coin-collector tiers — 13 new challenges with coin rewards. Already a high scorer? Score tiers you've beaten unlock and pay out automatically on first launch. Plus a new Game Center leaderboard: most achievements earned.",
+      "description": "Dodge traffic and chase your high score in Wrist Racer, a retro arcade racer you play on Apple Watch. Turn the Digital Crown to change lanes and tap Boost when you need a burst of speed.\n\nUse the iPhone companion to pick a car in the Garage, collect daily rewards, browse the Store and check your stats and leaderboards.\n\nRacing requires a paired Apple Watch. Install Wrist Racer on both your iPhone and Apple Watch to play. In-app purchases are available in the iPhone app.",
+      "releaseNotes": "A new first-race tutorial shows how to change lanes with the Digital Crown and where to tap for Boost. The Boost tap area is bigger without covering the road.\n\nClaim the free Azure Roadster on iPhone and select it in the Garage. We’ve also improved the Home and Garage layouts on iPhone Duo and made the Daily Reward easier to reach on iPhone.\n\nThe iPhone companion app is now required for Apple Watch play.",
       "trackViewUrl": "https://apps.apple.com/jp/app/wrist-racer-watch-racing/id6788880278?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Luna & Friends Ltd",
@@ -40,8 +40,8 @@
     },
     "de": {
       "trackName": "Wrist Racer: Watch Racing",
-      "description": "Wrist Racer is played on Apple Watch; the iPhone app is the companion (garage, store, stats). To test: install both apps — the game runs standalone on the Watch. IAPs are on the iPhone Store screen. A paired Apple Watch (Series 4+, watchOS 9+) is required to experience the core game.",
-      "releaseNotes": "New achievements: endurance runs, score milestones, and coin-collector tiers — 13 new challenges with coin rewards. Already a high scorer? Score tiers you've beaten unlock and pay out automatically on first launch. Plus a new Game Center leaderboard: most achievements earned.",
+      "description": "Dodge traffic and chase your high score in Wrist Racer, a retro arcade racer you play on Apple Watch. Turn the Digital Crown to change lanes and tap Boost when you need a burst of speed.\n\nUse the iPhone companion to pick a car in the Garage, collect daily rewards, browse the Store and check your stats and leaderboards.\n\nRacing requires a paired Apple Watch. Install Wrist Racer on both your iPhone and Apple Watch to play. In-app purchases are available in the iPhone app.",
+      "releaseNotes": "A new first-race tutorial shows how to change lanes with the Digital Crown and where to tap for Boost. The Boost tap area is bigger without covering the road.\n\nClaim the free Azure Roadster on iPhone and select it in the Garage. We’ve also improved the Home and Garage layouts on iPhone Duo and made the Daily Reward easier to reach on iPhone.\n\nThe iPhone companion app is now required for Apple Watch play.",
       "trackViewUrl": "https://apps.apple.com/de/app/wrist-racer-watch-racing/id6788880278?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Luna & Friends Ltd",
@@ -56,15 +56,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/03/09/ac0309b5-0c44-d6bc-fac4-3a0aeb491970/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/5e/b0/475eb013-2294-c9aa-ede0-082b9ae5fd71/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "22809600",
+  "fileSizeBytes": "23215104",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.6",
-  "version": "1.0.1",
-  "currentVersionReleaseDate": "2026-07-31T01:12:45Z",
+  "version": "1.2",
+  "currentVersionReleaseDate": "2026-12-09T09:15:33Z",
   "releaseDate": "2026-07-14T07:00:00Z",
   "artistId": 6788880280,
   "artistName": "Luna & Friends Ltd",
@@ -239,8 +239,13 @@
       "version": "1.0.1",
       "releaseNotes": "New achievements: endurance runs, score milestones, and coin-collector tiers — 13 new challenges with coin rewards. Already a high scorer? Score tiers you've beaten unlock and pay out automatically on first launch. Plus a new Game Center leaderboard: most achievements earned.",
       "seenAt": "2026-07-31T01:12:45Z"
+    },
+    {
+      "version": "1.2",
+      "releaseNotes": "A new first-race tutorial shows how to change lanes with the Digital Crown and where to tap for Boost. The Boost tap area is bigger without covering the road.\n\nClaim the free Azure Roadster on iPhone and select it in the Garage. We’ve also improved the Home and Garage layouts on iPhone Duo and made the Daily Reward easier to reach on iPhone.\n\nThe iPhone companion app is now required for Apple Watch play.",
+      "seenAt": "2026-12-09T09:15:33Z"
     }
   ],
-  "updatedAt": "2026-12-08T18:57:55.869Z",
+  "updatedAt": "2026-12-09T21:23:10.448Z",
   "isOwnApp": false
 }
