@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Pippet: Watch Pet Game",
       "description": "A tiny pet lives on your wrist.\n\nPippet is a virtual pet made for Apple Watch — not a phone game squeezed onto a\nsmall screen. Glance at your wrist and your pet is there, doing its own thing.\n\nSTROKE IT WITH THE DIGITAL CROWN\nTurn the crown slowly and feel every gentle tick in your wrist — like a purr you\ncan actually feel. Spin fast and it giggles.\n\nYOUR STEPS ARE ITS FOOD\nPippet feeds on your real activity. A good walk keeps your pet full and happy.\nOr lift a treat to its mouth with the crown and watch it chomp.\n\nALWAYS IN VIEW\nPut your pet on your watch face. It changes expression through the day all on\nits own — hungry at noon, curled up asleep at night.\n\nIT GROWS WITH YOU\nHatch a mystery egg, name your pet, and watch it grow through four life stages.\nThree species to discover, each with its own little plant crown.\n\nKIND BY DESIGN\nYour pet never dies. Neglect it and it just naps until you come back — one touch\nwakes it up. No guilt, no punishment. No subscription, no ads, no paid revivals.\nWhen you're ready for a new friend, your old one rests safely in your codex.",
-      "releaseNotes": "• The user can now change the style of the walls in the little house.",
+      "releaseNotes": "• New: house styles! Winter lights is a free holiday gift until 7 January, and the Little palace is here too.",
       "trackViewUrl": "https://apps.apple.com/us/app/pippet-watch-pet-game/id6792042201?uo=4",
       "formattedPrice": "Free",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -54,7 +54,7 @@
     "ja": {
       "trackName": "Pippet：歩いて育てるペット",
       "description": "きみの歩数で育つ、ちいさなドット絵のペット。\n\nPippetはお散歩やワークアウトでおなかいっぱいになる、やさしいバーチャルペット。iPhoneだけでも遊べて、Apple Watchがあれば手首の上でいつもいっしょ。\n\n歩数がごはんになる\n歩いたり、ワークアウトしたり、アクティビティリングを完成させると、ペットはおなかいっぱいでごきげんに。お散歩から小さなたからものを持ち帰ってくることも。\n\n毎日の目標とプレゼント\n歩数・ムーブリング・ワークアウトの3つの目標は、きみのふだんのペースに合わせて決まります。達成するとプレゼント。3つそろえば、新しいおもちゃや服が入った大きなプレゼント！通知もペナルティもありません。\n\nなでて、あそんで\niPhoneでは指で、Apple WatchではDigital Crownでなでなで。くまのぬいぐるみ、太鼓、たこ、シャボン玉、こま — おもちゃで自分からあそびます。ミニゲームは「おやつキャッチ」「ペア」「バブル」。\n\n一匹一匹にちがう性格\nねぼすけ、あそび好き、くいしんぼう、はずかしがり、好奇心旺盛。好きなおやつも、にがてなおやつも、それぞれちがいます。\n\n友だちのおうちへおでかけ\nリンクを送ると、ペットが友だちのおうちに1日遊びにいきます。2匹でボールあそびやダンスも。\n\nやさしい設計\nペットは死にません。お世話を忘れても、眠ってきみを待っているだけ。サブスクなし、広告なし。データはきみのiCloudに保存されます。",
-      "releaseNotes": "• これでユーザーは、小さな家の壁のスタイルを変更できるようになりました。",
+      "releaseNotes": "• 新機能：家のスタイル！「冬のあかり」は1月7日まで無料のプレゼント。「小さな宮殿」も登場。",
       "trackViewUrl": "https://apps.apple.com/jp/app/pippet-%E6%AD%A9%E3%81%84%E3%81%A6%E8%82%B2%E3%81%A6%E3%82%8B%E3%83%9A%E3%83%83%E3%83%88/id6792042201?uo=4",
       "formattedPrice": "無料",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -79,7 +79,7 @@
     "de": {
       "trackName": "Pippet: Watch Pet Game",
       "description": "A tiny pet lives on your wrist.\n\nPippet is a virtual pet made for Apple Watch — not a phone game squeezed onto a\nsmall screen. Glance at your wrist and your pet is there, doing its own thing.\n\nSTROKE IT WITH THE DIGITAL CROWN\nTurn the crown slowly and feel every gentle tick in your wrist — like a purr you\ncan actually feel. Spin fast and it giggles.\n\nYOUR STEPS ARE ITS FOOD\nPippet feeds on your real activity. A good walk keeps your pet full and happy.\nOr lift a treat to its mouth with the crown and watch it chomp.\n\nALWAYS IN VIEW\nPut your pet on your watch face. It changes expression through the day all on\nits own — hungry at noon, curled up asleep at night.\n\nIT GROWS WITH YOU\nHatch a mystery egg, name your pet, and watch it grow through four life stages.\nThree species to discover, each with its own little plant crown.\n\nKIND BY DESIGN\nYour pet never dies. Neglect it and it just naps until you come back — one touch\nwakes it up. No guilt, no punishment. No subscription, no ads, no paid revivals.\nWhen you're ready for a new friend, your old one rests safely in your codex.",
-      "releaseNotes": "• The user can now change the style of the walls in the little house.",
+      "releaseNotes": "• New: house styles! Winter lights is a free holiday gift until 7 January, and the Little palace is here too.",
       "trackViewUrl": "https://apps.apple.com/de/app/pippet-watch-pet-game/id6792042201?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -102,15 +102,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/1b/7a/191b7a98-15de-4b03-25c7-d090e20f8384/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/19/55/29195541-6d3c-e58b-8568-e63d27f34bec/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "15002624",
+  "fileSizeBytes": "16184320",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.10.5",
-  "currentVersionReleaseDate": "2026-12-08T04:59:35Z",
+  "version": "1.11.0",
+  "currentVersionReleaseDate": "2026-12-10T15:18:27Z",
   "releaseDate": "2026-10-30T07:00:00Z",
   "artistId": 6789844568,
   "artistName": "VLADIMIR GONCHARUK",
@@ -276,6 +276,14 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/5b/c3/b15bc391-4666-cedc-7249-43438d983153/05_rare_hatch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/59/0d/ee590d4a-2cf4-0534-d1e0-35422b6ae306/07_streaks.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/ad/c4/26adc439-da6b-4092-99f7-19337c08658e/09_companion.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/70/da/3370da2f-8a69-4a1c-04c9-9b124d34d53f/01_bricks_bedroom.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/14/05/161405f0-6114-e019-2bbb-83b2357e6c95/02_palace.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/39/82/d939821b-b635-ba25-b6ce-daae3a606d9e/17_winter_cabin.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/9d/2f/e99d2fbf-26ac-1954-ff23-8cf8593ad97d/07_visits.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/97/8b/86978bca-b84d-1bef-d627-780164ac2997/06_bubbles.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/5d/25/695d25bc-cdb6-3e5e-8a85-94f17b1d05c8/04_goals.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/c6/01/f7c60106-11db-20ba-4f8f-daf8d1c0cd5b/20_pips_house.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/cb/c6/e6cbc67e-dad1-0cce-221e-9718a54f477f/16_seaside_looks.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/0a/f9/d00af9d4-8bcf-7388-47a6-176daf9e20f2/17_winter_cabin.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/4a/c0/4f4ac023-bded-d27e-14c4-626991f9e4c3/20_pips_house.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/66/df/8c66df4d-ddbc-d486-f6d4-8c4921d4363a/04_goals.png/320x480bb.jpg",
@@ -489,6 +497,8 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/18/0f/fa180f02-6ec8-078e-2d0a-4a158f8d0a21/19_winter_watch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/c2/31/66c2319f-0dbb-8929-aade-aca7d712c28c/12_bubbles_watch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/af/82/2caf82a8-4593-32ce-30c1-63c1a20ba44a/18_seaside_watch.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/83/55/d68355e5-be9b-1627-d649-171ef1c750c5/19_winter_watch.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/4b/d0/d44bd02d-244a-ecee-0521-319ef0a7a5cb/18_seaside_watch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/4d/7f/1c4d7f85-b27b-1d82-4de9-582c459d8db5/19_winter_watch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/a2/a3/3ea2a34c-9f18-87b5-2a24-491491726ddd/10_bubbles_watch.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/7b/18/ab7b1885-d62d-f77f-76d8-2bae31ed2c14/18_seaside_watch.png/320x480bb.jpg",
@@ -654,8 +664,13 @@
       "version": "1.10.5",
       "releaseNotes": "• The user can now change the style of the walls in the little house.",
       "seenAt": "2026-12-08T04:59:35Z"
+    },
+    {
+      "version": "1.11.0",
+      "releaseNotes": "• New: house styles! Winter lights is a free holiday gift until 7 January, and the Little palace is here too.",
+      "seenAt": "2026-12-10T15:18:27Z"
     }
   ],
-  "updatedAt": "2026-12-09T21:09:09.395Z",
+  "updatedAt": "2026-12-10T23:02:16.276Z",
   "isOwnApp": false
 }

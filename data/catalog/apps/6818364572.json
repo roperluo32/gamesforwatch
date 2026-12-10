@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Casus Terrae: Watch Shooter",
       "description": "Gameplay requires Apple Watch. Use the free iPhone companion to customize your ship in a 3D hangar, track your progress, and revisit the story. You don't play the game on iPhone or iPad.\n\nFree to download. One Full Game purchase unlocks the whole Watch game: all ten campaign levels, Endless and online co-op. Everyone who already has the game keeps all of it. Earn bonus Salvage based on your grade when you clear a level, then spend it on optional boosts for the next one.\n\nPreview paints and effects, then send your choice to the paired Watch. Service and Arctic starter paints are included; other cosmetics use Salvage earned in play. Follow your next reward, review campaign and Endless results, and revisit unlocked comics and English voice recordings with translated transcripts. No ads or subscriptions.\n\nGameplay requires a compatible Apple Watch with watchOS 27 or later; the iPhone companion requires iOS 27 or later. Personal Watch sync uses its paired iPhone. iPad does not pair with or directly sync a Watch. Online co-op and public scores require internet.",
-      "releaseNotes": "This winter, Level 1 is your choice: fly the snowy Frozen River or the classic Riverlands. Pick when you start a New Game, or switch anytime in Settings › Winter Level 1. Same level, same scores.",
+      "releaseNotes": "The original title screen art is back on Apple Watch. With Share Anonymous Stats on, the game now also counts, anonymously, how unlock attempts end, so we can find and fix purchase problems.",
       "trackViewUrl": "https://apps.apple.com/us/app/casus-terrae-watch-shooter/id6818364572?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Really Real Games LLC",
@@ -31,7 +31,7 @@
     "ja": {
       "trackName": "Casus Terrae 腕時計シューティング",
       "description": "プレイにはApple Watchが必要です。無料のiPhoneコンパニオンアプリでは、3Dハンガーで機体をカスタマイズしたり、進行状況を確認したり、ストーリーを振り返ったりできます。iPhoneやiPadではゲームをプレイできません。\n\nダウンロード無料。フルゲームを1回購入すると、Apple Watchのゲームのすべてを遊べます：キャンペーン全10ステージ、エンドレスモード、オンライン協力プレイ。すでにゲームをお持ちの方は、すべてのコンテンツを引き続き利用できます。レベルをクリアすると、評価に応じてサルベージが追加され、次のレベルで使える任意の強化と交換できます。\n\n塗装やエフェクトをプレビューして、ペアリングしたWatchに送信。初期塗装のServiceとArcticは付属し、その他の外観はゲームで獲得した資源で入手できます。次の目標や戦績を確認し、解放済みのコミックや翻訳テキスト付き英語音声を楽しめます。広告・サブスクリプションはありません。\n\nプレイにはwatchOS 27以降に対応したApple Watch、iPhoneアプリにはiOS 27以降が必要です。個人のWatchデータの同期にはペアリングしたiPhoneを使用します。iPadはWatchと直接ペアリング・同期しません。オンライン機能にはインターネット接続が必要です。",
-      "releaseNotes": "この冬、レベル1は選べます。雪の「凍てつく川」か、定番の「リヴァーランド」か。ニューゲーム開始時に選ぶか、設定の「冬のレベル1」でいつでも切り替えられます。レベルもスコアも同じです。",
+      "releaseNotes": "Apple Watchのタイトル画面が元のアートに戻りました。「匿名の統計を共有」がオンの場合、ロック解除の試みがどう終わったかも匿名で集計し、購入の問題を見つけて直せるようにしました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/casus-terrae-%E8%85%95%E6%99%82%E8%A8%88%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0/id6818364572?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Really Real Games LLC",
@@ -55,7 +55,7 @@
     "de": {
       "trackName": "Casus Terrae",
       "description": "Zum Spielen brauchst du eine Apple Watch. In der kostenlosen iPhone-Begleit-App kannst du dein Schiff im 3D-Hangar gestalten, deinen Fortschritt verfolgen und die Geschichte erneut erleben. Auf iPhone und iPad selbst kannst du nicht spielen.\n\nKostenlos laden. Ein Kauf der Vollversion schaltet das ganze Watch-Spiel frei: alle zehn Kampagnenlevel, den Endlosmodus und den Online-Koop. Wer das Spiel schon hat, behält alles. Für abgeschlossene Level erhältst du je nach Bewertung zusätzliches Bergungsgut, das du für optionale Boni im nächsten Level einsetzen kannst.\n\nSieh dir Lackierungen und Effekte an und sende deine Auswahl an die gekoppelte Watch. Die Startlackierungen Service und Arctic sind enthalten; weitere kosmetische Extras erhältst du mit erspielten Ressourcen. Verfolge dein nächstes Ziel, prüfe Ergebnisse und entdecke freigeschaltete Comics sowie englische Sprachaufnahmen mit übersetzten Texten. Keine Werbung und keine Abonnements.\n\nZum Spielen brauchst du eine mit watchOS 27 oder neuer kompatible Apple Watch; die iPhone-App benötigt iOS 27 oder neuer. Persönliche Watch-Daten werden über das gekoppelte iPhone synchronisiert. Das iPad koppelt und synchronisiert sich nicht direkt mit der Watch. Online-Funktionen benötigen Internet.",
-      "releaseNotes": "Diesen Winter wählst du Level 1: den verschneiten Gefrorenen Fluss oder das klassische Flussland. Wähle beim Start eines neuen Spiels oder wechsle jederzeit unter Einstellungen › Winter-Level 1. Gleiches Level, gleiche Punkte.",
+      "releaseNotes": "Das ursprüngliche Titelbild ist zurück auf der Apple Watch. Mit „Anonyme Statistiken teilen“ zählt das Spiel jetzt auch anonym, wie Freischaltversuche enden, damit wir Kaufprobleme finden und beheben können.",
       "trackViewUrl": "https://apps.apple.com/de/app/casus-terrae/id6818364572?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Really Real Games LLC",
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/be/90/15be9009-5b2d-9eaf-1d70-ad47760f6a0b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/f3/72/a0f3729d-3423-2a20-8c12-88e0062065e6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "151204864",
+  "fileSizeBytes": "151397376",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "27.0",
-  "version": "1.3.2",
-  "currentVersionReleaseDate": "2026-12-09T09:34:08Z",
+  "version": "1.3.3",
+  "currentVersionReleaseDate": "2026-12-10T07:23:48Z",
   "releaseDate": "2026-10-29T07:00:00Z",
   "artistId": 6818364574,
   "artistName": "Really Real Games LLC",
@@ -710,8 +710,13 @@
       "version": "1.3.2",
       "releaseNotes": "This winter, Level 1 is your choice: fly the snowy Frozen River or the classic Riverlands. Pick when you start a New Game, or switch anytime in Settings › Winter Level 1. Same level, same scores.",
       "seenAt": "2026-12-09T09:34:08Z"
+    },
+    {
+      "version": "1.3.3",
+      "releaseNotes": "The original title screen art is back on Apple Watch. With Share Anonymous Stats on, the game now also counts, anonymously, how unlock attempts end, so we can find and fix purchase problems.",
+      "seenAt": "2026-12-10T07:23:48Z"
     }
   ],
-  "updatedAt": "2026-12-09T21:09:17.744Z",
+  "updatedAt": "2026-12-10T23:01:29.790Z",
   "isOwnApp": false
 }

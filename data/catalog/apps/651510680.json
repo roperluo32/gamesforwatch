@@ -95,15 +95,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/fb/ec/a8fbec83-017f-1d04-0dfe-441cf6ebac34/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/43/21/0d4321ac-a19d-6487-c0ec-12622399c0d5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
   "averageUserRating": 4.28352,
   "userRatingCount": 1626,
   "price": 0,
-  "fileSizeBytes": "514770944",
+  "fileSizeBytes": "519575552",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "3.398.4",
-  "currentVersionReleaseDate": "2026-12-03T22:52:35Z",
+  "version": "3.399.0",
+  "currentVersionReleaseDate": "2026-12-09T18:53:11Z",
   "releaseDate": "2013-10-26T22:12:29Z",
   "artistId": 286461525,
   "artistName": "Etermax",
@@ -657,8 +657,13 @@
       "version": "3.398.4",
       "releaseNotes": "Treat yourself!\nGrab a limited-time pack with coins, credits, and cards to give your collection a boost.\n\nPlus bug fixes and performance improvements to keep the fun going!",
       "seenAt": "2026-12-03T22:52:35Z"
+    },
+    {
+      "version": "3.399.0",
+      "releaseNotes": "Treat yourself!\nGrab a limited-time pack with coins, credits, and cards to give your collection a boost.\n\nPlus bug fixes and performance improvements to keep the fun going!",
+      "seenAt": "2026-12-09T18:53:11Z"
     }
   ],
-  "updatedAt": "2026-12-09T20:31:07.836Z",
+  "updatedAt": "2026-12-10T22:24:08.568Z",
   "isOwnApp": false
 }

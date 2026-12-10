@@ -51,6 +51,22 @@
         "EN"
       ],
       "subtitle": ""
+    },
+    "de": {
+      "trackName": "PrismFlow: Blok Bulmaca Oyunu",
+      "description": "Renkleri serbest bırakın, zihninizi özgürleştirin.\n\nPrismFlow Blok Bulmacası, kısa seanslarda veya uzun serilerde oynayabileceğiniz sakin ve renkli bir blok bulmacasıdır. Parçaları tahtaya sürükleyin, satırları ve sütunları doldurun ve temizlenmelerini izleyin — basit kurallar, yüksek puanlama.\n\nNASIL OYNANIR\n• Tepside üç blok şekli belirir — her birini 8x8 tahtaya sürükleyin\n• Satırları veya sütunları tamamlayarak temizleyin ve puan kazanın\n• Kombolar oluşturmak ve puanınızı yükseltmek için zincirleme temizlemeler yapın\n• Üç parçadan hiçbiri uymadığında oyun biter — en iyi skorunuzu geçebilir misiniz?\n\nÖZELLİKLER\n• Tek elle oynanmaya uygun, akıcı sürükle ve bırak kontrolleri\n• Parlak bloklar, tatmin edici temizlemeler ve kombo geri bildirimi\n• Küresel liderlik tablosu — dünya çapındaki oyuncularla yarışın\n• Günlük seri hatırlatıcıları (isteğe bağlı)\n• Çoklu dil desteği\n• İstediğiniz zaman çevrimdışı oynayın; bulut senkronizasyonu ve liderlik tablosu için giriş yapın\n\nÜCRETSİZ OYNAYIN\nPrismFlow, isteğe bağlı reklamlarla ücretsizdir. Uygulama içi satın alma yoluyla reklamları kaldırabilir veya devam jetonları satın alabilirsiniz. Oynamak için hesap gerekmez.\n\nHemen indirin ve kendi tarzınızı bulun.\n\nPRISMFLOW PLUS (isteğe bağlı abonelik)\nReklamsız oyun, her gün 100 elmas ve 1 devam jetonu. Yıllık plan 7 gün ücretsiz denemeyle başlar; aylık plan da vardır. Ödeme, satın alım onayında Apple Hesabınızdan alınır. Abonelik, dönem bitiminden en az 24 saat önce iptal edilmezse otomatik yenilenir. Aboneliği Ayarlar > Apple Hesabı > Abonelikler bölümünden yönetebilir veya iptal edebilirsiniz.\n\nKullanım Koşulları (EULA): https://prismflow-ec386.web.app/terms\nGizlilik Politikası: https://prismflow-ec386.web.app/privacy",
+      "releaseNotes": "Yıldızlı ve ödüllü yeni bölüm sonu ekranı. Yolculuk haritası artık aşağıdan yukarı: sıradaki bölüm hep önünde. Günün Hazinesi: tahtayı çöz, elmas kazan; hafta boyunca ödül büyür. Kutular, bomba blokları ve Renk Patlat. Tek Renk Kolay Mod, ana sayfada reklam bandı yok, daha akıcı ve hızlı oyun.\n\nÖdüllü videolar iyileştirildi: kazanılan ödüller güvenilir şekilde verilir ve reklamların üst üste açılması önlenir.",
+      "trackViewUrl": "https://apps.apple.com/de/app/prismflow-blok-bulmaca-oyunu/id6784841022?uo=4",
+      "formattedPrice": "Gratis",
+      "sellerName": "Beytullah Ozer",
+      "genres": [
+        "Spiele",
+        "Puzzle"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": ""
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/7e/6d/ec7e6dd2-4ba9-0e93-354d-6495607b2fee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
@@ -65,7 +81,7 @@
   "releaseDate": "2026-07-06T07:00:00Z",
   "artistId": 6784841024,
   "artistName": "Beytullah Ozer",
-  "artistViewUrl": "https://apps.apple.com/jp/developer/beytullah-ozer/id6784841024?uo=4",
+  "artistViewUrl": "https://apps.apple.com/de/developer/beytullah-ozer/id6784841024?uo=4",
   "sellerUrl": "https://prismflow-ec386.web.app",
   "isGameCenterEnabled": true,
   "supportedDevices": [
@@ -474,6 +490,6 @@
       "seenAt": "2026-12-08T20:42:27Z"
     }
   ],
-  "updatedAt": "2026-12-09T21:10:34.678Z",
+  "updatedAt": "2026-12-10T23:01:51.240Z",
   "isOwnApp": false
 }

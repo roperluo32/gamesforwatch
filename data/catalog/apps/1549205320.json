@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Alien Breakout",
-      "description": "**Alien Breakout – Classic Breakout with an Alien Twist!**\nDefend against waves of invading aliens in this action-packed twist on the classic Breakout game! Slide your shield to bounce shots back at the aliens—but watch out, they fight back!\n\n**Play anywhere** on your iPad, iPhone, iPhone Duo or Apple Watch!\n\n- Intuitive controls using the Digital Crown or touchscreen.\n- Exciting power-ups to boost your defenses.\n- Multiple difficulty levels for players of all skills.\n\n**Bounce. Defend. Destroy!**",
-      "releaseNotes": "New story, and new levels!",
+      "description": "**Alien Breakout – Classic Breakout with an Alien Twist!**\nDefend against waves of invading aliens in this action-packed twist on the classic Breakout game! Slide your shield to bounce shots back at the aliens—but watch out, they fight back!\n\n**Play anywhere** on your iPad, iPhone, iPhone Duo, Mac or Apple Watch!\n\n- Intuitive controls using the Digital Crown or touchscreen.\n- Exciting power-ups to boost your defenses.\n- Multiple difficulty levels for players of all skills.\n\n**Bounce. Defend. Destroy!**",
+      "releaseNotes": "Supports iOS 17.",
       "trackViewUrl": "https://apps.apple.com/us/app/alien-breakout/id1549205320?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "Thye Chean Lim",
@@ -27,8 +27,8 @@
     },
     "ja": {
       "trackName": "Alien Breakout",
-      "description": "**『Alien Breakout』 – 名作ブロック崩しにエイリアンの要素をプラス！**\n次々と襲来するエイリアンから身を守れ！名作ブロック崩しをベースにした、アクション満載のゲームが登場。シールドをスライドさせて攻撃を跳ね返し、エイリアンに反撃しよう。ただし、相手も黙ってはいないぞ！\n\niPad、iPhone、iPhone Duo、Apple Watchなど、**どこでもプレイ可能！**\n\n- デジタルクラウンやタッチスクリーンを使った直感的な操作。\n- 防御を強化する、刺激的なパワーアップアイテム。\n- 初心者から上級者まで楽しめる、多彩な難易度設定。\n\n**跳ね返せ。守り抜け。そして撃破せよ！**",
-      "releaseNotes": "新しいストーリー、そして新しいレベル！",
+      "description": "**『Alien Breakout』 – 名作ブロック崩しにエイリアンの要素をプラス！**\n次々と襲来するエイリアンから身を守れ！名作ブロック崩しをベースにした、アクション満載のゲームが登場。シールドをスライドさせて攻撃を跳ね返し、エイリアンに反撃しよう。ただし、相手も黙ってはいないぞ！\n\niPad、iPhone、iPhone Duo、Mac、Apple Watchなど、**どこでもプレイ可能！**\n\n- デジタルクラウンやタッチスクリーンを使った直感的な操作。\n- 防御を強化する、刺激的なパワーアップアイテム。\n- 初心者から上級者まで楽しめる、多彩な難易度設定。\n\n**跳ね返せ。守り抜け。そして撃破せよ！**",
+      "releaseNotes": "iOS 17に対応。",
       "trackViewUrl": "https://apps.apple.com/jp/app/alien-breakout/id1549205320?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "Thye Chean Lim",
@@ -48,8 +48,8 @@
     },
     "de": {
       "trackName": "Alien Breakout",
-      "description": "**Alien Breakout – Classic Breakout with an Alien Twist!**\nDefend against waves of invading aliens in this action-packed twist on the classic Breakout game! Slide your shield to bounce shots back at the aliens—but watch out, they fight back!\n\n**Play anywhere** on your iPad, iPhone, iPhone Duo or Apple Watch!\n\n- Intuitive controls using the Digital Crown or touchscreen.\n- Exciting power-ups to boost your defenses.\n- Multiple difficulty levels for players of all skills.\n\n**Bounce. Defend. Destroy!**",
-      "releaseNotes": "New story, and new levels!",
+      "description": "**Alien Breakout – Classic Breakout with an Alien Twist!**\nDefend against waves of invading aliens in this action-packed twist on the classic Breakout game! Slide your shield to bounce shots back at the aliens—but watch out, they fight back!\n\n**Play anywhere** on your iPad, iPhone, iPhone Duo, Mac or Apple Watch!\n\n- Intuitive controls using the Digital Crown or touchscreen.\n- Exciting power-ups to boost your defenses.\n- Multiple difficulty levels for players of all skills.\n\n**Bounce. Defend. Destroy!**",
+      "releaseNotes": "Supports iOS 17.",
       "trackViewUrl": "https://apps.apple.com/de/app/alien-breakout/id1549205320?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "Thye Chean Lim",
@@ -89,15 +89,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/e0/a4/78e0a4be-b379-7051-14f1-ddd243d89776/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/ee/23/78ee2312-bd4e-50e5-46e0-554e7bc7f00a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
   "fileSizeBytes": "32623616",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "18.0",
-  "version": "5.0",
-  "currentVersionReleaseDate": "2026-12-03T12:54:31Z",
+  "minimumOsVersion": "17",
+  "version": "5.1",
+  "currentVersionReleaseDate": "2026-12-10T20:41:07Z",
   "releaseDate": "2021-01-19T08:00:00Z",
   "artistId": 302652687,
   "artistName": "Virtual GS",
@@ -616,8 +616,13 @@
       "version": "5.0",
       "releaseNotes": "New story, and new levels!",
       "seenAt": "2026-12-03T12:54:31Z"
+    },
+    {
+      "version": "5.1",
+      "releaseNotes": "Supports iOS 17.",
+      "seenAt": "2026-12-10T20:41:07Z"
     }
   ],
-  "updatedAt": "2026-12-09T20:53:50.139Z",
+  "updatedAt": "2026-12-10T22:46:26.582Z",
   "isOwnApp": false
 }
