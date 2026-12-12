@@ -6,7 +6,7 @@
   "locales": {
     "en": {
       "trackName": "Chess.com - Play and Learn",
-      "description": "Play chess lessons online with over 290 million players from around the world!\n\nChess is known as the best strategy board game in the world!\n\nEnjoy unlimited 3D offline pocket chess games and improve your chess rating with 1,000,000+ puzzles, more than 20 million chess games a day, lessons, and over 100 powerful bot opponents. Unlock your inner chess master today!\n\nPLAY CHESS ONLINE:\n- 2 Player online chess mode is entirely free to enjoy with your friends.\n- Join tournaments with players online or friends and become a master.\n- Play games in real-time from one minute per game to 30 minutes or longer with friends.\n- Review your strategy and game lessons and lay out daily correspondence in online chess.\n- Play exciting chess variants in our app: chess960 (Fischer-Random), blitz chess, puzzle rush, bullet chess, puzzle battle, or blindfold.\n\nCHESS PUZZLES:\n- Enjoy 1,000,000 + unique puzzles.\n- Rated mode automatically adjusts to your skill level to help you improve.\n- Race the clock with a timer to beat your high score in Puzzle Rush.\n- Practice puzzles with specific themes in this strategy board game (checkmate in 1, in 2, in 3, blindfold, endgames, fork, skewer, sacrifice, timer, etc.)\n\nCHESS LESSONS:\n- Hundreds of quality chess lessons and online videos made by masters (Learn and practice your skills with chess problems)\n- Interactive puzzles tutorials with tips and game recommendations.\n- Learn all the chess rules and strategies in a step-by-step lesson plan (opening, endgame...)\n\nCHESS COACHING:\n- Learn from helpful and immersive visual chess coach lessons.\n- Review your games with the coach and learn the strategy of the board game for every move.\n- Play games with the coach, who will guide you through the fundamentals move by move and provide helpful hints as you play.\n\nPLAY CHESS ONLINE AGAINST THE COMPUTER:\n- Choose the level of computer opponent you want to play and set a timer.\n- Analyze your chess games offline and learn to see where you went wrong and how you can improve.\n\nCHESS COMMUNITY:\n- Join a community of more than 200M online chess players. Find friends! \n- More than 20M games played each day.\n- Compete to get your own rating and try to join the best player online chess leaderboards against other players.\n- Watch the most popular superstars: Hikaru, GothamChess, or Magnus!\n\n ... and MUCH MORE:\n- Play chess games offline against the computer and the clock with a timer.\n- Articles by the best coaches and masters.\n- Explore openings like Queen´s Gambit or Sicilian Defense.\n- Challenge and play with your friends in an online chess game.\n- Choose from 20+ board themes and 3D pieces.\n- Get in-depth performance stats about your games, puzzles, and lessons.\n\nPlaying pocket chess online has never been so easy!\nChess.com is the place to play chess games online with your friends and other players!\n\nShare your suggestions and comments. Our support team is happy to help you 24 hours a day, 365 days a year!\n\nABOUT CHESS.COM:\nChess.com was created by chess players and people who love chess! \nTeam: http://www.chess.com/about",
+      "description": "Play chess lessons online with over 300 million players from around the world!\n\nChess is known as the best strategy board game in the world!\n\nEnjoy unlimited 3D offline pocket chess games and improve your chess rating with 1,000,000+ puzzles, more than 20 million chess games a day, lessons, and over 100 powerful bot opponents. Unlock your inner chess master today!\n\nPLAY CHESS ONLINE:\n- 2 Player online chess mode is entirely free to enjoy with your friends.\n- Join tournaments with players online or friends and become a master.\n- Play games in real-time from one minute per game to 30 minutes or longer with friends.\n- Review your strategy and game lessons and lay out daily correspondence in online chess.\n- Play exciting chess variants in our app: chess960 (Fischer-Random), blitz chess, puzzle rush, bullet chess, puzzle battle, or blindfold.\n\nCHESS PUZZLES:\n- Enjoy 1,000,000 + unique puzzles.\n- Rated mode automatically adjusts to your skill level to help you improve.\n- Race the clock with a timer to beat your high score in Puzzle Rush.\n- Practice puzzles with specific themes in this strategy board game (checkmate in 1, in 2, in 3, blindfold, endgames, fork, skewer, sacrifice, timer, etc.)\n\nCHESS LESSONS:\n- Hundreds of quality chess lessons and online videos made by masters (Learn and practice your skills with chess problems)\n- Interactive puzzles tutorials with tips and game recommendations.\n- Learn all the chess rules and strategies in a step-by-step lesson plan (opening, endgame...)\n\nCHESS COACHING:\n- Learn from helpful and immersive visual chess coach lessons.\n- Review your games with the coach and learn the strategy of the board game for every move.\n- Play games with the coach, who will guide you through the fundamentals move by move and provide helpful hints as you play.\n\nPLAY CHESS ONLINE AGAINST THE COMPUTER:\n- Choose the level of computer opponent you want to play and set a timer.\n- Analyze your chess games offline and learn to see where you went wrong and how you can improve.\n\nCHESS COMMUNITY:\n- Join a community of more than 200M online chess players. Find friends! \n- More than 20M games played each day.\n- Compete to get your own rating and try to join the best player online chess leaderboards against other players.\n- Watch the most popular superstars: Hikaru, GothamChess, or Magnus!\n\n ... and MUCH MORE:\n- Play chess games offline against the computer and the clock with a timer.\n- Articles by the best coaches and masters.\n- Explore openings like Queen´s Gambit or Sicilian Defense.\n- Challenge and play with your friends in an online chess game.\n- Choose from 20+ board themes and 3D pieces.\n- Get in-depth performance stats about your games, puzzles, and lessons.\n\nPlaying pocket chess online has never been so easy!\nChess.com is the place to play chess games online with your friends and other players!\n\nShare your suggestions and comments. Our support team is happy to help you 24 hours a day, 365 days a year!\n\nABOUT CHESS.COM:\nChess.com was created by chess players and people who love chess! \nTeam: http://www.chess.com/about",
       "releaseNotes": "Hi chess fans! Today's new version improves app quality, removing a couple of bugs that could cause the app to crash. We hope you enjoy it! Thank you.",
       "trackViewUrl": "https://apps.apple.com/us/app/chess-com-play-and-learn/id329218549?uo=4",
       "formattedPrice": "Free",
@@ -212,15 +212,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/60/e7/da60e745-7580-cfef-2a50-aca8545afa56/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-  "averageUserRating": 4.73048,
-  "userRatingCount": 115283,
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/3f/46/bb3f460a-584c-323f-f054-cf0a05dc8adc/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+  "averageUserRating": 4.73064,
+  "userRatingCount": 115656,
   "price": 0,
-  "fileSizeBytes": "491947008",
+  "fileSizeBytes": "491942912",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "4.10.42",
-  "currentVersionReleaseDate": "2026-12-10T02:15:43Z",
+  "version": "4.10.43",
+  "currentVersionReleaseDate": "2026-12-11T12:08:38Z",
   "releaseDate": "2009-10-29T03:18:55Z",
   "artistId": 329218552,
   "artistName": "Chess.com",
@@ -430,6 +430,22 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/c9/e6/b4c9e6ca-0bcf-4e9a-f894-6f67114a4675/65455885-be2e-4241-a0fe-0c24edc1240f_stats_tablet.png/552x414bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/b7/67/8eb767fe-de79-d633-61eb-eac9d9e8cf24/ffe1aab5-a67a-442e-bb19-aa5000376dd3_style_tablet.png/552x414bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/f6/a8/4af6a80e-cbba-43af-2d51-c686add4ccfd/50766efa-dbef-4b44-b5e2-4472dffd7ada_tournaments_tablet.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/6e/65/f46e6532-6907-499a-b295-e3e391c6a63c/app_screenshot_1320x2868_1_cover_ribbon.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/d2/20/bdd220fc-788f-17b6-0a48-bfe1d5730ea5/app_screenshot_1320x2868_2_EN.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/e4/bb/36e4bba1-e6d0-47ac-c026-1461c7fcf336/app_screenshot_1320x2868_3_EN.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/a7/93/75a79310-c607-e8c5-0f9f-248e265ad0a1/app_screenshot_1320x2868_4_lessons__U00281_U0029.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/f9/e4/23f9e437-34e2-fd7f-b570-2b27401b8a58/app_screenshot_1320x2868_5_EN.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/05/e0/7705e0d1-14fe-850c-51d8-b29c85dff874/app_screenshot_1320x2868_6_EN.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/db/c6/5ddbc6bf-d4bb-2c1e-d169-fc109f1af0e0/app_screenshot_1320x2868_7_EN.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/64/6a/f4646ae8-bcb4-ab5e-f83e-d4103926e43d/app_screenshot_1320x2868_8_EN__U00281_U0029.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/ab/f7/d8abf743-4d71-107d-3bc5-329ce1244c0e/app_screenshot_2732x2048_1_cover_ribbon.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/11/e8/e211e831-f185-de72-b468-b3b05c18f1fd/app_screenshot_2732x2048_2_play.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/7f/78/097f7879-b630-961d-dfe2-151b46f7eed3/app_screenshot_2732x2048_3_puzzles.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/ca/42/adca428d-be8e-e88b-7fcb-aa25a288ac68/app_screenshot_2732x2048_4_lessons.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/62/d6/1362d606-56a6-d603-443b-a6f9b02c5ad8/app_screenshot_2732x2048_5_review.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/f1/83/dbf1834f-1d65-5e29-5cba-497d12ceff97/app_screenshot_2732x2048_6_friends.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/73/cd/1773cd4e-b56b-fac7-8df0-b8c3dcb20ff9/app_screenshot_2732x2048_7_stats.png/552x414bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/3b/c5/2c3bc5ca-5258-14f3-2a52-59e9246fc854/app_screenshot_2732x2048_8_bots.png/552x414bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/1f/ae/801fae87-1291-259a-7983-a997bdd560e8/app_screenshot_1320x2868_1_cover_ribbon.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/23/46/1b23464d-2fb1-9dc0-0a45-79b42dad3ff1/app_screenshot_1320x2868_2_EN.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/2f/aa/282faa9b-9fa9-2f05-a821-eaf60e8a4e31/app_screenshot_1320x2868_3_EN.png/320x480bb.jpg",
@@ -888,8 +904,13 @@
       "version": "4.10.42",
       "releaseNotes": "Hi chess fans! Today's new version improves app quality, removing a couple of bugs that could cause the app to crash. We hope you enjoy it! Thank you.",
       "seenAt": "2026-12-10T02:15:43Z"
+    },
+    {
+      "version": "4.10.43",
+      "releaseNotes": "Hi chess fans! Today's new version improves app quality, removing a couple of bugs that could cause the app to crash. We hope you enjoy it! Thank you.",
+      "seenAt": "2026-12-11T12:08:38Z"
     }
   ],
-  "updatedAt": "2026-12-10T23:03:39.003Z",
+  "updatedAt": "2026-12-11T23:53:58.691Z",
   "isOwnApp": false
 }

@@ -7,7 +7,7 @@
     "en": {
       "trackName": "NeonFlip: Space Reversi",
       "description": "Experience classic Reversi reimagined in a futuristic cosmic adventure! \nCommand your fleet, outsmart your opponents, and turn the tide of battle with every strategic move.\n\nChallenge a friend or test your skills against the AI with three difficulty levels.\nConquer the galaxy on iPhone (including Duo), iPad, and Apple Watch. Supports multiple languages.",
-      "releaseNotes": "Improved Apple Watch version, settings now retrieved from iPhone.\nDial down AI smartness to make the game more fun.",
+      "releaseNotes": "Supports iOS 17.",
       "trackViewUrl": "https://apps.apple.com/us/app/neonflip-space-reversi/id6761420728?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "Thye Chean Lim",
@@ -29,7 +29,7 @@
     "ja": {
       "trackName": "NeonFlip: Reversi Game",
       "description": "近未来の宇宙を舞台にしたリバーシゲームで、銀河の覇権を懸けて戦おう！\niPad、iPhone（Duoを含む）、Apple Watchで艦隊を指揮し、銀河を征服せよ。\n\n友達と対戦したり、3段階の難易度から選べるAIと戦ったりすることができます。多言語対応！",
-      "releaseNotes": "Apple Watch版を改善し、設定をiPhoneから取得するようにしました。\nAIの賢さを少し抑え、ゲームをより楽しめるように調整しました。",
+      "releaseNotes": "iOS 17に対応しています。",
       "trackViewUrl": "https://apps.apple.com/jp/app/neonflip-reversi-game/id6761420728?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "Thye Chean Lim",
@@ -51,7 +51,7 @@
     "de": {
       "trackName": "NeonFlip: Reversi Game",
       "description": "Kämpfe um die galaktische Vorherrschaft in einem futuristischen Reversi-Spiel im Weltraum-Setting!\nBefehlige deine Flotte und erobere die Galaxie – auf iPad, iPhone (einschließlich Duo-Modus) und Apple Watch.\n\nFordere einen Freund heraus oder tritt gegen die KI an, die über drei Schwierigkeitsgrade verfügt. Unterstützt mehrere Sprachen!",
-      "releaseNotes": "Verbesserte Apple-Watch-Version; Einstellungen werden nun vom iPhone übernommen.\nDie Intelligenz der KI wurde etwas reduziert, um den Spielspaß zu erhöhen.",
+      "releaseNotes": "Unterstützt iOS 17.",
       "trackViewUrl": "https://apps.apple.com/de/app/neonflip-reversi-game/id6761420728?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "Thye Chean Lim",
@@ -93,15 +93,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/66/eb/bf66eb50-1700-9d6c-3533-8fae050fc106/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/61/ee/e561eed7-812c-a504-0530-52a4bc354761/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
-  "fileSizeBytes": "29659136",
+  "fileSizeBytes": "29671424",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "18.0",
-  "version": "3.6",
-  "currentVersionReleaseDate": "2026-12-04T19:11:28Z",
+  "minimumOsVersion": "17.0",
+  "version": "3.7",
+  "currentVersionReleaseDate": "2026-12-11T14:46:05Z",
   "releaseDate": "2026-04-02T07:00:00Z",
   "artistId": 302652687,
   "artistName": "Virtual GS",
@@ -483,8 +483,13 @@
       "version": "3.6",
       "releaseNotes": "Improved Apple Watch version, settings now retrieved from iPhone.\nDial down AI smartness to make the game more fun.",
       "seenAt": "2026-12-04T19:11:28Z"
+    },
+    {
+      "version": "3.7",
+      "releaseNotes": "Supports iOS 17.",
+      "seenAt": "2026-12-11T14:46:05Z"
     }
   ],
-  "updatedAt": "2026-12-10T23:03:26.067Z",
+  "updatedAt": "2026-12-11T23:55:50.140Z",
   "isOwnApp": false
 }

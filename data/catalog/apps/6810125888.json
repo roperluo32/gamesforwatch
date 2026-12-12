@@ -101,15 +101,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/4f/9f/ce4f9f44-e479-c606-9669-74f31e4ef666/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/98/09/1a9809a3-091c-79a9-4638-6c0a87921b13/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
   "fileSizeBytes": "28304384",
   "contentAdvisoryRating": "9+",
   "minimumOsVersion": "16.0",
-  "version": "2.6",
-  "currentVersionReleaseDate": "2026-11-27T06:40:28Z",
+  "version": "2.7",
+  "currentVersionReleaseDate": "2026-12-11T20:09:40Z",
   "releaseDate": "2026-09-15T07:00:00Z",
   "artistId": 6807404786,
   "artistName": "Ningyue",
@@ -423,8 +423,13 @@
       "version": "2.6",
       "releaseNotes": "Added support for App Store rating prompts when you return to the home screen on iPhone and iPad. Your feedback helps us improve Mini Racing!",
       "seenAt": "2026-11-27T06:40:28Z"
+    },
+    {
+      "version": "2.7",
+      "releaseNotes": "Added support for App Store rating prompts when you return to the home screen on iPhone and iPad. Your feedback helps us improve Mini Racing!",
+      "seenAt": "2026-12-11T20:09:40Z"
     }
   ],
-  "updatedAt": "2026-12-10T22:30:19.588Z",
+  "updatedAt": "2026-12-11T23:22:35.916Z",
   "isOwnApp": false
 }

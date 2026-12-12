@@ -20,7 +20,7 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "enjoy your Game on your Watch"
+      "subtitle": "Pocket Puzzles & Quick Play"
     },
     "ja": {
       "trackName": "20 Watch Games - Classic Pack",
@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/af/46/d7af46e1-4749-2416-fd83-16f950c62de0/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/85/ad/7385ad45-34e1-17dd-735c-7aea5c0b20e5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.7,
   "userRatingCount": 10,
   "price": 0.99,
-  "fileSizeBytes": "48983040",
+  "fileSizeBytes": "25472000",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "12.0",
-  "version": "7.5.1",
-  "currentVersionReleaseDate": "2025-12-18T23:02:55Z",
+  "minimumOsVersion": "15.6",
+  "version": "7.6.0",
+  "currentVersionReleaseDate": "2026-12-11T16:35:39Z",
   "releaseDate": "2016-05-11T15:06:26Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -211,6 +211,26 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/cd/9f/87cd9fe0-78fc-83c2-f54c-24ae50b68438/b213ab47-a435-4b3c-b45b-90340c7028f7_ipad_1.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/b3/0d/fab30dea-be04-bb68-592b-b5f5b7768069/4349e5f8-a23d-4c5c-af84-f72d5df4ca4e_ipad_2.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/40/59/83405910-4136-c25d-344f-88fbf9c9b097/27e0165e-9e7f-4750-8115-a96a31b24b5b_ipad_3.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/d5/b5/f6d5b52c-9ffe-0f30-2272-b5f51acf2222/1354f3c0-230f-4410-8d79-1e779be242d0_ipad_4.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/29/18/2429181b-de29-6173-8f2c-e968b60fdab2/ipad_1.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/6a/e3/9f6ae37d-1eae-ef07-855d-6a326395f00f/ipad_2.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/b7/a1/d1b7a13d-92e2-272f-314e-0109c7bc9c86/ipad_3.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/bc/56/9fbc56fb-ae01-124b-607e-d147e154b2e1/ipad_4.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/2c/b5/122cb526-70f4-f40b-60cb-f8549bca2503/ipx_1.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/ac/12/02ac12a0-d305-2321-44b4-b205a21cb09a/ipx_2.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/81/50/518150fe-772f-232b-b6b3-231648c4607b/ipx_3.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/de/4c/b6de4c21-06a2-bea1-4b80-a71506084c49/ipx_4.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/2c/b5/122cb526-70f4-f40b-60cb-f8549bca2503/ipx_1.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/ac/12/02ac12a0-d305-2321-44b4-b205a21cb09a/ipx_2.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/81/50/518150fe-772f-232b-b6b3-231648c4607b/ipx_3.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/de/4c/b6de4c21-06a2-bea1-4b80-a71506084c49/ipx_4.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/cd/9f/87cd9fe0-78fc-83c2-f54c-24ae50b68438/b213ab47-a435-4b3c-b45b-90340c7028f7_ipad_1.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/b3/0d/fab30dea-be04-bb68-592b-b5f5b7768069/4349e5f8-a23d-4c5c-af84-f72d5df4ca4e_ipad_2.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/40/59/83405910-4136-c25d-344f-88fbf9c9b097/27e0165e-9e7f-4750-8115-a96a31b24b5b_ipad_3.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/d5/b5/f6d5b52c-9ffe-0f30-2272-b5f51acf2222/1354f3c0-230f-4410-8d79-1e779be242d0_ipad_4.png/576x768bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/db/b0/71dbb050-da21-ada8-464f-dbf24df81185/b213ab47-a435-4b3c-b45b-90340c7028f7_ipad_1.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/18/81/3e18811d-bd61-b026-0d68-a0145f4f9226/4349e5f8-a23d-4c5c-af84-f72d5df4ca4e_ipad_2.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/89/7c/89897ce6-5d04-f351-e1d4-8a8144fe524b/27e0165e-9e7f-4750-8115-a96a31b24b5b_ipad_3.png/2048x2732bb.png",
@@ -233,6 +253,16 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/05/3e/ca053e10-cfe0-82bc-d278-6f88e60b1d9a/1354f3c0-230f-4410-8d79-1e779be242d0_ipad_4.png/576x768bb.png"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/ed/49/f6ed4912-7096-b4d3-177b-76ade928a843/2bfd84fc-c746-4a77-907b-5b7e3af16332_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.17.01.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/26/45/a126455f-14ec-088d-4445-828d1618fc1e/a0b710b9-9f57-4c8a-9d41-048e9935d9eb_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.24.59.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/09/64/ed096445-0af5-8e1a-17d4-c815dde2d8cc/9aa11afc-6406-4a1f-81d3-0aa4a7bc4575_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.42.52.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/ee/6b/e9ee6ba0-eba7-5f91-2d6e-c7a64f756802/196997ce-b89a-440a-a777-7171c67324a8_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.46.58.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/48/7b/45487b06-af65-9693-14de-020841a2ff6b/d517e767-3ca2-49a6-a9e2-42899418b45a_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_15.56.51.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/9b/60/149b6094-2af6-f142-2b42-0a7afa8adecb/6049e1bd-d115-4b86-9f76-6de16e441ba2_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.54.53.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/59/c7/a159c762-b641-c6de-4e8b-cf50651e8cd7/ab5ebe08-9c01-459c-929c-3a3fd58ab514_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.37.52.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/c0/01/bdc001a1-f246-13ff-23e5-ba616cdedf5c/2210d4f3-1e40-49a9-b385-8f331525d687_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.00.34.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/aa/97/86aa97ef-04fb-d84e-8a0b-d050b872223e/b95fa63b-662b-49c7-8f4c-fdebe3d03a84_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.35.12.png/396x484bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/02/b8/be02b87f-b161-40f7-dcd4-59640a1e6a14/94ad7283-1576-40d7-9135-fe346005aac3_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.41.56.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/1a/86/3e1a8643-c6f1-da5a-8fcf-bf20effacdbf/2bfd84fc-c746-4a77-907b-5b7e3af16332_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.17.01.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/20/18/0f2018af-2a5b-2ac3-a3a9-23e6a21cb5d4/9aa11afc-6406-4a1f-81d3-0aa4a7bc4575_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.42.52.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/65/f4/5465f4db-f505-20bf-aba6-f23b62763939/196997ce-b89a-440a-a777-7171c67324a8_Simulator_Screen_Shot_-_Apple_Watch_Series_7_-_45mm_-_2021-11-28_at_16.46.58.png/396x484bb.png",
@@ -369,8 +399,13 @@
       "version": "7.5.1",
       "releaseNotes": "* Optimized for new OS.",
       "seenAt": "2025-12-18T23:02:55Z"
+    },
+    {
+      "version": "7.6.0",
+      "releaseNotes": "* Optimized for new OS.",
+      "seenAt": "2026-12-11T16:35:39Z"
     }
   ],
-  "updatedAt": "2026-12-10T22:24:46.067Z",
+  "updatedAt": "2026-12-11T23:17:14.020Z",
   "isOwnApp": false
 }

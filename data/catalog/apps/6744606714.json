@@ -1,14 +1,14 @@
 {
   "trackId": "6744606714",
   "bundleId": "com.tocapp.watchandsolve.Watch-and-Solve",
-  "slug": "watch-and-solve",
-  "path": "/apps/6744606714-watch-and-solve/",
+  "slug": "watch-and-solve-logic-riddles",
+  "path": "/apps/6744606714-watch-and-solve-logic-riddles/",
   "locales": {
     "en": {
-      "trackName": "Watch and Solve",
-      "description": "Watch And Solve brings bite-sized brain workouts to your wrist.\nIt’s not just another casual game—it's a daily mental boost, perfectly crafted for Apple Watch. Designed for clarity and simplicity, this puzzle app keeps your mind sharp with short, engaging logic challenges anytime, anywhere.\n\nWhether you're on the train, in a waiting room, or just want a mental stretch, Watch And Solve fits your time and focus.\n\n100 Handcrafted Puzzles\nEach level is carefully designed to challenge your reasoning without overwhelming you. If you get stuck, you can choose to reveal a helpful explanation—so you learn instead of hitting a wall.\n\nCategories Include:\n- Pattern Sequences – Spot the next number or item in logical progressions.\n- Word and Letter Logic – Rearranging, decoding, or interpreting letters.\n- Mathematical Puzzles – Simple calculations or abstract number logic.\n- Spatial Reasoning – Visual thinking and geometric relationships.\n- Logic Riddles – Classic-style puzzles that require lateral thinking.\n- Code & Cipher – Basic cryptography to crack simple encoded messages.\n\nMade for the Watch\nNo distractions. No complex UI. Just a clean, intuitive experience optimized for small screens. You can pick up where you left off with no friction—perfect for quick mental breaks.\n\nReplayable. Expandable. Thoughtful.\nStart with 100 levels and expect more as the app evolves. Each update will bring fresh challenges while staying true to the minimal experience.\n\nThink. Solve. Learn. Right from your wrist.\nDownload Watch And Solve and turn spare moments into brain-training sessions.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.",
-      "trackViewUrl": "https://apps.apple.com/us/app/watch-and-solve/id6744606714?uo=4",
+      "trackName": "Watch and Solve: Logic Riddles",
+      "description": "Watch And Solve brings bite-sized brain workouts straight to your wrist.\n\nIt is not just another casual game—it is a daily mental boost crafted for clarity and speed on Apple Watch. Whether you are on a train, waiting in line, or taking a short break, each level gives you a quick, focused mental stretch.\n\n100 Handcrafted Levels\nEvery challenge is built to test your reasoning without feeling overwhelming. Stuck on a level? Reveal a clear explanation so you learn the pattern and move forward.\n\nCategories Included\nSequences – Spot the next number or item in logical progressions.\nWord & Letter Logic – Rearrange, decode, and spot patterns in letters.\nMath – Quick calculations and number logic.\nSpatial – Visual thinking and shapes.\nRiddles – Classic lateral-thinking puzzles.\nCiphers & Codes – Crack simple encoded messages.\n\nBuilt for Your Wrist\nNo clutter, no distractions. Clean controls made for small screens and instant pick-up-and-play sessions. More levels and fresh challenges arrive in future updates.",
+      "releaseNotes": "- Solved bug\n- Updated dependencies",
+      "trackViewUrl": "https://apps.apple.com/us/app/watch-and-solve-logic-riddles/id6744606714?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "Tocapp Games S.L.",
       "genres": [
@@ -19,13 +19,13 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "Think. Solve. Learn"
+      "subtitle": "100 Watch Puzzles & Ciphers"
     },
     "ja": {
-      "trackName": "Watch and Solve",
-      "description": "Watch And Solve brings bite-sized brain workouts to your wrist.\nIt’s not just another casual game—it's a daily mental boost, perfectly crafted for Apple Watch. Designed for clarity and simplicity, this puzzle app keeps your mind sharp with short, engaging logic challenges anytime, anywhere.\n\nWhether you're on the train, in a waiting room, or just want a mental stretch, Watch And Solve fits your time and focus.\n\n100 Handcrafted Puzzles\nEach level is carefully designed to challenge your reasoning without overwhelming you. If you get stuck, you can choose to reveal a helpful explanation—so you learn instead of hitting a wall.\n\nCategories Include:\n- Pattern Sequences – Spot the next number or item in logical progressions.\n- Word and Letter Logic – Rearranging, decoding, or interpreting letters.\n- Mathematical Puzzles – Simple calculations or abstract number logic.\n- Spatial Reasoning – Visual thinking and geometric relationships.\n- Logic Riddles – Classic-style puzzles that require lateral thinking.\n- Code & Cipher – Basic cryptography to crack simple encoded messages.\n\nMade for the Watch\nNo distractions. No complex UI. Just a clean, intuitive experience optimized for small screens. You can pick up where you left off with no friction—perfect for quick mental breaks.\n\nReplayable. Expandable. Thoughtful.\nStart with 100 levels and expect more as the app evolves. Each update will bring fresh challenges while staying true to the minimal experience.\n\nThink. Solve. Learn. Right from your wrist.\nDownload Watch And Solve and turn spare moments into brain-training sessions.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.",
-      "trackViewUrl": "https://apps.apple.com/jp/app/watch-and-solve/id6744606714?uo=4",
+      "trackName": "Watch and Solve: Logic Riddles",
+      "description": "Watch And Solve brings bite-sized brain workouts straight to your wrist.\n\nIt is not just another casual game—it is a daily mental boost crafted for clarity and speed on Apple Watch. Whether you are on a train, waiting in line, or taking a short break, each level gives you a quick, focused mental stretch.\n\n100 Handcrafted Levels\nEvery challenge is built to test your reasoning without feeling overwhelming. Stuck on a level? Reveal a clear explanation so you learn the pattern and move forward.\n\nCategories Included\nSequences – Spot the next number or item in logical progressions.\nWord & Letter Logic – Rearrange, decode, and spot patterns in letters.\nMath – Quick calculations and number logic.\nSpatial – Visual thinking and shapes.\nRiddles – Classic lateral-thinking puzzles.\nCiphers & Codes – Crack simple encoded messages.\n\nBuilt for Your Wrist\nNo clutter, no distractions. Clean controls made for small screens and instant pick-up-and-play sessions. More levels and fresh challenges arrive in future updates.",
+      "releaseNotes": "- Solved bug\n- Updated dependencies",
+      "trackViewUrl": "https://apps.apple.com/jp/app/watch-and-solve-logic-riddles/id6744606714?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "Tocapp Games S.L.",
       "genres": [
@@ -39,10 +39,10 @@
       "subtitle": ""
     },
     "de": {
-      "trackName": "Watch and Solve",
-      "description": "Watch And Solve brings bite-sized brain workouts to your wrist.\nIt’s not just another casual game—it's a daily mental boost, perfectly crafted for Apple Watch. Designed for clarity and simplicity, this puzzle app keeps your mind sharp with short, engaging logic challenges anytime, anywhere.\n\nWhether you're on the train, in a waiting room, or just want a mental stretch, Watch And Solve fits your time and focus.\n\n100 Handcrafted Puzzles\nEach level is carefully designed to challenge your reasoning without overwhelming you. If you get stuck, you can choose to reveal a helpful explanation—so you learn instead of hitting a wall.\n\nCategories Include:\n- Pattern Sequences – Spot the next number or item in logical progressions.\n- Word and Letter Logic – Rearranging, decoding, or interpreting letters.\n- Mathematical Puzzles – Simple calculations or abstract number logic.\n- Spatial Reasoning – Visual thinking and geometric relationships.\n- Logic Riddles – Classic-style puzzles that require lateral thinking.\n- Code & Cipher – Basic cryptography to crack simple encoded messages.\n\nMade for the Watch\nNo distractions. No complex UI. Just a clean, intuitive experience optimized for small screens. You can pick up where you left off with no friction—perfect for quick mental breaks.\n\nReplayable. Expandable. Thoughtful.\nStart with 100 levels and expect more as the app evolves. Each update will bring fresh challenges while staying true to the minimal experience.\n\nThink. Solve. Learn. Right from your wrist.\nDownload Watch And Solve and turn spare moments into brain-training sessions.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.",
-      "trackViewUrl": "https://apps.apple.com/de/app/watch-and-solve/id6744606714?uo=4",
+      "trackName": "Watch and Solve: Logic Riddles",
+      "description": "Watch And Solve brings bite-sized brain workouts straight to your wrist.\n\nIt is not just another casual game—it is a daily mental boost crafted for clarity and speed on Apple Watch. Whether you are on a train, waiting in line, or taking a short break, each level gives you a quick, focused mental stretch.\n\n100 Handcrafted Levels\nEvery challenge is built to test your reasoning without feeling overwhelming. Stuck on a level? Reveal a clear explanation so you learn the pattern and move forward.\n\nCategories Included\nSequences – Spot the next number or item in logical progressions.\nWord & Letter Logic – Rearrange, decode, and spot patterns in letters.\nMath – Quick calculations and number logic.\nSpatial – Visual thinking and shapes.\nRiddles – Classic lateral-thinking puzzles.\nCiphers & Codes – Crack simple encoded messages.\n\nBuilt for Your Wrist\nNo clutter, no distractions. Clean controls made for small screens and instant pick-up-and-play sessions. More levels and fresh challenges arrive in future updates.",
+      "releaseNotes": "- Solved bug\n- Updated dependencies",
+      "trackViewUrl": "https://apps.apple.com/de/app/watch-and-solve-logic-riddles/id6744606714?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "Tocapp Games S.L.",
       "genres": [
@@ -56,15 +56,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/2b/bd/5e2bbd35-95b4-3136-d6c6-87289ee0ff04/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/4a/40/a44a40ce-504c-62bd-fa7e-5b90b40b9fd8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
-  "fileSizeBytes": "3602432",
+  "fileSizeBytes": "5979136",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "18.0",
-  "version": "1.0",
-  "currentVersionReleaseDate": "2025-04-15T20:07:16Z",
+  "minimumOsVersion": "18.6",
+  "version": "1.0.1",
+  "currentVersionReleaseDate": "2026-12-11T16:29:40Z",
   "releaseDate": "2025-04-15T07:00:00Z",
   "artistId": 1382683382,
   "artistName": "Tocapp Games S.L.",
@@ -230,8 +230,13 @@
       "version": "1.0",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.",
       "seenAt": "2025-04-15T20:07:16Z"
+    },
+    {
+      "version": "1.0.1",
+      "releaseNotes": "- Solved bug\n- Updated dependencies",
+      "seenAt": "2026-12-11T16:29:40Z"
     }
   ],
-  "updatedAt": "2026-12-10T22:39:51.708Z",
+  "updatedAt": "2026-12-11T23:31:56.370Z",
   "isOwnApp": false
 }

@@ -53,15 +53,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/1a/19/251a19e3-e3d1-92d2-d04f-318beaf65a5b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/1c/6d/6b1c6dba-9716-b69f-c9e9-b015b25e516c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "4547584",
+  "fileSizeBytes": "4678656",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.0.3",
-  "currentVersionReleaseDate": "2026-12-09T21:47:04Z",
+  "version": "1.0.4",
+  "currentVersionReleaseDate": "2026-12-11T05:15:47Z",
   "releaseDate": "2026-11-15T08:00:00Z",
   "artistId": 6829904284,
   "artistName": "Kindwell Apps",
@@ -326,8 +326,13 @@
       "version": "1.0.3",
       "releaseNotes": "Made for iPhone Duo! Practice, Profile and the Daily challenge now use the extra space, with your folders on the left and their topics on the right. Games and results screens fit too.\n\nAlso new:\n- Clocks has a Starter level and a clock guide\n- Handy tips on questions\n- Fraction questions now say \"simplest fraction\", so it's clear why 75/100 isn't right when the answer is 3/4\n- Tap your level on Practice to jump to your Profile\n- The Apple Watch daily score fits on one screen\n- Tidier lessons",
       "seenAt": "2026-12-09T21:47:04Z"
+    },
+    {
+      "version": "1.0.4",
+      "releaseNotes": "Made for iPhone Duo! Practice, Profile and the Daily challenge now use the extra space, with your folders on the left and their topics on the right. Games and results screens fit too.\n\nAlso new:\n- Clocks has a Starter level and a clock guide\n- Handy tips on questions\n- Fraction questions now say \"simplest fraction\", so it's clear why 75/100 isn't right when the answer is 3/4\n- Tap your level on Practice to jump to your Profile\n- The Apple Watch daily score fits on one screen\n- Tidier lessons",
+      "seenAt": "2026-12-11T05:15:47Z"
     }
   ],
-  "updatedAt": "2026-12-10T22:42:24.625Z",
+  "updatedAt": "2026-12-11T23:35:04.903Z",
   "isOwnApp": false
 }

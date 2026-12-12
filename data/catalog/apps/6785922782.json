@@ -7,7 +7,7 @@
     "en": {
       "trackName": "KnightMate: Chess & Puzzles",
       "description": "KnightMate is the chess app that grows with you — whether you're learning your first opening or grinding toward master level. Play offline against a smart engine or challenge a friend. Then sharpen your edge with thousands of puzzles, deep analysis, and a built-in opening explorer.\n\nPLAY ANYONE, ANYTIME\n• Take on the computer across 20 finely tuned difficulty levels — from gentle beginner bots to a 2800+ grandmaster-strength engine.\n• Pass-and-play local matches on a single device.\n• Fully playable offline. No account required to start.\n\nSOLVE & IMPROVE\n• Thousands of hand-picked tactics puzzles, sorted by theme and difficulty.\n• A fresh Daily Puzzle every day — track your streak right from your Home Screen widget.\n• Train the key tactical patterns — forks, pins, and checkmates — until you spot them instantly.\n\nLEARN OPENINGS\n• A built-in opening explorer names every line as you play, with full ECO classification.\n• See exactly where you leave book and learn the ideas behind each opening.\n\nANALYZE YOUR GAMES\n• Engine analysis reviews any position and reveals the best moves.\n• Spot blunders, find missed wins, and understand why a move works.\n• Import and export games as PGN to study anywhere.\n\nMAKE IT YOURS\n• Beautiful board themes and classic piece sets (Alpha, Merida, Staunty, and more).\n• Satisfying move sounds and haptics.\n• Watch your rating climb and revisit every game in your history.\n\nKNIGHTMATE PRO\nUnlock the full experience with a single one-time purchase — no subscriptions:\n• Unlimited engine analysis.\n• Unlimited in-game engine hints.\n• Support independent development.\nFree players get a generous daily allowance to try everything.\n\nWhether you play one move a day or a hundred, KnightMate is your pocket chess companion — fun for beginners, deep enough for experts. Download free and make your move.",
-      "releaseNotes": "What's new in KnightMate:\n• KnightMate is now on Apple Watch: play the computer and solve the Daily Puzzle on your wrist, with your games synced to your iPhone.\n• KnightMate is now on Apple TV: play the computer or a friend from the couch, solve the Daily Puzzle and review your games with the engine.\n• Bug fixes and improvements.",
+      "releaseNotes": "What's new in KnightMate:\n• Sharpen your tactics: 8 new themed drills — mate in 1 and 2, forks, pins & skewers, endgames and more — on iPhone, iPad and Apple Watch.\n• Touch and hold the KnightMate icon on your Home Screen to jump back into your last drill.\n• Fixed a rare crash when analyzing a game, and the missing kings on the New Game screen.\n• Bug fixes and improvements.",
       "trackViewUrl": "https://apps.apple.com/us/app/knightmate-chess-puzzles/id6785922782?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Rima Vikard",
@@ -56,7 +56,7 @@
     "ja": {
       "trackName": "KnightMate: チェス＆パズル",
       "description": "KnightMateは、あなたと一緒に成長するチェスアプリです。初めての定跡を覚える段階でも、マスターを目指して鍛錬する段階でも、ぴったりの一本。賢いエンジンとオフラインで対戦し、友達と勝負しよう。さらに、何千ものパズル、深い解析、内蔵の定跡エクスプローラーで実力を磨けます。\n\nいつでも、誰とでも対戦\n• 20段階に細かく調整された難易度でコンピュータに挑戦。やさしい初心者ボットから、2800+のグランドマスター級エンジンまで。\n• 1台の端末で楽しめるパス＆プレイのローカル対戦。\n• 完全にオフラインでプレイ可能。アカウント登録なしで今すぐ始められます。\n\n解いて、上達する\n• テーマと難易度ごとに整理された、厳選された何千もの戦術パズル。\n• 毎日新しいデイリーパズル。ホーム画面のウィジェットから連続記録をチェック。\n• フォーク、ピン、詰めといった重要な戦術パターンを、瞬時に見抜けるようになるまでトレーニング。\n\n定跡を学ぶ\n• 内蔵の定跡エクスプローラーが、プレイ中にすべての変化に名前を付け、ECOによる完全な分類を表示。\n• どこで定跡を外れたかを正確に把握し、各定跡の背後にある狙いを学べます。\n\n棋譜を解析する\n• エンジン解析があらゆる局面を検討し、最善手を明らかにします。\n• 悪手を見つけ、逃した勝ちを発見し、なぜその手が機能するのかを理解。\n• 棋譜をPGNでインポート／エクスポートして、どこでも研究できます。\n\n自分好みにカスタマイズ\n• 美しい盤テーマと、クラシックな駒セット（Alpha、Merida、Stauntyなど）。\n• 心地よい着手音とハプティクス。\n• レーティングの上昇を見守り、履歴からすべての対局を振り返れます。\n\nKNIGHTMATE PRO\n一度の買い切り購入で、すべての機能を解放。サブスクリプションはありません。\n• 無制限のエンジン解析。\n• 対局中の無制限のエンジンヒント。\n• 個人開発の応援に。\n無料プレイヤーにも、すべてを試せる十分なデイリー回数が用意されています。\n\n1日1手でも、1日100手でも、KnightMateはあなたのポケットの中のチェスの相棒です。初心者には楽しく、上級者にも奥深い。無料でダウンロードして、さあ一手を指そう。",
-      "releaseNotes": "KnightMateの新機能：\n• KnightMateがApple Watchに登場。手首でコンピュータと対戦し、デイリーパズルを解こう。対局はiPhoneと同期されます。\n• KnightMateがApple TVに登場。ソファからコンピュータや友達と対戦し、デイリーパズルを解いて、エンジンで対局を振り返ろう。\n• 不具合の修正と改善。",
+      "releaseNotes": "KnightMateの新機能：\n• タクティクスを磨こう：1手・2手メイト、フォーク、ピン＆スキュア、エンドゲームなど、テーマ別の新しいドリルを8種類追加。iPhone、iPad、Apple Watchで使えます。\n• ホーム画面のKnightMateアイコンを長押しすると、前回のドリルにすぐ戻れます。\n• 対局の解析中にまれにアプリが終了する問題と、「新しいゲーム」画面でキングが表示されない問題を修正しました。\n• 不具合の修正と改善。",
       "trackViewUrl": "https://apps.apple.com/jp/app/knightmate-%E3%83%81%E3%82%A7%E3%82%B9-%E3%83%91%E3%82%BA%E3%83%AB/id6785922782?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Rima Vikard",
@@ -105,7 +105,7 @@
     "de": {
       "trackName": "KnightMate: Schach & Rätsel",
       "description": "KnightMate ist die Schach-App, die mit dir wächst – egal, ob du deine erste Eröffnung lernst oder zum Meisterniveau aufsteigst. Spiele offline gegen eine starke Engine oder fordere einen Freund heraus. Verfeinere dann dein Können mit Tausenden Rätseln, tiefgehender Analyse und einem integrierten Eröffnungs-Explorer.\n\nSPIELE GEGEN JEDEN, JEDERZEIT\n• Tritt gegen den Computer in 20 fein abgestimmten Schwierigkeitsstufen an – von sanften Anfänger-Bots bis zu einer Engine mit Großmeisterstärke von 2800+.\n• Lokale Partien zum Abwechseln auf einem einzigen Gerät.\n• Voll offline spielbar. Kein Konto nötig, um zu starten.\n\nLÖSEN & VERBESSERN\n• Tausende handverlesener Taktikrätsel, sortiert nach Thema und Schwierigkeit.\n• Jeden Tag ein neues Tagesrätsel – verfolge deine Serie direkt im Widget auf dem Home-Bildschirm.\n• Trainiere die wichtigsten taktischen Muster – Gabeln, Fesselungen und Mattbilder – bis du sie sofort erkennst.\n\nERÖFFNUNGEN LERNEN\n• Ein integrierter Eröffnungs-Explorer benennt beim Spielen jede Variante, mit vollständiger ECO-Klassifizierung.\n• Sieh genau, wo du die Theorie verlässt, und lerne die Ideen hinter jeder Eröffnung.\n\nANALYSIERE DEINE PARTIEN\n• Die Engine-Analyse prüft jede Stellung und zeigt die besten Züge.\n• Erkenne Patzer, finde verpasste Gewinne und verstehe, warum ein Zug funktioniert.\n• Importiere und exportiere Partien als PGN, um überall zu studieren.\n\nMACH ES ZU DEINEM\n• Schöne Brett-Designs und klassische Figurensätze (Alpha, Merida, Staunty und mehr).\n• Befriedigende Zug-Sounds und Haptik.\n• Beobachte, wie dein Rating steigt, und sieh dir jede Partie deiner Historie erneut an.\n\nKNIGHTMATE PRO\nSchalte das volle Erlebnis mit einem einmaligen Kauf frei – keine Abos:\n• Unbegrenzte Engine-Analyse.\n• Unbegrenzte Engine-Hinweise während der Partie.\n• Unterstütze die unabhängige Entwicklung.\nGratis-Spieler erhalten ein großzügiges Tageskontingent, um alles auszuprobieren.\n\nOb du einen Zug am Tag machst oder hundert – KnightMate ist dein Schachbegleiter für die Hosentasche: spaßig für Anfänger, tief genug für Experten. Lade es gratis und mach deinen Zug.",
-      "releaseNotes": "Neu in KnightMate:\n• KnightMate ist jetzt auf der Apple Watch: Spiele gegen den Computer und löse das Tägliche Rätsel am Handgelenk – deine Partien werden mit deinem iPhone synchronisiert.\n• KnightMate ist jetzt auf Apple TV: Spiele vom Sofa aus gegen den Computer oder einen Freund, löse das Tägliche Rätsel und analysiere deine Partien mit der Engine.\n• Fehlerbehebungen und Verbesserungen.",
+      "releaseNotes": "Neu in KnightMate:\n• Schärfe deine Taktik: 8 neue Trainings nach Themen – Matt in 1 und 2, Gabeln, Fesselungen & Spieße, Endspiele und mehr – auf iPhone, iPad und Apple Watch.\n• Halte das KnightMate-Symbol auf dem Home-Bildschirm gedrückt, um direkt zu deinem letzten Training zurückzukehren.\n• Ein seltener Absturz bei der Analyse einer Partie wurde behoben, ebenso die fehlenden Könige unter „Neue Partie“.\n• Fehlerbehebungen und Verbesserungen.",
       "trackViewUrl": "https://apps.apple.com/de/app/knightmate-schach-r%C3%A4tsel/id6785922782?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Rima Vikard",
@@ -152,15 +152,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/62/e1/ea62e1f6-f502-0d50-934e-0d0b0d0cf6e5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/2b/8b/5b2b8bda-ceef-4ec4-ff2c-daadb3281fc4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "33830912",
+  "fileSizeBytes": "34134016",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.2",
-  "currentVersionReleaseDate": "2026-11-18T07:53:01Z",
+  "version": "1.3",
+  "currentVersionReleaseDate": "2026-12-11T04:49:19Z",
   "releaseDate": "2026-07-06T07:00:00Z",
   "artistId": 1722526171,
   "artistName": "Rima Vikard",
@@ -417,8 +417,13 @@
       "version": "1.2",
       "releaseNotes": "What's new in KnightMate:\n• KnightMate is now on Apple Watch: play the computer and solve the Daily Puzzle on your wrist, with your games synced to your iPhone.\n• KnightMate is now on Apple TV: play the computer or a friend from the couch, solve the Daily Puzzle and review your games with the engine.\n• Bug fixes and improvements.",
       "seenAt": "2026-11-18T07:53:01Z"
+    },
+    {
+      "version": "1.3",
+      "releaseNotes": "What's new in KnightMate:\n• Sharpen your tactics: 8 new themed drills — mate in 1 and 2, forks, pins & skewers, endgames and more — on iPhone, iPad and Apple Watch.\n• Touch and hold the KnightMate icon on your Home Screen to jump back into your last drill.\n• Fixed a rare crash when analyzing a game, and the missing kings on the New Game screen.\n• Bug fixes and improvements.",
+      "seenAt": "2026-12-11T04:49:19Z"
     }
   ],
-  "updatedAt": "2026-12-10T23:06:42.748Z",
+  "updatedAt": "2026-12-11T23:59:09.000Z",
   "isOwnApp": false
 }

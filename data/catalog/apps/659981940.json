@@ -110,15 +110,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/fc/a3/d9fca39f-d79b-da18-bfa3-6911e195ddfb/GroopsIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/3b/7f/223b7f04-ab04-1ed6-d9f3-d464a5e9ea89/GroopsIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.64706,
   "userRatingCount": 17,
   "price": 0,
-  "fileSizeBytes": "20977664",
+  "fileSizeBytes": "21211136",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "2.0",
-  "currentVersionReleaseDate": "2026-12-03T17:08:43Z",
+  "version": "2.0.1",
+  "currentVersionReleaseDate": "2026-12-11T20:05:32Z",
   "releaseDate": "2014-01-06T02:50:36Z",
   "artistId": 659981943,
   "artistName": "Torched Media",
@@ -406,8 +406,13 @@
       "version": "2.0",
       "releaseNotes": "Groops 2 is our biggest update since 1.3.6 - a fresh home for the puzzle game you love.\n\n• More to solve: 415 included levels and 600 additional puzzles available through bonus packs, across 3x3, 4x4, and 5x5 boards.\n• Daily Challenge: fresh puzzles at four difficulty levels, with past challenges to revisit. Subscribers playing the same date and difficulty share the same board.\n• Mini Groops on Apple Watch, with larger tiles and clearer selection feedback.\n• iCloud sync for progress, high scores, and preferences.\n• Layouts adapted for modern iPhones, iPad, and iPhone Duo, including folded/open displays and rotation on supported devices.\n• A refreshed Levels browser and store, plus replay to revisit the Groops you have already found.\n• Dark, light, and system appearance, sound and haptic controls, and multiple music tracks.\n• Improvements to saved progress, localized subscription pricing, and purchase restoration.\n\nYour next Groop is waiting.",
       "seenAt": "2026-12-03T17:08:43Z"
+    },
+    {
+      "version": "2.0.1",
+      "releaseNotes": "Groops 2 is our biggest update since 1.3.6 - a fresh home for the puzzle game you love.\n\n• More to solve: 415 included levels and 600 additional puzzles available through bonus packs, across 3x3, 4x4, and 5x5 boards.\n• Daily Challenge: fresh puzzles at four difficulty levels, with past challenges to revisit. Subscribers playing the same date and difficulty share the same board.\n• Mini Groops on Apple Watch, with larger tiles and clearer selection feedback.\n• iCloud sync for progress, high scores, and preferences.\n• Layouts adapted for modern iPhones, iPad, and iPhone Duo, including folded/open displays and rotation on supported devices.\n• A refreshed Levels browser and store, plus replay to revisit the Groops you have already found.\n• Dark, light, and system appearance, sound and haptic controls, and multiple music tracks.\n• Improvements to saved progress, localized subscription pricing, and purchase restoration.\n\nYour next Groop is waiting.",
+      "seenAt": "2026-12-11T20:05:32Z"
     }
   ],
-  "updatedAt": "2026-12-10T23:03:30.103Z",
+  "updatedAt": "2026-12-11T23:55:54.063Z",
   "isOwnApp": false
 }

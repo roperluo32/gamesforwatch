@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/cc/af/0fccafb5-5af4-f3e0-825f-128b635d8584/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/92/de/9192de81-92f9-e47d-9868-82e569bbe067/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "857026560",
+  "fileSizeBytes": "835026944",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "1.6.2",
-  "currentVersionReleaseDate": "2026-12-10T14:29:11Z",
+  "version": "1.6.3",
+  "currentVersionReleaseDate": "2026-12-11T06:10:41Z",
   "releaseDate": "2026-09-17T07:00:00Z",
   "artistId": 1884908705,
   "artistName": "Peter Harrington",
@@ -327,8 +327,13 @@
       "version": "1.6.2",
       "releaseNotes": "The sun's shadows hold still now. On some phones the rider's shadow and the buildings' used to flicker.\n\nAlpe d'Huez starts where it should, with the resort's real buildings in their places at the top.\n\nOn the Galibier, Valloire has its street and its supermarket, and the painted concrete blocks stand at the roadside at 9.8 km. On the Galibier and the Ventoux we've taken out signs and walls that aren't there in real life.\n\nThe camera motorbike keeps out of your way. Steering is smoother however you hold the phone, and the brakes are a touch softer.",
       "seenAt": "2026-12-10T14:29:11Z"
+    },
+    {
+      "version": "1.6.3",
+      "releaseNotes": "The sun's shadows hold still now. On some phones the rider's shadow and the buildings' used to flicker.\n\nAlpe d'Huez starts where it should, with the resort's real buildings in their places at the top.\n\nOn the Galibier, Valloire has its street and its supermarket, and the painted concrete blocks stand at the roadside at 9.8 km. On the Galibier and the Ventoux we've taken out signs and walls that aren't there in real life.\n\nThe camera motorbike keeps out of your way. Steering is smoother however you hold the phone, and the brakes are a touch softer.",
+      "seenAt": "2026-12-11T06:10:41Z"
     }
   ],
-  "updatedAt": "2026-12-10T23:02:20.308Z",
+  "updatedAt": "2026-12-11T23:53:38.124Z",
   "isOwnApp": false
 }
