@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/b9/ff/61b9ff97-65de-19aa-b886-9ffc493e77c8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/0e/60/4b0e608b-a7d3-0447-f654-0fc84bf13327/AppIconXmas-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.79321,
   "userRatingCount": 677,
   "price": 1.99,
-  "fileSizeBytes": "34598912",
+  "fileSizeBytes": "34963456",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "1.22.1",
-  "currentVersionReleaseDate": "2026-09-25T02:48:07Z",
+  "version": "1.22.2",
+  "currentVersionReleaseDate": "2026-12-12T11:30:00Z",
   "releaseDate": "2019-12-18T08:00:00Z",
   "artistId": 529947655,
   "artistName": "Raffaele D'Amato",
@@ -467,8 +467,13 @@
       "version": "1.22.1",
       "releaseNotes": "- Added support for the latest operating systems and devices\n- Added multi-touch support to CandyBall on Apple Watch\n- Improved Digital Crown feedback in Bricko and MineHound\n- Fixed various bugs and improved overall stability",
       "seenAt": "2026-09-25T02:48:07Z"
+    },
+    {
+      "version": "1.22.2",
+      "releaseNotes": "- Added support for the latest operating systems and devices\n- Added multi-touch support to CandyBall on Apple Watch\n- Improved Digital Crown feedback in Bricko and MineHound\n- Fixed various bugs and improved overall stability",
+      "seenAt": "2026-12-12T11:30:00Z"
     }
   ],
-  "updatedAt": "2026-12-11T23:13:54.227Z",
+  "updatedAt": "2026-12-12T21:59:56.478Z",
   "isOwnApp": false
 }

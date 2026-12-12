@@ -14,8 +14,8 @@
       "genres": [
         "Games",
         "Entertainment",
-        "Casual",
-        "Sports"
+        "Sports",
+        "Racing"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -32,8 +32,8 @@
       "genres": [
         "游戏",
         "娱乐",
-        "休闲",
-        "体育"
+        "体育",
+        "竞速"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -50,8 +50,8 @@
       "genres": [
         "ゲーム",
         "エンターテインメント",
-        "カジュアル",
-        "スポーツ"
+        "スポーツ",
+        "レーシング"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -68,8 +68,8 @@
       "genres": [
         "Spiele",
         "Unterhaltung",
-        "Gelegenheits­spiele",
-        "Sport"
+        "Sport",
+        "Rennsport"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/97/4c/e0974cdb-c15f-739f-161f-01c2344e8a75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/41/56/d9415685-8919-df85-a89b-d7ee2355b9f3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 3.85714,
   "userRatingCount": 7,
   "price": 0,
-  "fileSizeBytes": "54067200",
+  "fileSizeBytes": "39701504",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.6",
-  "version": "1.8.1",
-  "currentVersionReleaseDate": "2026-06-29T18:44:53Z",
+  "version": "2.0.0",
+  "currentVersionReleaseDate": "2026-12-12T19:05:34Z",
   "releaseDate": "2024-04-26T07:00:00Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -229,6 +229,26 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/9d/af/3d9dafbd-db98-2af1-ec1b-ca537acbd79f/5503ec1f-a6de-473a-82d3-14b664db7602_ipad_1.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/6c/19/ea6c1939-81e5-dcf3-19e7-40ffff94892b/8ae22c2f-96a8-4571-ab94-a65108db3af0_ipad_2.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/ca/63/90ca631b-551f-6bb6-a9cf-4629374e2508/54ef1af1-3891-48d9-a73a-0891ea9a084e_ipad_4.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/d0/47/d1d04735-d0e7-7a8c-0a39-00fbd6f5ff7c/ipad.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/de/bb/54debb24-4dcb-fcd3-05e3-eb161ab25365/75de70ba-4b59-4854-8e5d-41c26da0ef7a_ipad_1.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/f4/8d/79f48d39-09fd-c58f-0c67-53c3507354f0/7d123eb9-e47d-4ebd-abf5-f043ad36056a_ipad_2.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/85/e4/1185e47b-fe5f-204f-99ea-e90239500b4c/c2fecf47-a80d-40ba-be2f-5ea32716c6d6_ipad_4.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/66/ae/bd66ae19-1f21-28f1-0ddd-6d9f82802cd1/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-06-29_at_11.28.42.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/9f/c2/a99fc279-9964-b49e-9ae0-767c96c918dc/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-06-29_at_11.23.00.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/ba/da/43bada3f-2259-9c37-8052-f15bad23fcb3/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-06-29_at_11.34.06.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/a6/e8/e3a6e8c9-0301-616a-ddfa-f394a5fefe97/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-06-29_at_11.21.57.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/d7/38/23d738b8-613a-3834-531b-d374d5446778/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-06-29_at_11.32.44.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/66/ae/bd66ae19-1f21-28f1-0ddd-6d9f82802cd1/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-06-29_at_11.28.42.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/9f/c2/a99fc279-9964-b49e-9ae0-767c96c918dc/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-06-29_at_11.23.00.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/ba/da/43bada3f-2259-9c37-8052-f15bad23fcb3/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-06-29_at_11.34.06.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/a6/e8/e3a6e8c9-0301-616a-ddfa-f394a5fefe97/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-06-29_at_11.21.57.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/d7/38/23d738b8-613a-3834-531b-d374d5446778/Simulator_Screenshot_-_iPhone_11_Pro_Max_-_2026-06-29_at_11.32.44.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/9d/af/3d9dafbd-db98-2af1-ec1b-ca537acbd79f/5503ec1f-a6de-473a-82d3-14b664db7602_ipad_1.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/6c/19/ea6c1939-81e5-dcf3-19e7-40ffff94892b/8ae22c2f-96a8-4571-ab94-a65108db3af0_ipad_2.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/ca/63/90ca631b-551f-6bb6-a9cf-4629374e2508/54ef1af1-3891-48d9-a73a-0891ea9a084e_ipad_4.png/576x768bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/ce/ba/22ceba99-93d8-1a59-4e14-d4e29b09a4d4/5503ec1f-a6de-473a-82d3-14b664db7602_ipad_1.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/84/a1/e984a15a-079b-f537-3b79-58f49131160b/8ae22c2f-96a8-4571-ab94-a65108db3af0_ipad_2.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/51/24/3c5124e9-f195-c91d-a4b0-985628e90b6b/54ef1af1-3891-48d9-a73a-0891ea9a084e_ipad_4.png/2048x2732bb.png",
@@ -251,6 +271,10 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/51/24/3c5124e9-f195-c91d-a4b0-985628e90b6b/54ef1af1-3891-48d9-a73a-0891ea9a084e_ipad_4.png/576x768bb.png"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/06/9b/e1069b42-1822-71c2-72f6-182a23922c56/w.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/18/dd/7518dd1e-6a7c-412e-45e0-48a015cc4e7e/c4dc4e79-ed82-4a70-8aa7-9f1ebcf04146_w_1.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/eb/93/6beb93a1-4024-e67b-8d25-a1c65c72fb86/3364ca14-cf7a-4436-bf98-92ad12ae785e_w_2.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/e3/e9/b8e3e959-b444-f15d-3761-9b66ebbc0d84/259647b4-92ca-47ec-8634-78cdc2373bd1_w4.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/6c/1c/876c1ce0-d56d-ca07-c100-f43a80627350/w.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/4a/50/904a508d-c698-1b29-916d-1f734103e6c2/c4dc4e79-ed82-4a70-8aa7-9f1ebcf04146_w_1.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/df/3b/66df3b22-c1fa-7679-b810-e01076ffc57f/3364ca14-cf7a-4436-bf98-92ad12ae785e_w_2.png/410x502bb.png",
@@ -336,8 +360,13 @@
       "version": "1.8.1",
       "releaseNotes": "- Optimized for new OS.",
       "seenAt": "2026-06-29T18:44:53Z"
+    },
+    {
+      "version": "2.0.0",
+      "releaseNotes": "- Optimized for new OS.",
+      "seenAt": "2026-12-12T19:05:34Z"
     }
   ],
-  "updatedAt": "2026-12-11T23:23:30.744Z",
+  "updatedAt": "2026-12-12T22:10:02.456Z",
   "isOwnApp": false
 }

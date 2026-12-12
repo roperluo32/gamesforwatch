@@ -6,7 +6,7 @@
   "locales": {
     "en": {
       "trackName": "Ball Drop - Watch & Phone Game",
-      "description": "Drop the ball, test your luck, Available on Apple Watch and iPhone:\n  - Aim and drop colorful balls\n  - Land in x1, x2, x3 and higher slots\n  - Mix skill, timing, and luck\n  - Play offline anytime",
+      "description": "Drop the ball and see where luck takes you! Play on your Apple Watch or iPhone.\n- Aim and drop colorful balls\n- Land in slots with x1, x2, x3, and higher multipliers\n- Put your timing and luck to the test\n- Play offline anytime",
       "releaseNotes": "- Completely redesigned graphics.\n - Improved visuals on Apple Watch and iPhone.",
       "trackViewUrl": "https://apps.apple.com/us/app/ball-drop-watch-phone-game/id1584592494?uo=4",
       "formattedPrice": "Free",
@@ -14,17 +14,17 @@
       "genres": [
         "Games",
         "Entertainment",
-        "Racing",
+        "Simulation",
         "Sports"
       ],
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "Aim, Bounce & Test Your Luck"
+      "subtitle": "Aim, Drop & Test Your Luck"
     },
     "zh": {
       "trackName": "Ball Drop - Watch & Phone Game",
-      "description": "Drop the ball, test your luck, Available on Apple Watch and iPhone:\n  - Aim and drop colorful balls\n  - Land in x1, x2, x3 and higher slots\n  - Mix skill, timing, and luck\n  - Play offline anytime",
+      "description": "Drop the ball and see where luck takes you! Play on your Apple Watch or iPhone.\n- Aim and drop colorful balls\n- Land in slots with x1, x2, x3, and higher multipliers\n- Put your timing and luck to the test\n- Play offline anytime",
       "releaseNotes": "- Completely redesigned graphics.\n - Improved visuals on Apple Watch and iPhone.",
       "trackViewUrl": "https://apps.apple.com/cn/app/ball-drop-watch-phone-game/id1584592494?uo=4",
       "formattedPrice": "免费",
@@ -32,7 +32,7 @@
       "genres": [
         "游戏",
         "娱乐",
-        "竞速",
+        "模拟",
         "体育"
       ],
       "languageCodesISO2A": [
@@ -42,7 +42,7 @@
     },
     "ja": {
       "trackName": "Ball Drop - Watch & Phone Game",
-      "description": "Drop the ball, test your luck, Available on Apple Watch and iPhone:\n  - Aim and drop colorful balls\n  - Land in x1, x2, x3 and higher slots\n  - Mix skill, timing, and luck\n  - Play offline anytime",
+      "description": "Drop the ball and see where luck takes you! Play on your Apple Watch or iPhone.\n- Aim and drop colorful balls\n- Land in slots with x1, x2, x3, and higher multipliers\n- Put your timing and luck to the test\n- Play offline anytime",
       "releaseNotes": "- Completely redesigned graphics.\n - Improved visuals on Apple Watch and iPhone.",
       "trackViewUrl": "https://apps.apple.com/jp/app/ball-drop-watch-phone-game/id1584592494?uo=4",
       "formattedPrice": "無料",
@@ -50,7 +50,7 @@
       "genres": [
         "ゲーム",
         "エンターテインメント",
-        "レーシング",
+        "シミュレーション",
         "スポーツ"
       ],
       "languageCodesISO2A": [
@@ -60,7 +60,7 @@
     },
     "de": {
       "trackName": "Ball Drop - Watch & Phone Game",
-      "description": "Drop the ball, test your luck, Available on Apple Watch and iPhone:\n  - Aim and drop colorful balls\n  - Land in x1, x2, x3 and higher slots\n  - Mix skill, timing, and luck\n  - Play offline anytime",
+      "description": "Drop the ball and see where luck takes you! Play on your Apple Watch or iPhone.\n- Aim and drop colorful balls\n- Land in slots with x1, x2, x3, and higher multipliers\n- Put your timing and luck to the test\n- Play offline anytime",
       "releaseNotes": "- Completely redesigned graphics.\n - Improved visuals on Apple Watch and iPhone.",
       "trackViewUrl": "https://apps.apple.com/de/app/ball-drop-watch-phone-game/id1584592494?uo=4",
       "formattedPrice": "Gratis",
@@ -68,7 +68,7 @@
       "genres": [
         "Spiele",
         "Unterhaltung",
-        "Rennsport",
+        "Simulation",
         "Sport"
       ],
       "languageCodesISO2A": [
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/d4/d6/ccd4d652-1e53-23fe-bebb-1341540486f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/58/e4/dc58e435-113f-1bbd-e51f-e69a8db0a5bb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "41437184",
+  "fileSizeBytes": "32234496",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.6",
-  "version": "2.0.0",
-  "currentVersionReleaseDate": "2026-07-21T19:04:21Z",
+  "version": "2.1.0",
+  "currentVersionReleaseDate": "2026-12-12T19:07:06Z",
   "releaseDate": "2021-09-06T07:00:00Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -347,8 +347,13 @@
       "version": "2.0.0",
       "releaseNotes": " - Completely redesigned graphics.\n - Improved visuals on Apple Watch and iPhone.",
       "seenAt": "2026-07-21T19:04:21Z"
+    },
+    {
+      "version": "2.1.0",
+      "releaseNotes": " - Completely redesigned graphics.\n - Improved visuals on Apple Watch and iPhone.",
+      "seenAt": "2026-12-12T19:07:06Z"
     }
   ],
-  "updatedAt": "2026-12-11T23:35:09.996Z",
+  "updatedAt": "2026-12-12T22:20:50.318Z",
   "isOwnApp": false
 }

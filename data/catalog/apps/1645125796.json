@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/ae/38/acae38e9-9d76-c1d2-fc70-4a1222ce74d1/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-  "averageUserRating": 4.79629,
-  "userRatingCount": 162,
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/d2/3b/95d23b91-81d8-b5b3-1966-40102e833ea5/AppIconXmas-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "averageUserRating": 4.79755,
+  "userRatingCount": 163,
   "price": 1.99,
-  "fileSizeBytes": "30023680",
+  "fileSizeBytes": "30730240",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "1.6",
-  "currentVersionReleaseDate": "2026-09-15T02:32:06Z",
+  "version": "1.6.1",
+  "currentVersionReleaseDate": "2026-12-12T19:08:05Z",
   "releaseDate": "2023-08-15T07:00:00Z",
   "artistId": 529947655,
   "artistName": "Raffaele D'Amato",
@@ -407,8 +407,13 @@
       "version": "1.6",
       "releaseNotes": "- Added support for the latest operating systems and devices\n\nAIR HOCKEY\n- Added multi-touch support on Apple Watch\n- New 2-Player mode on Apple Watch, play together on the same screen, one finger each!",
       "seenAt": "2026-09-15T02:32:06Z"
+    },
+    {
+      "version": "1.6.1",
+      "releaseNotes": "- Added support for the latest operating systems and devices\n\nAIR HOCKEY\n- Added multi-touch support on Apple Watch\n- New 2-Player mode on Apple Watch, play together on the same screen, one finger each!",
+      "seenAt": "2026-12-12T19:08:05Z"
     }
   ],
-  "updatedAt": "2026-12-11T23:32:14.334Z",
+  "updatedAt": "2026-12-12T22:17:56.082Z",
   "isOwnApp": false
 }
