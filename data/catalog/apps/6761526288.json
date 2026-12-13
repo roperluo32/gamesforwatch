@@ -429,8 +429,13 @@
       "version": "5.12.1",
       "releaseNotes": "New Features:\n            • Added Pool to the multiplayer Duel Mode.\n\n            Bug Fixes:\n            • Fixed performance issues causing lag in the Table Tennis game.",
       "seenAt": "2026-12-08T22:51:27Z"
+    },
+    {
+      "version": "5.13",
+      "releaseNotes": "New Features:\n            • Added a new card game: Dou Dizhu (Fight the Landlord).\n            • Added online multiplayer support for Dou Dizhu.\n            • Added a new map to the Skiing game.",
+      "seenAt": "2026-12-12T23:08:24Z"
     }
   ],
-  "updatedAt": "2026-12-12T22:09:57.153Z",
+  "updatedAt": "2026-12-13T21:25:51.174Z",
   "isOwnApp": false
 }

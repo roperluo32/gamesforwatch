@@ -302,8 +302,13 @@
       "version": "2.0",
       "releaseNotes": "Added new leaderboard for all worldwide users.  Added monthly puzzles.  Added replay of guesses, including from the leaderboard.",
       "seenAt": "2026-12-10T07:45:01Z"
+    },
+    {
+      "version": "2.0.1",
+      "releaseNotes": "Added new leaderboard for all worldwide users.  Added monthly puzzles.  Added replay of guesses, including from the leaderboard.  And a few small fixes",
+      "seenAt": "2026-12-13T10:49:23Z"
     }
   ],
-  "updatedAt": "2026-12-12T22:39:37.002Z",
+  "updatedAt": "2026-12-13T21:53:48.584Z",
   "isOwnApp": false
 }

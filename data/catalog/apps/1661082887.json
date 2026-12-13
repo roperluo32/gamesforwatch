@@ -20,7 +20,7 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "Dash downhill deliver all gift"
+      "subtitle": "Dash Downhill, Deliver Gifts"
     },
     "zh": {
       "trackName": "Santa Skis to Town: Ski Rush",
@@ -322,8 +322,13 @@
       "version": "2.0.1",
       "releaseNotes": "v2.0 — Major visual update:\n- Full graphics overhaul: sharper slopes, snow & lighting\n- Smoother character animations\n- Faster load times & better frame rate\n- Reduced battery usage\nEnjoy the new look & let us know what you think! ",
       "seenAt": "2026-06-09T16:37:58Z"
+    },
+    {
+      "version": "2.1.0",
+      "releaseNotes": "v2.0 — Major visual update:\n- Full graphics overhaul: sharper slopes, snow & lighting\n- Smoother character animations\n- Faster load times & better frame rate\n- Reduced battery usage\nEnjoy the new look & let us know what you think! ",
+      "seenAt": "2026-12-13T17:04:44Z"
     }
   ],
-  "updatedAt": "2026-12-12T22:13:58.323Z",
+  "updatedAt": "2026-12-13T21:29:48.839Z",
   "isOwnApp": false
 }

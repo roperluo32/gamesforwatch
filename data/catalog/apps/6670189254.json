@@ -413,8 +413,13 @@
       "version": "2.5.1",
       "releaseNotes": "- Optimized for new OS.",
       "seenAt": "2026-09-13T21:40:23Z"
+    },
+    {
+      "version": "2.6.0",
+      "releaseNotes": "- Optimized for new OS.",
+      "seenAt": "2026-12-13T17:02:57Z"
     }
   ],
-  "updatedAt": "2026-12-12T22:06:13.966Z",
+  "updatedAt": "2026-12-13T21:22:28.045Z",
   "isOwnApp": false
 }

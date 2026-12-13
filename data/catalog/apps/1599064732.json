@@ -20,7 +20,7 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "Offline Chess: Beginner to Pro"
+      "subtitle": "Offline Play & Guided Practice"
     },
     "zh": {
       "trackName": "Super Chess for Watch & Phone",
@@ -534,8 +534,13 @@
       "version": "3.7.0",
       "releaseNotes": "Learn Chess is here:\n- Beginner — automatic hints and explanations\n- Guided — ask for help when you need it\n- Challenge — play on your own and review big mistakes",
       "seenAt": "2026-10-23T16:18:38Z"
+    },
+    {
+      "version": "3.7.1",
+      "releaseNotes": "Learn Chess is here:\n- Beginner — automatic hints and explanations\n- Guided — ask for help when you need it\n- Challenge — play on your own and review big mistakes",
+      "seenAt": "2026-12-13T18:53:56Z"
     }
   ],
-  "updatedAt": "2026-12-12T22:13:28.517Z",
+  "updatedAt": "2026-12-13T21:29:20.157Z",
   "isOwnApp": false
 }

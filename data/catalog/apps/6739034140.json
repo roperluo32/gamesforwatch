@@ -71,7 +71,7 @@
   "releaseDate": "2025-01-16T08:00:00Z",
   "artistId": 1463361355,
   "artistName": "深圳十米网络科技有限公司",
-  "artistViewUrl": "https://apps.apple.com/de/developer/%E6%B7%B1%E5%9C%B3%E5%8D%81%E7%B1%B3%E7%BD%91%E7%BB%9C%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/id1463361355?uo=4",
+  "artistViewUrl": "https://apps.apple.com/jp/developer/%E6%B7%B1%E5%9C%B3%E5%8D%81%E7%B1%B3%E7%BD%91%E7%BB%9C%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/id1463361355?uo=4",
   "sellerUrl": "",
   "isGameCenterEnabled": false,
   "supportedDevices": [
@@ -211,6 +211,10 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/2a/99/b32a997a-a0a9-7cb2-610e-c30cce5bb891/1.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/69/f0/8869f097-5ef2-63e2-c239-f2e21d00483d/2.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/a1/d5/16a1d503-d308-5bc9-7cc5-aa8a5cc56877/3.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/fc/28/d2fc28ab-1cd2-fdfd-75bf-6401d69ee59a/4.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/92/4d/9b924d45-f75d-1e94-f8a2-c77c98c78ef0/1.jpg/1242x2688bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/2a/0e/dc2a0e97-3ef8-1138-cbcb-b4a3a518bd89/2.jpg/1242x2688bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/54/96/c854963e-247a-ade9-541c-63e5f8f6da39/3.jpg/1242x2688bb.png",
@@ -226,10 +230,6 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/69/f0/8869f097-5ef2-63e2-c239-f2e21d00483d/2.png/1320x2868bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/a1/d5/16a1d503-d308-5bc9-7cc5-aa8a5cc56877/3.png/1320x2868bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/fc/28/d2fc28ab-1cd2-fdfd-75bf-6401d69ee59a/4.png/1320x2868bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/2a/99/b32a997a-a0a9-7cb2-610e-c30cce5bb891/1.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/69/f0/8869f097-5ef2-63e2-c239-f2e21d00483d/2.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/a1/d5/16a1d503-d308-5bc9-7cc5-aa8a5cc56877/3.png/320x480bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/fc/28/d2fc28ab-1cd2-fdfd-75bf-6401d69ee59a/4.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/d7/d8/f5d7d8ca-92c5-2367-7f7e-c5a2d28ba0d4/1.jpg/1242x2688bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/cb/fb/1ecbfb00-f725-5366-9831-6a21bb5e99fe/2.jpg/1242x2688bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/1a/d1/ec1ad124-c224-164f-edbd-7fa8d21568a9/3.jpg/1242x2688bb.png",
@@ -407,6 +407,6 @@
       "seenAt": "2026-11-27T21:12:11Z"
     }
   ],
-  "updatedAt": "2026-12-12T22:43:15.540Z",
+  "updatedAt": "2026-12-13T21:56:40.029Z",
   "isOwnApp": false
 }
