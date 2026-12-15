@@ -51,7 +51,7 @@
       "description": "Classic Block-Puzzling Fun, Reimagined!\nExperience a modern twist on the timeless falling-block puzzle game, featuring stunning neon graphics and addictive gameplay!\n\nPlay anywhere on your Apple Watch, iPhone, iPad or Mac. Now supports iPhone Duo!\nClassic gameplay. Modern style. Endless fun!",
       "releaseNotes": "Supports iOS 17.",
       "trackViewUrl": "https://apps.apple.com/de/app/neotris-arcade-puzzle/id6760651186?uo=4",
-      "formattedPrice": "Gratis",
+      "formattedPrice": "1,99 €",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Spiele",
@@ -71,7 +71,7 @@
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/9f/8f/969f8fa3-a55f-b0b3-f602-bafcb8eecc23/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
-  "price": 0,
+  "price": 1.99,
   "fileSizeBytes": "25381888",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
@@ -342,6 +342,6 @@
       "seenAt": "2026-12-10T14:27:36Z"
     }
   ],
-  "updatedAt": "2026-12-13T21:24:04.091Z",
+  "updatedAt": "2026-12-15T01:57:37.724Z",
   "isOwnApp": false
 }

@@ -6,7 +6,7 @@
   "locales": {
     "en": {
       "trackName": "Santa Skis to Town: Ski Rush",
-      "description": "Santa's ditching the sleigh — he's SKIING to town!\nRace down snowy slopes, dodge obstacles & deliver gifts before Christmas morning. How far can you go?\nFEATURES:\n    - Endless downhill skiing — easy to play, hard to master\n    - Collect gifts & unlock cute characters\n    - Offline play — no Wi-Fi needed\n    - Kid-friendly fun for the whole family\nDownload now and save Christmas!",
+      "description": "Santa's swapping his sleigh for skis!\nRace down snowy slopes, dodge obstacles, and collect gifts on your way to town. Can you make it to the end of the run?\nFEATURES:\n• Ski downhill with simple drag controls\n• Dodge obstacles along the way\n• Collect gifts and unlock cute characters\n• Enjoy festive fun for the whole family\n\nDownload now and join Santa on the slopes!",
       "releaseNotes": "v2.0 — Major visual update:\n- Full graphics overhaul: sharper slopes, snow & lighting\n- Smoother character animations\n- Faster load times & better frame rate\n- Reduced battery usage\nEnjoy the new look & let us know what you think!",
       "trackViewUrl": "https://apps.apple.com/us/app/santa-skis-to-town-ski-rush/id1661082887?uo=4",
       "formattedPrice": "Free",
@@ -14,8 +14,8 @@
       "genres": [
         "Games",
         "Entertainment",
-        "Sports",
-        "Racing"
+        "Family",
+        "Sports"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -24,7 +24,7 @@
     },
     "zh": {
       "trackName": "Santa Skis to Town: Ski Rush",
-      "description": "Santa's ditching the sleigh — he's SKIING to town!\nRace down snowy slopes, dodge obstacles & deliver gifts before Christmas morning. How far can you go?\nFEATURES:\n    - Endless downhill skiing — easy to play, hard to master\n    - Collect gifts & unlock cute characters\n    - Offline play — no Wi-Fi needed\n    - Kid-friendly fun for the whole family\nDownload now and save Christmas!",
+      "description": "Santa's swapping his sleigh for skis!\nRace down snowy slopes, dodge obstacles, and collect gifts on your way to town. Can you make it to the end of the run?\nFEATURES:\n• Ski downhill with simple drag controls\n• Dodge obstacles along the way\n• Collect gifts and unlock cute characters\n• Enjoy festive fun for the whole family\n\nDownload now and join Santa on the slopes!",
       "releaseNotes": "v2.0 — Major visual update:\n- Full graphics overhaul: sharper slopes, snow & lighting\n- Smoother character animations\n- Faster load times & better frame rate\n- Reduced battery usage\nEnjoy the new look & let us know what you think!",
       "trackViewUrl": "https://apps.apple.com/cn/app/santa-skis-to-town-ski-rush/id1661082887?uo=4",
       "formattedPrice": "免费",
@@ -32,8 +32,8 @@
       "genres": [
         "游戏",
         "娱乐",
-        "体育",
-        "竞速"
+        "家庭聚会",
+        "体育"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -42,7 +42,7 @@
     },
     "ja": {
       "trackName": "Santa Skis to Town: Ski Rush",
-      "description": "Santa's ditching the sleigh — he's SKIING to town!\nRace down snowy slopes, dodge obstacles & deliver gifts before Christmas morning. How far can you go?\nFEATURES:\n    - Endless downhill skiing — easy to play, hard to master\n    - Collect gifts & unlock cute characters\n    - Offline play — no Wi-Fi needed\n    - Kid-friendly fun for the whole family\nDownload now and save Christmas!",
+      "description": "Santa's swapping his sleigh for skis!\nRace down snowy slopes, dodge obstacles, and collect gifts on your way to town. Can you make it to the end of the run?\nFEATURES:\n• Ski downhill with simple drag controls\n• Dodge obstacles along the way\n• Collect gifts and unlock cute characters\n• Enjoy festive fun for the whole family\n\nDownload now and join Santa on the slopes!",
       "releaseNotes": "v2.0 — Major visual update:\n- Full graphics overhaul: sharper slopes, snow & lighting\n- Smoother character animations\n- Faster load times & better frame rate\n- Reduced battery usage\nEnjoy the new look & let us know what you think!",
       "trackViewUrl": "https://apps.apple.com/jp/app/santa-skis-to-town-ski-rush/id1661082887?uo=4",
       "formattedPrice": "無料",
@@ -50,8 +50,8 @@
       "genres": [
         "ゲーム",
         "エンターテインメント",
-        "スポーツ",
-        "レーシング"
+        "ファミリー",
+        "スポーツ"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -60,7 +60,7 @@
     },
     "de": {
       "trackName": "Santa Skis to Town: Ski Rush",
-      "description": "Santa's ditching the sleigh — he's SKIING to town!\nRace down snowy slopes, dodge obstacles & deliver gifts before Christmas morning. How far can you go?\nFEATURES:\n    - Endless downhill skiing — easy to play, hard to master\n    - Collect gifts & unlock cute characters\n    - Offline play — no Wi-Fi needed\n    - Kid-friendly fun for the whole family\nDownload now and save Christmas!",
+      "description": "Santa's swapping his sleigh for skis!\nRace down snowy slopes, dodge obstacles, and collect gifts on your way to town. Can you make it to the end of the run?\nFEATURES:\n• Ski downhill with simple drag controls\n• Dodge obstacles along the way\n• Collect gifts and unlock cute characters\n• Enjoy festive fun for the whole family\n\nDownload now and join Santa on the slopes!",
       "releaseNotes": "v2.0 — Major visual update:\n- Full graphics overhaul: sharper slopes, snow & lighting\n- Smoother character animations\n- Faster load times & better frame rate\n- Reduced battery usage\nEnjoy the new look & let us know what you think!",
       "trackViewUrl": "https://apps.apple.com/de/app/santa-skis-to-town-ski-rush/id1661082887?uo=4",
       "formattedPrice": "Gratis",
@@ -68,8 +68,8 @@
       "genres": [
         "Spiele",
         "Unterhaltung",
-        "Sport",
-        "Rennsport"
+        "Familie",
+        "Sport"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/dd/7b/4edd7be5-499c-b5b7-22c6-2fb84962f6f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/8d/16/458d164c-ddf0-38fb-5592-278d613247bd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 3.66667,
   "userRatingCount": 3,
   "price": 0,
-  "fileSizeBytes": "81094656",
+  "fileSizeBytes": "63912960",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.6",
-  "version": "2.0.1",
-  "currentVersionReleaseDate": "2026-06-09T16:37:58Z",
+  "version": "2.1.0",
+  "currentVersionReleaseDate": "2026-12-13T17:04:44Z",
   "releaseDate": "2022-12-22T08:00:00Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -329,6 +329,6 @@
       "seenAt": "2026-12-13T17:04:44Z"
     }
   ],
-  "updatedAt": "2026-12-13T21:29:48.839Z",
+  "updatedAt": "2026-12-15T01:26:25.835Z",
   "isOwnApp": false
 }

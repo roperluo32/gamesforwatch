@@ -15,7 +15,7 @@
         "Games",
         "Entertainment",
         "Puzzle",
-        "Casual"
+        "Family"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -33,7 +33,7 @@
         "游戏",
         "娱乐",
         "益智解谜",
-        "休闲"
+        "家庭聚会"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -51,7 +51,7 @@
         "ゲーム",
         "エンターテインメント",
         "パズル",
-        "カジュアル"
+        "ファミリー"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -69,7 +69,7 @@
         "Spiele",
         "Unterhaltung",
         "Puzzle",
-        "Gelegenheits­spiele"
+        "Familie"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/4d/52/d64d5217-ff51-f76e-b879-8578d1f09a8b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/54/41/c754415d-2d30-c274-dc31-e9bce639828a/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.33333,
   "userRatingCount": 3,
   "price": 0,
-  "fileSizeBytes": "53556224",
+  "fileSizeBytes": "52902912",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.6",
-  "version": "2.4.1",
-  "currentVersionReleaseDate": "2026-04-07T16:46:37Z",
+  "version": "2.5.0",
+  "currentVersionReleaseDate": "2026-12-12T23:15:07Z",
   "releaseDate": "2022-05-02T07:00:00Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -249,6 +249,14 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/f1/34/8af134a4-0254-8a56-1cd4-64949ba147f5/ipx2.png/1290x2796bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/85/40/b6854094-721b-bf5e-2251-4cd2a8581fbe/ipx1.png/1290x2796bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/61/40/ad6140e7-d3b8-e2a0-e498-8773d48fe781/ip_5.png/1290x2796bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/6c/67/706c6734-f760-2262-5b87-77a7df78a8b5/321aa34a-39e1-4c73-90ca-220097e466a4_ip6_1.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/ca/28/3eca2877-b019-e066-7edd-bdd20edd7a19/27bebcbc-c304-47d1-b08b-6c42d1617eb6_ip6_2.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/9a/bf/419abf33-bda1-90a8-0027-fdd22cb33499/51c8e81b-d925-4f57-a6dc-a9cfcc837b41_ip6_4.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/9a/c8/ef9ac821-4566-377d-ac66-9e6ded0c62bf/b0c346e7-ea4a-40b3-94cb-fc152d2007c3_ip6_3.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/0a/e0/b50ae0c8-7296-b18d-ac3e-d1297afb47b5/b2a92051-9d88-4d2e-a375-77a68bf0212a_ipad_1.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/21/e2/a821e298-dd9f-1acb-5c79-dc95d4acd809/4c563486-06a5-4a78-b439-12d702e11994_ipad_2.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/cc/8b/d2cc8bd1-e203-87de-7477-dbfd8d1c72da/39ac3cc8-bd4a-4d38-a27e-212afbb1aacf_ipad_4.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/53/da/d553da73-182e-157a-fe2e-97898ed04123/726569b2-4ed3-4e9d-9041-d7c1cd099100_ipad_3.png/576x768bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/93/d1/8393d1e0-5404-ba60-afe0-953b5ae2ce65/321aa34a-39e1-4c73-90ca-220097e466a4_ip6_1.png/392x696bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/35/20/863520c3-a204-926e-a2b7-82c8d71ee07a/27bebcbc-c304-47d1-b08b-6c42d1617eb6_ip6_2.png/392x696bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/3a/61/ca3a61a1-3eab-2612-67a5-6a59a0f2db69/51c8e81b-d925-4f57-a6dc-a9cfcc837b41_ip6_4.png/392x696bb.png",
@@ -424,6 +432,6 @@
       "seenAt": "2026-12-12T23:15:07Z"
     }
   ],
-  "updatedAt": "2026-12-13T21:28:15.284Z",
+  "updatedAt": "2026-12-15T01:29:25.097Z",
   "isOwnApp": false
 }

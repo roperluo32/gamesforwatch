@@ -7,7 +7,7 @@
     "en": {
       "trackName": "UGL - United Game Launcher",
       "description": "][WELCOME TO UGL! THE MOST POWERFUL APP FOR GAMES AND CHAT][\nPlay a quick game right on your wrist with United Game Launcher and chat with friends immediately. Enjoy classic puzzles and arcade games on Apple Watch, even when your iPhone is away.\n\n][GAMES][\nExplore strategic games like Gomoku, Go, 2048, Sudoku, Hanoi, Tetris, Billiards, Mine sweeper, ..., or competitive games like Racing, Breakout, Subway surfers, Table tennis, Dino run, Fruit Ninja, ..., or leisured games like Fishing, Golf, Helix, Greedy snake, .... More than 26+ perfect games are waiting for you to play. \n\n][FUNCTIONS][\nAdd or meet new friends, chat, and challenge each other to head-to-head matches. Follow monthly contests and see how your score compares. There is also a built-in browser supporting for you.\n\n][UPGRADE][\nUGL+ is an optional auto-renewable subscription that unlocks contest participation, early access to selected new games, and member-only color themes. You can continue playing games without UGL+.\n\n][LAWS][\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "New Features:\n            • Added Pool to the multiplayer Duel Mode.\n\n            Bug Fixes:\n            • Fixed performance issues causing lag in the Table Tennis game.",
+      "releaseNotes": "New Features:\n            • Added a new card game: Dou Dizhu (Fight the Landlord).\n            • Added online multiplayer support for Dou Dizhu.\n            • Added a new map to the Skiing game.",
       "trackViewUrl": "https://apps.apple.com/us/app/ugl-united-game-launcher/id6761526288?uo=4",
       "formattedPrice": "Free",
       "sellerName": "子宸 魏",
@@ -31,7 +31,7 @@
     "zh": {
       "trackName": "UGL - 手表游戏合集",
       "description": "][欢迎来到 UGL！功能强大的游戏与聊天应用][\n使用 United Game Launcher，直接在腕间畅玩游戏，并与好友即时聊天。即使 iPhone 不在身边，也能在 Apple Watch 上尽享经典益智游戏和街机游戏。\n\n][游戏][\n探索各类游戏：五子棋、围棋、2048、数独、汉诺塔、俄罗斯方块、台球、扫雷等策略游戏；赛车、打砖块、地铁跑酷、乒乓球、恐龙快跑、水果忍者等竞技游戏；以及钓鱼、高尔夫、螺旋塔、贪吃蛇等休闲游戏……超过 26 款精心打造的游戏等你来体验。\n\n][功能][\n结识新朋友、聊天互动，并向好友发起一对一挑战。参与每月举办的竞赛，看看你的排名如何。应用内还内置了网页浏览器，方便你随时使用。\n\n][升级][\nUGL+ 是一项可选的自动续订订阅服务。订阅后，你将获得竞赛参与资格、精选新游戏的抢先体验权，以及会员专属的主题配色。即使不订阅 UGL+，你依然可以正常游玩各类游戏。\n\n][法律条款][\n使用条款 (EULA)：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "新的功能：\n            • 多人游戏对决模式新增“台球”游戏。\n\n            修复的问题：\n            • 修复了“乒乓球”游戏中的卡顿问题。",
+      "releaseNotes": "新的功能：\n            • 新增“斗地主”卡牌游戏。\n            • 新增“斗地主”在线联机模式。\n            • 新增“滑雪”游戏地图。",
       "trackViewUrl": "https://apps.apple.com/cn/app/ugl-%E6%89%8B%E8%A1%A8%E6%B8%B8%E6%88%8F%E5%90%88%E9%9B%86/id6761526288?uo=4",
       "formattedPrice": "免费",
       "sellerName": "子宸 魏",
@@ -55,7 +55,7 @@
     "ja": {
       "trackName": "UGL - ミニゲーム集",
       "description": "][UGLへようこそ！ゲームとチャットに最適な最強アプリ][\n「United Game Launcher (UGL)」を使えば、手首の上ですぐにゲームをプレイしたり、友達とチャットしたりできます。iPhoneが手元になくても、Apple Watchで定番のパズルゲームやアーケードゲームを楽しめます。\n\n][ゲーム][\n五目並べ、囲碁、2048、数独、ハノイの塔、テトリス、ビリヤード、マインスイーパーといった戦略ゲームから、レース、ブロック崩し、Subway Surfers、卓球、Dino Run、Fruit Ninjaといった対戦ゲーム、さらには釣り、ゴルフ、Helix、スネークゲームといったリラックスして遊べるゲームまで。26種類以上の充実したゲームがあなたを待っています。\n\n][機能][\n新しい友達を追加したり出会ったりできるほか、チャットを楽しんだり、対戦を挑んだりすることも可能です。毎月開催されるコンテストに参加して、他のプレイヤーとスコアを競い合いましょう。便利な内蔵ブラウザも搭載されています。\n\n][アップグレード][\n「UGL+」は、自動更新型のサブスクリプション（任意）です。登録すると、コンテストへの参加、新作ゲームの先行プレイ、メンバー限定のカラーテーマなどが利用可能になります。なお、UGL+に登録しなくても、引き続きゲームをプレイすることは可能です。\n\n][法的事項][\n利用規約 (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "新機能：\n            • マルチプレイヤー対戦モードに「ビリヤード」を追加しました。\n\n            修正内容：\n            • 「卓球」ゲームの動作がカクつく問題を修正しました。",
+      "releaseNotes": "新機能：\n            • 新しいカードゲーム「闘地主（ドウディージュー）」を追加しました。\n            • 闘地主のオンラインマルチプレイヤーモードを追加しました。\n            • 「スキー」ゲームに新しいマップを追加しました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/ugl-%E3%83%9F%E3%83%8B%E3%82%B2%E3%83%BC%E3%83%A0%E9%9B%86/id6761526288?uo=4",
       "formattedPrice": "無料",
       "sellerName": "子宸 魏",
@@ -79,7 +79,7 @@
     "de": {
       "trackName": "UGL - United Game Launcher",
       "description": "Eine kurze Spielrunde direkt am Handgelenk: United Game Launcher bringt Rätsel- und Arcade-Spiele auf die Apple Watch. Du kannst auch spielen, wenn dein iPhone nicht in der Nähe ist.\n\nEntdecke Gomoku, Go, Minesweeper, Tetris, Snake, 2048, Brick Breaker, Dino Run, Watermelon Merge und weitere Spiele. Einige Spiele lassen sich präzise mit der Digital Crown steuern.\n\nFüge Freunde hinzu, chatte mit ihnen und fordere sie zu Duellen heraus. Verfolge monatliche Wettbewerbe und vergleiche deine Punktzahl.\n\nUGL+ ist ein optionales Abonnement mit automatischer Verlängerung. Es ermöglicht die Teilnahme an Wettbewerben, den frühen Zugang zu ausgewählten neuen Spielen und exklusive Farbdesigns. Auch ohne UGL+ kannst du weiterhin spielen.\n\nNutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "Neue Funktionen:\n            • Poolbillard zum Mehrspieler-Duellmodus hinzugefügt.\n\n            Fehlerbehebungen:\n            • Performanceprobleme und Ruckler im Spiel „Tischtennis“ wurden behoben.",
+      "releaseNotes": "Neue Funktionen:\n            • Neues Kartenspiel hinzugefügt: Dou Dizhu (Kampf gegen den Grundbesitzer).\n            • Online-Mehrspielermodus für Dou Dizhu hinzugefügt.\n            • Eine neue Karte zum Spiel „Skifahren“ hinzugefügt.",
       "trackViewUrl": "https://apps.apple.com/de/app/ugl-united-game-launcher/id6761526288?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "子宸 魏",
@@ -101,15 +101,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/90/5a/eb905ac9-4d1d-8b1f-f9df-782799fdd5ae/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/34/f0/d134f064-9f5d-5fcc-e969-f9643e96ec3e/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "85928960",
+  "fileSizeBytes": "89730048",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.6",
-  "version": "5.12.1",
-  "currentVersionReleaseDate": "2026-12-08T22:51:27Z",
+  "version": "5.13",
+  "currentVersionReleaseDate": "2026-12-12T23:08:24Z",
   "releaseDate": "2026-07-13T07:00:00Z",
   "artistId": 1890054508,
   "artistName": "子宸 魏",
@@ -436,6 +436,6 @@
       "seenAt": "2026-12-12T23:08:24Z"
     }
   ],
-  "updatedAt": "2026-12-13T21:25:51.174Z",
+  "updatedAt": "2026-12-15T01:26:36.187Z",
   "isOwnApp": false
 }

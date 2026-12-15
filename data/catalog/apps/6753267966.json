@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Kodou - Swipe & Connect",
       "description": "Kodou is a swipe-to-connect puzzle where every board plays a little differently and the clock never stops. Drag your finger across matching tiles, or find an ascending run of powers of two, 2 to 4 to 8 to 16 and beyond, for a bigger payoff.\n\nHOW TO PLAY\n- Swipe to connect three or more tiles: match the same value, or chain an ascending sequence of powers of two for double the score.\n- Watch for special tiles. Wildcards match any value, Ice tiles freeze your clock when cleared, and Bombs clear the block around them.\n- Plan around Blockers. They cannot be chained through.\n- The turn timer speeds up the longer you survive, so think fast and keep your eyes on the board.\n\nFEATURES\n- A twelve color palette that adapts to light and dark mode, so no two boards ever look quite the same.\n- Game Center leaderboards for both Score and Longest Chain, with All Time, Weekly, and Daily standings.\n- Full VoiceOver support. Explore the board by touch, then drag to connect a chain exactly the way a sighted player would, or build one tap at a time if you prefer.\n- Play the exact same game on Apple Watch.\n\nKodou is free to play, supported by ads. A one time Remove Ads purchase clears all of them for good.",
-      "releaseNotes": "• Live chain preview while swiping shows points and the merged tile value before you lift your finger.\n• Game Over summaries on iPhone and Apple Watch now track Clears alongside score, longest chain, and time.\n• Active runs pause automatically when interrupted or leaving the app, and hardware keyboards support P or Escape to pause and resume (plus Return to start or retry and Escape on Results).\n• Offline Game Center personal bests now queue locally and sync automatically once signed in, alongside full Reduce Motion support for timers, vignettes, and banners.\n• Cleaner surface cards and tiles, plus automatic haptics deferral in Low Power Mode.",
+      "releaseNotes": "• Streamlined Leaderboards: switched to a single segmented stat picker with a top-bar menu for time scope, plus a cleaner, flatter Your Rank card.\n• Layout & Copy Polish: consistent banner clearance and tighter wording across screens for a calmer, more focused board.",
       "trackViewUrl": "https://apps.apple.com/us/app/kodou-swipe-connect/id6753267966?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Kevin Struna",
@@ -19,12 +19,12 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "Merge Numbers, Chain Tiles"
+      "subtitle": "2048 Number Merge Brain Puzzle"
     },
     "ja": {
       "trackName": "Kodou - Swipe & Connect",
       "description": "Kodou is a swipe-to-connect puzzle where every board plays a little differently and the clock never stops. Drag your finger across matching tiles, or find an ascending run of powers of two, 2 to 4 to 8 to 16 and beyond, for a bigger payoff.\n\nHOW TO PLAY\n- Swipe to connect three or more tiles: match the same value, or chain an ascending sequence of powers of two for double the score.\n- Watch for special tiles. Wildcards match any value, Ice tiles freeze your clock when cleared, and Bombs clear the block around them.\n- Plan around Blockers. They cannot be chained through.\n- The turn timer speeds up the longer you survive, so think fast and keep your eyes on the board.\n\nFEATURES\n- A twelve color palette that adapts to light and dark mode, so no two boards ever look quite the same.\n- Game Center leaderboards for both Score and Longest Chain, with All Time, Weekly, and Daily standings.\n- Full VoiceOver support. Explore the board by touch, then drag to connect a chain exactly the way a sighted player would, or build one tap at a time if you prefer.\n- Play the exact same game on Apple Watch.\n\nKodou is free to play, supported by ads. A one time Remove Ads purchase clears all of them for good.",
-      "releaseNotes": "• Live chain preview while swiping shows points and the merged tile value before you lift your finger.\n• Game Over summaries on iPhone and Apple Watch now track Clears alongside score, longest chain, and time.\n• Active runs pause automatically when interrupted or leaving the app, and hardware keyboards support P or Escape to pause and resume (plus Return to start or retry and Escape on Results).\n• Offline Game Center personal bests now queue locally and sync automatically once signed in, alongside full Reduce Motion support for timers, vignettes, and banners.\n• Cleaner surface cards and tiles, plus automatic haptics deferral in Low Power Mode.",
+      "releaseNotes": "• Streamlined Leaderboards: switched to a single segmented stat picker with a top-bar menu for time scope, plus a cleaner, flatter Your Rank card.\n• Layout & Copy Polish: consistent banner clearance and tighter wording across screens for a calmer, more focused board.",
       "trackViewUrl": "https://apps.apple.com/jp/app/kodou-swipe-connect/id6753267966?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Kevin Struna",
@@ -41,7 +41,7 @@
     "de": {
       "trackName": "Kodou - Swipe & Connect",
       "description": "Kodou is a swipe-to-connect puzzle where every board plays a little differently and the clock never stops. Drag your finger across matching tiles, or find an ascending run of powers of two, 2 to 4 to 8 to 16 and beyond, for a bigger payoff.\n\nHOW TO PLAY\n- Swipe to connect three or more tiles: match the same value, or chain an ascending sequence of powers of two for double the score.\n- Watch for special tiles. Wildcards match any value, Ice tiles freeze your clock when cleared, and Bombs clear the block around them.\n- Plan around Blockers. They cannot be chained through.\n- The turn timer speeds up the longer you survive, so think fast and keep your eyes on the board.\n\nFEATURES\n- A twelve color palette that adapts to light and dark mode, so no two boards ever look quite the same.\n- Game Center leaderboards for both Score and Longest Chain, with All Time, Weekly, and Daily standings.\n- Full VoiceOver support. Explore the board by touch, then drag to connect a chain exactly the way a sighted player would, or build one tap at a time if you prefer.\n- Play the exact same game on Apple Watch.\n\nKodou is free to play, supported by ads. A one time Remove Ads purchase clears all of them for good.",
-      "releaseNotes": "• Live chain preview while swiping shows points and the merged tile value before you lift your finger.\n• Game Over summaries on iPhone and Apple Watch now track Clears alongside score, longest chain, and time.\n• Active runs pause automatically when interrupted or leaving the app, and hardware keyboards support P or Escape to pause and resume (plus Return to start or retry and Escape on Results).\n• Offline Game Center personal bests now queue locally and sync automatically once signed in, alongside full Reduce Motion support for timers, vignettes, and banners.\n• Cleaner surface cards and tiles, plus automatic haptics deferral in Low Power Mode.",
+      "releaseNotes": "• Streamlined Leaderboards: switched to a single segmented stat picker with a top-bar menu for time scope, plus a cleaner, flatter Your Rank card.\n• Layout & Copy Polish: consistent banner clearance and tighter wording across screens for a calmer, more focused board.",
       "trackViewUrl": "https://apps.apple.com/de/app/kodou-swipe-connect/id6753267966?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Kevin Struna",
@@ -56,15 +56,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/59/a6/fb59a676-d518-e3a6-7076-59d1e6bf8132/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/59/77/8359772c-7943-04e2-2431-296ec572a166/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "13824000",
+  "fileSizeBytes": "13914112",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "2026.12",
-  "currentVersionReleaseDate": "2026-11-23T18:49:19Z",
+  "version": "2027.1",
+  "currentVersionReleaseDate": "2026-12-14T00:15:44Z",
   "releaseDate": "2025-10-06T07:00:00Z",
   "artistId": 1700293634,
   "artistName": "Kevin Struna",
@@ -208,6 +208,26 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/67/1a/85671ae5-12e7-9b13-7e63-32cd64b6f33e/01.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/35/7b/54357b82-f49b-bc13-9ee7-de4c3a22fff5/02.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/32/54/263254bf-27af-aab8-31e2-26b7d11f6372/03.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/52/54/d4525460-6c50-e328-519f-2c0acdb14e38/04.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/a7/69/e2a76908-7cc4-8596-48d2-e5642b5700e2/05.png/2732x2048bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/9c/3a/4d9c3a7d-c18d-9e49-a5cb-57070bcdaac5/01.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/10/41/b810416f-3c60-9f2e-da39-e6b13411445a/02.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/1a/0c/531a0c3c-bfd5-e50d-8c2c-7f3bd4f2ac2b/03.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/0f/b2/f80fb2d0-4a32-6b03-f1e3-89a6601688b5/04.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/40/f2/0140f23d-a785-0b5f-473f-e1d1c565fedc/05.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/9c/3a/4d9c3a7d-c18d-9e49-a5cb-57070bcdaac5/01.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/10/41/b810416f-3c60-9f2e-da39-e6b13411445a/02.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/1a/0c/531a0c3c-bfd5-e50d-8c2c-7f3bd4f2ac2b/03.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/0f/b2/f80fb2d0-4a32-6b03-f1e3-89a6601688b5/04.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/40/f2/0140f23d-a785-0b5f-473f-e1d1c565fedc/05.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/67/1a/85671ae5-12e7-9b13-7e63-32cd64b6f33e/01.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/35/7b/54357b82-f49b-bc13-9ee7-de4c3a22fff5/02.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/32/54/263254bf-27af-aab8-31e2-26b7d11f6372/03.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/52/54/d4525460-6c50-e328-519f-2c0acdb14e38/04.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/a7/69/e2a76908-7cc4-8596-48d2-e5642b5700e2/05.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/ff/78/13ff78e9-eff8-e2dd-86c8-f9912a1cf055/01.png/2732x2048bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/3a/31/fd3a31f3-50f8-7019-dac6-c27a334668c3/02.png/2732x2048bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/c9/a7/4fc9a7c0-e4bb-ea6f-4bac-65a7deffef6c/03.png/2732x2048bb.png",
@@ -230,6 +250,9 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/78/dc/d378dc5a-f083-d750-243e-a0fad6eb8ef6/05.png/360x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/13/c7/fc13c7b1-634f-72e8-0eac-b71b386c8ffb/01.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/ab/c2/8dabc203-aa0e-957b-3620-8903ee1ae38c/02.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/1e/49/a61e494d-f41c-aa8c-f341-0f568f93ae27/03.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/10/60/e6106006-5c25-d07a-03aa-3dd85123b296/01.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/6a/fd/066afd37-70e0-2aad-530e-c5ae4d6cd774/02.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/6b/3f/9c6b3f1f-85ab-0be5-586f-7ecbe208d077/03.png/416x496bb.png"
@@ -294,8 +317,13 @@
       "version": "2026.12",
       "releaseNotes": "• Live chain preview while swiping shows points and the merged tile value before you lift your finger.\n• Game Over summaries on iPhone and Apple Watch now track Clears alongside score, longest chain, and time.\n• Active runs pause automatically when interrupted or leaving the app, and hardware keyboards support P or Escape to pause and resume (plus Return to start or retry and Escape on Results).\n• Offline Game Center personal bests now queue locally and sync automatically once signed in, alongside full Reduce Motion support for timers, vignettes, and banners.\n• Cleaner surface cards and tiles, plus automatic haptics deferral in Low Power Mode.",
       "seenAt": "2026-11-23T18:49:19Z"
+    },
+    {
+      "version": "2027.1",
+      "releaseNotes": "• Streamlined Leaderboards: switched to a single segmented stat picker with a top-bar menu for time scope, plus a cleaner, flatter Your Rank card.\n• Layout & Copy Polish: consistent banner clearance and tighter wording across screens for a calmer, more focused board.",
+      "seenAt": "2026-12-14T00:15:44Z"
     }
   ],
-  "updatedAt": "2026-12-13T21:57:24.540Z",
+  "updatedAt": "2026-12-15T02:02:06.405Z",
   "isOwnApp": false
 }

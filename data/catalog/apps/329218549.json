@@ -213,8 +213,8 @@
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/3f/46/bb3f460a-584c-323f-f054-cf0a05dc8adc/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-  "averageUserRating": 4.73153,
-  "userRatingCount": 116753,
+  "averageUserRating": 4.73168,
+  "userRatingCount": 117263,
   "price": 0,
   "fileSizeBytes": "491942912",
   "contentAdvisoryRating": "4+",
@@ -911,6 +911,6 @@
       "seenAt": "2026-12-11T12:08:38Z"
     }
   ],
-  "updatedAt": "2026-12-13T21:53:20.208Z",
+  "updatedAt": "2026-12-15T01:57:06.654Z",
   "isOwnApp": false
 }

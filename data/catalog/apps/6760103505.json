@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Arrow Watch - Puzzle Escape",
-      "description": "Can you release all the arrows without a collision?\n\nArrow Watch - Puzzle Escape is an elegant logic game designed to challenge your mind anytime, anywhere. Experience the full puzzle adventure on your iPhone or right on your wrist with your Apple Watch.\n\nThe concept is simple: each arrow moves in the direction it points. Your goal is to clear them all from the board. But be careful... if two arrows collide, the path is blocked, and you’ll have to rethink your strategy.\n\nKey Features:\n- 100 Unique Levels: A progressive difficulty curve that will keep your brain sharp.\n- Full Apple Watch Support: Play the complete game natively on your watch. Perfect for quick gaming sessions on the go.\n- Minimalist Design: Dynamic visual themes that change with every level for a clean, relaxing experience.\n- Offline Play: No ads, no in-app purchases, and no internet connection required.\n\nDo you have the spatial vision to solve all 100 levels?",
-      "releaseNotes": "",
+      "description": "Can you clear every arrow from the grid without a single collision?\n\nArrow Watch - Puzzle Escape is a clean, minimalist logic puzzle built for quick sessions and deep focus on iPhone, iPad, and Apple Watch. Each arrow moves in the direction it points—plan your sequence, watch out for blocked paths, and clear the board.\n\nKey Features:\n- 100 Handcrafted Levels: A smooth difficulty curve designed to test spatial logic and planning.\n- Native Apple Watch Play: Enjoy the full puzzle experience right on your wrist anytime.\n- Minimalist Visuals: Crisp grid design with shifting colors that keep every level fresh.\n- 100% Ad-Free & Offline: No ads, no in-app purchases, and no internet connection required.\n\nReady to test your logic across all 100 levels?",
+      "releaseNotes": "- Updated dependencies",
       "trackViewUrl": "https://apps.apple.com/us/app/arrow-watch-puzzle-escape/id6760103505?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "Tocapp Games S.L.",
@@ -19,12 +19,12 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "Logic puzzles & arrow escape"
+      "subtitle": "Slide, untangle & beat levels"
     },
     "ja": {
       "trackName": "Arrow Watch - Puzzle Escape",
-      "description": "Can you release all the arrows without a collision?\n\nArrow Watch - Puzzle Escape is an elegant logic game designed to challenge your mind anytime, anywhere. Experience the full puzzle adventure on your iPhone or right on your wrist with your Apple Watch.\n\nThe concept is simple: each arrow moves in the direction it points. Your goal is to clear them all from the board. But be careful... if two arrows collide, the path is blocked, and you’ll have to rethink your strategy.\n\nKey Features:\n- 100 Unique Levels: A progressive difficulty curve that will keep your brain sharp.\n- Full Apple Watch Support: Play the complete game natively on your watch. Perfect for quick gaming sessions on the go.\n- Minimalist Design: Dynamic visual themes that change with every level for a clean, relaxing experience.\n- Offline Play: No ads, no in-app purchases, and no internet connection required.\n\nDo you have the spatial vision to solve all 100 levels?",
-      "releaseNotes": "",
+      "description": "Can you clear every arrow from the grid without a single collision?\n\nArrow Watch - Puzzle Escape is a clean, minimalist logic puzzle built for quick sessions and deep focus on iPhone, iPad, and Apple Watch. Each arrow moves in the direction it points—plan your sequence, watch out for blocked paths, and clear the board.\n\nKey Features:\n- 100 Handcrafted Levels: A smooth difficulty curve designed to test spatial logic and planning.\n- Native Apple Watch Play: Enjoy the full puzzle experience right on your wrist anytime.\n- Minimalist Visuals: Crisp grid design with shifting colors that keep every level fresh.\n- 100% Ad-Free & Offline: No ads, no in-app purchases, and no internet connection required.\n\nReady to test your logic across all 100 levels?",
+      "releaseNotes": "- Updated dependencies",
       "trackViewUrl": "https://apps.apple.com/jp/app/arrow-watch-puzzle-escape/id6760103505?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "Tocapp Games S.L.",
@@ -40,8 +40,8 @@
     },
     "de": {
       "trackName": "Arrow Watch - Puzzle Escape",
-      "description": "Can you release all the arrows without a collision?\n\nArrow Watch - Puzzle Escape is an elegant logic game designed to challenge your mind anytime, anywhere. Experience the full puzzle adventure on your iPhone or right on your wrist with your Apple Watch.\n\nThe concept is simple: each arrow moves in the direction it points. Your goal is to clear them all from the board. But be careful... if two arrows collide, the path is blocked, and you’ll have to rethink your strategy.\n\nKey Features:\n- 100 Unique Levels: A progressive difficulty curve that will keep your brain sharp.\n- Full Apple Watch Support: Play the complete game natively on your watch. Perfect for quick gaming sessions on the go.\n- Minimalist Design: Dynamic visual themes that change with every level for a clean, relaxing experience.\n- Offline Play: No ads, no in-app purchases, and no internet connection required.\n\nDo you have the spatial vision to solve all 100 levels?",
-      "releaseNotes": "",
+      "description": "Can you clear every arrow from the grid without a single collision?\n\nArrow Watch - Puzzle Escape is a clean, minimalist logic puzzle built for quick sessions and deep focus on iPhone, iPad, and Apple Watch. Each arrow moves in the direction it points—plan your sequence, watch out for blocked paths, and clear the board.\n\nKey Features:\n- 100 Handcrafted Levels: A smooth difficulty curve designed to test spatial logic and planning.\n- Native Apple Watch Play: Enjoy the full puzzle experience right on your wrist anytime.\n- Minimalist Visuals: Crisp grid design with shifting colors that keep every level fresh.\n- 100% Ad-Free & Offline: No ads, no in-app purchases, and no internet connection required.\n\nReady to test your logic across all 100 levels?",
+      "releaseNotes": "- Updated dependencies",
       "trackViewUrl": "https://apps.apple.com/de/app/arrow-watch-puzzle-escape/id6760103505?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "Tocapp Games S.L.",
@@ -56,15 +56,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/35/61/81356121-a122-9b67-0659-1dfaa7fb8ddb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/cb/6e/a9cb6e7d-5c1f-6d8b-2079-5184db939797/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
-  "fileSizeBytes": "2670592",
+  "fileSizeBytes": "2665472",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "26.0",
-  "version": "1.0",
-  "currentVersionReleaseDate": "2026-03-09T18:21:35Z",
+  "version": "1.0.1",
+  "currentVersionReleaseDate": "2026-12-14T17:26:56Z",
   "releaseDate": "2026-03-09T07:00:00Z",
   "artistId": 1382683382,
   "artistName": "Tocapp Games S.L.",
@@ -239,8 +239,13 @@
       "version": "1.0",
       "releaseNotes": "",
       "seenAt": "2026-03-09T18:21:35Z"
+    },
+    {
+      "version": "1.0.1",
+      "releaseNotes": "- Updated dependencies ",
+      "seenAt": "2026-12-14T17:26:56Z"
     }
   ],
-  "updatedAt": "2026-12-13T21:32:51.774Z",
+  "updatedAt": "2026-12-15T01:34:02.007Z",
   "isOwnApp": false
 }

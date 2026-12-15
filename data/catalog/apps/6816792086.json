@@ -97,15 +97,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/af/53/30af530f-88bc-03ac-fa3a-3c68183b8776/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/f9/2c/75f92c66-e254-2e8e-4260-9c74728bc584/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
   "fileSizeBytes": "15594496",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "1.3",
-  "currentVersionReleaseDate": "2026-12-04T17:51:00Z",
+  "version": "1.4",
+  "currentVersionReleaseDate": "2026-12-14T15:58:31Z",
   "releaseDate": "2026-09-30T07:00:00Z",
   "artistId": 6807404786,
   "artistName": "Ningyue",
@@ -314,8 +314,13 @@
       "version": "1.3",
       "releaseNotes": "A clearer, more intuitive Dou Dizhu experience on Apple Watch:\n\n• Hold and swipe across a row to select cards. Tap an empty area to clear your selection.\n• See highlighted card counts when you or an opponent has only one or two cards left.\n• Recognize jokers more easily with red and black jester hats and vertical lettering.\n• Enjoy a cleaner watch home screen and compact character selection, with Farmer selected by default and Start Game visible without scrolling.",
       "seenAt": "2026-12-04T17:51:00Z"
+    },
+    {
+      "version": "1.4",
+      "releaseNotes": "A clearer, more intuitive Dou Dizhu experience on Apple Watch:\n\n• Hold and swipe across a row to select cards. Tap an empty area to clear your selection.\n• See highlighted card counts when you or an opponent has only one or two cards left.\n• Recognize jokers more easily with red and black jester hats and vertical lettering.\n• Enjoy a cleaner watch home screen and compact character selection, with Farmer selected by default and Start Game visible without scrolling.",
+      "seenAt": "2026-12-14T15:58:31Z"
     }
   ],
-  "updatedAt": "2026-12-13T21:55:18.079Z",
+  "updatedAt": "2026-12-15T01:59:45.599Z",
   "isOwnApp": false
 }

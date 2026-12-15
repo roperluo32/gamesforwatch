@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/d6/10/0dd610d4-0a5b-44d5-5cd6-acc078b731b8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/34/2d/1b342dd1-c57f-10f3-4d46-4af870bd5a51/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 5,
   "userRatingCount": 6,
   "price": 0,
-  "fileSizeBytes": "37795840",
+  "fileSizeBytes": "27233280",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.6",
-  "version": "3.2.2",
-  "currentVersionReleaseDate": "2026-04-03T20:43:45Z",
+  "version": "3.3.0",
+  "currentVersionReleaseDate": "2026-12-14T18:40:41Z",
   "releaseDate": "2021-07-30T07:00:00Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -372,8 +372,13 @@
       "version": "3.2.2",
       "releaseNotes": "- Optimized for new OS.",
       "seenAt": "2026-04-03T20:43:45Z"
+    },
+    {
+      "version": "3.3.0",
+      "releaseNotes": "- Optimized for new OS.",
+      "seenAt": "2026-12-14T18:40:41Z"
     }
   ],
-  "updatedAt": "2026-12-13T21:36:25.219Z",
+  "updatedAt": "2026-12-15T01:38:09.428Z",
   "isOwnApp": false
 }

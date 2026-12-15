@@ -125,15 +125,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/bf/e5/dbbfe5cc-91f1-fac6-c4e8-6874c41da603/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-  "averageUserRating": 4.55628,
-  "userRatingCount": 915,
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/14/bb/1614bba2-423d-6e38-a583-34e3ffb12899/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "averageUserRating": 4.55119,
+  "userRatingCount": 918,
   "price": 0,
-  "fileSizeBytes": "231748608",
+  "fileSizeBytes": "243811328",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "15.0",
-  "version": "1.2.100",
-  "currentVersionReleaseDate": "2026-11-24T07:31:01Z",
+  "version": "1.2.101",
+  "currentVersionReleaseDate": "2026-12-14T01:39:06Z",
   "releaseDate": "2020-05-24T07:00:00Z",
   "artistId": 290924809,
   "artistName": "Kooapps",
@@ -578,8 +578,13 @@
       "version": "1.2.100",
       "releaseNotes": "Stack eggs, dodge obstacles, and gather cute companions in Stacky Bird!\n\nRelease Features:\n\n-Unique skins: Unlock exclusive playable skins by collecting event keys\n-Themed worlds: Soar through a beautiful themed world during the live event\n-Bug fixes and optimizations",
       "seenAt": "2026-11-24T07:31:01Z"
+    },
+    {
+      "version": "1.2.101",
+      "releaseNotes": "Stack eggs, dodge obstacles, and gather cute companions in Stacky Bird!\n\nRelease Features:\n\n-Unique skins: Unlock exclusive playable skins by collecting event keys\n-Themed worlds: Soar through a beautiful themed world during the live event\n-Bug fixes and optimizations",
+      "seenAt": "2026-12-14T01:39:06Z"
     }
   ],
-  "updatedAt": "2026-12-13T21:16:55.665Z",
+  "updatedAt": "2026-12-15T01:16:05.892Z",
   "isOwnApp": false
 }
