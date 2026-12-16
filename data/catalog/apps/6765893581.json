@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Nomori: Nonogram",
       "description": "Nomori is a calm nonogram puzzle game. Solve logic grids using number clues — no time pressure, no ads, no in-app pestering.\n\n• A new hand-drawn picture puzzle every day\n• Sizes from 5×5 to 15×15\n• Easy, Medium and Hard difficulty\n• Streak heatmap and personal stats\n• Apple Watch companion and a Home Screen widget\n• Light and dark themes\n• Fully offline — your progress stays on your device\n\nDesigned for the moments you want to put your phone on Do Not Disturb but still keep your mind moving. If you enjoy logic grids and number puzzles, you'll feel at home.",
-      "releaseNotes": "• Nomori now speaks German, Spanish, Italian, Portuguese, Russian and Dutch.\n• A clearer Pro screen: the one-time price is shown up front.\n• Your streak shows before you solve today's puzzle.\n• The Today screen switches to the new picture as soon as a new day starts.\n• Progress is saved the moment you leave the app.",
+      "releaseNotes": "• Game Center leaderboards: compare your time on today's daily puzzle, your longest streak and how many dailies you've solved\n• Find them on the finish screen and in Stats. Signing in is optional — Nomori plays the same without it",
       "trackViewUrl": "https://apps.apple.com/us/app/nomori-nonogram/id6765893581?uo=4",
       "formattedPrice": "Free",
       "sellerName": "JIYULMOM",
@@ -42,7 +42,7 @@
     "ja": {
       "trackName": "Nomori: ノノグラム お絵かきロジック",
       "description": "Nomoriは静かな時間のためのノノグラム（お絵かきロジック）です。行と列の数字ヒントだけを頼りにマスを塗り、隠れた絵を完成させるロジックパズル。制限時間も広告もなく、自分のペースで解けます。\n\n■ 毎日の「今日のパズル」\n毎日新しい手描きの絵が一枚届きます。解き終えるとマスが順に色づき、絵と名前が現れます。解ける答えが一つだけになるよう作られているので、当て推量なしで論理だけで進めます。\n\n■ サイズと難易度\n5×5の短い一問から15×15のじっくり解く一問まで。易しい・普通・難しいの3段階。\n\n■ 続けたくなる記録\n連続記録のヒートマップと個人統計で、毎日の積み重ねが見えます。\n\n■ どこでも・静かに\n• 完全オフライン — 記録は端末にだけ保存\n• ライト／ダークテーマ\n• Apple Watchから今日のパズルへすぐアクセス\n• ホーム画面ウィジェット — 今日のパズルと連続記録\n• 設定でオンにできるやさしい効果音と触覚フィードバック\n\n■ Nomori Pro（買い切り）\n一度の購入でずっと使えます。\n• ヒント無制限（無料版は1問につき1回）\n• 過去の「今日のパズル」をいつでも再挑戦\n• 3回ミスでやり直しになるストリクトモード\n• Proの絵のパック4つ（20枚）\n\nスマホを「おやすみモード」にしても、頭は動かしていたい時間に。",
-      "releaseNotes": "• ドイツ語・スペイン語・イタリア語・ポルトガル語・ロシア語・オランダ語に対応しました。\n• Pro 画面を見やすくし、買い切りの価格を最初に表示します。\n• 今日のパズルを解く前でも連続記録が表示されます。\n• 日付が変わると「今日」の画面がすぐ新しい絵に切り替わります。\n• アプリを離れた時点で進行を保存します。",
+      "releaseNotes": "• Game Center ランキングを追加:今日のデイリーのタイム、最長連続記録、解いたデイリーの数を比べられます\n• クリア画面と統計から見られます。サインインは任意で、しなくても同じように遊べます",
       "trackViewUrl": "https://apps.apple.com/jp/app/nomori-%E3%83%8E%E3%83%8E%E3%82%B0%E3%83%A9%E3%83%A0-%E3%81%8A%E7%B5%B5%E3%81%8B%E3%81%8D%E3%83%AD%E3%82%B8%E3%83%83%E3%82%AF/id6765893581?uo=4",
       "formattedPrice": "無料",
       "sellerName": "JIYULMOM",
@@ -77,7 +77,7 @@
     "de": {
       "trackName": "Nomori: Nonogram",
       "description": "Nomori ist ein ruhiges Nonogramm-Spiel. Löse Logikgitter mit Zahlenhinweisen — ohne Zeitdruck, ohne Werbung, ohne nervige In-App-Käufe.\n\n• Jeden Tag ein neues handgezeichnetes Bild\n• Größen von 5×5 bis 15×15\n• Drei Schwierigkeitsgrade\n• Streak-Heatmap mit persönlichen Statistiken\n• Apple Watch Begleiter und Home-Bildschirm-Widget\n• Helles und dunkles Design\n• Vollständig offline — deine Daten bleiben auf deinem Gerät\n\nFür die Momente, in denen du dein iPhone auf \"Nicht stören\" stellst, aber dein Kopf wach bleiben soll.",
-      "releaseNotes": "• Nomori gibt es jetzt auf Deutsch, Spanisch, Italienisch, Portugiesisch, Russisch und Niederländisch.\n• Übersichtlicherer Pro-Bildschirm: Der Einmalpreis steht ganz vorne.\n• Deine Serie wird schon angezeigt, bevor du das heutige Rätsel löst.\n• Der Heute-Bildschirm wechselt sofort zum neuen Bild, wenn ein neuer Tag beginnt.\n• Dein Fortschritt wird gespeichert, sobald du die App verlässt.",
+      "releaseNotes": "• Game-Center-Bestenlisten: Vergleiche deine Zeit beim heutigen Tagesrätsel, deine längste Serie und wie viele Tagesrätsel du gelöst hast\n• Zu finden am Ende eines Rätsels und unter Statistik. Die Anmeldung ist freiwillig",
       "trackViewUrl": "https://apps.apple.com/de/app/nomori-nonogram/id6765893581?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "JIYULMOM",
@@ -110,21 +110,21 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/91/18/a09118f5-4687-7529-6a0b-1fb7d306abe7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/ff/89/13ff89ff-fc86-8555-1a28-e73978dc8792/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "13771776",
+  "fileSizeBytes": "13808640",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.4",
-  "version": "1.8.0",
-  "currentVersionReleaseDate": "2026-12-05T00:54:46Z",
+  "version": "1.9.0",
+  "currentVersionReleaseDate": "2026-12-16T02:36:32Z",
   "releaseDate": "2026-05-04T07:00:00Z",
   "artistId": 379186743,
   "artistName": "JIYULMOM",
   "artistViewUrl": "https://apps.apple.com/de/developer/jiyulmom/id379186743?uo=4",
   "sellerUrl": "https://ootssu.com/apps",
-  "isGameCenterEnabled": false,
+  "isGameCenterEnabled": true,
   "supportedDevices": [
     "iPhone5s-iPhone5s",
     "iPadAir-iPadAir",
@@ -559,8 +559,13 @@
       "version": "1.8.0",
       "releaseNotes": "• Nomori now speaks German, Spanish, Italian, Portuguese, Russian and Dutch.\n• A clearer Pro screen: the one-time price is shown up front.\n• Your streak shows before you solve today's puzzle.\n• The Today screen switches to the new picture as soon as a new day starts.\n• Progress is saved the moment you leave the app.",
       "seenAt": "2026-12-05T00:54:46Z"
+    },
+    {
+      "version": "1.9.0",
+      "releaseNotes": "• Game Center leaderboards: compare your time on today's daily puzzle, your longest streak and how many dailies you've solved\n• Find them on the finish screen and in Stats. Signing in is optional — Nomori plays the same without it",
+      "seenAt": "2026-12-16T02:36:32Z"
     }
   ],
-  "updatedAt": "2026-12-15T01:59:30.445Z",
+  "updatedAt": "2026-12-16T02:59:43.275Z",
   "isOwnApp": false
 }

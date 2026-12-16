@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Vortigo - The Bubble Shooter",
       "description": "Shoot the bubbles into the vortex! \nMatch three or more bubbles of the same color to pop them, you'll have to use all bubbles before the first of the line reaches the end of the spiral.\n\nChoose between three different modalities:\n• Endless - reach the highest level, non-stop fun!\n• Classic - enjoy every single level and get the high scores!\n• Puzzle - coming soon!\n\nYou'll be able to boost your gaming experience by using special bubbles like:\n• Bomb - pops nearby bubbles\n• Rainbow - becomes a bubble of the first touched color \n• Pause - stops the bubbles for 5 seconds\n• Reverse - sends back bubbles\n\nVortigo is optimized for every screen size.\nPlay on the Apple Watch, use the Digital Crown to move and tap to shoot!\n\nYou can play this game on your iPhone, iPad and Apple Watch.\n\nShoot, Match and Pop!",
-      "releaseNotes": "• Optimized for the new Apple Watch\n• Fixed a crash on start related to Assistive Touch",
+      "releaseNotes": "• Optimized for the new Apple Watch\n• Fixed a crash on start",
       "trackViewUrl": "https://apps.apple.com/us/app/vortigo-the-bubble-shooter/id910593325?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "Raffaele D'Amato",
@@ -29,7 +29,7 @@
     "ja": {
       "trackName": "Vortigo - The Bubble Shooter",
       "description": "Shoot the bubbles into the vortex! \nMatch three or more bubbles of the same color to pop them, you'll have to use all bubbles before the first of the line reaches the end of the spiral.\n\nChoose between three different modalities:\n• Endless - reach the highest level, non-stop fun!\n• Classic - enjoy every single level and get the high scores!\n• Puzzle - coming soon!\n\nYou'll be able to boost your gaming experience by using special bubbles like:\n• Bomb - pops nearby bubbles\n• Rainbow - becomes a bubble of the first touched color \n• Pause - stops the bubbles for 5 seconds\n• Reverse - sends back bubbles\n\nVortigo is optimized for every screen size.\nPlay on the Apple Watch, use the Digital Crown to move and tap to shoot!\n\nYou can play this game on your iPhone, iPad and Apple Watch.\n\nShoot, Match and Pop!",
-      "releaseNotes": "• Optimized for the new Apple Watch\n• Fixed a crash on start related to Assistive Touch",
+      "releaseNotes": "• Optimized for the new Apple Watch\n• Fixed a crash on start",
       "trackViewUrl": "https://apps.apple.com/jp/app/vortigo-the-bubble-shooter/id910593325?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "Raffaele D'Amato",
@@ -51,7 +51,7 @@
     "de": {
       "trackName": "Vortigo - The Bubble Shooter",
       "description": "Shoot the bubbles into the vortex! \nMatch three or more bubbles of the same color to pop them, you'll have to use all bubbles before the first of the line reaches the end of the spiral.\n\nChoose between three different modalities:\n• Endless - reach the highest level, non-stop fun!\n• Classic - enjoy every single level and get the high scores!\n• Puzzle - coming soon!\n\nYou'll be able to boost your gaming experience by using special bubbles like:\n• Bomb - pops nearby bubbles\n• Rainbow - becomes a bubble of the first touched color \n• Pause - stops the bubbles for 5 seconds\n• Reverse - sends back bubbles\n\nVortigo is optimized for every screen size.\nPlay on the Apple Watch, use the Digital Crown to move and tap to shoot!\n\nYou can play this game on your iPhone, iPad and Apple Watch.\n\nShoot, Match and Pop!",
-      "releaseNotes": "• Optimized for the new Apple Watch\n• Fixed a crash on start related to Assistive Touch",
+      "releaseNotes": "• Optimized for the new Apple Watch\n• Fixed a crash on start",
       "trackViewUrl": "https://apps.apple.com/de/app/vortigo-the-bubble-shooter/id910593325?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "Raffaele D'Amato",
@@ -71,15 +71,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/dc/f9/a4/dcf9a41b-8c19-923a-82d1-1a618dc4924f/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/55/e2/1955e2dc-d7eb-8e06-46bd-2f65a7459ef0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 5,
   "userRatingCount": 2,
   "price": 0.99,
-  "fileSizeBytes": "24359936",
+  "fileSizeBytes": "18371584",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "11.0",
-  "version": "2.0.2",
-  "currentVersionReleaseDate": "2021-12-17T20:22:16Z",
+  "minimumOsVersion": "15.0",
+  "version": "2.1",
+  "currentVersionReleaseDate": "2026-12-15T13:48:14Z",
   "releaseDate": "2018-09-20T11:45:11Z",
   "artistId": 529947655,
   "artistName": "Raffaele D'Amato",
@@ -312,8 +312,13 @@
       "version": "2.0.2",
       "releaseNotes": "• Optimized for the new Apple Watch\n• Fixed a crash on start related to Assistive Touch",
       "seenAt": "2021-12-17T20:22:16Z"
+    },
+    {
+      "version": "2.1",
+      "releaseNotes": "• Optimized for the new Apple Watch\n• Fixed a crash on start",
+      "seenAt": "2026-12-15T13:48:14Z"
     }
   ],
-  "updatedAt": "2026-12-15T01:35:43.708Z",
+  "updatedAt": "2026-12-16T02:35:30.598Z",
   "isOwnApp": false
 }

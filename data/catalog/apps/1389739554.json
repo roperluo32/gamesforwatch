@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/d1/11/76d111e1-0e2c-5003-1c3c-b2c3ff56daca/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/11/0e/40110ec3-0066-5939-7ac5-9faf51474dea/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.22222,
   "userRatingCount": 9,
   "price": 0,
-  "fileSizeBytes": "33586176",
+  "fileSizeBytes": "33500160",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.6",
-  "version": "4.1.0",
-  "currentVersionReleaseDate": "2026-08-14T21:35:58Z",
+  "version": "4.2.0",
+  "currentVersionReleaseDate": "2026-12-15T18:37:21Z",
   "releaseDate": "2018-06-25T11:34:43Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -407,8 +407,13 @@
       "version": "4.1.0",
       "releaseNotes": " - Refreshed visuals\n - Improved game balance\n - Daily challenges with varied soccer mini-games",
       "seenAt": "2026-08-14T21:35:58Z"
+    },
+    {
+      "version": "4.2.0",
+      "releaseNotes": " - Refreshed visuals\n - Improved game balance\n - Daily challenges with varied soccer mini-games",
+      "seenAt": "2026-12-15T18:37:21Z"
     }
   ],
-  "updatedAt": "2026-12-15T01:24:57.443Z",
+  "updatedAt": "2026-12-16T02:24:59.888Z",
   "isOwnApp": false
 }

@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/42/84/fe428499-639d-c8fe-d295-b4d5bbfc7a7f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/2f/fa/fc2ffa4d-2d63-8b29-38c2-52e8a6339dd3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.75758,
   "userRatingCount": 396,
   "price": 0,
-  "fileSizeBytes": "294963200",
+  "fileSizeBytes": "298799104",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "16.6",
-  "version": "4.0.9",
-  "currentVersionReleaseDate": "2026-12-11T15:24:27Z",
+  "version": "4.0.10",
+  "currentVersionReleaseDate": "2026-12-15T18:57:28Z",
   "releaseDate": "2019-03-16T01:16:30Z",
   "artistId": 1596360455,
   "artistName": "Northern Forge Studios Inc",
@@ -440,8 +440,13 @@
       "version": "4.0.9",
       "releaseNotes": "UI refresh\nAdded the Kingdom Realm: a space where you can hang out with your Kingdom mates\nAdded new Kingdom leaderboards\nKingdoms 2.0: Migrate to 2.0 to unlock the new Crusades feature, Kingdom-wide quests, the Auto-moderation add-on, per-member Kingdom stats, and more\nKingdom Raids can now be actively battled alongside your Kingdom mates\nAdded an Kingdom activity feed\nAdded a new Kingdom creation wizard\n(Orna) View distance on the map is now denoted with a fog of war\nMusic, SFX, and UI text si",
       "seenAt": "2026-12-11T15:24:27Z"
+    },
+    {
+      "version": "4.0.10",
+      "releaseNotes": "UI refresh\nAdded the Kingdom Realm: a space where you can hang out with your Kingdom mates\nAdded new Kingdom leaderboards\nKingdoms 2.0: Migrate to 2.0 to unlock the new Crusades feature, Kingdom-wide quests, the Auto-moderation add-on, per-member Kingdom stats, and more\nKingdom Raids can now be actively battled alongside your Kingdom mates\nAdded an Kingdom activity feed\nAdded a new Kingdom creation wizard\n(Orna) View distance on the map is now denoted with a fog of war\nMusic, SFX, and UI text si",
+      "seenAt": "2026-12-15T18:57:28Z"
     }
   ],
-  "updatedAt": "2026-12-15T01:26:20.931Z",
+  "updatedAt": "2026-12-16T02:19:20.111Z",
   "isOwnApp": false
 }

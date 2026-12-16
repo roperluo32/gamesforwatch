@@ -65,15 +65,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/11/82/c611829d-2842-de10-72ba-8fbbd43acc43/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/66/83/1f668338-660e-b8a2-506f-68385e10638b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "26946560",
+  "fileSizeBytes": "28783616",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "2.5",
-  "currentVersionReleaseDate": "2026-12-11T04:36:36Z",
+  "version": "2.6",
+  "currentVersionReleaseDate": "2026-12-15T21:01:44Z",
   "releaseDate": "2026-12-03T08:00:00Z",
   "artistId": 6807404786,
   "artistName": "Ningyue",
@@ -217,6 +217,27 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/73/45/4c73453f-054d-2b72-cdd4-fed3583940e6/01-1398x2034.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3f/54/24/3f54242d-865c-db88-8436-6a32ffef93cc/02-1398x2034.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/a1/83/bca183b5-8361-51eb-a1ca-bf589be5f4d4/03-1398x2034.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/6f/b3/226fb31c-3c5b-3ba5-d77f-23a6af3d8a42/01-2064x2752.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/48/cd/f548cd76-6548-d366-a80a-0695ecdc0703/02-2064x2752.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/85/a4/9485a486-abe1-3c3d-2bfd-8e7bdd62b932/03-2064x2752.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/28/81/5e28810a-a62a-e145-d70f-b1302ed41a07/01-1206x2622.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/fc/99/92fc99cc-50da-b1cb-3714-7a188f5c8205/02-1206x2622.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/8e/cf/648ecfec-90b7-6fdf-8096-cd47dbbfb5ee/03-1206x2622.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/28/81/5e28810a-a62a-e145-d70f-b1302ed41a07/01-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/fc/99/92fc99cc-50da-b1cb-3714-7a188f5c8205/02-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/8e/cf/648ecfec-90b7-6fdf-8096-cd47dbbfb5ee/03-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/6f/b3/226fb31c-3c5b-3ba5-d77f-23a6af3d8a42/01-2064x2752.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/48/cd/f548cd76-6548-d366-a80a-0695ecdc0703/02-2064x2752.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/85/a4/9485a486-abe1-3c3d-2bfd-8e7bdd62b932/03-2064x2752.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/c0/ac/a0c0aceb-701a-a77b-f5c6-97f72d0712f9/01-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/64/82/a7648201-8e2d-a3af-f558-a5c360bee5ad/02-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/26/27/c3262735-8c42-8120-c818-8c1ea59de5be/03-1206x2622.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/2b/25/e02b2591-7d82-e28b-ea91-b569829278d4/01-2064x2752.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/6c/99/476c9940-6399-6a82-43d0-162a7c8aeed7/02-2064x2752.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/d5/84/4ed584fc-9f09-9ad1-0210-b89d435f72d8/03-2064x2752.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/f5/de/85f5defc-a329-7531-5c44-deaa05f69188/01-1398x2034.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/ee/ab/3deeab55-2938-cb01-e57a-8bba81f7148b/02-1398x2034.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/35/05/0f35055a-5a24-002c-11e5-c6606c0ac2a4/03-1398x2034.png/1398x2034bb.png",
@@ -329,6 +350,9 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/6d/15/1e6d15d6-19d6-ab4a-ad0f-7d4bdfc3cee2/03.png/360x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/21/44/3c21448a-7c7d-b2eb-a39b-5df20b091bc2/01-422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/3c/60/763c606e-cb15-b9f6-5431-5676079d15cd/02-422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/7a/5b/f17a5b94-d899-7e34-0960-9cf30d627a15/03-422x514.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/71/56/6a7156d3-6e21-24e3-c4fc-ecd3721e9dc9/01-422x514.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/79/bf/8279bfdd-4c20-9b30-a03d-936ed28ed127/02-422x514.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/a4/4c/c4a44c29-4f8a-83a9-37b5-07a6d6de008d/03-422x514.png/422x514bb.png",
@@ -429,8 +453,13 @@
       "version": "2.5",
       "releaseNotes": "Meet Christmas Tree, a festive rotating-ring challenge for Apple Watch!\n- Explore 12 levels with different turning routes, red obstacles and increasing difficulty.\n- Swipe or turn the Digital Crown to align the gaps and reach the bottom before the 60-second timer runs out.\n- Drop through up to two layers in a row, then land and bounce before continuing.\n- Enjoy a full-screen Christmas scene with changing snow-covered rings and decorations. Santa blinks after every successful layer!\n- Pause, retry or revisit unlocked levels. Your level progress is saved on your device.",
       "seenAt": "2026-12-11T04:36:36Z"
+    },
+    {
+      "version": "2.6",
+      "releaseNotes": "Meet Christmas Tree, a festive rotating-ring challenge for Apple Watch!\n- Explore 12 levels with different turning routes, red obstacles and increasing difficulty.\n- Swipe or turn the Digital Crown to align the gaps and reach the bottom before the 60-second timer runs out.\n- Drop through up to two layers in a row, then land and bounce before continuing.\n- Enjoy a full-screen Christmas scene with changing snow-covered rings and decorations. Santa blinks after every successful layer!\n- Pause, retry or revisit unlocked levels. Your level progress is saved on your device.",
+      "seenAt": "2026-12-15T21:01:44Z"
     }
   ],
-  "updatedAt": "2026-12-15T01:28:13.664Z",
+  "updatedAt": "2026-12-16T02:27:45.748Z",
   "isOwnApp": false
 }

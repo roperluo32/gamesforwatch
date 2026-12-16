@@ -1,14 +1,14 @@
 {
   "trackId": "6816227543",
   "bundleId": "com.strategyloom.pip",
-  "slug": "pip-cozy-pocket-pet",
-  "path": "/apps/6816227543-pip-cozy-pocket-pet/",
+  "slug": "pip-virtual-pet-cozy-games",
+  "path": "/apps/6816227543-pip-virtual-pet-cozy-games/",
   "locales": {
     "en": {
-      "trackName": "Pip: Cozy Pocket Pet",
-      "description": "Meet Pip, a cozy pocket pet that hatches on your iPhone or iPad and grows up with you.\n\nLOOK AFTER PIP\n• Tap Pip’s head for a pat, tickle Pip’s tummy and stroke Pip until the hearts fly.\n• Hand-feed Pip from the food tray. Try kibble, berries, a carrot (expect a face) or the occasional cookie.\n• Muddy after playing outside? Scrub, rinse and watch Pip shake off the water.\n• Tuck Pip in at bedtime. Pip never dies, and needs drift gently while you’re away.\n\nTEN GAMES TO PLAY TOGETHER\n• Pocket Putt. Bank shots around tree stumps, avoid sand and beat par on six mini golf holes.\n• Button’s Garden. Link matching flowers and close loops to fill four baskets. Choose Classic or Expert.\n• Pancake Stack. Time each drop to build a tower of 12 pancakes. Slow things down or aim by hand.\n• Pip Jam. Echo a tune on four colorful bells or write a greeting that plays when you tap Pip’s nose.\n• Zoomies. Dash down the garden path, hop over flower pots and duck under washing lines.\n• Bounce. Climb from the garden to the stars, float up on balloons and look out for a friendly bee.\n• Kickabout. Tilt to dribble, tap the net to place a shot or swipe for power. Switch corners to outsmart Pip in goal.\n• Hide and seek. Look for peeking ears and listen for giggles, even with the lights out.\n• Pond Slide. Slide Pip across the ice and home in as few moves as you can.\n• Paw Trail. Draw one path through every clover patch and into bed.\n\nBoth puzzles adapt as you play. Solve one cleanly and the next level gets trickier. Get stuck and it eases off.\n\nMAKE IT YOURS\n• Try on 17 outfits in Dress up. Pat Pip’s head to discover the tricks that come with 11 new costumes.\n• Earn coins by caring and playing, decorate Pip’s room and fill a scrapbook with photos and milestones.\n• Optional purchases include outfits, furniture, room themes, new friends and power-ups for select games. Every pack shows exactly what’s inside.\n\nKEEP PIP CLOSE\n• On Apple Watch, feed Pip, tuck Pip in and turn the Digital Crown to roll a ball. Add Pip to your watch face to check in at a glance.\n• Feed Pip from a Home Screen or Lock Screen widget, or say “Feed my Pip” to Siri.\n• Your pet syncs across your devices through iCloud.\n\nNo ads. No tracking.",
-      "releaseNotes": "Two new games bring Pip’s collection to ten.\n\n• Pocket Putt. Play six mini golf holes. Bank a shot off a stump, steer clear of sand and beat par for three stars.\n• Button’s Garden. Link matching flowers to fill four baskets. Close a loop to collect every flower of that color. Try Expert for a tighter move limit.\n• Kickabout. Aim your own shots. Pip learns your favorite corner, so watch the keeper and switch sides. Your previous best is saved alongside your best under the new rules.\n• Pip now fills the inner display as soon as you unfold iPhone Duo. No rotation needed.",
-      "trackViewUrl": "https://apps.apple.com/us/app/pip-cozy-pocket-pet/id6816227543?uo=4",
+      "trackName": "Pip: Virtual Pet & Cozy Games",
+      "description": "Hatch a tiny friend, give them a name and offer a carrot. Watch that little face. Pip remembers how you play together, and you can always come back after a break.\n\nA ROOM FOR THREE\nRaise up to three pets together. Choose one to feed, cuddle, wash or tuck in. Each pet has its own needs, favorite activity, growth and scrapbook. Look closely when an egg hatches. A rare shell can leave a tiny star on your new friend.\n\nTEN GAMES\nBank a shot in Pocket Putt, link flowers in Button’s Garden or stack twelve pancakes. Try Pip Jam, Zoomies, Bounce, Kickabout and Hide & Seek. Pond Slide and Paw Trail adapt as you solve their puzzles. All ten games are included.\n\nMAKE IT YOURS\nCollect outfits and earn two new clips through care. Rearrange the room, take a picture or look through automatic milestone memories. Sharing requires a fresh grown-up check and sends just the artwork.\n\nKeep up with your pet on Apple Watch, feed from a widget and sync with iCloud. Optional Live Activities show a simple play or rest status. No ads, tracking or missed-day penalties. Your pet never dies.\n\nOptional purchases include six permanent packs, also offered together in the Lifetime Collection. Consumable power-ups and items earned with coins or through play are separate.",
+      "releaseNotes": "Hatch up to three pets in one room. Discover rare star markings, favorite activities and two new clips earned by caring for your pets. Share scrapbook art with a grown-up check, try optional Live Activities and find six permanent packs together in the Lifetime Collection.",
+      "trackViewUrl": "https://apps.apple.com/us/app/pip-virtual-pet-cozy-games/id6816227543?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Strategy loom llc",
       "genres": [
@@ -18,15 +18,22 @@
         "Puzzle"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "DE",
+        "JA",
+        "KO",
+        "PT",
+        "ZH",
+        "ES",
+        "ZH"
       ],
-      "subtitle": "Care, games & brain puzzles"
+      "subtitle": "Hatch, Feed & Raise Your Pet"
     },
     "ja": {
-      "trackName": "Pip: Cozy Pocket Pet",
-      "description": "Meet Pip, a cozy pocket pet that hatches on your iPhone or iPad and grows up with you.\n\nLOOK AFTER PIP\n• Tap Pip’s head for a pat, tickle Pip’s tummy and stroke Pip until the hearts fly.\n• Hand-feed Pip from the food tray. Try kibble, berries, a carrot (expect a face) or the occasional cookie.\n• Muddy after playing outside? Scrub, rinse and watch Pip shake off the water.\n• Tuck Pip in at bedtime. Pip never dies, and needs drift gently while you’re away.\n\nTEN GAMES TO PLAY TOGETHER\n• Pocket Putt. Bank shots around tree stumps, avoid sand and beat par on six mini golf holes.\n• Button’s Garden. Link matching flowers and close loops to fill four baskets. Choose Classic or Expert.\n• Pancake Stack. Time each drop to build a tower of 12 pancakes. Slow things down or aim by hand.\n• Pip Jam. Echo a tune on four colorful bells or write a greeting that plays when you tap Pip’s nose.\n• Zoomies. Dash down the garden path, hop over flower pots and duck under washing lines.\n• Bounce. Climb from the garden to the stars, float up on balloons and look out for a friendly bee.\n• Kickabout. Tilt to dribble, tap the net to place a shot or swipe for power. Switch corners to outsmart Pip in goal.\n• Hide and seek. Look for peeking ears and listen for giggles, even with the lights out.\n• Pond Slide. Slide Pip across the ice and home in as few moves as you can.\n• Paw Trail. Draw one path through every clover patch and into bed.\n\nBoth puzzles adapt as you play. Solve one cleanly and the next level gets trickier. Get stuck and it eases off.\n\nMAKE IT YOURS\n• Try on 17 outfits in Dress up. Pat Pip’s head to discover the tricks that come with 11 new costumes.\n• Earn coins by caring and playing, decorate Pip’s room and fill a scrapbook with photos and milestones.\n• Optional purchases include outfits, furniture, room themes, new friends and power-ups for select games. Every pack shows exactly what’s inside.\n\nKEEP PIP CLOSE\n• On Apple Watch, feed Pip, tuck Pip in and turn the Digital Crown to roll a ball. Add Pip to your watch face to check in at a glance.\n• Feed Pip from a Home Screen or Lock Screen widget, or say “Feed my Pip” to Siri.\n• Your pet syncs across your devices through iCloud.\n\nNo ads. No tracking.",
-      "releaseNotes": "Two new games bring Pip’s collection to ten.\n\n• Pocket Putt. Play six mini golf holes. Bank a shot off a stump, steer clear of sand and beat par for three stars.\n• Button’s Garden. Link matching flowers to fill four baskets. Close a loop to collect every flower of that color. Try Expert for a tighter move limit.\n• Kickabout. Aim your own shots. Pip learns your favorite corner, so watch the keeper and switch sides. Your previous best is saved alongside your best under the new rules.\n• Pip now fills the inner display as soon as you unfold iPhone Duo. No rotation needed.",
-      "trackViewUrl": "https://apps.apple.com/jp/app/pip-cozy-pocket-pet/id6816227543?uo=4",
+      "trackName": "Pip：ポケットペットとミニゲーム",
+      "description": "たまごをかえして名前をつけたら、にんじんをあげてみよう。どんな顔をするかな？ しばらく会えなくても、ピップはずっと待っているよ。\n\nひとつの部屋に最大3匹\n肉球のボタンでお世話する子を選ぼう。ごはんをあげたり、抱っこしたり、おふろに入れたり、寝かしつけたり。好みも成長もアルバムも一匹ずつ違います。珍しいたまごから生まれた子のおでこには、小さな星がついていることも。\n\n10種類のミニゲーム\nミニゴルフでバンクショットを決めたり、ボタンの庭で花をつないだり、パンケーキを12枚積み上げたり。ピップ楽団、ダッシュ、ジャンプ、サッカー、かくれんぼにも挑戦。氷の池と足あとでは遊び方に合わせて難しさが変わります。全10種類を無料で遊べます。\n\n思い出を残そう\nお世話でコインを集めて模様替え。着せ替えのほかに新しい髪飾りも2種類あります。成長の節目はアルバムに自動で記録。共有するたびに保護者の確認が必要で、名前や日付、説明文は画像に入りません。\n\nApple Watchやウィジェットでもお世話でき、iCloudで同期できます。ライブアクティビティは任意です。広告や追跡はなく、お休みしてもペナルティはありません。\n\n6つの買い切りパックは個別でも永久コレクションでも購入できます。消耗品、コイン交換品、ゲーム報酬は含まれません。",
+      "releaseNotes": "同じ部屋で最大3匹と暮らせます。おでこの星や好きな遊びを見つけて、お世話で2種類の髪飾りを集めよう。アルバムの画像共有、保護者の確認、任意のライブアクティビティ、6パックの永久コレクションを追加しました。",
+      "trackViewUrl": "https://apps.apple.com/jp/app/pip-%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%9A%E3%83%83%E3%83%88%E3%81%A8%E3%83%9F%E3%83%8B%E3%82%B2%E3%83%BC%E3%83%A0/id6816227543?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Strategy loom llc",
       "genres": [
@@ -36,20 +43,27 @@
         "パズル"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "DE",
+        "JA",
+        "KO",
+        "PT",
+        "ZH",
+        "ES",
+        "ZH"
       ],
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/f8/bf/ecf8bf91-9335-cf55-2ae9-f90615339e4d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/f2/27/fcf227c8-c738-f09a-b839-97a30cffa701/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "9576448",
+  "fileSizeBytes": "13196288",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.4",
-  "currentVersionReleaseDate": "2026-12-13T16:52:23Z",
+  "version": "1.5",
+  "currentVersionReleaseDate": "2026-12-15T16:45:32Z",
   "releaseDate": "2026-09-29T07:00:00Z",
   "artistId": 6816227545,
   "artistName": "Strategy Loom LLC",
@@ -193,6 +207,57 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/c3/47/73c34759-7d10-7516-492d-c65f9bddd0bf/duo-inner-01-01-home.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/a1/19/4da11918-b12a-bc1b-ed93-f42135f0797b/duo-inner-02-06-peek.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/64/d4/c964d411-38f4-e579-196b-81f1064e91b1/duo-inner-03-03-scrapbook.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/ff/7a/a1ff7a39-1492-7126-9be5-717f8bac9fb5/duo-inner-04-04-hide-and-seek.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/0e/92/610e9222-c82e-aa24-658d-c30eed1c87e5/duo-inner-05-05-bounce-ready.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/22/97/5f22970d-f32a-b48d-24df-ea25a0cfa7a5/duo-inner-06-02-feeding.png/2853x2007bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/57/3d/2b573d1d-61b4-6490-dada-d2ac149b5785/duo-outer-01-01-home.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/6d/ab/a66dab23-1392-54f2-e668-df8bb63f0dcc/duo-outer-02-02-feeding.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/77/92/6577924d-d047-385e-a69e-322b5c26aa0b/duo-outer-03-03-tucked-in.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/3c/79/2e3c79d9-cfd3-00f6-90be-1f80c215e4e8/Pip-15-en-US-pad-01-home.jpg/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/2b/c6/5d2bc619-de85-4484-342f-82adadab539a/Pip-15-en-US-pad-02-hatch.jpg/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/30/0b/71300b8d-db64-afb0-b1fc-80166b1de1d7/Pip-15-en-US-pad-03-berries.jpg/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/b4/41/1eb44156-5fde-f919-8c65-7ea6c6154e08/Pip-15-en-US-pad-04-bounce.jpg/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/2c/0f/d12c0fca-146a-568f-02d2-aad1591b75d6/Pip-15-en-US-pad-05-bath.jpg/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/94/73/de9473ac-1032-38cc-1cd8-d2f46a4ae150/Pip-15-en-US-pad-06-dreams.jpg/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/fe/65/98fe65fc-fec4-e026-1fb6-fc3ab7e9950c/Pip-15-en-US-pad-07-room.jpg/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/07/51/b60751cb-025a-50ef-61ad-02567cbaa199/Pip-15-en-US-phone-01-home.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/15/f7/1015f738-1c20-f748-4310-e29c13640902/Pip-15-en-US-phone-02-hatch.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/5a/07/d65a0759-2f6b-8354-0ae3-63783bdf0a9a/Pip-15-en-US-phone-03-berries.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/44/b2/e644b2c3-7022-606c-4b1e-62650b3cb9d7/Pip-15-en-US-phone-04-bounce.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/75/99/807599fa-e6a8-befb-3eaa-4c1796eea3c6/Pip-15-en-US-phone-05-bath.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/d1/6b/e6d16b9b-defe-dde6-5041-9b932fce16e0/Pip-15-en-US-phone-06-dreams.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/91/67/d7916787-3251-1db5-204c-8ac6aa900fb0/Pip-15-en-US-phone-07-room.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/aa/a9/f7aaa96f-3f12-3498-0b7a-5c8e9d76037e/Pip-15-ja-phone-01-home.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/7a/f8/ba7af869-bd37-9472-f48a-9e47e67e48e9/Pip-15-ja-phone-02-hatch.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/32/aa/4432aa97-247c-afba-f31a-c1173e872867/Pip-15-ja-phone-03-berries.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/b9/01/0ab90132-c6e6-398a-de00-c00887e928f8/Pip-15-ja-phone-04-bounce.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/c1/ef/1bc1ef8b-4e04-0cc7-6157-19bf9cb08226/Pip-15-ja-phone-05-bath.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/c4/ba/0bc4ba93-9c88-d31e-d874-5b99326698ca/Pip-15-ja-phone-06-dreams.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/da/4c/69da4c53-47f7-93f7-8a4e-df550aa9fe65/Pip-15-ja-phone-07-room.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/00/30/54003067-f78e-91a0-43e9-db1b9c96a0f9/Pip-15-ja-pad-01-home.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/4b/ce/be4bcec9-f1cd-6023-f0e3-95f7fa502005/Pip-15-ja-pad-02-hatch.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/2c/c0/9a2cc098-5d07-730a-1da6-f1c22c8cae82/Pip-15-ja-pad-03-berries.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/57/c7/6757c7a0-6afa-5e23-5975-24346cf56d36/Pip-15-ja-pad-04-bounce.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/06/ec/6406ecaa-342a-6c23-9896-224c4af5c66a/Pip-15-ja-pad-05-bath.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/f8/80/0cf880a7-2c1b-ed38-8e05-696e36ae0304/Pip-15-ja-pad-06-dreams.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/5f/ae/e65fae5b-e058-48ab-4f16-c56a11a47324/Pip-15-ja-pad-07-room.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/07/51/b60751cb-025a-50ef-61ad-02567cbaa199/Pip-15-en-US-phone-01-home.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/15/f7/1015f738-1c20-f748-4310-e29c13640902/Pip-15-en-US-phone-02-hatch.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/5a/07/d65a0759-2f6b-8354-0ae3-63783bdf0a9a/Pip-15-en-US-phone-03-berries.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/44/b2/e644b2c3-7022-606c-4b1e-62650b3cb9d7/Pip-15-en-US-phone-04-bounce.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/75/99/807599fa-e6a8-befb-3eaa-4c1796eea3c6/Pip-15-en-US-phone-05-bath.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/d1/6b/e6d16b9b-defe-dde6-5041-9b932fce16e0/Pip-15-en-US-phone-06-dreams.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/91/67/d7916787-3251-1db5-204c-8ac6aa900fb0/Pip-15-en-US-phone-07-room.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/3c/79/2e3c79d9-cfd3-00f6-90be-1f80c215e4e8/Pip-15-en-US-pad-01-home.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/2b/c6/5d2bc619-de85-4484-342f-82adadab539a/Pip-15-en-US-pad-02-hatch.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/30/0b/71300b8d-db64-afb0-b1fc-80166b1de1d7/Pip-15-en-US-pad-03-berries.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/b4/41/1eb44156-5fde-f919-8c65-7ea6c6154e08/Pip-15-en-US-pad-04-bounce.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/2c/0f/d12c0fca-146a-568f-02d2-aad1591b75d6/Pip-15-en-US-pad-05-bath.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/94/73/de9473ac-1032-38cc-1cd8-d2f46a4ae150/Pip-15-en-US-pad-06-dreams.jpg/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/fe/65/98fe65fc-fec4-e026-1fb6-fc3ab7e9950c/Pip-15-en-US-pad-07-room.jpg/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/59/97/8a59978a-b38d-af08-d1a6-98a0004bd188/duo-inner-01-01-home.png/2853x2007bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/fb/bc/f7fbbc48-418f-4a04-87a8-50d368181b2c/duo-inner-02-06-peek.png/2853x2007bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/c2/f2/fac2f217-e6a1-ce1e-5591-5938bdecf32c/duo-inner-03-03-scrapbook.png/2853x2007bb.png",
@@ -244,6 +309,12 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/af/78/4eaf78b4-3822-be4a-a2e5-f0dad9ba9abb/ipad-10-store-11-shop.png/360x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/bf/11/61bf1199-0ee9-c8c0-c733-d52ae362d062/watch-01-01-home.jpg/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/f9/3c/2df93c4d-2b15-decd-17c4-96df2357dfd2/watch-02-02-food.jpg/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/d9/a7/e0d9a7fa-7d7f-88b4-0ce1-114105fe99c8/watch-03-03-fed.jpg/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/97/32/76973295-84d8-f4f1-0ae5-a897a98aa192/watch-04-04-pat.jpg/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/c1/5e/97c15ec7-c6c5-daeb-58d0-217b624ba6a6/watch-05-06-asleep.jpg/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/b5/ee/e5b5ee28-5d41-8a5f-b280-2a43049ed20f/watch-06-07-needs.jpg/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/a4/ff/37a4ffc0-b66e-9aeb-84dc-0a53cdd44d60/watch-01-01-home.jpg/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/d8/a0/d3d8a0d3-ccfa-2e53-f0c3-b570c31aa8de/watch-02-02-food.jpg/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/1c/5e/311c5ec5-62a7-2266-000e-396fe6073da6/watch-03-03-fed.jpg/416x496bb.png",
@@ -276,8 +347,13 @@
       "version": "1.4",
       "releaseNotes": "Two new games bring Pip’s collection to ten.\n\n• Pocket Putt. Play six mini golf holes. Bank a shot off a stump, steer clear of sand and beat par for three stars.\n• Button’s Garden. Link matching flowers to fill four baskets. Close a loop to collect every flower of that color. Try Expert for a tighter move limit.\n• Kickabout. Aim your own shots. Pip learns your favorite corner, so watch the keeper and switch sides. Your previous best is saved alongside your best under the new rules.\n• Pip now fills the inner display as soon as you unfold iPhone Duo. No rotation needed.",
       "seenAt": "2026-12-13T16:52:23Z"
+    },
+    {
+      "version": "1.5",
+      "releaseNotes": "Hatch up to three pets in one room. Discover rare star markings, favorite activities and two new clips earned by caring for your pets. Share scrapbook art with a grown-up check, try optional Live Activities and find six permanent packs together in the Lifetime Collection.",
+      "seenAt": "2026-12-15T16:45:32Z"
     }
   ],
-  "updatedAt": "2026-12-15T02:08:42.407Z",
+  "updatedAt": "2026-12-16T02:56:59.197Z",
   "isOwnApp": false
 }

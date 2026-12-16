@@ -125,15 +125,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/33/32/1d3332d0-2d00-a964-672c-04c76f8e34cc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-  "averageUserRating": 4.56019,
-  "userRatingCount": 49467,
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/88/66/99886624-8129-230a-9965-e6c28b79d8c3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "averageUserRating": 4.56002,
+  "userRatingCount": 49484,
   "price": 0,
-  "fileSizeBytes": "319782912",
+  "fileSizeBytes": "368468992",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "15.0",
-  "version": "2.0.15",
-  "currentVersionReleaseDate": "2026-11-20T01:58:18Z",
+  "version": "2.0.16",
+  "currentVersionReleaseDate": "2026-12-15T10:03:28Z",
   "releaseDate": "2016-04-21T17:58:47Z",
   "artistId": 290924809,
   "artistName": "Kooapps",
@@ -619,8 +619,13 @@
       "version": "2.0.15",
       "releaseNotes": "Eat and battle snakes of all kinds in this exciting game!\n\nRelease Features:\n-Unique Skins: Unlock a variety of skins through different missions!\n-Monthly Live Events: Experience a new game mode during our monthly, themed live events.\n-Bug fixes and optimizations",
       "seenAt": "2026-11-20T01:58:18Z"
+    },
+    {
+      "version": "2.0.16",
+      "releaseNotes": "Eat and battle snakes of all kinds in this exciting game!\n\nRelease Features:\n-Unique Skins: Unlock a variety of skins through different missions!\n-Monthly Live Events: Experience a new game mode during our monthly, themed live events.\n-Bug fixes and optimizations",
+      "seenAt": "2026-12-15T10:03:28Z"
     }
   ],
-  "updatedAt": "2026-12-15T01:15:44.671Z",
+  "updatedAt": "2026-12-16T02:15:12.661Z",
   "isOwnApp": false
 }

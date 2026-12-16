@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Block Puzzle! Blast for Watch",
       "description": "Download Block Puzzle! from the App Store on your Apple Watch. Pick a game and play offline, even when you only have a few minutes.\n\nBlock Puzzle\nDrag shapes onto the grid. Fill rows or columns to clear them. Keep the combo going by clearing a line within three moves.\n\nFalling Blocks\nSwipe to move a piece, tap to rotate it and swipe down to drop it. Complete horizontal lines before the stack reaches the top.\n\nSand Blast\nPieces turn to sand when they land. Connect sand of the same color from one side of the board to the other to clear it.\n\nStar Pop\nTap a star to highlight its group, then tap again to clear it. How many points can you score in three minutes?\n\nsupport@gameboxwatch.com",
-      "releaseNotes": "Try the new blue theme in all four games. Block Puzzle now rewards combos, multi-line clears and an empty board with bonus points and new animations.",
+      "releaseNotes": "Updated the App Store listing to make the games easier to find. All four games play as before.",
       "trackViewUrl": "https://apps.apple.com/us/app/block-puzzle-blast-for-watch/id6745073529?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "太宇 左",
@@ -25,7 +25,7 @@
     "ja": {
       "trackName": "ブロックパズル！腕時計でブロック消し",
       "description": "Apple WatchのApp Storeから直接ダウンロード。通信なしで遊べる4つのゲームが、それぞれのハイスコアを記録します。\n\nBlock Puzzle\n空いたマスにブロックをドラッグ。縦か横に一列そろえると消えます。3手以内に次の列を消してコンボをつなげましょう。\n\nFalling Blocks\n左右にスワイプして移動、タップで回転、下にスワイプして落下。上まで積み上がる前に横一列をそろえよう。\n\nSand Blast\n着地したブロックが砂に変わります。同じ色の砂を左端から右端までつなげると消えます。\n\nStar Pop\n星をタップして同じ色の星のまとまりを選び、もう一度タップして消します。制限時間は3分です。\n\nsupport@gameboxwatch.com",
-      "releaseNotes": "全ゲームで青いテーマを選べるようになりました。ブロックパズルにコンボ、複数列の同時消し、全消しのボーナスと新しい演出を追加しました。",
+      "releaseNotes": "App Storeの検索キーワードを更新しました。4つのゲームの遊び方は変わりません。",
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%91%E3%82%BA%E3%83%AB-%E8%85%95%E6%99%82%E8%A8%88%E3%81%A7%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E6%B6%88%E3%81%97/id6745073529?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "太宇 左",
@@ -43,7 +43,7 @@
     "de": {
       "trackName": "Block Puzzle! Für die Uhr",
       "description": "Lade Block Puzzle! direkt im App Store deiner Apple Watch. Alle vier Spiele laufen offline und speichern deine Bestleistung getrennt.\n\nBlock Puzzle\nZiehe Formen auf freie Felder. Volle Reihen und Spalten verschwinden. Räume innerhalb von drei Zügen wieder eine Linie ab, um die Kombo fortzusetzen.\n\nFalling Blocks\nWische zum Verschieben, tippe zum Drehen und wische nach unten zum Ablegen. Fülle ganze Reihen, bevor der Stapel den oberen Rand erreicht.\n\nSand Blast\nBeim Landen zerfallen die Steine zu Sand. Verbinde gleichfarbigen Sand vom linken bis zum rechten Rand.\n\nStar Pop\nTippe auf einen Stern, um eine Gruppe zu markieren. Tippe erneut, um sie zu entfernen. Du hast drei Minuten.\n\nsupport@gameboxwatch.com",
-      "releaseNotes": "Neu sind ein blaues Design für alle vier Spiele sowie Animationen und Bonuspunkte für Kombos, mehrere Linien auf einmal und ein leeres Spielfeld in Block Puzzle.",
+      "releaseNotes": "Die Suchbegriffe im App Store wurden aktualisiert. Alle vier Spiele bleiben unverändert.",
       "trackViewUrl": "https://apps.apple.com/de/app/block-puzzle-f%C3%BCr-die-uhr/id6745073529?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "太宇 左",
@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/e4/f6/e3e4f6c7-42ca-efe1-b807-4ebe463121f8/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/d2/92/e6d2928e-ee3a-ed0b-8d83-87665fa27e7e/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
   "fileSizeBytes": "5479424",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "1.0.9",
-  "currentVersionReleaseDate": "2026-12-14T16:26:55Z",
+  "version": "1.0.10",
+  "currentVersionReleaseDate": "2026-12-15T22:54:39Z",
   "releaseDate": "2025-04-24T07:00:00Z",
   "artistId": 1545635894,
   "artistName": "太宇 左",
@@ -291,8 +291,13 @@
       "version": "1.0.9",
       "releaseNotes": "Try the new blue theme in all four games. Block Puzzle now rewards combos, multi-line clears and an empty board with bonus points and new animations.",
       "seenAt": "2026-12-14T16:26:55Z"
+    },
+    {
+      "version": "1.0.10",
+      "releaseNotes": "Updated the App Store listing to make the games easier to find. All four games play as before.",
+      "seenAt": "2026-12-15T22:54:39Z"
     }
   ],
-  "updatedAt": "2026-12-15T01:31:20.530Z",
+  "updatedAt": "2026-12-16T02:31:09.790Z",
   "isOwnApp": false
 }

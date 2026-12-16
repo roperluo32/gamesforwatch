@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Chess 2 in 1 for Watch & Phone",
       "description": "Excellent board games CHECKERS-XO, now available on your Watch & Phone:\n- Play with AI (normal, medium, expert).\n- Play with Friends or Family (versus mode).\n- Play on your Watch or Phone.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Optimized for new OS.",
+      "releaseNotes": "- Optimized for new OS.",
       "trackViewUrl": "https://apps.apple.com/us/app/chess-2-in-1-for-watch-phone/id1544593870?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Diem Le",
@@ -25,7 +25,7 @@
     "zh": {
       "trackName": "Chess 2 in 1 for Watch & Phone",
       "description": "Excellent board games CHECKERS-XO, now available on your Watch & Phone:\n- Play with AI (normal, medium, expert).\n- Play with Friends or Family (versus mode).\n- Play on your Watch or Phone.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Optimized for new OS.",
+      "releaseNotes": "- Optimized for new OS.",
       "trackViewUrl": "https://apps.apple.com/cn/app/chess-2-in-1-for-watch-phone/id1544593870?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Diem Le",
@@ -43,7 +43,7 @@
     "ja": {
       "trackName": "Chess 2 in 1 for Watch & Phone",
       "description": "Excellent board games CHECKERS-XO, now available on your Watch & Phone:\n- Play with AI (normal, medium, expert).\n- Play with Friends or Family (versus mode).\n- Play on your Watch or Phone.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Optimized for new OS.",
+      "releaseNotes": "- Optimized for new OS.",
       "trackViewUrl": "https://apps.apple.com/jp/app/chess-2-in-1-for-watch-phone/id1544593870?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Diem Le",
@@ -61,7 +61,7 @@
     "de": {
       "trackName": "Chess 2 in 1 for Watch & Phone",
       "description": "Excellent board games CHECKERS-XO, now available on your Watch & Phone:\n- Play with AI (normal, medium, expert).\n- Play with Friends or Family (versus mode).\n- Play on your Watch or Phone.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Optimized for new OS.",
+      "releaseNotes": "- Optimized for new OS.",
       "trackViewUrl": "https://apps.apple.com/de/app/chess-2-in-1-for-watch-phone/id1544593870?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Diem Le",
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/d8/9d/1ed89ddd-9294-0d96-0d2e-945dca5ad4f4/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/5b/6b/ed5b6b99-786a-4fdc-f29c-de52af22c8ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "76140544",
+  "fileSizeBytes": "42669056",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "12.0",
-  "version": "2.0.4",
-  "currentVersionReleaseDate": "2025-03-20T08:31:10Z",
+  "minimumOsVersion": "15.6",
+  "version": "2.1.0",
+  "currentVersionReleaseDate": "2026-12-15T18:39:07Z",
   "releaseDate": "2020-12-12T08:00:00Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -322,8 +322,13 @@
       "version": "2.0.4",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\n- Optimized for new OS.",
       "seenAt": "2025-03-20T08:31:10Z"
+    },
+    {
+      "version": "2.1.0",
+      "releaseNotes": "- Optimized for new OS.",
+      "seenAt": "2026-12-15T18:39:07Z"
     }
   ],
-  "updatedAt": "2026-12-15T01:38:14.786Z",
+  "updatedAt": "2026-12-16T02:37:15.459Z",
   "isOwnApp": false
 }
