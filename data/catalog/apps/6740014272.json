@@ -1,14 +1,14 @@
 {
   "trackId": "6740014272",
   "bundleId": "com.ztyuu.com.FruitMerge-Watch",
-  "slug": "watch-merge-games-for-watch",
-  "path": "/apps/6740014272-watch-merge-games-for-watch/",
+  "slug": "merge-games-for-watch",
+  "path": "/apps/6740014272-merge-games-for-watch/",
   "locales": {
     "en": {
-      "trackName": "Watch  Merge Games For Watch",
-      "description": "Watch  Merge Games For Watch brings three offline merge games to Apple Watch.\n\nWatermelon Merge: Tap to drop fruit or drag to aim and release. Merge matching fruit to discover all eleven stages. Play at your own pace in Classic or chase a high score in the three-minute challenge.\n\nAnimal Merge: Drag to aim and release to drop. Bring matching animals together to discover the next animal while keeping your pile below the warning line.\n\nNumber Merge: Slide the preview tile over a column and release. Matching neighbors combine, and falling tiles can start another chain.\n\nPrivacy Policy & Terms: https://sites.google.com/view/fruitmerge-app\nStandard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nSupport: i@ztyuu.com",
-      "releaseNotes": "Explore the redesigned game library with a new watermelon icon. Try Animal Merge and Number Merge, or play Watermelon Merge in Classic mode or a three-minute challenge.",
-      "trackViewUrl": "https://apps.apple.com/us/app/watch-merge-games-for-watch/id6740014272?uo=4",
+      "trackName": "Merge Games for Watch",
+      "description": "Merge fruit into a watermelon, discover new animals, or set off a chain reaction with a single number tile. Play all three merge games offline on your Apple Watch.\n\nWatermelon Merge\nTap to drop a fruit, or drag to aim and release. Match identical fruits until you can bring two watermelon halves together to make a whole one. Take your time in Classic mode or race the clock in a three-minute challenge. Open your Fruit Journal to see how many of the 11 stages you’ve discovered.\n\nAnimal Merge\nTwo frogs make a chicken. What will two chickens make? Aim each drop to bring matching animals together and keep the pile below the warning line.\n\nNumber Merge\nSlide a tile over a column and release it. Matching numbers merge when they land next to each other. As the tiles above fall into place, they can set off more merges. How long a chain can you make with one drop?\n\nPrivacy Policy & Terms: https://sites.google.com/view/fruitmerge-app\nStandard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nSupport: i@ztyuu.com",
+      "releaseNotes": "A watermelon and a lemon share the new app icon. Look for the hand-drawn title in Watermelon Merge and enjoy updated sound effects and star animations as you play.",
+      "trackViewUrl": "https://apps.apple.com/us/app/merge-games-for-watch/id6740014272?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "太宇 左",
       "genres": [
@@ -18,13 +18,13 @@
         "EN",
         "ZH"
       ],
-      "subtitle": "Offline Arcade for Watch"
+      "subtitle": "Fruit, Animal & Number Puzzles"
     },
     "zh": {
-      "trackName": "手表合成游戏 合集",
-      "description": "手表合成游戏 合集收录三款可以在 Apple Watch 上离线玩的合成游戏。\n\n合成大西瓜：轻点投放，或拖动瞄准后松手。合并相同水果，发现十一阶水果。可以慢慢挑战经典模式，也可以在三分钟里争取更高分。\n\n动物合成：拖动选择落点，让同类动物碰在一起，看看能合出哪种新动物。留意警戒线，给下一只留出空间。\n\n数字合成：左右拖动顶部数字，松手投到选中的列。相同数字相邻就会合并，上方方块落下时还能触发连锁。\n\n隐私政策与使用条款：https://sites.google.com/view/fruitmerge-app\n标准许可协议：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n支持：i@ztyuu.com",
-      "releaseNotes": "全新的游戏首页和西瓜图标。新增动物合成与数字合成，合成大西瓜可选择经典模式或三分钟挑战。",
-      "trackViewUrl": "https://apps.apple.com/cn/app/%E6%89%8B%E8%A1%A8%E5%90%88%E6%88%90%E6%B8%B8%E6%88%8F-%E5%90%88%E9%9B%86/id6740014272?uo=4",
+      "trackName": "手表游戏合集：合成大西瓜",
+      "description": "在 Apple Watch 上合出大西瓜、发现新动物，或用一块数字方块触发连锁合并。三款小游戏都能离线玩。\n\n合成大西瓜\n轻点就能投放水果，也可以拖动瞄准，松手落下。让相同的水果碰在一起，最后把两半西瓜合成一颗大西瓜。经典模式可以慢慢玩，想挑战手速就试试 3 分钟冲分。打开水果图鉴，看看 11 种水果形态还差哪几种。\n\n动物合成\n两只青蛙碰在一起，会变成一只小鸡。下一对又会变成什么？选好落点，让相同的动物相遇，别让它们堆过警戒线。\n\n数字合成\n左右拖动数字方块，选好一列再松手。相邻的相同数字会合并，上方的方块落下后还能继续合并。试试看，一次投放能触发几次连锁？\n\n隐私政策与使用条款：https://sites.google.com/view/fruitmerge-app\n标准许可协议：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n支持：i@ztyuu.com",
+      "releaseNotes": "换上了西瓜和柠檬的新图标，合成大西瓜的开始页也有了手绘风标题。调整了游戏音效和合成时的星星特效。",
+      "trackViewUrl": "https://apps.apple.com/cn/app/%E6%89%8B%E8%A1%A8%E6%B8%B8%E6%88%8F%E5%90%88%E9%9B%86-%E5%90%88%E6%88%90%E5%A4%A7%E8%A5%BF%E7%93%9C/id6740014272?uo=4",
       "formattedPrice": "¥8.00",
       "sellerName": "太宇 左",
       "genres": [
@@ -37,10 +37,10 @@
       "subtitle": ""
     },
     "ja": {
-      "trackName": "Watch  Merge Games For Watch",
-      "description": "Watch  Merge Games For Watch brings three offline merge games to Apple Watch.\n\nWatermelon Merge: Tap to drop fruit or drag to aim and release. Merge matching fruit to discover all eleven stages. Play at your own pace in Classic or chase a high score in the three-minute challenge.\n\nAnimal Merge: Drag to aim and release to drop. Bring matching animals together to discover the next animal while keeping your pile below the warning line.\n\nNumber Merge: Slide the preview tile over a column and release. Matching neighbors combine, and falling tiles can start another chain.\n\nPrivacy Policy & Terms: https://sites.google.com/view/fruitmerge-app\nStandard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nSupport: i@ztyuu.com",
-      "releaseNotes": "Explore the redesigned game library with a new watermelon icon. Try Animal Merge and Number Merge, or play Watermelon Merge in Classic mode or a three-minute challenge.",
-      "trackViewUrl": "https://apps.apple.com/jp/app/watch-merge-games-for-watch/id6740014272?uo=4",
+      "trackName": "手首でマージ！スイカと動物と数字",
+      "description": "Apple Watchだけで、オフラインでも遊べる3つのマージパズル。\n\nタップで果物を落とすか、ドラッグで狙って指を離します。同じ果物をくっつけて、大きなスイカを作りましょう。図鑑の全11段階を集めたり、3分間でハイスコアを狙ったりできます。\n\nカエルを2匹合わせるとヒヨコに。次は何になるかな？動物が点線を越えないように落としましょう。\n\n数字のブロックは、同じ数が隣り合うと合体。上から落ちてくるブロックで連鎖を狙いましょう。\n\nゲーム内の表示言語は英語と簡体字中国語です。\n\nプライバシーと利用規約: https://sites.google.com/view/fruitmerge-app\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nサポート: i@ztyuu.com",
+      "releaseNotes": "スイカのアイコンとタイトルイラストを一新し、効果音と合体時の演出を調整しました。",
+      "trackViewUrl": "https://apps.apple.com/jp/app/%E6%89%8B%E9%A6%96%E3%81%A7%E3%83%9E%E3%83%BC%E3%82%B8-%E3%82%B9%E3%82%A4%E3%82%AB%E3%81%A8%E5%8B%95%E7%89%A9%E3%81%A8%E6%95%B0%E5%AD%97/id6740014272?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "太宇 左",
       "genres": [
@@ -53,10 +53,10 @@
       "subtitle": ""
     },
     "de": {
-      "trackName": "Watch  Merge Games For Watch",
-      "description": "Watch  Merge Games For Watch brings three offline merge games to Apple Watch.\n\nWatermelon Merge: Tap to drop fruit or drag to aim and release. Merge matching fruit to discover all eleven stages. Play at your own pace in Classic or chase a high score in the three-minute challenge.\n\nAnimal Merge: Drag to aim and release to drop. Bring matching animals together to discover the next animal while keeping your pile below the warning line.\n\nNumber Merge: Slide the preview tile over a column and release. Matching neighbors combine, and falling tiles can start another chain.\n\nPrivacy Policy & Terms: https://sites.google.com/view/fruitmerge-app\nStandard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nSupport: i@ztyuu.com",
-      "releaseNotes": "Explore the redesigned game library with a new watermelon icon. Try Animal Merge and Number Merge, or play Watermelon Merge in Classic mode or a three-minute challenge.",
-      "trackViewUrl": "https://apps.apple.com/de/app/watch-merge-games-for-watch/id6740014272?uo=4",
+      "trackName": "Merge-Spiele für die Watch",
+      "description": "Drei Puzzles für die Apple Watch, auch ohne Internet.\n\nLass gleiche Früchte aufeinanderfallen, bis eine ganze Wassermelone entsteht. Entdecke alle elf Stufen oder knacke in drei Minuten deinen Rekord.\n\nZwei Frösche ergeben ein Küken. Was wird aus zwei Küken? Halte die Tiere unter der gestrichelten Linie.\n\nWähle eine Spalte für deinen Zahlenstein. Gleiche Nachbarn verschmelzen und nachrückende Steine können eine Kettenreaktion auslösen.\n\nSpielsprachen: Englisch und vereinfachtes Chinesisch.\n\nDatenschutz und Bedingungen: https://sites.google.com/view/fruitmerge-app\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nSupport: i@ztyuu.com",
+      "releaseNotes": "Neues Wassermelonen-Icon, handgezeichnete Titel und überarbeitete Ton- und Spieleffekte.",
+      "trackViewUrl": "https://apps.apple.com/de/app/merge-spiele-f%C3%BCr-die-watch/id6740014272?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "太宇 左",
       "genres": [
@@ -69,15 +69,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/9c/89/629c897e-8e45-1a63-b6e2-885a6963e64a/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/78/76/7278765a-b930-91ea-d7b6-4cbf6239af68/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
-  "fileSizeBytes": "11318272",
+  "fileSizeBytes": "12411904",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "1.0.5",
-  "currentVersionReleaseDate": "2026-12-14T14:44:41Z",
+  "version": "1.0.6",
+  "currentVersionReleaseDate": "2026-12-16T13:20:37Z",
   "releaseDate": "2025-01-07T08:00:00Z",
   "artistId": 1545635894,
   "artistName": "太宇 左",
@@ -222,6 +222,11 @@
   "hasWatch": true,
   "phoneScreenshots": [],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/f7/a8/16f7a898-b526-5b17-a118-584bd2cb16b6/01-played.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/df/4b/e5df4b8c-e80a-f90c-9289-49f7d8c72633/02-home.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/67/35/3c673519-716d-8a02-074b-1c1505418e3e/03-animal.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/98/ab/3c98ab3e-c8f9-d679-9e7c-b9f20de2cc06/04-number.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/93/86/65938634-bad1-c6d8-481a-ab3a5e9fecc1/05-journal.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/12/20/1e1220c0-ec5c-1262-7b23-745c9e0425d2/01-home.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/20/83/99208394-8646-fab5-7318-751cbd61d15c/02-played.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/d6/bb/add6bba3-2a5c-5813-f34a-7e9a46684753/03-animal.png/410x502bb.png",
@@ -263,8 +268,13 @@
       "version": "1.0.5",
       "releaseNotes": "Explore the redesigned game library with a new watermelon icon. Try Animal Merge and Number Merge, or play Watermelon Merge in Classic mode or a three-minute challenge.",
       "seenAt": "2026-12-14T14:44:41Z"
+    },
+    {
+      "version": "1.0.6",
+      "releaseNotes": "A watermelon and a lemon share the new app icon. Look for the hand-drawn title in Watermelon Merge and enjoy updated sound effects and star animations as you play.",
+      "seenAt": "2026-12-16T13:20:37Z"
     }
   ],
-  "updatedAt": "2026-12-16T02:56:22.841Z",
+  "updatedAt": "2026-12-16T17:41:01.517Z",
   "isOwnApp": false
 }
