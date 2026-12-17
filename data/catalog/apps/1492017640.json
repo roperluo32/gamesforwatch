@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/39/20/243920c9-05e0-6c00-2b78-d2c6557d3bb0/AppIcon-New-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/9a/6a/6c9a6a3b-eb10-d4be-2904-61fa3ca62c54/AppIcon-New-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.77465,
   "userRatingCount": 142,
   "price": 0,
   "fileSizeBytes": "357009408",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.6",
-  "version": "6.9.0",
-  "currentVersionReleaseDate": "2026-12-15T18:34:20Z",
+  "version": "6.9.1",
+  "currentVersionReleaseDate": "2026-12-17T00:46:50Z",
   "releaseDate": "2019-12-26T08:00:00Z",
   "artistId": 1470818209,
   "artistName": "Cameron Nazemi",
@@ -657,8 +657,13 @@
       "version": "6.9.0",
       "releaseNotes": "TAPPY HOLIDAYS! NEW FIDGETS, GAMES, & ITEMS:\n\n• Popcorn: tap or swipe kernels to pop them, or set the microwave going.\n• Dominoes: draw a line, tip the first, and watch the whole run clatter over.\n• Bell: a chrome counter bell to ring as fast as your fingers can drum. Hold the dome to hush it.\n• Bubble Wrap: a clear sheet of bubbles to pop one at a time or a whole row at once. The original Bubble Wrap is now called Pop Pad.\n• Popcorn Stand: run a movie theater popcorn stand as your Tappy. Fill each order and serve before the movie starts.\n• Trickle: turn the tiles to water a garden that plays a tune as it blooms.\n• Decorate a holiday tree in the Aurora environment: hang ornaments, string twinkling lights, and top it with a star, snowflake, or bow. The topper lights up after dark.\n• December outfits: Reindeer Antlers, a Holiday Sweater, Holiday Mittens, a Candy Cane, and a Gingerbread Sticker. They leave the shop after December 31.\n• A reindeer now wanders through the Aurora environment, with jingle bells in December.\n• Prefer no decorations? Turn them off in Settings > Customize.\n• Bug fixes and improvements.\n\n• The original versions of Tappy Stack, Snake, Tap-Out, Runner, Popper, Zen Pond and Escape are back! Tap \"Play the original\" on a game's start screen to play the classic.\n\nIntroducing Tappy 6.0\nTappy is now a self-care pet who grows with you. This is our biggest update ever.\n\n• Daily Adventure: build your own routine from 25+ self-care quests, like breathing, fidgeting, journaling, drinking water, gratitude, and brushing your teeth. Finish it to open a treasure chest of Sparks.\n• Take care of Tappy: give Tappy a name, then pet, feed, hug, play, and tuck Tappy in. Fill the Care Bar for a daily surprise gift.\n• Sparks and the Shop: collect Sparks for everything you do. Spend them on hats, outfits, toys, and colors.\n• New scenes: the beach, a farm, a castle, outer space, and more, with visitors to discover in the Field Guide.\n• Bedtime: set a bedtime and Tappy gets ready for bed with you.\n• Goals: set short and long-term goals, break them into steps, and track your progress.\n• Badges and friendship levels to celebrate milestones together.\n• A new Daily Adventure widget, plus Live Activities for timed quests.\n• Added support for iPhone Duo.\n\nPrefer the original Tappy? Tap More > Switch to Classic Tappy on the home screen.",
       "seenAt": "2026-12-15T18:34:20Z"
+    },
+    {
+      "version": "6.9.1",
+      "releaseNotes": "TAPPY HOLIDAYS! NEW FIDGETS, GAMES, & ITEMS:\n\n• Popcorn: tap or swipe kernels to pop them, or set the microwave going.\n• Dominoes: draw a line, tip the first, and watch the whole run clatter over.\n• Bell: a chrome counter bell to ring as fast as your fingers can drum. Hold the dome to hush it.\n• Bubble Wrap: a clear sheet of bubbles to pop one at a time or a whole row at once. The original Bubble Wrap is now called Pop Pad.\n• Popcorn Stand: run a movie theater popcorn stand as your Tappy. Fill each order and serve before the movie starts.\n• Trickle: turn the tiles to water a garden that plays a tune as it blooms.\n• Decorate a holiday tree in the Aurora environment: hang ornaments, string twinkling lights, and top it with a star, snowflake, or bow. The topper lights up after dark.\n• December outfits: Reindeer Antlers, a Holiday Sweater, Holiday Mittens, a Candy Cane, and a Gingerbread Sticker. They leave the shop after December 31.\n• A reindeer now wanders through the Aurora environment, with jingle bells in December.\n• Prefer no decorations? Turn them off in Settings > Customize.\n• Bug fixes and improvements.\n\n• The original versions of Tappy Stack, Snake, Tap-Out, Runner, Popper, Zen Pond and Escape are back! Tap \"Play the original\" on a game's start screen to play the classic.\n\nIntroducing Tappy 6.0\nTappy is now a self-care pet who grows with you. This is our biggest update ever.\n\n• Daily Adventure: build your own routine from 25+ self-care quests, like breathing, fidgeting, journaling, drinking water, gratitude, and brushing your teeth. Finish it to open a treasure chest of Sparks.\n• Take care of Tappy: give Tappy a name, then pet, feed, hug, play, and tuck Tappy in. Fill the Care Bar for a daily surprise gift.\n• Sparks and the Shop: collect Sparks for everything you do. Spend them on hats, outfits, toys, and colors.\n• New scenes: the beach, a farm, a castle, outer space, and more, with visitors to discover in the Field Guide.\n• Bedtime: set a bedtime and Tappy gets ready for bed with you.\n• Goals: set short and long-term goals, break them into steps, and track your progress.\n• Badges and friendship levels to celebrate milestones together.\n• A new Daily Adventure widget, plus Live Activities for timed quests.\n• Added support for iPhone Duo.\n\nPrefer the original Tappy? Tap More > Switch to Classic Tappy on the home screen.",
+      "seenAt": "2026-12-17T00:46:50Z"
     }
   ],
-  "updatedAt": "2026-12-16T17:17:58.250Z",
+  "updatedAt": "2026-12-17T13:06:06.295Z",
   "isOwnApp": false
 }

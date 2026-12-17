@@ -10,7 +10,7 @@
       "releaseNotes": "Merry Christmas! A Christmas theme is on by default: clears paint the board red and green, with holly and pine to match. You can switch it off in Settings.\n\nNew: Worldwide, one leaderboard shared by every BRICKS! player. Signed in to Game Center, your best games appear there under your Game Center name.\n\nAlso fixed: placing a piece while lines were clearing could score them twice, and the update notice now checks each device's own App Store.",
       "trackViewUrl": "https://apps.apple.com/us/app/bricks-block-puzzle/id6828698183?uo=4",
       "formattedPrice": "Free",
-      "sellerName": "Wilson Lam",
+      "sellerName": "Daniel Haddad",
       "genres": [
         "Games",
         "Puzzle",
@@ -59,7 +59,7 @@
       "releaseNotes": "圣诞快乐！圣诞主题默认开启：消除时棋盘会换上红绿两色，还有冬青和松枝点缀。你可以在“设置”中关闭。\n\n新增全球排行榜：所有 BRICKS! 玩家共用一个排行榜。登录 Game Center 后，你的最佳成绩会以 Game Center 名称显示在上面。\n\n另外修复：在消除过程中放下方块可能让同一行重复计分；更新提示现在会检查每台设备自己的 App Store。",
       "trackViewUrl": "https://apps.apple.com/cn/app/bricks-%E6%96%B9%E5%9D%97%E6%8B%BC%E5%9B%BE/id6828698183?uo=4",
       "formattedPrice": "免费",
-      "sellerName": "Wilson Lam",
+      "sellerName": "Daniel Haddad",
       "genres": [
         "游戏",
         "益智解谜",
@@ -108,7 +108,7 @@
       "releaseNotes": "Merry Christmas! A Christmas theme is on by default: clears paint the board red and green, with holly and pine to match. You can switch it off in Settings.\n\nNew: Worldwide, one leaderboard shared by every BRICKS! player. Signed in to Game Center, your best games appear there under your Game Center name.\n\nAlso fixed: placing a piece while lines were clearing could score them twice, and the update notice now checks each device's own App Store.",
       "trackViewUrl": "https://apps.apple.com/jp/app/bricks-block-puzzle/id6828698183?uo=4",
       "formattedPrice": "無料",
-      "sellerName": "Wilson Lam",
+      "sellerName": "Daniel Haddad",
       "genres": [
         "ゲーム",
         "パズル",
@@ -162,9 +162,9 @@
   "version": "1.8",
   "currentVersionReleaseDate": "2026-12-12T12:52:51Z",
   "releaseDate": "2026-11-03T08:00:00Z",
-  "artistId": 6827850472,
-  "artistName": "Wilson Lam",
-  "artistViewUrl": "https://apps.apple.com/jp/developer/wilson-lam/id6827850472?uo=4",
+  "artistId": 6847766695,
+  "artistName": "Daniel Haddad",
+  "artistViewUrl": "https://apps.apple.com/jp/developer/daniel-haddad/id6847766695?uo=4",
   "sellerUrl": "https://www.wilsonlam.ca/bricks/",
   "isGameCenterEnabled": true,
   "supportedDevices": [
@@ -358,6 +358,6 @@
       "seenAt": "2026-12-12T12:52:51Z"
     }
   ],
-  "updatedAt": "2026-12-16T17:15:03.159Z",
+  "updatedAt": "2026-12-17T13:29:41.745Z",
   "isOwnApp": false
 }
