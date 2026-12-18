@@ -150,6 +150,55 @@
         "VI"
       ],
       "subtitle": ""
+    },
+    "de": {
+      "trackName": "BRICKS! Block Puzzle",
+      "description": "BRICKS! is a calm, colourful block puzzle. Drag pastel pieces onto a 10×10 board, fill a row or column to clear it, and see how high you can score.\n\nThere are no timers and no ads, and you never need an account. Just you and the board.\n\nHOW IT PLAYS\n• Three pieces in your tray at a time, from single bricks to long bars, squares and corners\n• Fill a whole row or column to clear it\n• Clear two or more lines with one piece for 1.5× points\n• Every deal has at least one piece you can place, so a bad hand never ends your run\n• A dragged piece sits right under your finger, or floats just above it if you like, and the lines it would clear light up before you let go\n\nGIFTS AND POWER-UPS\nEvery so often a gift lands on the board with a countdown. Build over it and clear its line in time to win a power-up:\n• Hammer: smash a single brick\n• Bomb: clear a 3×3 area\n• Shuffle: deal three new pieces\n• Rotate: turn your whole tray\n• Undo: take back your last move\nHold up to five of each, and they carry over to your next game.\n\nGAME CENTER\n• 49 achievements, from your first clear to a 25,000-point game\n• Daily, weekly and all-time leaderboards\n• Challenges to send your friends from the Games app\n\nWORLDWIDE\nOne more leaderboard, shared by every BRICKS! player. Signed in to Game Center, your best games go up under your Game Center name, with nothing to join.\n\nA NEW SKY EVERY 1,000 POINTS\nHit a milestone and the background melts into one of seven pastel skies.\n\nMADE TO BE COMFORTABLE\n• Full dark mode with the same pastel bricks\n• Haptics you can switch off\n• Your game saves after every move and follows you through iCloud, so you can pick up right where you left off on any of your Apple devices\n\nNo ads, no tracking. No internet needed to play.",
+      "releaseNotes": "Merry Christmas! A Christmas theme is on by default: clears paint the board red and green, with holly and pine to match. You can switch it off in Settings.\n\nNew: Worldwide, one leaderboard shared by every BRICKS! player. Signed in to Game Center, your best games appear there under your Game Center name.\n\nAlso fixed: placing a piece while lines were clearing could score them twice, and the update notice now checks each device's own App Store.",
+      "trackViewUrl": "https://apps.apple.com/de/app/bricks-block-puzzle/id6828698183?uo=4",
+      "formattedPrice": "Gratis",
+      "sellerName": "Daniel Haddad",
+      "genres": [
+        "Spiele",
+        "Puzzle",
+        "Gelegenheits­spiele"
+      ],
+      "languageCodesISO2A": [
+        "AR",
+        "CA",
+        "HR",
+        "CS",
+        "DA",
+        "NL",
+        "EN",
+        "FI",
+        "FR",
+        "DE",
+        "EL",
+        "HE",
+        "HI",
+        "HU",
+        "ID",
+        "IT",
+        "JA",
+        "KO",
+        "MS",
+        "NB",
+        "PL",
+        "PT",
+        "RO",
+        "RU",
+        "ZH",
+        "SK",
+        "ES",
+        "SV",
+        "TH",
+        "ZH",
+        "TR",
+        "UK",
+        "VI"
+      ],
+      "subtitle": ""
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/fb/e5/63fbe574-a3cc-8ac5-7325-3e7cb5b6fe06/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
@@ -164,7 +213,7 @@
   "releaseDate": "2026-11-03T08:00:00Z",
   "artistId": 6847766695,
   "artistName": "Daniel Haddad",
-  "artistViewUrl": "https://apps.apple.com/jp/developer/daniel-haddad/id6847766695?uo=4",
+  "artistViewUrl": "https://apps.apple.com/de/developer/daniel-haddad/id6847766695?uo=4",
   "sellerUrl": "https://www.wilsonlam.ca/bricks/",
   "isGameCenterEnabled": true,
   "supportedDevices": [
@@ -358,6 +407,6 @@
       "seenAt": "2026-12-12T12:52:51Z"
     }
   ],
-  "updatedAt": "2026-12-17T13:29:41.745Z",
+  "updatedAt": "2026-12-18T13:04:37.466Z",
   "isOwnApp": false
 }
