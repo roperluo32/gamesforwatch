@@ -15,7 +15,8 @@
         "Entertainment"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "ZH"
       ],
       "subtitle": "Offline Logic, Icy Challenges"
     },
@@ -30,7 +31,8 @@
         "娱乐"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "ZH"
       ],
       "subtitle": ""
     },
@@ -45,7 +47,8 @@
         "エンターテインメント"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "ZH"
       ],
       "subtitle": ""
     },
@@ -60,20 +63,21 @@
         "Unterhaltung"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "ZH"
       ],
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/66/83/1f668338-660e-b8a2-506f-68385e10638b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/64/87/6164879d-4695-fc57-abc2-c3b5aed1b26c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "28783616",
+  "fileSizeBytes": "29993984",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "2.6",
-  "currentVersionReleaseDate": "2026-12-15T21:01:44Z",
+  "version": "2.7",
+  "currentVersionReleaseDate": "2026-12-18T20:47:08Z",
   "releaseDate": "2026-12-03T08:00:00Z",
   "artistId": 6807404786,
   "artistName": "Ningyue",
@@ -458,8 +462,13 @@
       "version": "2.6",
       "releaseNotes": "Meet Christmas Tree, a festive rotating-ring challenge for Apple Watch!\n- Explore 12 levels with different turning routes, red obstacles and increasing difficulty.\n- Swipe or turn the Digital Crown to align the gaps and reach the bottom before the 60-second timer runs out.\n- Drop through up to two layers in a row, then land and bounce before continuing.\n- Enjoy a full-screen Christmas scene with changing snow-covered rings and decorations. Santa blinks after every successful layer!\n- Pause, retry or revisit unlocked levels. Your level progress is saved on your device.",
       "seenAt": "2026-12-15T21:01:44Z"
+    },
+    {
+      "version": "2.7",
+      "releaseNotes": "Meet Christmas Tree, a festive rotating-ring challenge for Apple Watch!\n- Explore 12 levels with different turning routes, red obstacles and increasing difficulty.\n- Swipe or turn the Digital Crown to align the gaps and reach the bottom before the 60-second timer runs out.\n- Drop through up to two layers in a row, then land and bounce before continuing.\n- Enjoy a full-screen Christmas scene with changing snow-covered rings and decorations. Santa blinks after every successful layer!\n- Pause, retry or revisit unlocked levels. Your level progress is saved on your device.",
+      "seenAt": "2026-12-18T20:47:08Z"
     }
   ],
-  "updatedAt": "2026-12-18T12:37:34.213Z",
+  "updatedAt": "2026-12-19T12:02:54.508Z",
   "isOwnApp": false
 }

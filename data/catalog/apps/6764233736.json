@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Memory Colors: Sequence Game",
       "description": "Relive the classic 80s memory game with a modern twist. Watch the sequence, remember the colors and sounds, and repeat the pattern. How far can you go without a mistake? Perfect for brain training and improving focus on the go.\n\nDAILY CHALLENGE\nA brand-new sequence every day, the same for every player worldwide. Solve it to keep your streak alive — how many days in a row can you go without missing one?\n\nBUILD YOUR OWN PALETTE\nNot happy with the default colors? Create and customize your own palette — pick your colors, icons, and photos for every slot on the board.\n\n15 color palettes total, including palettes designed for colorblind players (deuteranopia, protanopia, and tritanopia), so everyone can play comfortably.\n\n4 difficulty levels, from Easy to Insane, so the challenge always matches your skill.",
-      "releaseNotes": "Fixed a crash that could happen when a game was interrupted while the sequence was playing, for example by changing the palette.",
+      "releaseNotes": "Try a locked level before you buy: tap it in Settings, or use the free game offered on the Pro screen, and play one game on it.\n\nThe Pro screen now shows the boards and palettes it unlocks instead of a text list, and it appears after your fifth game instead of right after your first.",
       "trackViewUrl": "https://apps.apple.com/us/app/memory-colors-sequence-game/id6764233736?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Daniel Ferrer Delgado",
@@ -32,7 +32,7 @@
     "ja": {
       "trackName": "カラーメモリー：パターンクエスト",
       "description": "80年代のクラシックな記憶力ゲームが現代風に進化。光る順番を観察し、色と音を覚えて、パターンを再現しましょう。ミスせずにどこまで続けられるか？脳トレや集中力アップに最適です.\n\nデイリーチャレンジ\n毎日新しいシーケンスが登場、世界中のプレイヤー全員が同じ内容に挑戦します。クリアして連続記録を伸ばそう — ミスせずに何日連続で続けられますか？\n\n自分だけのパレットを作ろう\nデフォルトの色が気に入らない？自分だけのパレットを作成・カスタマイズ — ボードの各マスの色、アイコン、写真を自由に選べます。\n\n全15種類のカラーパレットには、色覚特性を持つプレイヤー向けのパレット(1型2色覚、2型2色覚、3型2色覚)も含まれており、誰でも快適に遊べます。\n\n4段階の難易度(イージーからインセインまで)で、あなたの実力に合わせて挑戦できます。",
-      "releaseNotes": "シーケンスの再生中にゲームを中断すると（パレットの変更など）、アプリが終了することがある問題を修正しました。",
+      "releaseNotes": "購入する前にロックされたレベルを試せます。設定でそのレベルをタップするか、Pro画面で案内される無料プレイを選んで、1回遊んでみてください。\n\nPro画面では、解除されるボードとパレットをテキストの一覧ではなく実際の表示で確認できます。また、この画面は最初のゲームの直後ではなく、5回目のゲームの後に表示されるようになりました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC-%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/id6764233736?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Daniel Ferrer Delgado",
@@ -57,7 +57,7 @@
     "de": {
       "trackName": "Farbmotiv: Gedächtnisspiel",
       "description": "Erlebe das klassische Gedächtnisspiel der 80er Jahre mit einem modernen Touch. Beobachte die Sequenz, merke dir die Farben und Töne und wiederhole das Muster. Wie weit kommst du, ohne einen Fehler zu machen? Perfekt für Gehirntraining und Konzentrationssteigerung.\n\nTÄGLICHE HERAUSFORDERUNG\nJeden Tag eine brandneue Sequenz, dieselbe für alle Spieler weltweit. Löse sie, um deine Serie am Leben zu halten — wie viele Tage in Folge schaffst du es, ohne einen Fehler zu machen?\n\nGESTALTE DEINE EIGENE PALETTE\nNicht zufrieden mit den Standardfarben? Erstelle und passe deine eigene Palette an — wähle deine Farben, Symbole und Fotos für jedes Feld auf dem Spielbrett.\n\nInsgesamt 15 Farbpaletten, darunter Paletten für farbenblinde Spieler (Deuteranopie, Protanopie und Tritanopie), damit alle bequem mitspielen können.\n\n4 Schwierigkeitsgrade, von Leicht bis Wahnsinnig, damit die Herausforderung immer zu deinem Können passt.",
-      "releaseNotes": "Ein Absturz wurde behoben, der auftreten konnte, wenn ein Spiel unterbrochen wurde, während die Sequenz lief, zum Beispiel beim Wechseln der Palette.",
+      "releaseNotes": "Teste ein gesperrtes Level, bevor du kaufst: Tippe in den Einstellungen darauf oder nutze das Gratisspiel auf dem Pro-Bildschirm und spiele eine Partie auf diesem Level.\n\nDer Pro-Bildschirm zeigt jetzt die Spielfelder und Paletten, die er freischaltet, statt einer Textliste, und erscheint nach deiner fünften Partie statt direkt nach der ersten.",
       "trackViewUrl": "https://apps.apple.com/de/app/farbmotiv-ged%C3%A4chtnisspiel/id6764233736?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Daniel Ferrer Delgado",
@@ -80,15 +80,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/f2/c8/64f2c847-f4e5-0177-9097-aad1ca50cc0f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/25/fe/6a25fe80-8ef4-0d8a-324e-b7fb409082f2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "23296000",
+  "fileSizeBytes": "23402496",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.6",
-  "version": "1.9.6",
-  "currentVersionReleaseDate": "2026-11-28T17:05:54Z",
+  "version": "1.9.7",
+  "currentVersionReleaseDate": "2026-12-18T18:58:40Z",
   "releaseDate": "2026-05-14T07:00:00Z",
   "artistId": 1611708160,
   "artistName": "Daniel Ferrer Delgado",
@@ -333,8 +333,13 @@
       "version": "1.9.6",
       "releaseNotes": "Fixed a crash that could happen when a game was interrupted while the sequence was playing, for example by changing the palette.",
       "seenAt": "2026-11-28T17:05:54Z"
+    },
+    {
+      "version": "1.9.7",
+      "releaseNotes": "Try a locked level before you buy: tap it in Settings, or use the free game offered on the Pro screen, and play one game on it.\n\nThe Pro screen now shows the boards and palettes it unlocks instead of a text list, and it appears after your fifth game instead of right after your first.",
+      "seenAt": "2026-12-18T18:58:40Z"
     }
   ],
-  "updatedAt": "2026-12-18T13:08:12.487Z",
+  "updatedAt": "2026-12-19T12:34:13.932Z",
   "isOwnApp": false
 }

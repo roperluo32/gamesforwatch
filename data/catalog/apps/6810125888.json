@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Mini Racing: Watch Game",
       "description": "Mini Racing is a racing game with a Japanese neon arcade style. Drive through city streets, change lanes, dodge traffic and roadwork barriers, and cross the finish line before time runs out!\n\nFeatures\n\n• Neon arcade visuals\nDark city streets, pixel cars and vivid neon colors create a retro arcade atmosphere.\n\n• 30 racing challenges\nUnlock levels as you go and face increasingly heavy traffic and obstacles that test your reflexes and control.\n\n• Race at your fingertips and on your wrist\nPlay on iPhone, iPad and Apple Watch. Drag left or right to steer on iPhone and iPad. On Apple Watch, swipe the screen or turn the Digital Crown.\n\n• Beat your personal best\nThe on-device leaderboard saves your top 10 completed race results, including score, level and date.\n\nChoose a level, start your engine and head for the finish line!\n\nNote: Level progress and leaderboard results are stored separately on each device. Global rankings and cross-device syncing are not currently available.",
-      "releaseNotes": "Added support for App Store rating prompts when you return to the home screen on iPhone and iPad. Your feedback helps us improve Mini Racing!",
+      "releaseNotes": "Dodge oncoming motorcycles and cars, now appearing from Level 2! Take on 30 levels of neon arcade racing with new traffic challenges. A new orange flag and level number make your current stage easier to spot.",
       "trackViewUrl": "https://apps.apple.com/us/app/mini-racing-watch-game/id6810125888?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Nanjing Ningyue Network Technology Company Limited",
@@ -31,7 +31,7 @@
     "zh": {
       "trackName": "迷你赛车-手表竞速游戏",
       "description": "极速9527是一款日式霓虹街机风格的赛车游戏。驾驶赛车穿过城市道路，灵活变道，躲避车流与施工路障，在倒计时结束前冲过终点！\n\n游戏特色\n\n• 霓虹街机画风\n深色街景、像素赛车与醒目的霓虹色彩，营造复古街机氛围。\n\n• 30关竞速挑战\n逐步解锁关卡，应对越来越密集的车流与障碍，挑战自己的反应和操控。\n\n• 指尖与腕上驾驶\n支持 iPhone、iPad 和 Apple Watch。手机和平板左右拖动转向，手表支持滑动屏幕或旋转数码表冠操控。\n\n• 挑战个人纪录\n本机排行榜保存已结束比赛的前10名成绩，记录分数、关卡与日期。\n选择关卡，开始赛车，向终点出发！\n\n说明：关卡进度和排行榜成绩分别保存在各自设备上，当前不提供全球排名或跨设备同步。",
-      "releaseNotes": "新增 iPhone 和 iPad 系统评分支持，返回首页后可通过评分弹框分享你的游戏体验。感谢你的反馈，帮助我们持续完善迷你赛车！",
+      "releaseNotes": "新增迎面驶来的摩托车和轿车，让变道与避障更有挑战！从第 2 关起体验对向车流，在 30 个关卡中穿越霓虹赛道。关卡标记更新为橙色旗子搭配数字，界面更直观。",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E8%BF%B7%E4%BD%A0%E8%B5%9B%E8%BD%A6-%E6%89%8B%E8%A1%A8%E7%AB%9E%E9%80%9F%E6%B8%B8%E6%88%8F/id6810125888?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Nanjing Ningyue Network Technology Company Limited",
@@ -101,15 +101,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/98/09/1a9809a3-091c-79a9-4638-6c0a87921b13/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/a7/94/76a79476-4b33-2275-aaa2-800b1ad02353/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "28304384",
+  "fileSizeBytes": "28374016",
   "contentAdvisoryRating": "9+",
   "minimumOsVersion": "16.0",
-  "version": "2.7",
-  "currentVersionReleaseDate": "2026-12-11T20:09:40Z",
+  "version": "2.8",
+  "currentVersionReleaseDate": "2026-12-18T21:05:42Z",
   "releaseDate": "2026-09-15T07:00:00Z",
   "artistId": 6807404786,
   "artistName": "Ningyue",
@@ -428,8 +428,13 @@
       "version": "2.7",
       "releaseNotes": "Added support for App Store rating prompts when you return to the home screen on iPhone and iPad. Your feedback helps us improve Mini Racing!",
       "seenAt": "2026-12-11T20:09:40Z"
+    },
+    {
+      "version": "2.8",
+      "releaseNotes": "Dodge oncoming motorcycles and cars, now appearing from Level 2! Take on 30 levels of neon arcade racing with new traffic challenges. A new orange flag and level number make your current stage easier to spot.",
+      "seenAt": "2026-12-18T21:05:42Z"
     }
   ],
-  "updatedAt": "2026-12-18T12:35:32.670Z",
+  "updatedAt": "2026-12-19T12:01:14.268Z",
   "isOwnApp": false
 }

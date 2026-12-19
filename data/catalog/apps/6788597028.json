@@ -7,7 +7,7 @@
     "en": {
       "trackName": "GameBox: Watch Game, No Wifi",
       "description": "Gamebox is a lightweight mini-game collection that supports iPhone, iPad, and Apple Watch all at once. Whether you're killing time on your phone, enjoying a larger screen on your iPad, or squeezing in a quick round on your watch, you can open it anytime and jump right in.\n\nThe app features a variety of classic mini-games, including 2048, Snake, Brick Breaker, Stick Pin, Tower Builder, and a baking idle game. Each game is optimized for different devices: iPhone and iPad offer a more spacious control experience, while the Apple Watch version keeps rounds short, responsive, and perfect for quick pick-up-and-play moments.\n\nOne app, play anywhere. Whether you're commuting, taking a break, or just glancing at your wrist, there's always a game ready for the moment.\n\nThe collection currently includes 32 mini-games:\nRogue Spirit\nLife Restart\nJump\nTarot\nTruth or Dare\nBrave Adventure\nStarfighter\nAir Pistol\nSheep a Sheep\nFall Down\nWrist Bakery\nCatch the Dessert\nSweet Crush\nPop Star\nFlappy Bird\nPuzzle Bobble\nPipe Dream\nSnake\nNeon Tower\n2048\nNumber Drop\nConnect Four\nGomoku\nOthello\nMinesweeper\nBreakout\nInsert the Pin\nMemory Match\nMagic Hat\nWhac-A-Mole\nHoop Shoot\nAlchemist: Water Sort\n\n\nUpgrade to Premium to unlock unlimited access to all features with no ads.\nSubscriptions are available Monthly And Yearly.\n\nPayment will be charged to your Apple ID at confirmation of purchase. The subscription auto-renews at the end of each term unless you cancel at least 24 hours before the current period ends. Your account will be charged for renewal within 24 hours prior to period end. You can manage and cancel in Settings > [your name] > Subscriptions. Cancellation takes effect at the end of the current period; you’ll keep Premium access until then and will revert to the free version afterward.\n\nPrivacy: https://docs.qq.com/doc/DTGhBSU1rcHNTckJ2\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "• Star Marbles: Overhauled marble chain physics with staged insertion, homochromatic pullback combos, and continuous shooting during pullback. Added 6 new Deep Space stages (Stages 7–12) on a two-page Star Map, classic roll-in animations, and 3 special marbles (Bomb, Rewind with tunnel rollback, and Rainbow Wild).\n• Starfighter: Rebalanced and expanded upgrades to 32 perks with synergy weighting. Reworked Attack Drones into auto-aiming scaling firepower, added new drone/beam/pulse perks, gave Pulse full-screen damage alongside bullet clearing, diversified enemy and multi-phase boss barrages, and removed enemy entry invulnerability.",
+      "releaseNotes": "fix space shooter can‘t spawn enemy in some  watch equipment bug",
       "trackViewUrl": "https://apps.apple.com/us/app/gamebox-watch-game-no-wifi/id6788597028?uo=4",
       "formattedPrice": "Free",
       "sellerName": "若辰 卢",
@@ -23,7 +23,7 @@
     "zh": {
       "trackName": "游戏盒子 - 手表游戏合集,2048,贪食蛇,离线游戏盒子",
       "description": "游戏合集是一款同时支持 iPhone、iPad 和 Apple Watch 的轻量小游戏盒子。无论是在手机上休闲娱乐、在 iPad 上大屏畅玩，还是在手表上快速来一局，都能随时打开、轻松上手。\n应用内收录多款经典小游戏，包括 2048、贪吃蛇、打砖块、见缝插针、盖楼挑战和烘焙放置玩法。每款游戏都针对不同设备进行了适配：手机和 iPad 提供更舒展的操作空间，Apple Watch 则保留短局、快速反馈和随手可玩的节奏。\n一个应用，多端畅玩。通勤路上、休息间隙、抬腕片刻，都能找到适合当下的一局小游戏。\n\n目前收录 32 款小游戏：\n精灵肉鸽 \n人生重开模拟器\n跳一跳\n塔罗牌\n真心话大冒险\n勇者冒险\n星际战机\n空气手枪\n羊了个羊\n是男人就下100层\n腕上烘焙屋 \n接点心 \n甜点消消乐 \n消灭星星 \n飞翔小鸟 \n泡泡龙 \n接水管 \n贪吃蛇 \n 霓虹盖楼 \n 2048 \n 数字坠落 \n 四子棋\n 五子棋\n 黑白棋\n 扫雷 \n 打砖块 \n 见缝插针 \n 记忆翻牌 \n 魔术帽 \n 打地鼠 \n 投篮 \n 炼金术士-水排序 \n\n\n\n升级至高级版，解锁全部功能并享受无广告体验。\n提供按月/按年订阅。\n\n购买确认后，费用将从您的 Apple ID 扣除。订阅将在每个周期结束时自动续订，除非您在当前周期结束前至少 24 小时取消；系统会在到期前 24 小时内扣取续订费用。您可在 设置 > [您的姓名] > 订阅 中管理或取消。取消将在当前周期结束时生效；在此之前您仍可使用高级功能，之后将恢复为免费版本。\n\nPrivacy: https://docs.qq.com/doc/DTGhBSU1rcHNTckJ2\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "• 《星轨弹珠》重磅升级：重构球链物理，支持分阶段挤入让位、同色回吸连消与回吸途中连续射击；新增 6 个深空进阶关卡（第 7–12 关）与双页星图，加入开局滚入动画以及爆裂、时光倒流（支持主链倒灌回入口）、万能弹珠 3 种特殊球体。\n• 《星际战机》全面优化：词条拓展至 32 个并加入流派亲和权重，重做无人机自动锁敌与随火力成长机制，新增点防御、聚焦光束、轨道激光与脉冲增伤等词条；脉冲清弹同步附加全屏伤害，大幅丰富敌人与多阶段 Boss 弹幕，并移除敌机顶部入场安全区。",
+      "releaseNotes": "《星际战机》bug修复，修复了部分机型下敌人不会生成的问题，增加了返回按钮。",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E6%B8%B8%E6%88%8F%E7%9B%92%E5%AD%90-%E6%89%8B%E8%A1%A8%E6%B8%B8%E6%88%8F%E5%90%88%E9%9B%86-2048-%E8%B4%AA%E9%A3%9F%E8%9B%87-%E7%A6%BB%E7%BA%BF%E6%B8%B8%E6%88%8F%E7%9B%92%E5%AD%90/id6788597028?uo=4",
       "formattedPrice": "免费",
       "sellerName": "若辰 卢",
@@ -39,7 +39,7 @@
     "ja": {
       "trackName": "GameBox: Watch Game, No Wifi",
       "description": "Gamebox is a lightweight mini-game collection that supports iPhone, iPad, and Apple Watch all at once. Whether you're killing time on your phone, enjoying a larger screen on your iPad, or squeezing in a quick round on your watch, you can open it anytime and jump right in.\n\nThe app features a variety of classic mini-games, including 2048, Snake, Brick Breaker, Stick Pin, Tower Builder, and a baking idle game. Each game is optimized for different devices: iPhone and iPad offer a more spacious control experience, while the Apple Watch version keeps rounds short, responsive, and perfect for quick pick-up-and-play moments.\n\nOne app, play anywhere. Whether you're commuting, taking a break, or just glancing at your wrist, there's always a game ready for the moment.\n\nThe collection currently includes 32 mini-games:\nRogue Spirit\nLife Restart\nJump\nTarot\nTruth or Dare\nBrave Adventure\nStarfighter\nAir Pistol\nSheep a Sheep\nFall Down\nWrist Bakery\nCatch the Dessert\nSweet Crush\nPop Star\nFlappy Bird\nPuzzle Bobble\nPipe Dream\nSnake\nNeon Tower\n2048\nNumber Drop\nConnect Four\nGomoku\nOthello\nMinesweeper\nBreakout\nInsert the Pin\nMemory Match\nMagic Hat\nWhac-A-Mole\nHoop Shoot\nAlchemist: Water Sort\n\n\nUpgrade to Premium to unlock unlimited access to all features with no ads.\nSubscriptions are available Monthly And Yearly.\n\nPayment will be charged to your Apple ID at confirmation of purchase. The subscription auto-renews at the end of each term unless you cancel at least 24 hours before the current period ends. Your account will be charged for renewal within 24 hours prior to period end. You can manage and cancel in Settings > [your name] > Subscriptions. Cancellation takes effect at the end of the current period; you’ll keep Premium access until then and will revert to the free version afterward.\n\nPrivacy: https://docs.qq.com/doc/DTGhBSU1rcHNTckJ2\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "• Star Marbles: Overhauled marble chain physics with staged insertion, homochromatic pullback combos, and continuous shooting during pullback. Added 6 new Deep Space stages (Stages 7–12) on a two-page Star Map, classic roll-in animations, and 3 special marbles (Bomb, Rewind with tunnel rollback, and Rainbow Wild).\n• Starfighter: Rebalanced and expanded upgrades to 32 perks with synergy weighting. Reworked Attack Drones into auto-aiming scaling firepower, added new drone/beam/pulse perks, gave Pulse full-screen damage alongside bullet clearing, diversified enemy and multi-phase boss barrages, and removed enemy entry invulnerability.",
+      "releaseNotes": "fix space shooter can‘t spawn enemy in some  watch equipment bug",
       "trackViewUrl": "https://apps.apple.com/jp/app/gamebox-watch-game-no-wifi/id6788597028?uo=4",
       "formattedPrice": "無料",
       "sellerName": "若辰 卢",
@@ -55,7 +55,7 @@
     "de": {
       "trackName": "GameBox: Watch Game, No Wifi",
       "description": "Gamebox is a lightweight mini-game collection that supports iPhone, iPad, and Apple Watch all at once. Whether you're killing time on your phone, enjoying a larger screen on your iPad, or squeezing in a quick round on your watch, you can open it anytime and jump right in.\n\nThe app features a variety of classic mini-games, including 2048, Snake, Brick Breaker, Stick Pin, Tower Builder, and a baking idle game. Each game is optimized for different devices: iPhone and iPad offer a more spacious control experience, while the Apple Watch version keeps rounds short, responsive, and perfect for quick pick-up-and-play moments.\n\nOne app, play anywhere. Whether you're commuting, taking a break, or just glancing at your wrist, there's always a game ready for the moment.\n\nThe collection currently includes 32 mini-games:\nRogue Spirit\nLife Restart\nJump\nTarot\nTruth or Dare\nBrave Adventure\nStarfighter\nAir Pistol\nSheep a Sheep\nFall Down\nWrist Bakery\nCatch the Dessert\nSweet Crush\nPop Star\nFlappy Bird\nPuzzle Bobble\nPipe Dream\nSnake\nNeon Tower\n2048\nNumber Drop\nConnect Four\nGomoku\nOthello\nMinesweeper\nBreakout\nInsert the Pin\nMemory Match\nMagic Hat\nWhac-A-Mole\nHoop Shoot\nAlchemist: Water Sort\n\n\nUpgrade to Premium to unlock unlimited access to all features with no ads.\nSubscriptions are available Monthly And Yearly.\n\nPayment will be charged to your Apple ID at confirmation of purchase. The subscription auto-renews at the end of each term unless you cancel at least 24 hours before the current period ends. Your account will be charged for renewal within 24 hours prior to period end. You can manage and cancel in Settings > [your name] > Subscriptions. Cancellation takes effect at the end of the current period; you’ll keep Premium access until then and will revert to the free version afterward.\n\nPrivacy: https://docs.qq.com/doc/DTGhBSU1rcHNTckJ2\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "• Star Marbles: Overhauled marble chain physics with staged insertion, homochromatic pullback combos, and continuous shooting during pullback. Added 6 new Deep Space stages (Stages 7–12) on a two-page Star Map, classic roll-in animations, and 3 special marbles (Bomb, Rewind with tunnel rollback, and Rainbow Wild).\n• Starfighter: Rebalanced and expanded upgrades to 32 perks with synergy weighting. Reworked Attack Drones into auto-aiming scaling firepower, added new drone/beam/pulse perks, gave Pulse full-screen damage alongside bullet clearing, diversified enemy and multi-phase boss barrages, and removed enemy entry invulnerability.",
+      "releaseNotes": "fix space shooter can‘t spawn enemy in some  watch equipment bug",
       "trackViewUrl": "https://apps.apple.com/de/app/gamebox-watch-game-no-wifi/id6788597028?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "若辰 卢",
@@ -69,15 +69,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/9c/e0/889ce087-bced-b01f-60e9-a3948d9bcd62/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/02/76/ad027665-514b-5a4d-5247-6777b8a96a45/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
   "fileSizeBytes": "79326208",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "1.6.7",
-  "currentVersionReleaseDate": "2026-12-15T12:51:55Z",
+  "version": "1.6.8",
+  "currentVersionReleaseDate": "2026-12-18T18:41:46Z",
   "releaseDate": "2026-07-12T07:00:00Z",
   "artistId": 1713227230,
   "artistName": "若辰 卢",
@@ -221,6 +221,24 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/63/63/2a6363da-53e6-a6f8-a951-615fec7877b3/t1.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/35/cc/9f35cc03-ec0f-a57e-cb52-8e2c582ddaf0/t4.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/b4/7c/b9b47c40-13f1-4d35-dff4-c589af301751/t2.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/07/4e/78074e72-9ecd-6fa5-f50e-4892802e6be7/t3.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b1/04/a3b104a5-d231-f8db-d953-2b9b1624cf36/t5.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/8b/81/528b81fc-0f93-cbf3-6f84-1574eabce8ff/t4.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/38/4d/54384d90-ea1d-1e0b-cc0b-4fc61d23e008/t2.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/1a/b3/981ab39a-1cf8-b594-0278-21cde08ebf8c/t3.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/52/ff/ab52ff07-9fe5-cf05-c685-af46f49ca422/t1.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/8b/81/528b81fc-0f93-cbf3-6f84-1574eabce8ff/t4.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/38/4d/54384d90-ea1d-1e0b-cc0b-4fc61d23e008/t2.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/1a/b3/981ab39a-1cf8-b594-0278-21cde08ebf8c/t3.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/52/ff/ab52ff07-9fe5-cf05-c685-af46f49ca422/t1.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/63/63/2a6363da-53e6-a6f8-a951-615fec7877b3/t1.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/35/cc/9f35cc03-ec0f-a57e-cb52-8e2c582ddaf0/t4.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/b4/7c/b9b47c40-13f1-4d35-dff4-c589af301751/t2.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/07/4e/78074e72-9ecd-6fa5-f50e-4892802e6be7/t3.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/b1/04/a3b104a5-d231-f8db-d953-2b9b1624cf36/t5.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/2c/e6/a12ce6d0-92a5-7e6c-8f25-a0c90bfde9ec/t1.png/2064x2752bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/60/e3/0660e3f6-1c89-57a0-34af-6c9522e2060e/t4.png/2064x2752bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/27/02/e12702d1-f225-c21a-5836-2116674f7f13/t2.png/2064x2752bb.png",
@@ -259,6 +277,13 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/19/2f/32192f31-1692-66d0-a1a1-73d33da6a6d8/t5.png/360x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/c6/d0/0fc6d04b-a527-df78-47f2-9df0df61da79/04__U6e38_U620f_U76ee_U5f55_422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/88/95/26889533-e919-b120-10d5-855177a5916f/01__U7cbe_U7075_U8089_U9e3d_422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/da/07/f4da077c-0062-473f-c2ad-5aaf245d51d1/04-StarMarbles-en-US.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/c7/5b/7fc75bc8-00c4-3541-070f-26128a25cefd/02__U70d8_U7119_U5c4b_422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/8b/d1/e88bd118-4f85-41cb-5137-029092464347/05-StarFighter-en-US.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/8a/20/1e8a2090-e7fe-c9d1-4be2-bc2bb974c2b3/06-FishingMaster-en-US.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/9d/ad/2d9dad4e-2fa4-b70a-2e58-e6303d8ba285/07-FruitSlice-en-US.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/eb/2e/e0eb2e2b-0fc3-3b28-59d5-99e2d7141e13/04__U6e38_U620f_U76ee_U5f55_422x514.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/2e/c6/b02ec6da-e005-6d4c-ce6a-3473ad5bbaeb/01__U7cbe_U7075_U8089_U9e3d_422x514.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/71/30/ea713069-b8ed-9f3a-91d1-3c8ebe6c8833/04-StarMarbles-en-US.png/422x514bb.png",
@@ -392,8 +417,13 @@
       "version": "1.6.7",
       "releaseNotes": "• Star Marbles: Overhauled marble chain physics with staged insertion, homochromatic pullback combos, and continuous shooting during pullback. Added 6 new Deep Space stages (Stages 7–12) on a two-page Star Map, classic roll-in animations, and 3 special marbles (Bomb, Rewind with tunnel rollback, and Rainbow Wild).\n• Starfighter: Rebalanced and expanded upgrades to 32 perks with synergy weighting. Reworked Attack Drones into auto-aiming scaling firepower, added new drone/beam/pulse perks, gave Pulse full-screen damage alongside bullet clearing, diversified enemy and multi-phase boss barrages, and removed enemy entry invulnerability.",
       "seenAt": "2026-12-15T12:51:55Z"
+    },
+    {
+      "version": "1.6.8",
+      "releaseNotes": "fix space shooter can‘t spawn enemy in some  watch equipment bug",
+      "seenAt": "2026-12-18T18:41:46Z"
     }
   ],
-  "updatedAt": "2026-12-18T12:34:28.406Z",
+  "updatedAt": "2026-12-19T12:00:00.455Z",
   "isOwnApp": false
 }
