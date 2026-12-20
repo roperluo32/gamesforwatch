@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Hide Game: Manhunt",
       "description": "Hide is a location-based tag game. Create a game, customize the play field & start!\n\nHUNTERS follow runners through a location-interval. If you catch a runner, enter in their 6-digit arrest code to arrest them.\n                                                                                                                                                                                                                                \nRUNNERS must stay invisible within the play area. Your location is shared with the hunters at set intervals.\n                                                                                                                                                                                                                       \nAPP FEATURES:     \n• Normal & extraction mode\n• Real-time location updates on an interactive map                                                                                                                                                                                \n• Customizable game settings: duration, reveal intervals, play area\n• Storm mode: the play area shrinks over time                                                                                                                                                                                 \n• Hacks & power-ups: invisibility, hunter reveal, instant ping\n• In-game chat between teams                                                                                                                                                                                                  \n• Game Center achievements                                                                                                                                                                                                    \n• Live Activity                                                                                                                                                                                                                                                                                                                          \n                                                                                                                                                                                                                              \nPerfect for big parties, or in your break. Can you manage to outsmart the other team?\n\nTerms Of Service: https://hide-app.com/terms/\nPrivacy Policy: https://hide-app.com/privacy/",
-      "releaseNotes": "• New eliminate outside area option\n• New landmine hack\n• New profile pictures\n• New Gift Pro option\n• Replays are now videos\n• Redesigned friend tab\n• Fixed a lot of bugs",
+      "releaseNotes": "• New walk coins in store mode\n• New create with AI*\n• New message timestamps\n• Did some last things to welcome Santa...\n• Fixed a lot of issues\n\n*Available on some devices only.",
       "trackViewUrl": "https://apps.apple.com/us/app/hide-game-manhunt/id6762065305?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Rogier Visser",
@@ -31,7 +31,7 @@
     "ja": {
       "trackName": "Hide Game: Manhunt",
       "description": "Hide is a location-based tag game. Create a game, customize the play field & start!\n\nHUNTERS follow runners through a location-interval. If you catch a runner, enter in their 6-digit arrest code to arrest them.\n                                                                                                                                                                                                                                \nRUNNERS must stay invisible within the play area. Your location is shared with the hunters at set intervals.\n                                                                                                                                                                                                                       \nAPP FEATURES:     \n• Normal & extraction mode\n• Real-time location updates on an interactive map                                                                                                                                                                                \n• Customizable game settings: duration, reveal intervals, play area\n• Storm mode: the play area shrinks over time                                                                                                                                                                                 \n• Hacks & power-ups: invisibility, hunter reveal, instant ping\n• In-game chat between teams                                                                                                                                                                                                  \n• Game Center achievements                                                                                                                                                                                                    \n• Live Activity                                                                                                                                                                                                                                                                                                                          \n                                                                                                                                                                                                                              \nPerfect for big parties, or in your break. Can you manage to outsmart the other team?\n\nTerms Of Service: https://hide-app.com/terms/\nPrivacy Policy: https://hide-app.com/privacy/",
-      "releaseNotes": "• New eliminate outside area option\n• New landmine hack\n• New profile pictures\n• New Gift Pro option\n• Replays are now videos\n• Redesigned friend tab\n• Fixed a lot of bugs",
+      "releaseNotes": "• New walk coins in store mode\n• New create with AI*\n• New message timestamps\n• Did some last things to welcome Santa...\n• Fixed a lot of issues\n\n*Available on some devices only.",
       "trackViewUrl": "https://apps.apple.com/jp/app/hide-game-manhunt/id6762065305?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Rogier Visser",
@@ -55,7 +55,7 @@
     "de": {
       "trackName": "Hide Game",
       "description": "Hide ist ein standortbasiertes Fangspiel. Erstelle ein Spiel, richte das Spielfeld ein und los geht's!\n\nJÄGER verfolgen die Läufer über Ortungsintervalle. Hast du einen Läufer gestellt, gibst du seinen sechsstelligen Fangcode ein, um ihn zu verhaften.\n\nLÄUFER müssen im Spielfeld unsichtbar bleiben. Deine Position wird in festen Abständen an die Jäger weitergegeben.\n\nFUNKTIONEN:\n• Klassischer Modus & Extraktionsmodus\n• Standort in Echtzeit auf einer interaktiven Karte\n• Anpassbare Spieleinstellungen: Dauer, Ortungsintervalle, Spielfeld\n• Sturm-Modus: Das Spielfeld schrumpft mit der Zeit\n• Hacks & Power-ups: Unsichtbarkeit, Jäger-Ortung, Sofort-Ping\n• In-Game-Chat zwischen den Teams\n• Game-Center-Erfolge\n• Live-Aktivität\n\nPerfekt für große Partys oder für zwischendurch in der Pause. Schaffst du es, das andere Team auszutricksen?\n\nNutzungsbedingungen: https://hide-app.com/terms/\nDatenschutzerklärung: https://hide-app.com/privacy/",
-      "releaseNotes": "• Neue Option: Ausscheiden außerhalb des Spielfelds\n• Neuer Landminen-Hack\n• Neu: Profilfotos\n• Neu: Pro verschenken\n• Replays sind jetzt Videos\n• Neu gestalteter Freunde-Tab\n• Viele Fehler behoben",
+      "releaseNotes": "• Neu: Laufmünzen im Shop-Modus\n• Neu: Spiel mit KI erstellen*\n• Neu: Uhrzeit bei Nachrichten\n• Die letzten Vorbereitungen für den Weihnachtsmann ...\n• Viele Fehler behoben\n\n*Nur auf manchen Geräten verfügbar.",
       "trackViewUrl": "https://apps.apple.com/de/app/hide-game/id6762065305?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Rogier Visser",
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/db/ad/dfdbadc0-ffb4-19a2-6431-a93a72f9df52/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/ac/36/54ac36d1-be16-9abc-5922-40e4b4008d7c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.36364,
   "userRatingCount": 11,
   "price": 0,
-  "fileSizeBytes": "167348224",
+  "fileSizeBytes": "167733248",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "16.1",
-  "version": "v1.3.7",
-  "currentVersionReleaseDate": "2026-12-10T00:02:25Z",
+  "version": "v1.3.8",
+  "currentVersionReleaseDate": "2026-12-20T02:25:21Z",
   "releaseDate": "2026-04-21T07:00:00Z",
   "artistId": 672667764,
   "artistName": "Rogier Visser",
@@ -369,8 +369,13 @@
       "version": "v1.3.7",
       "releaseNotes": "• New eliminate outside area option\n• New landmine hack\n• New profile pictures\n• New Gift Pro option\n• Replays are now videos\n• Redesigned friend tab\n• Fixed a lot of bugs",
       "seenAt": "2026-12-10T00:02:25Z"
+    },
+    {
+      "version": "v1.3.8",
+      "releaseNotes": "• New walk coins in store mode\n• New create with AI*\n• New message timestamps\n• Did some last things to welcome Santa...\n• Fixed a lot of issues\n\n*Available on some devices only.",
+      "seenAt": "2026-12-20T02:25:21Z"
     }
   ],
-  "updatedAt": "2026-12-19T12:25:53.327Z",
+  "updatedAt": "2026-12-20T12:32:25.753Z",
   "isOwnApp": false
 }

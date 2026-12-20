@@ -78,8 +78,8 @@
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/0e/60/4b0e608b-a7d3-0447-f654-0fc84bf13327/AppIconXmas-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-  "averageUserRating": 4.7938,
-  "userRatingCount": 679,
+  "averageUserRating": 4.79118,
+  "userRatingCount": 680,
   "price": 1.99,
   "fileSizeBytes": "34963456",
   "contentAdvisoryRating": "4+",
@@ -474,6 +474,6 @@
       "seenAt": "2026-12-12T11:30:00Z"
     }
   ],
-  "updatedAt": "2026-12-19T11:51:54.213Z",
+  "updatedAt": "2026-12-20T11:59:17.141Z",
   "isOwnApp": false
 }

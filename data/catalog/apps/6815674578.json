@@ -110,15 +110,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/c2/c1/cdc2c1b3-a37a-98c1-faf1-e5b4cb71fb85/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/51/f9/4951f919-2fa2-0b3d-d42b-e342680c0df1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "267607040",
+  "fileSizeBytes": "258620416",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "15.1",
-  "version": "1.0.17",
-  "currentVersionReleaseDate": "2026-12-08T20:47:24Z",
+  "version": "1.0.18",
+  "currentVersionReleaseDate": "2026-12-19T20:19:28Z",
   "releaseDate": "2026-11-03T08:00:00Z",
   "artistId": 6815674580,
   "artistName": "Pizzart",
@@ -417,8 +417,13 @@
       "version": "1.0.17",
       "releaseNotes": "Smoother play, faster loading and bug fixes across the games. Enjoy daily puzzles, word games, brain teasers, crosswords, logic and number puzzles, trivia and arcade challenges.",
       "seenAt": "2026-12-08T20:47:24Z"
+    },
+    {
+      "version": "1.0.18",
+      "releaseNotes": "Smoother play, faster loading and bug fixes across the games. Enjoy daily puzzles, word games, brain teasers, crosswords, logic and number puzzles, trivia and arcade challenges.",
+      "seenAt": "2026-12-19T20:19:28Z"
     }
   ],
-  "updatedAt": "2026-12-19T12:31:43.488Z",
+  "updatedAt": "2026-12-20T12:40:18.064Z",
   "isOwnApp": false
 }

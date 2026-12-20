@@ -14,13 +14,13 @@
       "genres": [
         "Games",
         "Entertainment",
-        "Racing",
-        "Family"
+        "Sports",
+        "Racing"
       ],
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "Neon Action game on your Watch"
+      "subtitle": "Neon Action Puzzle game"
     },
     "zh": {
       "trackName": "Tap To Dash for Watch & Phone",
@@ -32,8 +32,8 @@
       "genres": [
         "游戏",
         "娱乐",
-        "竞速",
-        "家庭聚会"
+        "体育",
+        "竞速"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -50,8 +50,8 @@
       "genres": [
         "ゲーム",
         "エンターテインメント",
-        "レーシング",
-        "ファミリー"
+        "スポーツ",
+        "レーシング"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -68,8 +68,8 @@
       "genres": [
         "Spiele",
         "Unterhaltung",
-        "Rennsport",
-        "Familie"
+        "Sport",
+        "Rennsport"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/2b/a4/a12ba48a-52cb-c21f-7a79-a45e2a069a2f/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/24/1a/f7241aac-e64e-caa3-b1e0-752278548f81/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 3.71429,
   "userRatingCount": 7,
   "price": 0,
-  "fileSizeBytes": "60789760",
+  "fileSizeBytes": "36023296",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "12.0",
-  "version": "3.0.1",
-  "currentVersionReleaseDate": "2025-12-23T07:49:36Z",
+  "minimumOsVersion": "15.6",
+  "version": "3.1.0",
+  "currentVersionReleaseDate": "2026-12-19T20:06:30Z",
   "releaseDate": "2021-06-24T07:00:00Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -372,8 +372,13 @@
       "version": "3.0.1",
       "releaseNotes": "- Optimized for new OS.",
       "seenAt": "2025-12-23T07:49:36Z"
+    },
+    {
+      "version": "3.1.0",
+      "releaseNotes": "- Optimized for new OS.",
+      "seenAt": "2026-12-19T20:06:30Z"
     }
   ],
-  "updatedAt": "2026-12-19T12:01:42.338Z",
+  "updatedAt": "2026-12-20T12:08:14.979Z",
   "isOwnApp": false
 }

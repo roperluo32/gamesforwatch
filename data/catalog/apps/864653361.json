@@ -14,8 +14,8 @@
       "genres": [
         "Games",
         "Lifestyle",
-        "Puzzle",
-        "Word"
+        "Word",
+        "Puzzle"
       ],
       "languageCodesISO2A": [
         "EN",
@@ -37,8 +37,8 @@
       "genres": [
         "ゲーム",
         "ライフスタイル",
-        "パズル",
-        "単語"
+        "単語",
+        "パズル"
       ],
       "languageCodesISO2A": [
         "EN",
@@ -60,8 +60,8 @@
       "genres": [
         "Spiele",
         "Lifestyle",
-        "Puzzle",
-        "Wortspiele"
+        "Wortspiele",
+        "Puzzle"
       ],
       "languageCodesISO2A": [
         "EN",
@@ -512,6 +512,6 @@
       "seenAt": "2026-11-17T08:05:03Z"
     }
   ],
-  "updatedAt": "2026-12-19T11:52:02.567Z",
+  "updatedAt": "2026-12-20T11:59:25.691Z",
   "isOwnApp": false
 }

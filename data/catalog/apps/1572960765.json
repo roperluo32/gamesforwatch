@@ -15,7 +15,7 @@
         "Games",
         "Entertainment",
         "Family",
-        "Sports"
+        "Puzzle"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -33,7 +33,7 @@
         "游戏",
         "娱乐",
         "家庭聚会",
-        "体育"
+        "益智解谜"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -51,7 +51,7 @@
         "ゲーム",
         "エンターテインメント",
         "ファミリー",
-        "スポーツ"
+        "パズル"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -69,7 +69,7 @@
         "Spiele",
         "Unterhaltung",
         "Familie",
-        "Sport"
+        "Puzzle"
       ],
       "languageCodesISO2A": [
         "EN"
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/c6/fc/00c6fc53-60e9-33a7-0f13-0aa99e56eec4/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/88/b9/0e88b966-131a-c96b-188b-de216bdbaea2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "40077312",
+  "fileSizeBytes": "26364928",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "12.0",
-  "version": "3.0.1",
-  "currentVersionReleaseDate": "2025-10-04T17:52:34Z",
+  "minimumOsVersion": "15.6",
+  "version": "3.1.0",
+  "currentVersionReleaseDate": "2026-12-19T20:05:45Z",
   "releaseDate": "2021-06-18T07:00:00Z",
   "artistId": 1544402650,
   "artistName": "Diem Le",
@@ -372,8 +372,13 @@
       "version": "3.0.1",
       "releaseNotes": "- Optimized for new OS.",
       "seenAt": "2025-10-04T17:52:34Z"
+    },
+    {
+      "version": "3.1.0",
+      "releaseNotes": "- Optimized for new OS.",
+      "seenAt": "2026-12-19T20:05:45Z"
     }
   ],
-  "updatedAt": "2026-12-19T12:04:02.613Z",
+  "updatedAt": "2026-12-20T12:10:55.082Z",
   "isOwnApp": false
 }
