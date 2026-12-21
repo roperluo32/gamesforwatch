@@ -1,15 +1,15 @@
 {
   "trackId": "986212363",
   "bundleId": "com.virtualgs.invaders",
-  "slug": "invaders-mini",
-  "path": "/apps/986212363-invaders-mini/",
+  "slug": "star-invaders-arcade",
+  "path": "/apps/986212363-star-invaders-arcade/",
   "locales": {
     "en": {
-      "trackName": "Invaders mini",
-      "description": "Invaders mini brings the excitement of retro arcade shooting to a new generation. Defend against waves of alien invaders, dodge incoming attacks, and blast your way through increasingly challenging formations.\n\nChoose between Retro Mode for a nostalgic, old-school arcade experience and Modern Mode for a fresh, updated visual style. Whether you love the charm of classic games or prefer a modern look, Invaders mini offers the best of both worlds.\n\nClassic arcade action, reimagined for today!",
-      "releaseNotes": "Implemented all levels with different strategies.\nGive the game a proper ending.\nImprove game design.",
-      "trackViewUrl": "https://apps.apple.com/us/app/invaders-mini/id986212363?uo=4",
-      "formattedPrice": "$1.99",
+      "trackName": "Star Invaders: Arcade",
+      "description": "Star Invaders brings the excitement of retro arcade shooting to a new generation. Defend against waves of alien invaders, dodge incoming attacks, and blast your way through increasingly challenging formations.\n\nChoose between Retro Mode for a nostalgic, old-school arcade experience and Modern Mode for a fresh, updated visual style. Whether you love the charm of classic games or prefer a modern look, Invaders mini offers the best of both worlds.\n\nClassic arcade action, reimagined for today!",
+      "releaseNotes": "Add 3 more powerups - rapid fire, twin shot and time freeze.\nAdd aliens that needs 2 hits to kill.\nSupports iOS 17.",
+      "trackViewUrl": "https://apps.apple.com/us/app/star-invaders-arcade/id986212363?uo=4",
+      "formattedPrice": "Free",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Games",
@@ -26,11 +26,11 @@
       "subtitle": "Retro Arcade, Reimagined!"
     },
     "ja": {
-      "trackName": "Invaders mini",
-      "description": "『Invaders mini』は、レトロなアーケード・シューティングの興奮を、新しい世代にお届けします。次々と押し寄せるエイリアンの大群から地球を守り、迫りくる攻撃を回避しながら、難易度を増していく敵の編隊を打ち砕いて進みましょう。\n\n昔懐かしいアーケードの雰囲気を楽しめる「レトロモード」と、ビジュアルを一新した「モダンモード」の2種類から選択可能です。往年の名作の魅力を愛する方も、現代的なスタイルを好む方も、どちらの好みにも応える体験がここにあります。\n\nあの頃のアーケード・アクションが、現代版として鮮やかに蘇る！",
-      "releaseNotes": "すべてのレベルを、それぞれ異なる戦略で攻略できるように実装した。\nゲームにふさわしい結末を用意した。\nゲームデザインを改善した。",
-      "trackViewUrl": "https://apps.apple.com/jp/app/invaders-mini/id986212363?uo=4",
-      "formattedPrice": "¥300",
+      "trackName": "Star Invaders",
+      "description": "『Star Invaders』は、レトロなアーケード・シューティングの興奮を、新しい世代にお届けします。次々と押し寄せるエイリアンの大群から地球を守り、迫りくる攻撃を回避しながら、難易度を増していく敵の編隊を打ち砕いて進みましょう。\n\n昔懐かしいアーケードの雰囲気を楽しめる「レトロモード」と、ビジュアルを一新した「モダンモード」の2種類から選択可能です。往年の名作の魅力を愛する方も、現代的なスタイルを好む方も、どちらの好みにも応える体験がここにあります。\n\nあの頃のアーケード・アクションが、現代版として鮮やかに蘇る！",
+      "releaseNotes": "パワーアップをさらに3種類追加します――連射、ツインショット、タイムフリーズです。\n倒すのに2回の攻撃が必要なエイリアンを追加する。\niOS 17に対応しています。",
+      "trackViewUrl": "https://apps.apple.com/jp/app/star-invaders/id986212363?uo=4",
+      "formattedPrice": "無料",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "ゲーム",
@@ -47,11 +47,11 @@
       "subtitle": ""
     },
     "de": {
-      "trackName": "Invaders mini",
-      "description": "Invaders mini brings the excitement of retro arcade shooting to a new generation. Defend against waves of alien invaders, dodge incoming attacks, and blast your way through increasingly challenging formations.\n\nChoose between Retro Mode for a nostalgic, old-school arcade experience and Modern Mode for a fresh, updated visual style. Whether you love the charm of classic games or prefer a modern look, Invaders mini offers the best of both worlds.\n\nClassic arcade action, reimagined for today!",
-      "releaseNotes": "Implemented all levels with different strategies.\nGive the game a proper ending.\nImprove game design.",
-      "trackViewUrl": "https://apps.apple.com/de/app/invaders-mini/id986212363?uo=4",
-      "formattedPrice": "1,99 €",
+      "trackName": "Star Invaders: Arcade",
+      "description": "Star Invaders brings the excitement of retro arcade shooting to a new generation. Defend against waves of alien invaders, dodge incoming attacks, and blast your way through increasingly challenging formations.\n\nChoose between Retro Mode for a nostalgic, old-school arcade experience and Modern Mode for a fresh, updated visual style. Whether you love the charm of classic games or prefer a modern look, Invaders mini offers the best of both worlds.\n\nClassic arcade action, reimagined for today!",
+      "releaseNotes": "Add 3 more powerups - rapid fire, twin shot and time freeze.\nAdd aliens that needs 2 hits to kill.\nSupports iOS 17.",
+      "trackViewUrl": "https://apps.apple.com/de/app/star-invaders-arcade/id986212363?uo=4",
+      "formattedPrice": "Gratis",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Spiele",
@@ -66,17 +66,38 @@
         "ZH"
       ],
       "subtitle": ""
+    },
+    "zh": {
+      "trackName": "太空侵略者",
+      "description": "将怀旧街机的刺激乐趣与现代设计完美结合。迎战一波又一波的外星入侵者，闪避敌人的攻击，突破千变万化的敌军阵型，挑战你的反应与射击技巧！\n自由切换复古与现代模式，体验两种截然不同的视觉风格。无论你喜欢昔日街机的怀旧魅力，还是现代游戏的亮丽画面，都能找到属于自己的乐趣。\n\n经典街机乐趣，现代全新演绎！",
+      "releaseNotes": "新增 3 种强化道具——连射、双发和时间冻结。\n加入需要攻击两次才能击杀的外星人。\n支持 iOS 17。",
+      "trackViewUrl": "https://apps.apple.com/cn/app/%E5%A4%AA%E7%A9%BA%E4%BE%B5%E7%95%A5%E8%80%85/id986212363?uo=4",
+      "formattedPrice": "免费",
+      "sellerName": "Thye Chean Lim",
+      "genres": [
+        "游戏",
+        "娱乐",
+        "动作",
+        "休闲"
+      ],
+      "languageCodesISO2A": [
+        "EN",
+        "JA",
+        "ZH",
+        "ZH"
+      ],
+      "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/e5/a1/c3e5a130-719a-150b-2459-d92d6b5b7058/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/3e/63/9c3e63bc-7bf4-80d7-7b79-d658e54075f0/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 1.57143,
   "userRatingCount": 7,
-  "price": 1.99,
-  "fileSizeBytes": "19887104",
+  "price": 0,
+  "fileSizeBytes": "26668032",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "18.0",
-  "version": "7.3",
-  "currentVersionReleaseDate": "2026-11-30T07:37:23Z",
+  "minimumOsVersion": "17.0",
+  "version": "7.4",
+  "currentVersionReleaseDate": "2026-12-20T17:26:10Z",
   "releaseDate": "2015-05-09T08:13:16Z",
   "artistId": 302652687,
   "artistName": "Virtual GS",
@@ -240,6 +261,7 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/98/05/40980536-9d49-e861-1d6a-12f411337061/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.20.03_U202fPM.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/68/6f/7a686fd4-f89c-d46e-b3d0-ae7e48949cf2/Screenshot_iPad_Air_13-inch__U0028M4_U0029_24-11-2026_at_8.20.46_U202fPM.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/5a/ac/ab5aac40-5502-ce20-e5e1-74512ffaea42/Screenshot_iPad_Air_13-inch__U0028M4_U0029_27-11-2026_at_6.13.48_U202fAM.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/67/5c/40/675c4016-8388-3340-fddc-4bd1fbde7101/mzl.fleoaosy.png/320x213bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/02/6a/e8026aba-5a67-3b6c-3af1-ed719dd90f8f/Screenshot_iPhone_Duo_24-11-2026_at_8.47.12_U202fPM.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/14/50/3f145093-6f31-99c6-e38d-6d8dd681297a/Screenshot_iPhone_Duo_24-11-2026_at_8.00.33_U202fPM.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/07/8e/ba078e0d-ff5d-b135-fa33-3b8829093b91/Screenshot_iPhone_Duo_24-11-2026_at_8.01.21_U202fPM.png/1398x2034bb.png",
@@ -399,8 +421,13 @@
       "version": "7.3",
       "releaseNotes": "Implemented all levels with different strategies.\nGive the game a proper ending.\nImprove game design.",
       "seenAt": "2026-11-30T07:37:23Z"
+    },
+    {
+      "version": "7.4",
+      "releaseNotes": "Add 3 more powerups - rapid fire, twin shot and time freeze.\nAdd aliens that needs 2 hits to kill.\nSupports iOS 17.",
+      "seenAt": "2026-12-20T17:26:10Z"
     }
   ],
-  "updatedAt": "2026-12-20T12:42:20.308Z",
+  "updatedAt": "2026-12-21T15:34:04.388Z",
   "isOwnApp": false
 }

@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Racing 3D for Watch: Car Game",
       "description": "Experience High-Speed 3D Racing on Your Wrist!\nRacing 3D for Watch brings the thrill of the track to your Apple Watch. Navigate rugged terrains and sharp curves in stunning 3D.\nHighlights:\n\t•\tCrown Control: Use the Digital Crown for precision steering. Real-time feedback at your fingertips!\n\t•\tRugged Tracks: Conquer challenging roads and master the drift anytime, anywhere.\n\t•\tWatch Optimized: Smooth performance and immersive visuals designed for the small screen.\n\t•\tReady to drift? Twist the crown and go!",
-      "releaseNotes": "",
+      "releaseNotes": "Optimize design to enhance the experience",
       "trackViewUrl": "https://apps.apple.com/us/app/racing-3d-for-watch-car-game/id6761009148?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "秀云 刘",
@@ -37,7 +37,7 @@
     "ja": {
       "trackName": "レーシング 3D for Watch: 車ゲーム",
       "description": "手首で体感する3Dレースの衝撃！\n「レーシング 3D for Watch」は、スマートウォッチ専用に設計された本格3Dレースゲームです。\n主な特徴:\n\t•\tクラウン操作: Digital Crownを回して、精密なステアリングを体験。指先ひとつで勝負が決まる！\n\t•\t過酷なコース: 険しい道や急カーブを走り抜け、ドライビングテクニックを磨け。\n\t•\tウォッチ最適化: 滑らかなグラフィックと直感的な操作感で、いつでもどこでも爆走。\n\t•\t今すぐクラウンを回して、勝利を掴み取れ！",
-      "releaseNotes": "",
+      "releaseNotes": "Optimize design to enhance the experience",
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0-3d-for-watch-%E8%BB%8A%E3%82%B2%E3%83%BC%E3%83%A0/id6761009148?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "秀云 刘",
@@ -52,7 +52,7 @@
     "de": {
       "trackName": "Racing 3D for Watch: Auto",
       "description": "3D-Rennsport direkt an deinem Handgelenk!\nRacing 3D for Watch ist das ultimative Rennerlebnis für deine Smartwatch.\nHighlights:\n\t•\tCrown-Steuerung: Nutze die Digital Crown für präzises Lenken. Fingerspitzengefühl ist alles!\n\t•\tAbenteuerliche Strecken: Bezwinge raue Straßen und gefährliche Kurven in echtem 3D.\n\t•\tPerfekt optimiert: Flüssiges Gameplay und beeindruckende Grafik auf kleinstem Raum.\n\t•\tDreh an der Krone und starte dein Rennen!",
-      "releaseNotes": "",
+      "releaseNotes": "Optimize design to enhance the experience",
       "trackViewUrl": "https://apps.apple.com/de/app/racing-3d-for-watch-auto/id6761009148?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "秀云 刘",
@@ -65,15 +65,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/cd/fb/80cdfb87-9730-be80-fc8c-07a9a0354517/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/68/a9/8668a928-763f-1878-ef66-944322dada5a/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
-  "fileSizeBytes": "2779136",
+  "fileSizeBytes": "3184640",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "13.0",
-  "version": "1.0",
-  "currentVersionReleaseDate": "2026-03-24T15:09:07Z",
+  "minimumOsVersion": "15.0",
+  "version": "1.1",
+  "currentVersionReleaseDate": "2026-12-21T11:48:50Z",
   "releaseDate": "2026-03-24T07:00:00Z",
   "artistId": 1826661580,
   "artistName": "秀云 刘",
@@ -218,6 +218,11 @@
   "hasWatch": true,
   "phoneScreenshots": [],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/98/08/fb9808eb-16af-0a6c-2f61-35f61587103f/01-ready.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/84/11/ce84117c-c0ae-0b0b-d65b-2b8a61438e61/02-overtake.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/17/8a/fa178ad8-a01b-1333-f1b2-7e9ea0ba5249/03-tunnel.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/7a/30/0e7a30ac-6793-af27-23d0-f8cf4e114cf3/04-boost.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/59/57/0c59572a-e50f-3da5-8885-b33aadcc31b4/05-finish.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/24/fd/0524fd01-3426-2730-98f3-b800b66f611f/Simulator_Screenshot_-_Apple_Watch_Series_11__U002846mm_U0029_-_2026-03-23_at_21.20.00.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/48/71/484871ee-1b39-79f9-e263-8512255da3fd/Simulator_Screenshot_-_Apple_Watch_Series_11__U002846mm_U0029_-_2026-03-23_at_21.20.36.png/416x496bb.png"
   ],
@@ -226,8 +231,13 @@
       "version": "1.0",
       "releaseNotes": "",
       "seenAt": "2026-03-24T15:09:07Z"
+    },
+    {
+      "version": "1.1",
+      "releaseNotes": "Optimize design to enhance the experience",
+      "seenAt": "2026-12-21T11:48:50Z"
     }
   ],
-  "updatedAt": "2026-12-20T12:58:12.238Z",
+  "updatedAt": "2026-12-21T15:50:30.165Z",
   "isOwnApp": false
 }

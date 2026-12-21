@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Wrist Brick Breaker",
-      "description": "Turn the Digital Crown to move your paddle and tap to launch. Catch the ball near the edge to slip past a row of bricks, or hit the gold stripe for a perfect return. Your fingers stay off the screen so you can follow every bounce.\n\nFour bosses fight back\nEvery fifth stage brings a new opponent. Aim ahead of Reef Claw, break Frost Owl’s shield, watch for Ember Drake’s dive and track Eclipse Cat across the screen. When the outlines appear, hit the boss again to stop the wall from forming. Miss the opening? Each new brick breaks in one hit.\n\nMake one ball count\nCatch a green drop to split the ball. As long as you keep one in play, you keep your life. Hit a star brick to set off a chain reaction, or fill the lightning meter to clear a path.\n\nChoose your next run\nClassic gives you three fresh lives on each of the 20 stages. Pick an upgrade every third stage. Defeat bosses to unlock badges that stay on your watch. Equip one before your next run to charge faster, survive a miss or trade two lives for double points.\n\nTap to pause and adjust sound and haptics separately. Play offline on Apple Watch. One purchase, no ads or in-app purchases.",
-      "releaseNotes": "Reef Claw is on the new app icon. Look for the red crab and the ball breaking through the golden bricks on your Apple Watch. Your high score and badges stay on your watch.",
+      "description": "The boss builds a wall. You have one shot to knock it down.\n\nTurn the Digital Crown to slide your paddle and tap to serve. When the boss starts building and you have just one ball in play, line up the gold stripe for your next catch. Even if the new bricks have turned solid, that catch can still knock them down.\n\nPick your shot\nLine up the center to punch through a brick or fire twin shots. Catch the edge and bank the ball off a wall to send lightning through the bricks. Every three stages, turn the Crown to preview an upgrade. Your new skill fires on the next serve.\n\nFour worlds, 20 stages\nFace a boss every fifth stage. Read the owl’s shield, dodge the dragon’s dive and watch for the cat’s dash. Earn badges to change your next run, including a one-life challenge for double points.\n\nTap to pause. Your progress stays on your watch, and you can switch music, sound effects and haptics on or off independently.\n\nPlay offline on Apple Watch. One purchase, no ads or in-app purchases.",
+      "releaseNotes": "• Try three upgrade paths with three tiers each. See the new shot in action as soon as you serve.\n• Break a boss’s new wall with a gold-stripe return. Try it on the title screen before unlocking your first badge.\n• Resume a paused run, even after reopening the game.\n• Explore four new pixel-art backdrops with original music, boss arrangements and new win and loss animations.\n• Fine-tune short turns on 40 mm watches. Stage 13 now keeps the ball moving out of the corners, and later stages pick up speed.",
       "trackViewUrl": "https://apps.apple.com/us/app/wrist-brick-breaker/id6772474436?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "盛哲 周",
@@ -33,12 +33,12 @@
         "TR",
         "VI"
       ],
-      "subtitle": "Digital Crown arcade game"
+      "subtitle": "Digital Crown boss battles"
     },
     "ja": {
       "trackName": "Wrist Brick Breaker",
-      "description": "Apple Watchでタップしてボールを発射。Digital Crownを回すとパドルが動きます。画面を指で隠さずに、ボールの跳ね返る先まで見渡せます。\n\n端で打つか、真ん中で返すか\nパドルの端を使えば、狙いにくい隅にもボールが届きます。中央の金色の帯で打ち返すとボーナス点とエネルギーが手に入ります。緑のアイテムでボールが分裂しても、1つ残せばライフは減りません。\n\n5ステージごとにボス戦\n横に動くサンゴガニの行く先を読み、氷のフクロウの盾を割り、溶岩竜の急降下と月食ネコの突進に備えましょう。点線が出ているうちにもう一度当てると、壁作りを止められます。\n\n全20ステージ。クラシックでは毎回ライフ3つでスタート。3ステージごとに強化を選び、ボスを倒すと次のプレイで使えるバッジが手に入ります。\n\nタップで一時停止。サウンドと振動は個別に設定できます。買い切りでオフライン対応。広告やアプリ内課金はありません。",
-      "releaseNotes": "新しいアプリアイコンにサンゴガニが登場！ Apple Watchでは、赤いカニと金色のブロックを砕く白いボールが目印です。ハイスコアとバッジはそのまま残ります。",
+      "description": "ボスが壁を作り始めたら、反撃のチャンスは次の一球。\n\nApple WatchのDigital Crownを回してパドルを動かし、タップで発射。ボールが1個のときは、次の一球を金色のラインで打ち返すと、できたばかりの壁を壊せます。点線が実線に変わっても、まだ間に合います。\n\n中央で受ける？ 端で狙う？\n中央でブロックを貫いたり、双子弾を放ったり。パドルの端で打ち返して壁に当てると、雷が走ります。3ステージごとにクラウンを回して強化の効果を見比べましょう。選んだ技は次の発射でさっそく試せます。\n\n4つの世界、全20ステージ。5ステージごとにボスが登場します。シールドを破り、急降下をかわして、ボスの動きを先読みしましょう。バッジを集めると、各ステージで残り1機、スコア2倍の遊び方も選べます。\n\nタップで一時停止。続きはウォッチに保存されます。音楽、効果音、触覚は個別にオン・オフできます。\n\nApple Watchだけでオフラインプレイ。買い切りで、広告もアプリ内課金もありません。",
+      "releaseNotes": "・貫通、壁で放電、双子弾の3系統をそれぞれ3段階まで強化。次の発射で効果を実感できます。\n・金色のラインでボスの新しい壁を破壊。最初のバッジを獲得するまではタイトル画面で練習できます。\n・一時停止したゲームをアプリの再起動後も続けられます。\n・4つの世界のドット絵を一新。オリジナル曲とボス戦用アレンジ、クリア時やミス時の演出を追加しました。\n・40mmモデルでの微調整がしやすくなりました。ステージ13の終盤を短くし、中盤以降の球速を少し上げました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/wrist-brick-breaker/id6772474436?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "盛哲 周",
@@ -68,8 +68,8 @@
     },
     "de": {
       "trackName": "Wrist Brick Breaker",
-      "description": "Tippe zum Aufschlag und steuere den Schläger mit der Digital Crown deiner Apple Watch. Dein Finger bleibt am Rand und du hast den Ball immer im Blick.\n\nMit der Kante erreichst du die Ecken. Triffst du den goldenen Streifen in der Mitte, bekommst du Extrapunkte und lädst schneller Energie auf. Fang das grüne Extra, um den Ball zu teilen. Solange noch ein Ball im Spiel ist, verlierst du kein Leben.\n\nIn jedem fünften Level wartet ein Boss. Ziele vor die Riffkrabbe, knacke den Schild der Frosteule und achte auf den Sturzflug des Glutdrachen. Bei der Mondkatze zählt das Timing. Triff den Boss, solange die Umrisse zu sehen sind, um seine Mauer zu verhindern.\n\nIm klassischen Modus startest du jedes der 20 Level mit drei Leben. Alle drei Level wählst du eine Verstärkung. Besiegte Bosse bringen dir Abzeichen, die du vor der nächsten Runde ausrüsten kannst.\n\nTippe für eine Pause und stelle Ton und Haptik getrennt ein. Einmal kaufen, offline spielen. Ohne Werbung und In-App-Käufe.",
-      "releaseNotes": "Die Riffkrabbe ist jetzt auf dem App-Symbol zu sehen. Achte auf deiner Apple Watch auf die rote Krabbe und den weißen Ball, der die goldenen Steine durchbricht. Dein Rekord und deine Abzeichen bleiben erhalten.",
+      "description": "Der Boss baut eine Mauer. Mit dem nächsten Rückschlag kannst du sie einreißen.\n\nDreh die Digital Crown deiner Apple Watch, um den Schläger zu bewegen. Ein Tipp genügt zum Aufschlag. Spielst du mit nur einem Ball, triff ihn nach Baubeginn beim nächsten Mal mit dem goldenen Streifen. Das klappt sogar, wenn die neuen Steine schon fest sind.\n\nWo du den Ball triffst, entscheidet über deinen Angriff. Mit der Mitte kannst du einen Stein durchschlagen oder einen Doppelschuss auslösen. Spielst du über die Kante gegen die Wand, springt ein Blitz auf die Steine über. Nach jedem dritten Level kannst du die Verbesserungen mit der Krone durchblättern und beim nächsten Aufschlag gleich ausprobieren.\n\nVier Welten, 20 Level und in jedem fünften ein Boss. Sammle Abzeichen und wage dich mit nur einem Leben pro Level an die doppelte Punktzahl.\n\nTippe zum Pausieren. Dein Spielstand bleibt auf der Uhr. Musik, Soundeffekte und Haptik lassen sich einzeln abschalten.\n\nEinmal kaufen und offline auf der Apple Watch spielen. Ohne Werbung und In-App-Käufe.",
+      "releaseNotes": "• Drei Wege mit je drei Stufen. Durchstoß, Wandblitz und Doppelschuss verändern schon deinen nächsten Aufschlag.\n• Mit dem goldenen Streifen kannst du neue Bossmauern einreißen. Vor dem ersten Abzeichen lässt sich das auf dem Titelbildschirm üben.\n• Pausierte Partien kannst du auch nach dem Schließen der App fortsetzen.\n• Neue Pixelwelten, eigene Musik mit Bossvarianten und Animationen für Siege und Ballverluste.\n• Präzisere Steuerung auf 40-mm-Uhren, ein flotteres Ende in Level 13 und etwas mehr Tempo ab Level 4.",
       "trackViewUrl": "https://apps.apple.com/de/app/wrist-brick-breaker/id6772474436?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "盛哲 周",
@@ -98,15 +98,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/63/54/e66354ee-0553-9772-7f84-f8a0c11b40f9/AppIcon-0-0-1x_U007emarketing-0-16-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/c7/43/5ac74398-548e-1e05-d148-50ae1cc6d88c/AppIcon-0-0-1x_U007emarketing-0-16-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
-  "fileSizeBytes": "3245056",
+  "fileSizeBytes": "16432128",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.2.1",
-  "currentVersionReleaseDate": "2026-12-16T06:45:37Z",
+  "version": "1.3",
+  "currentVersionReleaseDate": "2026-12-21T01:41:02Z",
   "releaseDate": "2026-05-27T07:00:00Z",
   "artistId": 6771844543,
   "artistName": "盛哲 周",
@@ -251,6 +251,12 @@
   "hasWatch": true,
   "phoneScreenshots": [],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/90/d0/9c90d0d2-8711-fe2d-d05f-02eb4cfd47fb/01-Reef-Claw.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/be/d1/fdbed1cf-6a22-8fc3-f7cf-312d914a261e/02-Fusion.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/88/b1/1488b132-7769-157f-55a0-109b1a684816/03-Upgrades.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/c5/5a/b2c55aa0-46aa-ddb9-3cdd-17a6ab01b2ac/04-Ember-Drake.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/7b/51/757b516b-f08f-f3d5-de0d-500b2e3cf035/05-Glacier.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/90/7a/e1907ab2-6de0-ee0b-0b93-76cce12b7c91/06-Eclipse-Cat.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/15/bd/5f15bd1e-e0b6-91b4-3667-ff327bad5f9e/01-Drake-en.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/f6/1e/a9f61e1a-b48e-f014-49af-339756992709/02-Rally-en.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/b1/81/cbb18172-99c2-1123-82a9-a59aa90382d4/03-Wall-en.png/416x496bb.png",
@@ -278,8 +284,13 @@
       "version": "1.2.1",
       "releaseNotes": "Reef Claw is on the new app icon. Look for the red crab and the ball breaking through the golden bricks on your Apple Watch. Your high score and badges stay on your watch.",
       "seenAt": "2026-12-16T06:45:37Z"
+    },
+    {
+      "version": "1.3",
+      "releaseNotes": "• Try three upgrade paths with three tiers each. See the new shot in action as soon as you serve.\n• Break a boss’s new wall with a gold-stripe return. Try it on the title screen before unlocking your first badge.\n• Resume a paused run, even after reopening the game.\n• Explore four new pixel-art backdrops with original music, boss arrangements and new win and loss animations.\n• Fine-tune short turns on 40 mm watches. Stage 13 now keeps the ball moving out of the corners, and later stages pick up speed.",
+      "seenAt": "2026-12-21T01:41:02Z"
     }
   ],
-  "updatedAt": "2026-12-20T12:38:10.394Z",
+  "updatedAt": "2026-12-21T15:29:50.830Z",
   "isOwnApp": false
 }

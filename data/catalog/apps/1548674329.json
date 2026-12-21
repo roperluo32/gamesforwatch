@@ -125,15 +125,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/a4/ee/b1a4ee38-02b9-954b-2f9a-6fd5951dfca2/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.jpeg/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/e9/5d/9ae95dd7-b7b7-1baf-7b70-43fd30bb7353/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.jpeg/512x512bb.jpg",
   "averageUserRating": 4.1574,
   "userRatingCount": 108,
   "price": 0,
-  "fileSizeBytes": "205573120",
+  "fileSizeBytes": "212128768",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "15.0",
-  "version": "1.0.96",
-  "currentVersionReleaseDate": "2026-11-24T18:31:53Z",
+  "version": "1.0.97",
+  "currentVersionReleaseDate": "2026-12-21T10:25:46Z",
   "releaseDate": "2021-01-21T08:00:00Z",
   "artistId": 290924809,
   "artistName": "Kooapps",
@@ -523,8 +523,13 @@
       "version": "1.0.96",
       "releaseNotes": "Hey there fur parents! We've got new stuff for more fun with your pet pals!\n\n-Added Snow Jump, a brand-new mini game! Jump between platforms, collect coins, and reach new heights in this snowy mountain adventure.",
       "seenAt": "2026-11-24T18:31:53Z"
+    },
+    {
+      "version": "1.0.97",
+      "releaseNotes": "Hey there fur parents! We've got new stuff for more fun with your pet pals!\n\n-Added Snow Jump, a brand-new mini game! Jump between platforms, collect coins, and reach new heights in this snowy mountain adventure.",
+      "seenAt": "2026-12-21T10:25:46Z"
     }
   ],
-  "updatedAt": "2026-12-20T12:00:29.149Z",
+  "updatedAt": "2026-12-21T14:51:34.769Z",
   "isOwnApp": false
 }
