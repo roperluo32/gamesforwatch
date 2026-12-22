@@ -58,7 +58,7 @@
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/fa/e3/fefae31a-fb59-2370-5312-5d552d097e71/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 5,
-  "userRatingCount": 1,
+  "userRatingCount": 2,
   "price": 0,
   "fileSizeBytes": "2479104",
   "contentAdvisoryRating": "4+",
@@ -224,6 +224,6 @@
       "seenAt": "2026-12-06T14:36:37Z"
     }
   ],
-  "updatedAt": "2026-12-21T15:32:40.941Z",
+  "updatedAt": "2026-12-22T14:34:29.767Z",
   "isOwnApp": false
 }

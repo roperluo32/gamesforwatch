@@ -56,15 +56,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/20/ff/db20ff42-1752-a82b-eb65-a32fd5022485/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/c7/ec/82c7ecdd-c449-10f4-38fc-747ef7e94417/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
   "fileSizeBytes": "7244800",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.2.4",
-  "currentVersionReleaseDate": "2026-12-15T15:57:34Z",
+  "version": "1.2.5",
+  "currentVersionReleaseDate": "2026-12-21T17:05:21Z",
   "releaseDate": "2026-11-20T08:00:00Z",
   "artistId": 6829904284,
   "artistName": "Kindwell Apps",
@@ -464,8 +464,13 @@
       "version": "1.2.4",
       "releaseNotes": "Optimized for iPhone Duo! Every screen is laid out to make the most of the extra space, with the games and your folders side by side.\n\nAlso new: Momo now says hello when you open the app, the intro fits wide screens better, and Replay Intro works again for everyone.",
       "seenAt": "2026-12-15T15:57:34Z"
+    },
+    {
+      "version": "1.2.5",
+      "releaseNotes": "Optimized for iPhone Duo! Every screen is laid out to make the most of the extra space, with the games and your folders side by side.\n\nAlso new: Momo now says hello when you open the app, the intro fits wide screens better, and Replay Intro works again for everyone.",
+      "seenAt": "2026-12-21T17:05:21Z"
     }
   ],
-  "updatedAt": "2026-12-21T14:51:09.735Z",
+  "updatedAt": "2026-12-22T13:53:06.227Z",
   "isOwnApp": false
 }

@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/7b/c0/c67bc0d9-1704-4707-0bc1-7ac236419d54/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/2e/53/a42e53cb-cf37-059e-c307-ad16746fabe5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.34973,
   "userRatingCount": 183,
   "price": 0,
-  "fileSizeBytes": "306322432",
+  "fileSizeBytes": "304800768",
   "contentAdvisoryRating": "17+",
   "minimumOsVersion": "15.0",
-  "version": "9.0.13",
-  "currentVersionReleaseDate": "2026-12-07T08:55:07Z",
+  "version": "9.0.15",
+  "currentVersionReleaseDate": "2026-12-22T02:15:17Z",
   "releaseDate": "2016-04-23T21:30:49Z",
   "artistId": 1102002811,
   "artistName": "Shenyang Zongyi Technology Co., Ltd",
@@ -575,8 +575,13 @@
       "version": "9.0.13",
       "releaseNotes": "Landlord Classic Edition, perfect standalone!\nPowerful AI can start anytime, supporting single player without network!\nMultiplayer battles, massive gameplay!\nCompatible with iPhone Duo, switch between horizontal and vertical screens!\nOptimize iWatch gameplay and add new watch gameplay!\nFix known issues and optimize performance!",
       "seenAt": "2026-12-07T08:55:07Z"
+    },
+    {
+      "version": "9.0.15",
+      "releaseNotes": "Landlord Classic Edition, perfect standalone!\nPowerful AI can start anytime, supporting single player without network!\nMultiplayer battles, massive gameplay!\nCompatible with iPhone Duo, switch between horizontal and vertical screens!\nOptimize iWatch gameplay and add new watch gameplay!\nFix known issues and optimize performance!",
+      "seenAt": "2026-12-22T02:15:17Z"
     }
   ],
-  "updatedAt": "2026-12-21T14:53:32.790Z",
+  "updatedAt": "2026-12-22T13:55:35.798Z",
   "isOwnApp": false
 }

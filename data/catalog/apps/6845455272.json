@@ -6,65 +6,119 @@
   "locales": {
     "en": {
       "trackName": "WristArcade: Watch Games & Pet",
-      "description": "Quick breaks deserve better than staring at a blank screen. WristArcade turns your Apple Watch into a 60fps pocket arcade with 13 standalone mini-games and a step-powered Pet Buddy that lives right on your Watch Face. Play a fast round anywhere without your phone, or unwind with your companion on iPhone and Apple Watch together.\nPLAY 13 STANDALONE WATCH GAMES\nEvery game is built natively for watchOS 10+ with Digital Crown precision, wrist-tilt physics, touch controls and crisp Taptic feedback. Enjoy 13 completely free offline games right on your wrist, including Apex Stack, Gyro Maze, Jelly Siege, Vault Dial, Neon XO, Retro Paddle, Turbo Lane, Balloon Word, Slide 2048, Color Echo, Pulse Ring, Star Defender and Wing Dash.\nRAISE YOUR PET BUDDY\nAdopt your first Baby companion immediately—choose Cinderkit, Dewfin or Sproutling with no waiting and no paywalls. Pet, feed and care for your companion inside an animated cabin, dress it with hats and habitats, evolve into Teen and Ultimate forms, and venture across four adventure biomes with turn-based monster encounters.\nGLANCE RIGHT ON YOUR WATCH FACE\nAdd both WristArcade and Pet Buddy complications to your Watch Face or Smart Stack in Circular, Rectangular, Corner and Inline styles. Check your pet's mood, level, streak and daily step progress with a quick lift of your wrist, and jump straight back into your cabin or daily challenge with a single tap.\nINTERACTIVE IPHONE COMPANION\nBrowse all 13 Watch games in a clean catalog with rich detail views and Watch skin previews. Visit the dedicated Pet tab to care for and customize your companion directly on iPhone, unlock Watch skins and themes in the Workshop Vault using freely earned tokens, collect 48 avatars across Civilian and Demon styles, and compete on global and friends Game Center leaderboards.\nCOMPLETELY FREE & PRIVACY FIRST\nWristArcade is completely free to play with zero ads, zero subscriptions and zero in-app purchases. Every game, skin, hat, habitat and evolution is unlocked purely through play and optional daily step milestones.\nOptional Apple Health step counts are read locally on your devices to power Pet Buddy milestones and Step Energy rewards. Your gameplay and health data stay strictly on your devices and personal Apple iCloud when enabled—we never track you across apps and never collect or sell your personal data.\nPrivacy Policy: https://tothemoontechapp.com/privacy/ \nTerms of Use: https://tothemoontechapp.com/terms/",
-      "releaseNotes": "WristArcade 1.1.0 is here!\n\n• Redesigned iPhone interface with a fresh new look.\n• Revamped Pet Buddy with a more engaging companion experience.\n• Redesigned Vault with improved customization previews.\n• Updated Records and leaderboards to make tracking your progress easier.\n• New medal animations on Apple Watch to celebrate your achievements.\n\nThanks for playing WristArcade!",
+      "description": "Pick from 34 games on Apple Watch. In Crown Fishing, wait for the float to dip, tap to set the hook, then turn the Digital Crown to reel in your catch. When the fish turns red, pause so the line holds. For a change of pace, link turns in Circuit Drift or line up a hole-in-one in Mini Golf.\n\nSign in to Game Center to see how your best score in each game compares with friends and players worldwide on iPhone. A subscription is required for games, pet care and the iPhone companion, including if you're upgrading from the free version.\n\nPlay on Apple Watch\nBounce the ball past the last brick in Brick Breaker, steer around your tail in Snake or guide a ball through Gyro Maze. Once you have access, you can play on your watch without keeping your iPhone nearby.\n\nLook after your pet\nFeed your pet on your watch or iPhone and check in from your watch face. If you choose to share your step count from Apple Health, your steps can help your pet progress. You can also play and care for your pet without sharing steps.\n\nTrack your progress on iPhone\nBrowse the Watch games, check personal bests and medals in Records, and spend earned tokens on cosmetics in the Vault.\n\nSubscription details\nOne subscription covers both devices. Weekly and yearly plans are offered where available. Eligible customers in supported regions can try the introductory weekly plan on iPhone free for 3 days. Unless canceled, it then renews at the weekly price shown before purchase. All subscriptions renew automatically until canceled. Manage or cancel your subscription in your Apple Account.\n\nTerms of Use (EULA)\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy\nhttps://tothemoontechapp.com/privacy/",
+      "releaseNotes": "WristArcade now requires a subscription, including for players upgrading from the free version. One subscription covers Apple Watch and iPhone.\n\nWe’ve added 21 games, bringing the total to 34. Reel in a catch in Crown Fishing, steer through corners in Circuit Drift or bowl a strike in Strike Alley. Try Mini Sudoku, Pocket Solitaire or Parking Escape when you’re in the mood for a puzzle.\n\nOpen Records on iPhone to see your medals and personal bests. Sign in to Game Center and switch between global and friends leaderboards for each game.",
       "trackViewUrl": "https://apps.apple.com/us/app/wristarcade-watch-games-pet/id6845455272?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Shenzhen Moon Chase Sailing Technology Co.,Ltd.",
       "genres": [
-        "Entertainment"
+        "Entertainment",
+        "Games"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "AR",
+        "NL",
+        "EN",
+        "FR",
+        "DE",
+        "HI",
+        "ID",
+        "IT",
+        "JA",
+        "KO",
+        "PT",
+        "RU",
+        "ZH",
+        "ES",
+        "TH",
+        "ZH",
+        "TR",
+        "VI"
       ],
-      "subtitle": "13 Free Offline Mini Arcade"
+      "subtitle": "Bite-Sized Fun on Your Wrist"
     },
     "ja": {
       "trackName": "WristArcade: Watch Games & Pet",
-      "description": "Quick breaks deserve better than staring at a blank screen. WristArcade turns your Apple Watch into a 60fps pocket arcade with 13 standalone mini-games and a step-powered Pet Buddy that lives right on your Watch Face. Play a fast round anywhere without your phone, or unwind with your companion on iPhone and Apple Watch together.\nPLAY 13 STANDALONE WATCH GAMES\nEvery game is built natively for watchOS 10+ with Digital Crown precision, wrist-tilt physics, touch controls and crisp Taptic feedback. Enjoy 13 completely free offline games right on your wrist, including Apex Stack, Gyro Maze, Jelly Siege, Vault Dial, Neon XO, Retro Paddle, Turbo Lane, Balloon Word, Slide 2048, Color Echo, Pulse Ring, Star Defender and Wing Dash.\nRAISE YOUR PET BUDDY\nAdopt your first Baby companion immediately—choose Cinderkit, Dewfin or Sproutling with no waiting and no paywalls. Pet, feed and care for your companion inside an animated cabin, dress it with hats and habitats, evolve into Teen and Ultimate forms, and venture across four adventure biomes with turn-based monster encounters.\nGLANCE RIGHT ON YOUR WATCH FACE\nAdd both WristArcade and Pet Buddy complications to your Watch Face or Smart Stack in Circular, Rectangular, Corner and Inline styles. Check your pet's mood, level, streak and daily step progress with a quick lift of your wrist, and jump straight back into your cabin or daily challenge with a single tap.\nINTERACTIVE IPHONE COMPANION\nBrowse all 13 Watch games in a clean catalog with rich detail views and Watch skin previews. Visit the dedicated Pet tab to care for and customize your companion directly on iPhone, unlock Watch skins and themes in the Workshop Vault using freely earned tokens, collect 48 avatars across Civilian and Demon styles, and compete on global and friends Game Center leaderboards.\nCOMPLETELY FREE & PRIVACY FIRST\nWristArcade is completely free to play with zero ads, zero subscriptions and zero in-app purchases. Every game, skin, hat, habitat and evolution is unlocked purely through play and optional daily step milestones.\nOptional Apple Health step counts are read locally on your devices to power Pet Buddy milestones and Step Energy rewards. Your gameplay and health data stay strictly on your devices and personal Apple iCloud when enabled—we never track you across apps and never collect or sell your personal data.\nPrivacy Policy: https://tothemoontechapp.com/privacy/ \nTerms of Use: https://tothemoontechapp.com/terms/",
-      "releaseNotes": "WristArcade 1.1.0 is here!\n\n• Redesigned iPhone interface with a fresh new look.\n• Revamped Pet Buddy with a more engaging companion experience.\n• Redesigned Vault with improved customization previews.\n• Updated Records and leaderboards to make tracking your progress easier.\n• New medal animations on Apple Watch to celebrate your achievements.\n\nThanks for playing WristArcade!",
+      "description": "Apple Watch で遊べるゲームは全部で34本。クラウンフィッシングでは、浮きが沈んだらタップして、Digital Crown を回してリールを巻きましょう。魚が赤くなったら、糸が切れないように手を止めます。サーキットドリフトで連続ドリフトを決めたり、ミニゴルフでホールインワンを狙ったりすることもできます。\n\nGame Center にサインインすると、iPhone で世界ランキングと友達のランキングを切り替えて、ゲームごとにハイスコアを比べられます。\n\nペットにごはんをあげたり、なでたり、帽子をかぶせたり。歩数の読み取りを許可すると、散歩でペットのエネルギーがたまります。文字盤にコンプリケーションを追加すれば、ペットの気分やレベルをひと目で確認できます。\n\niPhoneの連携アプリでは、ゲーム一覧、自己ベストや獲得したメダルを確認できます。遊んで集めたトークンで新しい着せ替えを手に入れましょう。\n\nWristArcadeの利用にはサブスクリプションが必要です。以前のバージョンからアップデートする方も対象です。1つのプランでApple Watchのゲーム、ペットのお世話、iPhoneの連携機能を利用できます。週払い・年払いプランの提供状況は地域によって異なります。サブスクリプションは、解約するまで自動更新されます。Apple Accountの設定から管理・解約できます。\n\nトライアルを提供している地域では、対象の方は初回案内画面で週払いプランを選び、3日間お試しいただけます。期間終了前に解約しない場合、表示された週額で自動更新されます。\n\nApple標準エンドユーザ使用許諾契約\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n\nプライバシーポリシー\nhttps://tothemoontechapp.com/privacy/",
+      "releaseNotes": "21本のゲームが加わり、全部で34本になりました。クラウンフィッシングやサーキットドリフトに挑戦したり、アーケードボウリングでストライクを狙ったりしてみましょう。ミニ数独や Pocket Solitaire も楽しめます。\n\niPhone で自己ベストやメダルを確認できます。Game Center にサインインして、世界中のプレイヤーや友達とスコアを比べてみましょう。\n\nこのバージョンから、以前からお使いの方も含め、WristArcade の利用にはサブスクリプションが必要です。",
       "trackViewUrl": "https://apps.apple.com/jp/app/wristarcade-watch-games-pet/id6845455272?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Shenzhen Moon Chase Sailing Technology Co.,Ltd.",
       "genres": [
-        "エンターテインメント"
+        "エンターテインメント",
+        "ゲーム"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "AR",
+        "NL",
+        "EN",
+        "FR",
+        "DE",
+        "HI",
+        "ID",
+        "IT",
+        "JA",
+        "KO",
+        "PT",
+        "RU",
+        "ZH",
+        "ES",
+        "TH",
+        "ZH",
+        "TR",
+        "VI"
       ],
       "subtitle": ""
     },
     "de": {
       "trackName": "WristArcade: Watch Games & Pet",
-      "description": "Quick breaks deserve better than staring at a blank screen. WristArcade turns your Apple Watch into a 60fps pocket arcade with 13 standalone mini-games and a step-powered Pet Buddy that lives right on your Watch Face. Play a fast round anywhere without your phone, or unwind with your companion on iPhone and Apple Watch together.\nPLAY 13 STANDALONE WATCH GAMES\nEvery game is built natively for watchOS 10+ with Digital Crown precision, wrist-tilt physics, touch controls and crisp Taptic feedback. Enjoy 13 completely free offline games right on your wrist, including Apex Stack, Gyro Maze, Jelly Siege, Vault Dial, Neon XO, Retro Paddle, Turbo Lane, Balloon Word, Slide 2048, Color Echo, Pulse Ring, Star Defender and Wing Dash.\nRAISE YOUR PET BUDDY\nAdopt your first Baby companion immediately—choose Cinderkit, Dewfin or Sproutling with no waiting and no paywalls. Pet, feed and care for your companion inside an animated cabin, dress it with hats and habitats, evolve into Teen and Ultimate forms, and venture across four adventure biomes with turn-based monster encounters.\nGLANCE RIGHT ON YOUR WATCH FACE\nAdd both WristArcade and Pet Buddy complications to your Watch Face or Smart Stack in Circular, Rectangular, Corner and Inline styles. Check your pet's mood, level, streak and daily step progress with a quick lift of your wrist, and jump straight back into your cabin or daily challenge with a single tap.\nINTERACTIVE IPHONE COMPANION\nBrowse all 13 Watch games in a clean catalog with rich detail views and Watch skin previews. Visit the dedicated Pet tab to care for and customize your companion directly on iPhone, unlock Watch skins and themes in the Workshop Vault using freely earned tokens, collect 48 avatars across Civilian and Demon styles, and compete on global and friends Game Center leaderboards.\nCOMPLETELY FREE & PRIVACY FIRST\nWristArcade is completely free to play with zero ads, zero subscriptions and zero in-app purchases. Every game, skin, hat, habitat and evolution is unlocked purely through play and optional daily step milestones.\nOptional Apple Health step counts are read locally on your devices to power Pet Buddy milestones and Step Energy rewards. Your gameplay and health data stay strictly on your devices and personal Apple iCloud when enabled—we never track you across apps and never collect or sell your personal data.\nPrivacy Policy: https://tothemoontechapp.com/privacy/ \nTerms of Use: https://tothemoontechapp.com/terms/",
-      "releaseNotes": "WristArcade 1.1.0 is here!\n\n• Redesigned iPhone interface with a fresh new look.\n• Revamped Pet Buddy with a more engaging companion experience.\n• Redesigned Vault with improved customization previews.\n• Updated Records and leaderboards to make tracking your progress easier.\n• New medal animations on Apple Watch to celebrate your achievements.\n\nThanks for playing WristArcade!",
+      "description": "Wähle auf deiner Apple Watch aus 34 Spielen. Beim Kronenangeln tippst du auf den Bildschirm, sobald der Schwimmer abtaucht. Drehe die Digital Crown, um die Schnur einzuholen. Wird der Fisch rot, mach eine Pause, damit die Schnur hält. Oder drifte durch die Kurven und versuche dich beim Minigolf an einem Hole-in-one.\n\nMelde dich im Game Center an und wechsle auf dem iPhone zwischen der weltweiten Rangliste und der deiner Freunde. Für jedes Spiel zählt dein bestes Ergebnis aus einer Runde.\n\nFüttere und streichle dein virtuelles Haustier und such ihm einen Hut aus. In der Begleit-App auf dem iPhone kannst du die Spiele durchstöbern und deine persönlichen Rekorde und Medaillen ansehen. Mit erspielten Marken schaltest du neue Looks frei.\n\nFür die Spiele, das Haustier und die iPhone-App brauchst du ein aktives Abo. Das gilt auch, wenn du von einer früheren Version wechselst. Alle Abo-Optionen bieten denselben Zugang. Je nach Verfügbarkeit gibt es Wochen- und Jahresabos. Eine 3-tägige Probezeit gibt es nur für das Wochenabo beim Einstieg, sofern das Angebot verfügbar ist und du die Voraussetzungen erfüllst. Danach verlängert sich das Abo wöchentlich zum angezeigten Preis. Abos verlängern sich automatisch, bis du sie kündigst. Du kannst dein Abo in deinem Apple Account verwalten oder kündigen.\n\nApple-Standardlizenzvertrag\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n\nDatenschutzerklärung\nhttps://tothemoontechapp.com/privacy/",
+      "releaseNotes": "21 neue Spiele bringen die Sammlung auf 34 Titel. Probiere Kronenangeln aus, steuere durch enge Kurven oder wirf beim Arcade-Bowling einen Strike. Für eine ruhige Runde gibt es Mini-Sudoku und Pocket Solitaire.\n\nAuf dem iPhone siehst du deine Rekorde und Medaillen. Vergleiche im Game Center deine Punktzahl mit Freunden und Spielern weltweit.\n\nAb dieser Version benötigst du für WristArcade ein Abo. Das gilt auch beim Wechsel von der kostenlosen Version.",
       "trackViewUrl": "https://apps.apple.com/de/app/wristarcade-watch-games-pet/id6845455272?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Shenzhen Moon Chase Sailing Technology Co.,Ltd.",
       "genres": [
-        "Unterhaltung"
+        "Unterhaltung",
+        "Spiele"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "AR",
+        "NL",
+        "EN",
+        "FR",
+        "DE",
+        "HI",
+        "ID",
+        "IT",
+        "JA",
+        "KO",
+        "PT",
+        "RU",
+        "ZH",
+        "ES",
+        "TH",
+        "ZH",
+        "TR",
+        "VI"
       ],
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/c8/2f/05c82fc5-b494-aead-ef7f-726c4b8ddc2d/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/a7/10/72a7105d-4d2c-900c-f424-81206c61f4e4/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "64131072",
+  "fileSizeBytes": "102131712",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.1.0",
-  "currentVersionReleaseDate": "2026-12-16T14:37:16Z",
+  "version": "1.2.0",
+  "currentVersionReleaseDate": "2026-12-22T10:11:09Z",
   "releaseDate": "2026-12-11T08:00:00Z",
   "artistId": 6845455274,
   "artistName": "Shenzhen Moon Chase Sailing Technology Co.,Ltd.",
   "artistViewUrl": "https://apps.apple.com/de/developer/shenzhen-moon-chase-sailing-technology-co-ltd/id6845455274?uo=4",
   "sellerUrl": "https://tothemoontechapp.com",
-  "isGameCenterEnabled": false,
+  "isGameCenterEnabled": true,
   "supportedDevices": [
     "iPhone5s-iPhone5s",
     "iPadAir-iPadAir",
@@ -202,6 +256,36 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/06/d7/2306d73c-e399-10d5-59f8-9a7b835f8177/WA120-cfecb813-01-WristArcade.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/2c/5f/572c5f1a-ee28-851d-2e49-e7b023659ea4/02-ApexStack.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/38/d3/3c38d3fd-0e73-9eaa-66cc-5271ab122836/03-PetBuddy.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/66/8d/63668d49-9696-5c12-8b69-d54e8d164c7a/WA120-1636f5e8-04-Arcade.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/6c/47/606c47e3-43b9-95a2-a657-4c16d0050782/WA120-4e410e10-05-Medals.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/b5/67/3cb56746-09d7-6185-abad-2169fe324ace/06-Vault.png/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/12/64/9f12649c-5f8e-c300-bb30-c9fde7ea1159/WA120-28c688ad-01-WristArcade.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/c1/81/1ac18196-4386-bf1d-bed0-5548f334eb65/02-ApexStack.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/19/a0/0e19a035-d0e9-4016-70a9-08a602f632eb/03-PetBuddy.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/71/57/e471579e-c277-ed5f-973d-20c3f4aca214/WA120-151b1f8f-04-Arcade.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/5c/08/e55c0838-376a-17ed-3fd1-3abc2730dc63/WA120-46aaef3f-05-Medals.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/ae/78/9cae78df-50ec-ac90-dd44-0ae30d7c1ebf/06-Vault.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/e2/ff/b3e2ff89-88e3-6f00-4862-c9c0083f8848/WA120-7abfe075-01-WristArcade.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/74/d3/4574d3f0-ac2e-1888-7ec6-21b920f6e653/02-ApexStack.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/a6/cd/aca6cd16-7cdf-a9ac-7c57-b0f5fa099308/03-PetBuddy.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/7d/eb/fc7deb02-3f1f-b233-74fa-06db09f83e72/WA120-d306b765-04-Arcade.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/45/02/d545020c-3609-c5b6-6de7-d4a38ce21a8a/WA120-aab29b95-05-Medals.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/e5/f5/f2e5f584-c8e8-65bc-0383-11b502a0f730/06-Vault.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/f2/ea/ecf2ea41-51de-dbd7-4c32-167c9383461d/WA120-8cf1054d-01-WristArcade.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/69/a8/e469a8ca-948a-6c9c-cce9-5f96d0d53ba3/02-ApexStack.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/86/ca/3f86ca71-36e0-c598-bdfc-ccd484666a73/03-PetBuddy.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/e9/d1/4ae9d132-b88f-b545-e7a7-668bf3254c3a/WA120-4b278f2c-04-Arcade.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/c7/2c/03c72c59-2d29-5074-402f-d4c51c924648/WA120-879d051b-05-Medals.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/e1/06/58e10652-db82-310b-b1c0-a98f36cf04b4/06-Vault.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/12/64/9f12649c-5f8e-c300-bb30-c9fde7ea1159/WA120-28c688ad-01-WristArcade.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/c1/81/1ac18196-4386-bf1d-bed0-5548f334eb65/02-ApexStack.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/19/a0/0e19a035-d0e9-4016-70a9-08a602f632eb/03-PetBuddy.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/71/57/e471579e-c277-ed5f-973d-20c3f4aca214/WA120-151b1f8f-04-Arcade.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/5c/08/e55c0838-376a-17ed-3fd1-3abc2730dc63/WA120-46aaef3f-05-Medals.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/ae/78/9cae78df-50ec-ac90-dd44-0ae30d7c1ebf/06-Vault.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/97/b5/d297b5c3-0a20-92e0-5f51-12d6f2745fb8/01-Arcade.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/47/de/e447dee5-26be-bbfe-46a7-3eca2a00a261/02-PetBuddy.png/1398x2034bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c8/88/84c8886e-e3d1-fc05-7d45-3d4cf1e8b6ae/04-Records.png/1398x2034bb.png",
@@ -233,6 +317,12 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/b3/f5/deb3f5b8-0b08-6c71-ff71-15d5453d302d/06_iphone_free_vault.png/1206x2622bb.png"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/16/2a/3c162ae6-f2ed-ab8c-ccf9-b7c6c4823fd6/01_watch_games_hub.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/b2/d8/60b2d8df-263d-74b3-2693-ad3155c5ac9f/02_watch_apex_stack.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/60/99/6d609981-fae5-1a72-cda1-8563d6872924/03_watch_pet_buddy_cabin.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/67/a7/5467a76d-8cdb-191d-f6c8-69413dd974cc/04_watch_gyro_maze.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/9a/b5/689ab590-59f7-a3f2-ee85-933e618d1be5/05_watch_vault_dial.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/6a/76/386a768d-d331-7fc4-1b1e-3db268b5556c/06_watch_star_defender.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/fa/65/31fa653b-bb1f-75ba-beec-255681e3ecd7/01_watch_games_hub.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/55/d6/1455d61f-5131-38eb-ac65-ee74089cdf42/02_watch_apex_stack.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/30/0a/e2300a65-f739-3ce1-7224-67756c60d973/03_watch_pet_buddy_cabin.png/416x496bb.png",
@@ -258,8 +348,13 @@
       "version": "1.1.0",
       "releaseNotes": "WristArcade 1.1.0 is here!\n\n• Redesigned iPhone interface with a fresh new look.\n• Revamped Pet Buddy with a more engaging companion experience.\n• Redesigned Vault with improved customization previews.\n• Updated Records and leaderboards to make tracking your progress easier.\n• New medal animations on Apple Watch to celebrate your achievements.\n\nThanks for playing WristArcade!",
       "seenAt": "2026-12-16T14:37:16Z"
+    },
+    {
+      "version": "1.2.0",
+      "releaseNotes": "WristArcade now requires a subscription, including for players upgrading from the free version. One subscription covers Apple Watch and iPhone.\n\nWe’ve added 21 games, bringing the total to 34. Reel in a catch in Crown Fishing, steer through corners in Circuit Drift or bowl a strike in Strike Alley. Try Mini Sudoku, Pocket Solitaire or Parking Escape when you’re in the mood for a puzzle.\n\nOpen Records on iPhone to see your medals and personal bests. Sign in to Game Center and switch between global and friends leaderboards for each game.",
+      "seenAt": "2026-12-22T10:11:09Z"
     }
   ],
-  "updatedAt": "2026-12-21T14:54:20.128Z",
+  "updatedAt": "2026-12-22T13:56:25.952Z",
   "isOwnApp": false
 }

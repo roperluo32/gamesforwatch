@@ -54,8 +54,8 @@
     },
     "de": {
       "trackName": "CubePath",
-      "description": "Drehe die Form, finde einen freien Pfeil und sieh zu, wie sich seine Linie über die Kanten herauszieht. CubePath ist ein ruhiges 3D-Puzzle ohne Zeitdruck.\n\n• 840 Level auf 28 Formen: von Würfel und Pyramide bis Dodekaeder und Ikosaeder\n• Sechs Kapitel pro Form mit wachsenden Spielfeldern und wechselnden Pfeilmustern\n• Punkte und bis zu drei Sterne für deine Lösungen\n• Sechs Farbwelten und weitere Formen durch Spielen freischalten\n• Zwei-Finger-Zoom auf iPhone und iPad, Trackpad-Zoom am Mac\n• Eigene Watch-Oberfläche mit Digital Crown\n• Neun Sprachen, VoiceOver-Beschriftungen und Unterstützung für reduzierte Bewegung\n\nOffline spielbar. Keine Werbung, keine In-App-Käufe und kein Benutzerkonto. Fortschritt und Freischaltungen werden auf jedem Gerät separat gespeichert; es gibt keine geräteübergreifende Synchronisation.",
-      "releaseNotes": "Noch mehr Pfeilrätsel!\n\n• 24 neue Formen und 720 zusätzliche Level – insgesamt 28 Formen und 840 Level.\n• Entdecke Prismen, Pyramiden, Doppelpyramiden, Pyramidenstümpfe und viele weitere Körper.\n• Eine neue Sammlung mit Formvorschauen und sieben übersichtlichen Gruppen.\n• Schalte neue Formen mit deinen erspielten Punkten frei.\n• Dein bisheriger Fortschritt und deine Freischaltungen bleiben erhalten.",
+      "description": "Vorne blockiert eine Linie den Weg. Folge ihr um die Kante und du entdeckst auf der Rückseite eine freie Pfeilspitze. Ein Zug, und die ganze Linie schlängelt sich vom Würfel. Welcher Pfeil ist jetzt frei?\n\nDreh die Figur in jede Richtung und finde die Reihenfolge, in der sich alle Pfeile lösen. Lass dir Zeit. Wenn du feststeckst, zeigt dir ein Hinweis einen möglichen Zug.\n\nVom Würfel zur Schneeflocke\n• Der Katalog umfasst 64 Formen mit je 40 Leveln in acht Kapiteln.\n• Starte mit dem Würfel. Mit erspielten Punkten wählst du selbst, welche der 27 weiteren geometrischen Formen und welche Farbwelt du als Nächstes freischaltest.\n• 36 Formen gehören zum Kalender. Löse das passende Tagesrätsel und behalte die Figur für die Kampagne. Welche Motive erscheinen, hängt von Datum und Region ab.\n\nEin Schlüssel für das nächste Schloss\nFinde den passenden Schlüsselpfeil oder befreie einen vereisten Pfeil mit drei anderen Zügen. Je nach Form kommen später Drehpfeile und Portale hinzu. Sammle bis zu drei Sterne pro Level, verdiene Diamanten für Bonusziele und fülle deine Vitrine mit Trophäen.\n\nZu zweit auf einem Gerät\nIm Duell zieht ihr abwechselnd. Jedes Feld der gelösten Linie zählt. In der Werkstatt baust du eigene Rätsel, prüfst sie auf Lösbarkeit und teilst sie als Code. Sie öffnet sich nach zehn gelösten Kampagnenleveln oder für 600 Spielpunkte. Beide Modi gibt es auf iPhone, iPad und Mac.\n\nAuf der Apple Watch drehst du die Figur mit der Digital Crown und löst auch das Tagesrätsel. Du kannst offline, ohne Werbung und ohne Konto spielen. Dein Fortschritt bleibt auf dem jeweiligen Gerät.\n\nAuf iPhone, iPad und Mac\nLade Freunde über den App-Store-Link ein und sammle Duo, Trio und Team. Die drei Trophäen lassen sich in der Vitrine frei drehen. Du kannst die Entwicklung freiwillig mit einem einmaligen In-App-Kauf unterstützen. Als Dankeschön erhältst du das Herz von CubePath. Jeder Betrag bringt dir dasselbe Herz und keinen Spielvorteil.",
+      "releaseNotes": "• Dreh jede Figur ohne Anschlag, auch über Kopf und diagonal.\n• Entdecke 36 Sammelformen im Kalender, darunter 24 Adventsmotive. Wer das passende Tagesrätsel löst, behält die Form. Die Auswahl richtet sich nach Datum und Region.\n• Entscheide selbst, für welche Formen und Farbwelten du deine Spielpunkte einsetzt. Bereits freigeschaltete Formen und Farben bleiben erhalten.\n• Kapitel 7 und 8 erweitern jede Form auf 40 Level. Knacke Schlösser, taue Pfeile auf und entdecke auf passenden Formen auch Drehpfeile und Portale.\n• Auf iPhone, iPad und Mac könnt ihr euch am selben Gerät duellieren und eigene Rätsel in der Werkstatt per Code teilen.\n• Lade Freunde über den App-Store-Link ein und sammle Duo, Trio und Team. Die drei Trophäen lassen sich in der Vitrine frei drehen.",
       "trackViewUrl": "https://apps.apple.com/de/app/cubepath/id6818920289?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "FATIH KARABACAK",
@@ -78,8 +78,8 @@
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/a8/e2/33a8e219-383f-0c64-fa78-567c3c825023/AppIcon-iOS-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-  "averageUserRating": 0,
-  "userRatingCount": 0,
+  "averageUserRating": 5,
+  "userRatingCount": 2,
   "price": 0,
   "fileSizeBytes": "35689472",
   "contentAdvisoryRating": "4+",
@@ -89,7 +89,7 @@
   "releaseDate": "2026-10-13T07:00:00Z",
   "artistId": 1811378543,
   "artistName": "FATIH KARABACAK",
-  "artistViewUrl": "https://apps.apple.com/jp/developer/fatih-karabacak/id1811378543?uo=4",
+  "artistViewUrl": "https://apps.apple.com/de/developer/fatih-karabacak/id1811378543?uo=4",
   "sellerUrl": "",
   "isGameCenterEnabled": false,
   "supportedDevices": [
@@ -248,6 +248,24 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/0f/bd/820fbdce-a4f4-7481-0451-b36c0ede3667/07-workshop.png/1206x2622bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/67/d5/bf67d5ca-5a73-aabd-00be-f87ec43cdccb/08-home.png/1206x2622bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/47/75/8c47754d-54a1-6072-de83-4788d07c4385/09-team.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/2b/bc/ad2bbcee-82b9-407f-3e06-b94afe9ac5a9/01-game.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/79/94/0a7994de-be86-4e02-904c-c6e3e7c5ab67/02-snowflake.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/47/1f/93471ffc-40c4-9988-a1c9-379788d263f1/03-lock-key.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/ff/96/7dff9682-e748-b7ae-0666-a04c09c8e9a2/04-new-arrows.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/a2/b9/d6a2b919-470a-9652-7196-17d8bb4152e8/05-daily.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/b6/08/83b608de-53a3-85ae-57d1-e66c05f785ea/06-duel.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/3d/b4/a53db41b-f166-5a4c-c35c-8231915e32ce/07-workshop.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/f0/72/47f072e5-90cb-addb-27d0-67eb38a8cdf1/08-home.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/c9/ca/3bc9caa6-f6fd-9b67-b937-b6864cf21f60/09-team.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/d9/ef/2dd9eff3-4809-c429-8d87-756ab3a64903/01-game.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/3d/a6/3f3da655-0f36-f542-2987-06ab2edd4b35/02-snowflake.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/91/9c/20919cc7-4fe3-5a88-37e2-4daba326db32/03-lock-key.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/6f/35/6b6f3508-94b1-d722-a128-f6fa82652a32/04-new-arrows.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/67/b8/df67b88a-f02a-c270-c11c-ed148138c405/05-daily.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/31/02/f131023a-d5b7-afcc-a365-ee3aa34f15b5/06-duel.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/21/74/e7217442-14dc-e16d-89fd-3ed0594f489f/07-workshop.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/62/9e/fc629eb1-db02-f8bd-b31f-c0af9348ec9a/08-home.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/23/25/572325bf-b7a0-771b-4d8d-183fc54a7a61/09-team.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/ca/af/becaafec-83af-ab61-1c99-58ee94099337/01-game.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/09/11/5e0911e1-6c08-7c3f-6916-ece9648bfba4/02-snowflake.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/e5/41/fbe5413f-1218-05c8-01f8-3bee50cae866/03-lock-key.png/320x480bb.jpg",
@@ -329,6 +347,6 @@
       "seenAt": "2026-12-13T14:57:15Z"
     }
   ],
-  "updatedAt": "2026-12-21T14:55:49.373Z",
+  "updatedAt": "2026-12-22T13:57:56.915Z",
   "isOwnApp": false
 }
