@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Crown Heist: Safe Cracker",
       "description": "Crown Heist is a precision safe-cracking game built exclusively for Apple Watch. Rotate the Digital Crown to crack combination locks and feel every pin click into place through real haptic feedback.\n\nHOW TO PLAY\nTurn the crown slowly to find each pin, then reverse direction, just like a real combination lock. Turn too far past a pin and you lose a life. Lock in every pin before your lives run out, grab the loot and slip away before the cops close in.\n\n• CRACK THE SAFE: locks from simple 2-pin dials to punishing 6-pin vaults with 100 positions\n• HEAR IT AND FEEL IT: fine-tuned, satisfying sound effects with audio on, and deeper, richer haptics that take over in silent mode\n• HEIST 10 AREAS: 250 handcrafted safes guarded by 10 notorious villains, from Barnaby to Regalia\n• DODGE 8 DEVIOUS TRAPS: lasers, blackouts, slime, scrambled dials and more\n• STEAL 168 LOOT ITEMS: from Broken Sunglasses to $250,000 Blackmail Storage, across 6 rarity tiers\n• AN ORIGINAL SOUNDTRACK: 11 tracks, with custom music composed for every adventure area\n• DECK OUT YOUR WATCH: custom artwork complications put Crown Heist right on your watch face\n• 3 GAME MODES: Adventure, Endless and two Time Trial variants. Fully playable offline\n• MAKE IT YOURS: 99+ safe skins and unlockable themes\n\nStrap in, crack the code and escape with the loot. The perfect heist fits on your wrist.\n\nTerms of Use (EULA): https://playcrowngames.com/terms/\nPrivacy Policy: https://playcrowngames.com/privacy/",
-      "releaseNotes": "Your Royal Pass now unlocks faster across Crown games, and we fixed Restore Purchases getting stuck.",
+      "releaseNotes": "Smoother purchases on Apple Watch and small fixes.",
       "trackViewUrl": "https://apps.apple.com/us/app/crown-heist-safe-cracker/id6762077725?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Rob Veen",
@@ -17,14 +17,33 @@
         "Puzzle"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "BG",
+        "DA",
+        "NL",
+        "EN",
+        "FI",
+        "FR",
+        "DE",
+        "ID",
+        "IT",
+        "JA",
+        "KO",
+        "NB",
+        "PT",
+        "ZH",
+        "ES",
+        "SV",
+        "TH",
+        "ZH",
+        "UK",
+        "VI"
       ],
       "subtitle": "Heist arcade for Apple Watch"
     },
     "ja": {
       "trackName": "クラウンハイスト：金庫破り",
       "description": "Crown Heist（クラウンハイスト）は、Apple Watch専用の精密金庫破りゲーム。Digital Crownを回してダイヤル錠を解錠。ピンがハマる感触を触覚フィードバックで感じよう。\n\n遊び方\nクラウンをゆっくり回してピンを探し、見つけたら逆回転。本物のダイヤル錠と同じ要領だ。ピンを行き過ぎるとライフを1つ失う。ライフが尽きる前にすべてのピンを合わせ、お宝を掴んで警察が来る前に逃げ切ろう。\n\n• 金庫破り：2ピンの簡単な錠から、100目盛り・6ピンの極悪金庫まで\n• 聴いて、感じて：サウンドONでは心地よい効果音、消音モードではより深い触覚フィードバックに自動で切り替わる\n• 10エリアを強盗：10人の悪党が守る250個の金庫\n• 8つの罠を回避：レーザー、ブラックアウト、スライム、数字シャッフルなど\n• 168個のお宝を収集：6段階のレア度\n• オリジナルサウンドトラック：全11曲、各アドベンチャーエリア専用に作曲\n• 文字盤を飾ろう：専用アートのコンプリケーションでCrown Heistを文字盤に\n• 3つのゲームモード：アドベンチャー、エンドレス、タイムトライアル。オフラインで遊べる\n• 自分好みに：99+種の金庫スキンとテーマ\n\nコードを解いて、お宝と共に脱出せよ。完璧な強盗が手首の上に。\n\nTerms of Use (EULA): https://playcrowngames.com/terms/\nPrivacy Policy: https://playcrowngames.com/privacy/",
-      "releaseNotes": "Royal Pass が Crown の各ゲームでより早く解除されるようになりました。「購入を復元」が止まってしまう問題も修正しています。",
+      "releaseNotes": "Apple Watchでの購入がよりスムーズになり、細かな不具合を修正しました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%8F%E3%82%A4%E3%82%B9%E3%83%88-%E9%87%91%E5%BA%AB%E7%A0%B4%E3%82%8A/id6762077725?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Rob Veen",
@@ -34,14 +53,33 @@
         "パズル"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "BG",
+        "DA",
+        "NL",
+        "EN",
+        "FI",
+        "FR",
+        "DE",
+        "ID",
+        "IT",
+        "JA",
+        "KO",
+        "NB",
+        "PT",
+        "ZH",
+        "ES",
+        "SV",
+        "TH",
+        "ZH",
+        "UK",
+        "VI"
       ],
       "subtitle": ""
     },
     "de": {
       "trackName": "Crown Heist: Tresor-Knacker",
       "description": "Crown Heist ist ein präzises Safeknacker-Spiel exklusiv für die Apple Watch. Drehe die Digital Crown, um Zahlenschlösser zu knacken. Jeder Pin rastet mit echtem haptischem Feedback ein.\n\nSO WIRD GESPIELT\nDrehe die Krone langsam, bis du einen Pin findest, und wechsle dann die Richtung, genau wie bei einem echten Zahlenschloss. Drehst du zu weit über einen Pin hinaus, verlierst du ein Leben. Raste alle Pins ein, bevor deine Leben aufgebraucht sind, schnapp dir die Beute und verschwinde, bevor die Polizei auftaucht.\n\n• TRESOR KNACKEN: vom simplen 2-Pin-Schloss bis zum brutalen 6-Pin-Tresor mit 100 Positionen\n• HÖREN UND FÜHLEN: fein abgestimmte Soundeffekte bei aktivem Ton, tiefere und sattere Haptik im Lautlos-Modus\n• 10 GEBIETE AUSRAUBEN: 250 Safes, bewacht von 10 berüchtigten Schurken\n• 8 FIESEN FALLEN AUSWEICHEN: Laser, Blackouts, Schleim, vertauschte Ziffern und mehr\n• 168 BEUTESTÜCKE STEHLEN: in 6 Seltenheitsstufen sammeln\n• ORIGINAL-SOUNDTRACK: 11 Tracks, mit eigens komponierter Musik für jedes Abenteuer-Gebiet\n• SCHMÜCK DEINE WATCH: Komplikationen mit eigenem Artwork bringen Crown Heist direkt aufs Zifferblatt\n• 3 SPIELMODI: Abenteuer, Endlos und Zeitrennen. Komplett offline spielbar\n• DEIN STIL: 99+ Safe-Skins und freischaltbare Themes\n\nSchnall dich an, knack den Code und entkomm mit der Beute. Der perfekte Raubzug am Handgelenk.\n\nTerms of Use (EULA): https://playcrowngames.com/terms/\nPrivacy Policy: https://playcrowngames.com/privacy/",
-      "releaseNotes": "Dein Royal Pass schaltet jetzt schneller in allen Crown-Spielen frei, und das Hängenbleiben von „Käufe wiederherstellen“ ist behoben.",
+      "releaseNotes": "Reibungslosere Käufe auf der Apple Watch und kleine Fehlerbehebungen.",
       "trackViewUrl": "https://apps.apple.com/de/app/crown-heist-tresor-knacker/id6762077725?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Rob Veen",
@@ -51,20 +89,39 @@
         "Puzzle"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "BG",
+        "DA",
+        "NL",
+        "EN",
+        "FI",
+        "FR",
+        "DE",
+        "ID",
+        "IT",
+        "JA",
+        "KO",
+        "NB",
+        "PT",
+        "ZH",
+        "ES",
+        "SV",
+        "TH",
+        "ZH",
+        "UK",
+        "VI"
       ],
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/fb/ab/3efbabea-aa31-2017-f5d7-f7cc1b01a9bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/29/1d/97291de7-b6c7-63b3-f108-091e55ecca7b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "110939136",
+  "fileSizeBytes": "114802688",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.0.3",
-  "currentVersionReleaseDate": "2026-08-24T17:09:26Z",
+  "version": "1.0.4",
+  "currentVersionReleaseDate": "2026-12-23T21:53:53Z",
   "releaseDate": "2026-07-24T07:00:00Z",
   "artistId": 1810681226,
   "artistName": "Rob Veen",
@@ -271,8 +328,13 @@
       "version": "1.0.3",
       "releaseNotes": "Your Royal Pass now unlocks faster across Crown games, and we fixed Restore Purchases getting stuck.",
       "seenAt": "2026-08-24T17:09:26Z"
+    },
+    {
+      "version": "1.0.4",
+      "releaseNotes": "Smoother purchases on Apple Watch and small fixes.",
+      "seenAt": "2026-12-23T21:53:53Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:17:53.179Z",
+  "updatedAt": "2026-12-24T14:08:06.782Z",
   "isOwnApp": false
 }

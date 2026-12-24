@@ -73,15 +73,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/65/11/e2651160-52bb-fee3-63b5-79e26879eb47/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/78/8f/c6788f2b-7061-823c-45cf-15ed66cbf59b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.33333,
   "userRatingCount": 3,
   "price": 0,
-  "fileSizeBytes": "209780736",
+  "fileSizeBytes": "207812608",
   "contentAdvisoryRating": "17+",
   "minimumOsVersion": "15.0",
-  "version": "9.51",
-  "currentVersionReleaseDate": "2026-12-16T09:50:40Z",
+  "version": "9.52",
+  "currentVersionReleaseDate": "2026-12-23T01:57:33Z",
   "releaseDate": "2024-07-31T07:00:00Z",
   "artistId": 1564856641,
   "artistName": "Shenyang Zhitu Culture Media Co., Ltd.",
@@ -408,8 +408,13 @@
       "version": "9.51",
       "releaseNotes": "Play Sichuan Mahjong without spending a penny!\nNew Release: Authentic Mahjong Rules!\nThe classic thirteen year old, eat and touch the bar Hu, feel free to touch!\nSpecially adapted for iPhone Duo!\nOptimize the operation of large screen layout!\nApple Watch mini game launched!\nIMessage Mahjong emoticons are new!\nAuthentic Sichuan Mahjong, Red Blood Fight to the End!",
       "seenAt": "2026-12-16T09:50:40Z"
+    },
+    {
+      "version": "9.52",
+      "releaseNotes": "Play Sichuan Mahjong without spending a penny!\nNew Release: Authentic Mahjong Rules!\nThe classic thirteen year old, eat and touch the bar Hu, feel free to touch!\nSpecially adapted for iPhone Duo!\nOptimize the operation of large screen layout!\nApple Watch mini game launched!\nIMessage Mahjong emoticons are new!\nAuthentic Sichuan Mahjong, Red Blood Fight to the End!",
+      "seenAt": "2026-12-23T01:57:33Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:05:59.611Z",
+  "updatedAt": "2026-12-24T13:55:06.315Z",
   "isOwnApp": false
 }

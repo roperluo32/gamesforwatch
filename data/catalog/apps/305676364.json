@@ -14,8 +14,8 @@
       "genres": [
         "Games",
         "Entertainment",
-        "Family",
-        "Casual"
+        "Casual",
+        "Family"
       ],
       "languageCodesISO2A": [
         "EN",
@@ -33,8 +33,8 @@
       "genres": [
         "ゲーム",
         "エンターテインメント",
-        "ファミリー",
-        "カジュアル"
+        "カジュアル",
+        "ファミリー"
       ],
       "languageCodesISO2A": [
         "EN",
@@ -423,6 +423,6 @@
       "seenAt": "2026-10-24T15:23:47Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:14:29.553Z",
+  "updatedAt": "2026-12-24T14:05:11.799Z",
   "isOwnApp": false
 }

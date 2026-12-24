@@ -7,7 +7,7 @@
     "en": {
       "trackName": "GameBox: Watch Game, No Wifi",
       "description": "Gamebox is a lightweight mini-game collection that supports iPhone, iPad, and Apple Watch all at once. Whether you're killing time on your phone, enjoying a larger screen on your iPad, or squeezing in a quick round on your watch, you can open it anytime and jump right in.\n\nThe app features a variety of classic mini-games, including 2048, Snake, Brick Breaker, Stick Pin, Tower Builder, and a baking idle game. Each game is optimized for different devices: iPhone and iPad offer a more spacious control experience, while the Apple Watch version keeps rounds short, responsive, and perfect for quick pick-up-and-play moments.\n\nOne app, play anywhere. Whether you're commuting, taking a break, or just glancing at your wrist, there's always a game ready for the moment.\n\nThe collection currently includes 32 mini-games:\nRogue Spirit\nLife Restart\nJump\nTarot\nTruth or Dare\nBrave Adventure\nStarfighter\nAir Pistol\nSheep a Sheep\nFall Down\nWrist Bakery\nCatch the Dessert\nSweet Crush\nPop Star\nFlappy Bird\nPuzzle Bobble\nPipe Dream\nSnake\nNeon Tower\n2048\nNumber Drop\nConnect Four\nGomoku\nOthello\nMinesweeper\nBreakout\nInsert the Pin\nMemory Match\nMagic Hat\nWhac-A-Mole\nHoop Shoot\nAlchemist: Water Sort\n\n\nUpgrade to Premium to unlock unlimited access to all features with no ads.\nSubscriptions are available Monthly And Yearly.\n\nPayment will be charged to your Apple ID at confirmation of purchase. The subscription auto-renews at the end of each term unless you cancel at least 24 hours before the current period ends. Your account will be charged for renewal within 24 hours prior to period end. You can manage and cancel in Settings > [your name] > Subscriptions. Cancellation takes effect at the end of the current period; you’ll keep Premium access until then and will revert to the free version afterward.\n\nPrivacy: https://docs.qq.com/doc/DTGhBSU1rcHNTckJ2\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "fix space shooter can‘t spawn enemy in some  watch equipment bug",
+      "releaseNotes": "This update focuses on save recovery and smoother bulk upgrades in Pocket Bakery:\n\nSave Protection & Confirmed Backup Restore: If a save issue occurs, you will no longer be stuck on the protection screen. Your original save stays untouched with a diagnostic code for support. When verified local backups are available, you can preview each backup's timestamp, lifetime total, prestige count, and sugar crystals before confirming a restore (your current data is preserved separately first). Please do not uninstall the app if you see a save alert, as uninstalling may remove local progress.\nImproved Save Reliability & Legacy Compatibility: Expanded lossless migration support for older saves, improved periodic saving during rapid tapping, and refined save-retry handling to avoid duplicate charges or lost unsaved changes.\nSmoother Bulk Upgrades: Reduced redundant price calculations and list refreshes in ×10, ×100, and Next bulk-buy modes for more responsive switching, scrolling, and upgrading in late-game play while keeping exact pricing intact.",
       "trackViewUrl": "https://apps.apple.com/us/app/gamebox-watch-game-no-wifi/id6788597028?uo=4",
       "formattedPrice": "Free",
       "sellerName": "若辰 卢",
@@ -23,7 +23,7 @@
     "zh": {
       "trackName": "游戏盒子 - 手表游戏合集,2048,贪食蛇,离线游戏盒子",
       "description": "游戏合集是一款同时支持 iPhone、iPad 和 Apple Watch 的轻量小游戏盒子。无论是在手机上休闲娱乐、在 iPad 上大屏畅玩，还是在手表上快速来一局，都能随时打开、轻松上手。\n应用内收录多款经典小游戏，包括 2048、贪吃蛇、打砖块、见缝插针、盖楼挑战和烘焙放置玩法。每款游戏都针对不同设备进行了适配：手机和 iPad 提供更舒展的操作空间，Apple Watch 则保留短局、快速反馈和随手可玩的节奏。\n一个应用，多端畅玩。通勤路上、休息间隙、抬腕片刻，都能找到适合当下的一局小游戏。\n\n目前收录 32 款小游戏：\n精灵肉鸽 \n人生重开模拟器\n跳一跳\n塔罗牌\n真心话大冒险\n勇者冒险\n星际战机\n空气手枪\n羊了个羊\n是男人就下100层\n腕上烘焙屋 \n接点心 \n甜点消消乐 \n消灭星星 \n飞翔小鸟 \n泡泡龙 \n接水管 \n贪吃蛇 \n 霓虹盖楼 \n 2048 \n 数字坠落 \n 四子棋\n 五子棋\n 黑白棋\n 扫雷 \n 打砖块 \n 见缝插针 \n 记忆翻牌 \n 魔术帽 \n 打地鼠 \n 投篮 \n 炼金术士-水排序 \n\n\n\n升级至高级版，解锁全部功能并享受无广告体验。\n提供按月/按年订阅。\n\n购买确认后，费用将从您的 Apple ID 扣除。订阅将在每个周期结束时自动续订，除非您在当前周期结束前至少 24 小时取消；系统会在到期前 24 小时内扣取续订费用。您可在 设置 > [您的姓名] > 订阅 中管理或取消。取消将在当前周期结束时生效；在此之前您仍可使用高级功能，之后将恢复为免费版本。\n\nPrivacy: https://docs.qq.com/doc/DTGhBSU1rcHNTckJ2\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "《星际战机》bug修复，修复了部分机型下敌人不会生成的问题，增加了返回按钮。",
+      "releaseNotes": "本次更新重点优化了《腕上烘焙屋》的存档保护与多倍升级体验：\n\n存档保护与备份恢复：遇到存档异常时不再卡在提示页。系统会先保留原始存档并提供诊断码；如本地存在通过校验的备份，可先预览各份备份的记录时间、总产量、转生次数与糖晶，再由你确认恢复（恢复前会单独隔离保留原件）。如遇到异常提示，请勿卸载应用，以免丢失本地进度。\n旧版存档与保存稳定性提升：进一步完善早期版本存档的无损迁移兼容；优化连续快速点击时的自动保存机制与保存失败重试流程，避免重复扣费或遗漏未保存进度。\n多倍升级更流畅：优化 ×10 / ×100 / 下阶等批量升级模式下的价格计算与列表刷新，减少大后期切换档位、浏览列表与连点升级时的等待，同时保持精确计价与结算一致。",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E6%B8%B8%E6%88%8F%E7%9B%92%E5%AD%90-%E6%89%8B%E8%A1%A8%E6%B8%B8%E6%88%8F%E5%90%88%E9%9B%86-2048-%E8%B4%AA%E9%A3%9F%E8%9B%87-%E7%A6%BB%E7%BA%BF%E6%B8%B8%E6%88%8F%E7%9B%92%E5%AD%90/id6788597028?uo=4",
       "formattedPrice": "免费",
       "sellerName": "若辰 卢",
@@ -39,7 +39,7 @@
     "ja": {
       "trackName": "GameBox: Watch Game, No Wifi",
       "description": "Gamebox is a lightweight mini-game collection that supports iPhone, iPad, and Apple Watch all at once. Whether you're killing time on your phone, enjoying a larger screen on your iPad, or squeezing in a quick round on your watch, you can open it anytime and jump right in.\n\nThe app features a variety of classic mini-games, including 2048, Snake, Brick Breaker, Stick Pin, Tower Builder, and a baking idle game. Each game is optimized for different devices: iPhone and iPad offer a more spacious control experience, while the Apple Watch version keeps rounds short, responsive, and perfect for quick pick-up-and-play moments.\n\nOne app, play anywhere. Whether you're commuting, taking a break, or just glancing at your wrist, there's always a game ready for the moment.\n\nThe collection currently includes 32 mini-games:\nRogue Spirit\nLife Restart\nJump\nTarot\nTruth or Dare\nBrave Adventure\nStarfighter\nAir Pistol\nSheep a Sheep\nFall Down\nWrist Bakery\nCatch the Dessert\nSweet Crush\nPop Star\nFlappy Bird\nPuzzle Bobble\nPipe Dream\nSnake\nNeon Tower\n2048\nNumber Drop\nConnect Four\nGomoku\nOthello\nMinesweeper\nBreakout\nInsert the Pin\nMemory Match\nMagic Hat\nWhac-A-Mole\nHoop Shoot\nAlchemist: Water Sort\n\n\nUpgrade to Premium to unlock unlimited access to all features with no ads.\nSubscriptions are available Monthly And Yearly.\n\nPayment will be charged to your Apple ID at confirmation of purchase. The subscription auto-renews at the end of each term unless you cancel at least 24 hours before the current period ends. Your account will be charged for renewal within 24 hours prior to period end. You can manage and cancel in Settings > [your name] > Subscriptions. Cancellation takes effect at the end of the current period; you’ll keep Premium access until then and will revert to the free version afterward.\n\nPrivacy: https://docs.qq.com/doc/DTGhBSU1rcHNTckJ2\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "fix space shooter can‘t spawn enemy in some  watch equipment bug",
+      "releaseNotes": "This update focuses on save recovery and smoother bulk upgrades in Pocket Bakery:\n\nSave Protection & Confirmed Backup Restore: If a save issue occurs, you will no longer be stuck on the protection screen. Your original save stays untouched with a diagnostic code for support. When verified local backups are available, you can preview each backup's timestamp, lifetime total, prestige count, and sugar crystals before confirming a restore (your current data is preserved separately first). Please do not uninstall the app if you see a save alert, as uninstalling may remove local progress.\nImproved Save Reliability & Legacy Compatibility: Expanded lossless migration support for older saves, improved periodic saving during rapid tapping, and refined save-retry handling to avoid duplicate charges or lost unsaved changes.\nSmoother Bulk Upgrades: Reduced redundant price calculations and list refreshes in ×10, ×100, and Next bulk-buy modes for more responsive switching, scrolling, and upgrading in late-game play while keeping exact pricing intact.",
       "trackViewUrl": "https://apps.apple.com/jp/app/gamebox-watch-game-no-wifi/id6788597028?uo=4",
       "formattedPrice": "無料",
       "sellerName": "若辰 卢",
@@ -55,7 +55,7 @@
     "de": {
       "trackName": "GameBox: Watch Game, No Wifi",
       "description": "Gamebox is a lightweight mini-game collection that supports iPhone, iPad, and Apple Watch all at once. Whether you're killing time on your phone, enjoying a larger screen on your iPad, or squeezing in a quick round on your watch, you can open it anytime and jump right in.\n\nThe app features a variety of classic mini-games, including 2048, Snake, Brick Breaker, Stick Pin, Tower Builder, and a baking idle game. Each game is optimized for different devices: iPhone and iPad offer a more spacious control experience, while the Apple Watch version keeps rounds short, responsive, and perfect for quick pick-up-and-play moments.\n\nOne app, play anywhere. Whether you're commuting, taking a break, or just glancing at your wrist, there's always a game ready for the moment.\n\nThe collection currently includes 32 mini-games:\nRogue Spirit\nLife Restart\nJump\nTarot\nTruth or Dare\nBrave Adventure\nStarfighter\nAir Pistol\nSheep a Sheep\nFall Down\nWrist Bakery\nCatch the Dessert\nSweet Crush\nPop Star\nFlappy Bird\nPuzzle Bobble\nPipe Dream\nSnake\nNeon Tower\n2048\nNumber Drop\nConnect Four\nGomoku\nOthello\nMinesweeper\nBreakout\nInsert the Pin\nMemory Match\nMagic Hat\nWhac-A-Mole\nHoop Shoot\nAlchemist: Water Sort\n\n\nUpgrade to Premium to unlock unlimited access to all features with no ads.\nSubscriptions are available Monthly And Yearly.\n\nPayment will be charged to your Apple ID at confirmation of purchase. The subscription auto-renews at the end of each term unless you cancel at least 24 hours before the current period ends. Your account will be charged for renewal within 24 hours prior to period end. You can manage and cancel in Settings > [your name] > Subscriptions. Cancellation takes effect at the end of the current period; you’ll keep Premium access until then and will revert to the free version afterward.\n\nPrivacy: https://docs.qq.com/doc/DTGhBSU1rcHNTckJ2\nEULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "fix space shooter can‘t spawn enemy in some  watch equipment bug",
+      "releaseNotes": "This update focuses on save recovery and smoother bulk upgrades in Pocket Bakery:\n\nSave Protection & Confirmed Backup Restore: If a save issue occurs, you will no longer be stuck on the protection screen. Your original save stays untouched with a diagnostic code for support. When verified local backups are available, you can preview each backup's timestamp, lifetime total, prestige count, and sugar crystals before confirming a restore (your current data is preserved separately first). Please do not uninstall the app if you see a save alert, as uninstalling may remove local progress.\nImproved Save Reliability & Legacy Compatibility: Expanded lossless migration support for older saves, improved periodic saving during rapid tapping, and refined save-retry handling to avoid duplicate charges or lost unsaved changes.\nSmoother Bulk Upgrades: Reduced redundant price calculations and list refreshes in ×10, ×100, and Next bulk-buy modes for more responsive switching, scrolling, and upgrading in late-game play while keeping exact pricing intact.",
       "trackViewUrl": "https://apps.apple.com/de/app/gamebox-watch-game-no-wifi/id6788597028?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "若辰 卢",
@@ -69,15 +69,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/02/76/ad027665-514b-5a4d-5247-6777b8a96a45/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/d2/68/11d26875-f6fc-f12e-9fe5-3c761283518f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "79326208",
+  "fileSizeBytes": "77560832",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "1.6.8",
-  "currentVersionReleaseDate": "2026-12-18T18:41:46Z",
+  "version": "1.7.0",
+  "currentVersionReleaseDate": "2026-12-24T05:00:09Z",
   "releaseDate": "2026-07-12T07:00:00Z",
   "artistId": 1713227230,
   "artistName": "若辰 卢",
@@ -221,6 +221,24 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/4b/09/5c4b09db-85af-73ba-817e-594ec2e55a7b/t1.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/ae/27/f4ae27e7-50ed-9583-57a0-0bb6808fad79/t4.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/c4/a6/e7c4a6f6-bc26-eb78-a1dc-a20d6ba8da21/t2.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/da/db/04dadb8e-37d2-ccb6-26c7-fa84f136f4e4/t3.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/bf/95/a0bf9555-20a5-a9ab-0079-4a9a9bd42199/t5.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/d9/30/a1d93007-f0c1-132f-f80a-a08dd94d3edd/t4.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/d8/e4/12d8e493-8b66-f53a-9046-ef1d5982f69c/t2.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/b0/0d/31b00df3-7729-b2ae-0ed0-22ff6f2ac414/t3.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/dd/82/97dd82fb-6187-caa3-2575-fef838e80ac0/t1.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/d9/30/a1d93007-f0c1-132f-f80a-a08dd94d3edd/t4.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/d8/e4/12d8e493-8b66-f53a-9046-ef1d5982f69c/t2.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/b0/0d/31b00df3-7729-b2ae-0ed0-22ff6f2ac414/t3.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/dd/82/97dd82fb-6187-caa3-2575-fef838e80ac0/t1.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/4b/09/5c4b09db-85af-73ba-817e-594ec2e55a7b/t1.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/ae/27/f4ae27e7-50ed-9583-57a0-0bb6808fad79/t4.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e7/c4/a6/e7c4a6f6-bc26-eb78-a1dc-a20d6ba8da21/t2.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/da/db/04dadb8e-37d2-ccb6-26c7-fa84f136f4e4/t3.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/bf/95/a0bf9555-20a5-a9ab-0079-4a9a9bd42199/t5.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/63/63/2a6363da-53e6-a6f8-a951-615fec7877b3/t1.png/2064x2752bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/35/cc/9f35cc03-ec0f-a57e-cb52-8e2c582ddaf0/t4.png/2064x2752bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/b4/7c/b9b47c40-13f1-4d35-dff4-c589af301751/t2.png/2064x2752bb.png",
@@ -277,6 +295,13 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/19/2f/32192f31-1692-66d0-a1a1-73d33da6a6d8/t5.png/360x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/15/43/28154391-fcd2-df48-10f9-bf10e855f9c8/02__U70d8_U7119_U5c4b_422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/a0/9b/06a09bdd-ec17-a4a2-d7f0-d78d62ff5a17/01__U7cbe_U7075_U8089_U9e3d_422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/c2/79/efc279e1-63e7-0d85-849e-eee213f24811/04__U6e38_U620f_U76ee_U5f55_422x514.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/fe/b6/75feb6bc-760d-ad48-428d-a5d877934f67/04-StarMarbles-en-US.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/ec/f6/0fecf633-4bd1-676d-ff02-6c9197c468b9/05-StarFighter-en-US.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/48/29/524829a8-70ce-f725-e40f-d2b78ddcc051/06-FishingMaster-en-US.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/55/d6/5e55d6d4-5783-8176-3e18-46c09dd0db57/07-FruitSlice-en-US.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/c6/d0/0fc6d04b-a527-df78-47f2-9df0df61da79/04__U6e38_U620f_U76ee_U5f55_422x514.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/88/95/26889533-e919-b120-10d5-855177a5916f/01__U7cbe_U7075_U8089_U9e3d_422x514.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/da/07/f4da077c-0062-473f-c2ad-5aaf245d51d1/04-StarMarbles-en-US.png/422x514bb.png",
@@ -422,8 +447,18 @@
       "version": "1.6.8",
       "releaseNotes": "fix space shooter can‘t spawn enemy in some  watch equipment bug",
       "seenAt": "2026-12-18T18:41:46Z"
+    },
+    {
+      "version": "1.6.9",
+      "releaseNotes": "Bakery on Your Wrist — What's New\nWorkshop Styles: Added up to 3 freely swappable style slots and 7 upgradable sugar crystal badges (Craft Resonance, Quiet Cellar, Bulk Contract, Line Synergy, Legacy Orbit, Rapid Opening, and Crystal Reserve) for flexible tap bursts, offline builds, discounted buying, and faster prestiges.\nEndgame Progression Expansion: Added 6 ultra-tier facilities (from Chrono Oven to Eternity Baking Atelier), extended facility upgrades to Lv. 20 (up to 1,000 owned), and added 5 late-game technologies (Hyperline Baking, Precision Resonance, Deep-Space Cellar, Legacy Imprint, and Eternal Echo).\nBulk Buy Controls: Added ×1 / ×10 / ×100 / Next purchase toggles for craft upgrades and facilities to cut down late-game repetitive tapping.\nNew Endgame Pastries & Custom Milk Colors: Added 4 new pastries (Nebula Soufflé, Galaxy Mille-Feuille, Corona Macaron Tower, and Starfrost Crème Brûlée). Your selected collection pastry now appears on the main screen with tailored milk wave colors across all 21 pastries.\nSave Data Hardening: Unified save loading and transactional commits for lossless legacy migration, added last-known-good local backup protection, and introduced a safe read-only fallback screen if incompatible or corrupted data is ever detected.\nIntroducing Neon Line — a brand-new neon geometric roguelite tower defense built for Apple Watch!\n\n• 30-Wave Campaign & Endless Mode: Defend the neon wall across 30 waves and 6 bosses completely offline, then carry your build into Wave 31+ Endless Mode with Limit Break scaling.\n• Tactical Gold Economy: Balance limited gold between upgrading towers toward max-level transformations and leveling your Bastion to draft 1-of-3 roguelite cards and unlock a 4th tower slot at Lv5.\n• 6 Tower Types & 18 Overclock Modules: Master Archer, Cannon, Frost, Chain Lightning, Continuous Heat Laser, and Ramming Drone Spire—each offering 3 distinct max-level Overclock Modules plus dual-tower synergies and risk-reward cards.\n• 6 Distinct Clutch Active Skills: Tap to cast instantly or drag up for 25% slow-motion aiming across Arrow Volley, Orbital Strike, Absolute Zero, Thunder Wrath, Gravity Singularity, and Bastion Overdrive.\n• Permanent Meta Progression: Upgrade a 3-branch Tech Tree (15 technologies), unlock and equip 13 challenge Modules, and resume seamlessly with wave-start save snapshots.",
+      "seenAt": "2026-12-22T16:58:13Z"
+    },
+    {
+      "version": "1.7.0",
+      "releaseNotes": "This update focuses on save recovery and smoother bulk upgrades in Pocket Bakery:\n\nSave Protection & Confirmed Backup Restore: If a save issue occurs, you will no longer be stuck on the protection screen. Your original save stays untouched with a diagnostic code for support. When verified local backups are available, you can preview each backup's timestamp, lifetime total, prestige count, and sugar crystals before confirming a restore (your current data is preserved separately first). Please do not uninstall the app if you see a save alert, as uninstalling may remove local progress.\nImproved Save Reliability & Legacy Compatibility: Expanded lossless migration support for older saves, improved periodic saving during rapid tapping, and refined save-retry handling to avoid duplicate charges or lost unsaved changes.\nSmoother Bulk Upgrades: Reduced redundant price calculations and list refreshes in ×10, ×100, and Next bulk-buy modes for more responsive switching, scrolling, and upgrading in late-game play while keeping exact pricing intact.",
+      "seenAt": "2026-12-24T05:00:09Z"
     }
   ],
-  "updatedAt": "2026-12-22T13:59:52.543Z",
+  "updatedAt": "2026-12-24T13:49:02.469Z",
   "isOwnApp": false
 }

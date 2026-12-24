@@ -1,14 +1,14 @@
 {
   "trackId": "6749552596",
   "bundleId": "com.ztyuu.com.WristJoy",
-  "slug": "wristjoy-76-watch-games",
-  "path": "/apps/6749552596-wristjoy-76-watch-games/",
+  "slug": "wristjoy-78-watch-games",
+  "path": "/apps/6749552596-wristjoy-78-watch-games/",
   "locales": {
     "en": {
-      "trackName": "WristJoy: 76 Watch Games",
-      "description": "Play 76 games on Apple Watch and iPhone, even offline. Swipe to merge tiles in 2048, chase a new high score in Snake, or deal a hand of Spider Solitaire.\n\nOn your watch, turn the Digital Crown to zoom in on a Sudoku grid or get a closer look at a chess position. In Billiards, use it to adjust the angle and power of your shot.\n\nA minute here, a few moves there. Your watch saves unfinished games of chess and 2048 so you can come back later. Compare scores with other players on Game Center in select games.\n\nUnlock the full collection with a VIP subscription or a one-time Lifetime VIP purchase.\n\nThe app interface is available in English and Simplified Chinese.\n\nPrivacy Policy: https://gameboxwatch.com/wristjoy/privacy/\nTerms of Service: https://sites.google.com/view/termsofserviceforwristjoy\nSupport: i@ztyuu.com",
-      "releaseNotes": "Three new games on iPhone and Apple Watch. Line up three matching items to line up three items in Shelf Sort, play a two-on-two card game in Guan Dan, and merge matching towers in Twin Turrets.",
-      "trackViewUrl": "https://apps.apple.com/us/app/wristjoy-76-watch-games/id6749552596?uo=4",
+      "trackName": "WristJoy: 78 Watch Games",
+      "description": "Play 78 games on Apple Watch and iPhone, even offline. Swipe to merge tiles in 2048, chase a new high score in Snake, or deal a hand of Spider Solitaire.\n\nOn your watch, turn the Digital Crown to zoom in on a Sudoku grid or get a closer look at a chess position. In Billiards, use it to adjust the angle and power of your shot.\n\nA minute here, a few moves there. Your watch saves unfinished games of chess and 2048 so you can come back later. Compare scores with other players on Game Center in select games.\n\nUnlock the full collection with a VIP subscription or a one-time Lifetime VIP purchase.\n\nThe app interface is available in English and Simplified Chinese.\n\nPrivacy Policy: https://gameboxwatch.com/wristjoy/privacy/\nTerms of Service: https://sites.google.com/view/termsofserviceforwristjoy\nSupport: i@ztyuu.com",
+      "releaseNotes": "Fixed a white screen when opening Tap Match on smaller iPhones. The controls now fit on screen. We also improved English and Simplified Chinese text on iPhone and Apple Watch.",
+      "trackViewUrl": "https://apps.apple.com/us/app/wristjoy-78-watch-games/id6749552596?uo=4",
       "formattedPrice": "Free",
       "sellerName": "太宇 左",
       "genres": [
@@ -23,10 +23,10 @@
       "subtitle": "Offline puzzles & arcade"
     },
     "ja": {
-      "trackName": "WristJoy：腕時計ゲーム76種",
-      "description": "電車を待つ間に、Apple Watchでナンプレを一問。Digital Crownを回すと盤面が最大2倍に広がり、指で動かして見たいマスを選べます。\n\nWristJoyは、Apple WatchとiPhoneで遊べる76種類のゲームを収録。通信がない場所でも、2048で数字を重ねたり、スパイダーソリティアでカードを並べたり、五目並べで次の一手を考えたりできます。\n\n腕時計で始めたチェスや2048は、途中でやめても保存した盤面から再開できます。一部のゲームはGame Centerのランキングに対応しています。\n\nVIPの定期購入または買い切りで、すべてのゲームを遊べます。\n\nアプリの表示言語は英語と簡体字中国語です。\n\nプライバシーポリシー：https://gameboxwatch.com/wristjoy/privacy/\n利用規約：https://sites.google.com/view/termsofserviceforwristjoy\nサポート：i@ztyuu.com",
-      "releaseNotes": "iPhoneとApple Watchに3つのゲームが加わりました。「Shelf Sort」では同じ品物を3つ並べて棚を整理。「Guan Dan」ではペアでカード勝負。「Twin Turrets」では同じタワーを合体させて強くします。",
-      "trackViewUrl": "https://apps.apple.com/jp/app/wristjoy-%E8%85%95%E6%99%82%E8%A8%88%E3%82%B2%E3%83%BC%E3%83%A076%E7%A8%AE/id6749552596?uo=4",
+      "trackName": "WristJoy：腕時計ゲーム78種",
+      "description": "電車を待つ間に、Apple Watchでナンプレを一問。Digital Crownを回すと盤面が最大2倍に広がり、指で動かして見たいマスを選べます。\n\nWristJoyは、Apple WatchとiPhoneで遊べる78種類のゲームを収録。通信がない場所でも、2048で数字を重ねたり、スパイダーソリティアでカードを並べたり、五目並べで次の一手を考えたりできます。\n\n腕時計で始めたチェスや2048は、途中でやめても保存した盤面から再開できます。一部のゲームはGame Centerのランキングに対応しています。\n\nVIPの定期購入または買い切りで、すべてのゲームを遊べます。\n\nアプリの表示言語は英語と簡体字中国語です。\n\nプライバシーポリシー：https://gameboxwatch.com/wristjoy/privacy/\n利用規約：https://sites.google.com/view/termsofserviceforwristjoy\nサポート：i@ztyuu.com",
+      "releaseNotes": "小さな画面のiPhoneでTap Matchを開くと画面が真っ白になる不具合を修正し、ゲーム内のテキストを改善しました。",
+      "trackViewUrl": "https://apps.apple.com/jp/app/wristjoy-%E8%85%95%E6%99%82%E8%A8%88%E3%82%B2%E3%83%BC%E3%83%A078%E7%A8%AE/id6749552596?uo=4",
       "formattedPrice": "無料",
       "sellerName": "太宇 左",
       "genres": [
@@ -41,10 +41,10 @@
       "subtitle": ""
     },
     "de": {
-      "trackName": "WristJoy: 76 Watch-Spiele",
-      "description": "Noch zwei Haltestellen? Leg eine Runde Spider-Solitär ein oder knacke deinen Rekord in Snake. Mit WristJoy hast du 76 Spiele auf der Apple Watch und dem iPhone, auch ohne Netz.\n\nBeim Schach kannst du das Brett mit der Digital Crown vergrößern. Wenn du aussteigen musst, spielst du die gespeicherte Partie später weiter.\n\nMit einem VIP-Abo oder einem einmaligen Kauf schaltest du alle Spiele frei.\n\nDie App ist auf Englisch und in vereinfachtem Chinesisch verfügbar.\n\nDatenschutz: https://gameboxwatch.com/wristjoy/privacy/\nNutzungsbedingungen: https://sites.google.com/view/termsofserviceforwristjoy\nSupport: i@ztyuu.com",
-      "releaseNotes": "Drei neue Spiele für iPhone und Apple Watch. Stell in Shelf Sort drei gleiche Gegenstände nebeneinander, spiel in Guan Dan im Zweierteam Karten und verbinde in Twin Turrets gleiche Türme.",
-      "trackViewUrl": "https://apps.apple.com/de/app/wristjoy-76-watch-spiele/id6749552596?uo=4",
+      "trackName": "WristJoy: 78 Watch-Spiele",
+      "description": "Noch zwei Haltestellen? Leg eine Runde Spider-Solitär ein oder knacke deinen Rekord in Snake. Mit WristJoy hast du 78 Spiele auf der Apple Watch und dem iPhone, auch ohne Netz.\n\nBeim Schach kannst du das Brett mit der Digital Crown vergrößern. Wenn du aussteigen musst, spielst du die gespeicherte Partie später weiter.\n\nMit einem VIP-Abo oder einem einmaligen Kauf schaltest du alle Spiele frei.\n\nDie App ist auf Englisch und in vereinfachtem Chinesisch verfügbar.\n\nDatenschutz: https://gameboxwatch.com/wristjoy/privacy/\nNutzungsbedingungen: https://sites.google.com/view/termsofserviceforwristjoy\nSupport: i@ztyuu.com",
+      "releaseNotes": "Wir haben einen Fehler behoben, der beim Start von Tap Match auf kleineren iPhones einen weißen Bildschirm verursachte, und die Spieltexte verbessert.",
+      "trackViewUrl": "https://apps.apple.com/de/app/wristjoy-78-watch-spiele/id6749552596?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "太宇 左",
       "genres": [
@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/68/80/95688036-50a1-852d-af24-baa81b107fa1/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/fa/3b/d3fa3b66-7300-a7ea-eb99-247509ea0ed4/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.36364,
   "userRatingCount": 11,
   "price": 0,
-  "fileSizeBytes": "209178624",
+  "fileSizeBytes": "215666688",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.3.0",
-  "currentVersionReleaseDate": "2026-12-15T14:16:22Z",
+  "version": "1.3.2",
+  "currentVersionReleaseDate": "2026-12-24T02:25:30Z",
   "releaseDate": "2025-08-13T07:00:00Z",
   "artistId": 1545635894,
   "artistName": "太宇 左",
@@ -409,8 +409,18 @@
       "version": "1.3.0",
       "releaseNotes": "Three new games on iPhone and Apple Watch. Line up three matching items to line up three items in Shelf Sort, play a two-on-two card game in Guan Dan, and merge matching towers in Twin Turrets.",
       "seenAt": "2026-12-15T14:16:22Z"
+    },
+    {
+      "version": "1.3.1",
+      "releaseNotes": "Play two new games on iPhone and Apple Watch. Tap to fly through hoops in Hoop Wings or match cards by color or number in Color Clash. Both games have Game Center leaderboards. We also updated Dino Run, Block Blast, One Stroke and Billiards.",
+      "seenAt": "2026-12-24T00:57:25Z"
+    },
+    {
+      "version": "1.3.2",
+      "releaseNotes": "Fixed a white screen when opening Tap Match on smaller iPhones. The controls now fit on screen. We also improved English and Simplified Chinese text on iPhone and Apple Watch.",
+      "seenAt": "2026-12-24T02:25:30Z"
     }
   ],
-  "updatedAt": "2026-12-22T13:51:56.166Z",
+  "updatedAt": "2026-12-24T13:40:12.662Z",
   "isOwnApp": false
 }

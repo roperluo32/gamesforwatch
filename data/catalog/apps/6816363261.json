@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Fishing Kitty: Watch Game",
-      "description": "Fishing Kitty is a cute cat fishing game for Apple Watch. Fish with your kitty at a tiny pond on your wrist, then flip through a pixel-art field guide on your iPhone.\n\n■ Fish on your Watch\n• Press and hold, then let go to cast\n• Wait while the float nibbles, tap when it sinks!\n• Turn the Digital Crown to keep the fish inside the green zone\n• New to fishing? A guided first catch shows you each step\n\n■ 178 fish and 40 duck dolls\n• Pond, reservoir, shallows and open sea: swipe to change spots\n• Morning, day and night each bring different scenery and fish\n• From everyday carp to shining mythic fish, the pricier the fish, the harder it fights\n• Collect 10 different duck dolls and… something special might happen?!\n\n■ Dress up and upgrade on iPhone\n• Your catches fill a page-turning pixel field guide\n• Pick rods, floats and 100 clothes, hats, shoes and glasses in the little fishing shop\n• Upgrade rods and floats at the workbench for a wider zone and a tougher line\n• The outfit you choose shows up on your Watch too\n\n■ Free to play, or go full version\n• Your first 10 catches are free. After that, you can still catch up to 5 fish a day for free\n• Buy the full version once to fish with no daily limit and remove the iPhone banner and app-open ads\n• Turn on Watch notifications to hear when today's fish are back\n\n■ Privacy\n• No account needed\n• To improve the game we send gameplay records (fishing, collection, purchase status, errors) with a random identifier. We never send your name, email, Apple ID or receipts\n• iPhone screen recording only happens if you turn it on yourself, and you can turn it off anytime\n\nFishing happens on Apple Watch. The iPhone app alone can't be used to fish.",
-      "releaseNotes": "• If the price can't load on Apple Watch, the purchase screen now shows how to buy on iPhone right away.\n• Fixed the Watch purchase screen sometimes getting stuck without a price.\n• Clearer message when purchases are restricted on your device.",
+      "description": "Catch fish on Apple Watch and dress up your cat on iPhone. You need an Apple Watch to fish.\n\nYour first cast\n• Press and hold, then release to cast. Tap when the float goes under.\n• Turn the Digital Crown to keep the fish in the catch zone.\n• Start by catching three different pond species. Time of day and casting distance change what you can catch.\n\nA different fish every day\n• Find today's fish at the pond on your watch or in Missions on iPhone. Your starter rod is enough.\n• Catch it to earn 30 bonus coins automatically, once per local day.\n• Claim check-ins in Missions. At 3, 7, 14 and 30 days, collect the Sprout Pin, Lily Boots, Dewdrop Specs and Lotus Crown. Missed days never reset your progress.\n\n178 fish species and 40 rubber ducks\n• Discover 35 species in the pond and 143 more in the Reservoir, Shallows and Open sea.\n• Earn an outfit piece for every 10 different ducks you collect.\n• Spend coins earned in the game on rods, floats, upgrades and clothes for your cat.\n\nFree pond and Full Version\n• Fish the pond as often as you like for free. Swipe to preview all four spots.\n• Fishing outside the pond requires the one-time Full Version purchase and a suitable rod. This applies even if you already own the rod.\n• Rods and coins are not included in the purchase. The Reservoir requires the Reed rod (180 coins) or better. Equipment costs coins earned by playing.\n• The Full Version removes banner and app open ads on iPhone. Optional ads for repairing broken gear remain available. Apple Watch has no ads.\n\nPrivacy\nNo separate game account is required. We process game activity, purchase status and diagnostics with random identifiers. Recording the iPhone app screen and sharing your Game Center display name in Discord news are separate opt-ins. You can turn either off in Settings.",
+      "releaseNotes": "• Fish the pond for free with no daily catch limit.\n• Start your collection with a goal of three pond species.\n• Catch the fish of the day for 30 bonus coins once a day.\n• Get four outfit pieces at 3, 7, 14 and 30 iPhone check-ins. Previous check-ins count.\n• The reservoir and both seas require the Full Version and a suitable rod. Your existing gear and purchases carry over.",
       "trackViewUrl": "https://apps.apple.com/us/app/fishing-kitty-watch-game/id6816363261?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Kyungok Koo",
@@ -19,7 +19,7 @@
         "EN",
         "KO"
       ],
-      "subtitle": "Cast, reel & collect 178 fish"
+      "subtitle": "Reel in 178 fish with your cat"
     },
     "zh": {
       "trackName": "낚시냥: 워치 낚시 게임",
@@ -40,8 +40,8 @@
     },
     "ja": {
       "trackName": "낚시냥: 워치 낚시 게임",
-      "description": "낚시냥은 Apple Watch에서 즐기는 귀여운 고양이 낚시 게임이에요. 손목 위 작은 물가에서 고양이와 함께 물고기를 낚고, 아이폰에서는 도트 그림 도감을 한 장씩 넘겨 보세요.\n\n■ 워치에서 낚시\n• 화면을 꾹 눌렀다 떼서 찌를 던져요\n• 찌가 톡톡 움직이면 기다리고, 쏙 잠기면 탭!\n• Digital Crown을 돌려 물고기를 초록 칸 안에 붙잡아요\n• 처음이라면 첫 낚시 따라하기가 하나씩 알려 줘요\n\n■ 178종의 물고기와 40종의 오리인형\n• 연못·저수지·얕은 바다·먼 바다, 화면을 옆으로 밀어 장소를 바꿔요\n• 아침·낮·밤마다 풍경도, 나오는 물고기도 달라요\n• 흔한 붕어부터 반짝이는 신화 물고기까지, 비싼 물고기일수록 사납게 버텨요\n• 서로 다른 오리인형을 10종 모을 때마다 특별한 일이 생길지도?!\n\n■ 아이폰에서 꾸미고 강화하기\n• 책장을 넘기는 도트 도감에 잡은 물고기가 차곡차곡 쌓여요\n• 작은 낚시 상점에서 낚싯대와 찌, 옷·모자·신발·안경 100가지를 골라요\n• 강화대에서 낚싯대와 찌를 강화해 더 넓은 칸, 더 질긴 줄로!\n• 고양이에게 입힌 옷은 워치에서도 그대로 보여요\n\n■ 무료로 즐기고, 정식판으로 마음껏\n• 처음 10마리는 무료예요. 그 뒤로도 하루 5마리까지 무료로 낚시할 수 있어요\n• 정식판은 한 번만 사면 돼요. 하루 제한 없이 낚시하고, 아이폰의 배너 광고와 앱을 열 때 나오는 광고가 사라져요\n• 워치 알림을 켜면 오늘치 물고기가 다시 채워질 때 알려 드려요\n\n■ 개인정보\n• 계정 없이 바로 시작해요\n• 앱 개선을 위해 임의 식별자로 게임 이용 기록(낚시·수집·구매 여부·오류)을 보내요. 이름·이메일·Apple ID·결제 영수증은 보내지 않아요\n• 아이폰 화면 기록은 직접 동의한 경우에만 하며, 언제든 끌 수 있어요\n\n낚시는 Apple Watch에서 해요. 아이폰 앱만으로는 낚시할 수 없어요.",
-      "releaseNotes": "• 워치 결제 화면에서 가격을 못 불러오면 아이폰에서 사는 방법을 바로 안내해요.\n• 워치 결제 화면이 가격 없이 멈추던 문제를 고쳤어요.\n• 구매가 제한된 기기에서는 그 이유를 알려 줘요.",
+      "description": "Apple Watch에서 낚시하고, 아이폰에서 물고기 도감을 채우고 고양이를 꾸며 보세요. 낚시는 Apple Watch가 필요해요.\n\n손목 위에서 첫 물고기 잡기\n• 꾹 눌렀다 떼서 던지고, 찌가 쏙 잠기는 순간 화면을 한 번 탭하세요.\n• Digital Crown을 돌려 물고기를 포획 칸 안에 두세요.\n• 첫 목표는 연못 물고기 3종이에요. 시간과 거리에 따라 만나는 물고기가 달라져요.\n\n오늘은 어떤 물고기일까요?\n• 워치 연못 화면과 아이폰 미션 탭에서 오늘의 물고기를 확인하세요. 기본 낚싯대로도 잡을 수 있어요.\n• 오늘의 물고기를 잡으면 하루 한 번 30코인을 자동으로 받아요.\n• 아이폰에서 출석 받기를 누르세요. 누적 3일에 새싹 핀, 7일에 연잎 장화, 14일에 물방울 안경, 30일에 수련 왕관을 받아요. 하루 쉬어도 출석 기록은 남아요.\n\n물고기 178종과 오리인형 40종\n• 연못 35종부터 시작해 저수지·얕은 바다·먼 바다에서 143종을 더 만나 보세요.\n• 서로 다른 오리인형을 10종 모을 때마다 특별한 의상을 받아요.\n• 낚시로 모은 코인으로 낚싯대와 찌를 강화하고, 상점에서 고양이의 옷과 모자 등을 골라 보세요.\n\n무료 범위와 정식판\n• 연못은 매일 횟수 제한 없이 무료예요. 화면을 옆으로 밀어 다른 장소도 미리 볼 수 있어요.\n• 저수지와 두 바다에서 낚시하려면 정식판을 한 번 구매하고 장소에 맞는 낚싯대를 장착해야 해요. 기존 낚싯대를 보유한 경우에도 정식판이 필요해요.\n• 정식판에 낚싯대와 코인은 포함되지 않아요. 저수지에는 갈대 낚싯대(180코인) 이상이 필요해요. 장비는 게임에서 얻는 코인으로 따로 마련해요.\n• 정식판은 아이폰 배너와 앱 열기 광고를 없애요. 장비 복구용 광고는 원하는 경우 볼 수 있어요. 워치에는 광고가 없어요.\n\n개인정보\n별도 게임 계정 없이 시작할 수 있어요. 무작위 식별자와 함께 게임 이용·구매 여부·오류 정보를 처리해요. 아이폰 화면 기록과 디스코드 소식에 Game Center 이름 공개는 각각 동의해야 켜지며 설정에서 끌 수 있어요.",
+      "releaseNotes": "• 연못에서 하루 한도 없이 무료로 낚시할 수 있어요.\n• 첫 물고기를 잡고 나면 연못 도감 3종부터 차근차근 목표가 생겨요.\n• 오늘의 물고기를 워치에서 잡으면 하루 한 번 30코인을 받아요.\n• 아이폰에서 출석을 누적하면 3·7·14·30일에 의상 네 가지를 받아요. 기존 출석도 반영돼요.\n• 저수지와 두 바다는 정식판과 장소에 맞는 낚싯대가 필요해요. 기존 장비와 구매 기록은 유지돼요.",
       "trackViewUrl": "https://apps.apple.com/jp/app/%EB%82%9A%EC%8B%9C%EB%83%A5-%EC%9B%8C%EC%B9%98-%EB%82%9A%EC%8B%9C-%EA%B2%8C%EC%9E%84/id6816363261?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Kyungok Koo",
@@ -57,8 +57,8 @@
     },
     "de": {
       "trackName": "낚시냥: 워치 낚시 게임",
-      "description": "낚시냥은 Apple Watch에서 즐기는 귀여운 고양이 낚시 게임이에요. 손목 위 작은 물가에서 고양이와 함께 물고기를 낚고, 아이폰에서는 도트 그림 도감을 한 장씩 넘겨 보세요.\n\n■ 워치에서 낚시\n• 화면을 꾹 눌렀다 떼서 찌를 던져요\n• 찌가 톡톡 움직이면 기다리고, 쏙 잠기면 탭!\n• Digital Crown을 돌려 물고기를 초록 칸 안에 붙잡아요\n• 처음이라면 첫 낚시 따라하기가 하나씩 알려 줘요\n\n■ 178종의 물고기와 40종의 오리인형\n• 연못·저수지·얕은 바다·먼 바다, 화면을 옆으로 밀어 장소를 바꿔요\n• 아침·낮·밤마다 풍경도, 나오는 물고기도 달라요\n• 흔한 붕어부터 반짝이는 신화 물고기까지, 비싼 물고기일수록 사납게 버텨요\n• 서로 다른 오리인형을 10종 모을 때마다 특별한 일이 생길지도?!\n\n■ 아이폰에서 꾸미고 강화하기\n• 책장을 넘기는 도트 도감에 잡은 물고기가 차곡차곡 쌓여요\n• 작은 낚시 상점에서 낚싯대와 찌, 옷·모자·신발·안경 100가지를 골라요\n• 강화대에서 낚싯대와 찌를 강화해 더 넓은 칸, 더 질긴 줄로!\n• 고양이에게 입힌 옷은 워치에서도 그대로 보여요\n\n■ 무료로 즐기고, 정식판으로 마음껏\n• 처음 10마리는 무료예요. 그 뒤로도 하루 5마리까지 무료로 낚시할 수 있어요\n• 정식판은 한 번만 사면 돼요. 하루 제한 없이 낚시하고, 아이폰의 배너 광고와 앱을 열 때 나오는 광고가 사라져요\n• 워치 알림을 켜면 오늘치 물고기가 다시 채워질 때 알려 드려요\n\n■ 개인정보\n• 계정 없이 바로 시작해요\n• 앱 개선을 위해 임의 식별자로 게임 이용 기록(낚시·수집·구매 여부·오류)을 보내요. 이름·이메일·Apple ID·결제 영수증은 보내지 않아요\n• 아이폰 화면 기록은 직접 동의한 경우에만 하며, 언제든 끌 수 있어요\n\n낚시는 Apple Watch에서 해요. 아이폰 앱만으로는 낚시할 수 없어요.",
-      "releaseNotes": "• 워치 결제 화면에서 가격을 못 불러오면 아이폰에서 사는 방법을 바로 안내해요.\n• 워치 결제 화면이 가격 없이 멈추던 문제를 고쳤어요.\n• 구매가 제한된 기기에서는 그 이유를 알려 줘요.",
+      "description": "Apple Watch에서 낚시하고, 아이폰에서 물고기 도감을 채우고 고양이를 꾸며 보세요. 낚시는 Apple Watch가 필요해요.\n\n손목 위에서 첫 물고기 잡기\n• 꾹 눌렀다 떼서 던지고, 찌가 쏙 잠기는 순간 화면을 한 번 탭하세요.\n• Digital Crown을 돌려 물고기를 포획 칸 안에 두세요.\n• 첫 목표는 연못 물고기 3종이에요. 시간과 거리에 따라 만나는 물고기가 달라져요.\n\n오늘은 어떤 물고기일까요?\n• 워치 연못 화면과 아이폰 미션 탭에서 오늘의 물고기를 확인하세요. 기본 낚싯대로도 잡을 수 있어요.\n• 오늘의 물고기를 잡으면 하루 한 번 30코인을 자동으로 받아요.\n• 아이폰에서 출석 받기를 누르세요. 누적 3일에 새싹 핀, 7일에 연잎 장화, 14일에 물방울 안경, 30일에 수련 왕관을 받아요. 하루 쉬어도 출석 기록은 남아요.\n\n물고기 178종과 오리인형 40종\n• 연못 35종부터 시작해 저수지·얕은 바다·먼 바다에서 143종을 더 만나 보세요.\n• 서로 다른 오리인형을 10종 모을 때마다 특별한 의상을 받아요.\n• 낚시로 모은 코인으로 낚싯대와 찌를 강화하고, 상점에서 고양이의 옷과 모자 등을 골라 보세요.\n\n무료 범위와 정식판\n• 연못은 매일 횟수 제한 없이 무료예요. 화면을 옆으로 밀어 다른 장소도 미리 볼 수 있어요.\n• 저수지와 두 바다에서 낚시하려면 정식판을 한 번 구매하고 장소에 맞는 낚싯대를 장착해야 해요. 기존 낚싯대를 보유한 경우에도 정식판이 필요해요.\n• 정식판에 낚싯대와 코인은 포함되지 않아요. 저수지에는 갈대 낚싯대(180코인) 이상이 필요해요. 장비는 게임에서 얻는 코인으로 따로 마련해요.\n• 정식판은 아이폰 배너와 앱 열기 광고를 없애요. 장비 복구용 광고는 원하는 경우 볼 수 있어요. 워치에는 광고가 없어요.\n\n개인정보\n별도 게임 계정 없이 시작할 수 있어요. 무작위 식별자와 함께 게임 이용·구매 여부·오류 정보를 처리해요. 아이폰 화면 기록과 디스코드 소식에 Game Center 이름 공개는 각각 동의해야 켜지며 설정에서 끌 수 있어요.",
+      "releaseNotes": "• 연못에서 하루 한도 없이 무료로 낚시할 수 있어요.\n• 첫 물고기를 잡고 나면 연못 도감 3종부터 차근차근 목표가 생겨요.\n• 오늘의 물고기를 워치에서 잡으면 하루 한 번 30코인을 받아요.\n• 아이폰에서 출석을 누적하면 3·7·14·30일에 의상 네 가지를 받아요. 기존 출석도 반영돼요.\n• 저수지와 두 바다는 정식판과 장소에 맞는 낚싯대가 필요해요. 기존 장비와 구매 기록은 유지돼요.",
       "trackViewUrl": "https://apps.apple.com/de/app/%EB%82%9A%EC%8B%9C%EB%83%A5-%EC%9B%8C%EC%B9%98-%EB%82%9A%EC%8B%9C-%EA%B2%8C%EC%9E%84/id6816363261?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Kyungok Koo",
@@ -73,15 +73,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/f2/a3/0cf2a39b-5f38-f170-69e9-64525550c7c7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/3b/8f/2b3b8f66-fc55-6792-0c34-52dc2c842642/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "33301504",
+  "fileSizeBytes": "33313792",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "1.3.3",
-  "currentVersionReleaseDate": "2026-12-22T07:11:30Z",
+  "version": "1.4.0",
+  "currentVersionReleaseDate": "2026-12-24T07:07:37Z",
   "releaseDate": "2026-10-07T07:00:00Z",
   "artistId": 6838182482,
   "artistName": "Kyungok Koo",
@@ -225,6 +225,27 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/35/21/eb352127-dd36-7804-5393-2be8234af5c1/01-pond.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/8c/2b/4e8c2bc7-1125-a5cb-102e-577109e96426/07-mission-en.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/53/c3/1453c338-e42d-bffd-2729-10a93aa3ca04/02-dressup.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/25/44/98254482-716c-a74e-b2b8-dd6d4a49ea46/03-ducks.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/1d/58/7b1d5872-04a9-b258-0b2f-446e979d1869/04-bite.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/80/19/4a80195d-8a72-3b8e-44bc-b115ab547457/05-fishdex-en.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/dd/e5/3edde5bd-0632-8e0c-8af1-de03c939ffa3/06-upgrade.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/4e/16/2e4e164c-22dd-bcbd-67cb-206df935693e/01-pond.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/fb/bd/94fbbd3e-a8d0-c08a-d3f1-1eb3c3606434/07-mission-ko.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/1c/e7/461ce72a-55ef-d679-de8c-e8eec5262389/02-dressup.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/33/54/b533548a-571e-ba69-89a3-1736e0d02867/03-ducks.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/8c/27/518c27f2-6b75-07af-f83c-c1498582ff0c/04-bite.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/fa/2e/45fa2e76-b805-42e2-1ce2-56188ab06832/05-fishdex-ko.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/b0/69/84b0695d-8844-bd2c-01d3-73bf0d392a45/06-upgrade.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/35/21/eb352127-dd36-7804-5393-2be8234af5c1/01-pond.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/8c/2b/4e8c2bc7-1125-a5cb-102e-577109e96426/07-mission-en.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/53/c3/1453c338-e42d-bffd-2729-10a93aa3ca04/02-dressup.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/25/44/98254482-716c-a74e-b2b8-dd6d4a49ea46/03-ducks.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/1d/58/7b1d5872-04a9-b258-0b2f-446e979d1869/04-bite.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/80/19/4a80195d-8a72-3b8e-44bc-b115ab547457/05-fishdex-en.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/dd/e5/3edde5bd-0632-8e0c-8af1-de03c939ffa3/06-upgrade.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/0c/85/460c8536-bc74-6ed5-82c4-2faec003a083/01-pond.png/1320x2868bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/33/a4/0c33a48a-0478-8e6e-e866-d0f61b6ea827/02-dressup.png/1320x2868bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/17/7c/9e177c40-ffed-2b41-9e03-6981ca3efb0b/03-ducks.png/1320x2868bb.png",
@@ -287,6 +308,14 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/fe/89/2afe89a4-e1cf-9b5d-a675-6d59f29002b6/store-phone-en-gear.png/320x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/e0/8b/d7e08b14-707b-6ab8-3312-18cce64dad68/01-cast.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/84/a0ae8444-a01d-1c81-7e2d-4bbda9fe1a34/02-bite.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/03/06/95030633-92d6-bc95-ec95-54755c2fc47e/03-fight.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/ab/73/c2ab7302-3c4e-8e04-24d9-b85185e976f3/04-result.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/12/90/391290bb-7780-a597-383a-55e8a6bf51a5/05-night.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/18/4f/c9184f20-701e-a076-0fb7-8feff6a32dd6/06-dex.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/f1/c0/23f1c026-4a83-c38f-a046-2239da09fee9/07-gear-en-US.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/81/87/9d8187c4-b772-2eff-d453-7b58d7db3db2/08-anvil-en-US.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/0f/ad/a50fade8-aea3-5646-a88a-252e2e0316b8/01-cast.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/75/a1/1675a148-8be0-3739-6318-b481ad8623a7/02-bite.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/d8/be/ebd8bec6-988f-fb88-64c4-47e4138955f9/03-fight.png/422x514bb.png",
@@ -371,8 +400,13 @@
       "version": "1.3.3",
       "releaseNotes": "• If the price can't load on Apple Watch, the purchase screen now shows how to buy on iPhone right away.\n• Fixed the Watch purchase screen sometimes getting stuck without a price.\n• Clearer message when purchases are restricted on your device.",
       "seenAt": "2026-12-22T07:11:30Z"
+    },
+    {
+      "version": "1.4.0",
+      "releaseNotes": "• Fish the pond for free with no daily catch limit.\n• Start your collection with a goal of three pond species.\n• Catch the fish of the day for 30 bonus coins once a day.\n• Get four outfit pieces at 3, 7, 14 and 30 iPhone check-ins. Previous check-ins count.\n• The reservoir and both seas require the Full Version and a suitable rod. Your existing gear and purchases carry over.",
+      "seenAt": "2026-12-24T07:07:37Z"
     }
   ],
-  "updatedAt": "2026-12-22T13:55:00.209Z",
+  "updatedAt": "2026-12-24T13:43:07.671Z",
   "isOwnApp": false
 }

@@ -1,14 +1,14 @@
 {
   "trackId": "6757967711",
   "bundleId": "com.labyrnt.app",
-  "slug": "labyrnt",
-  "path": "/apps/6757967711-labyrnt/",
+  "slug": "labyrinth-garden-midnight-maze",
+  "path": "/apps/6757967711-labyrinth-garden-midnight-maze/",
   "locales": {
     "en": {
-      "trackName": "Labyrnt",
-      "description": "Labyrnt is a daily maze puzzle designed as a small ritual. It is built with Apple Watch in mind, short, focused, and intentional, and carefully adapted to feel just as natural on iPhone and iPad.\n\nEach day presents a single shared maze, played one cell at a time. You only see your current position. There is no full map. Navigation is entirely swipe based, so every move is a decision made through memory, pattern, and feel.\n\nThe daily maze is designed for a quick, focused session rather than extended play. When the day ends, the challenge ends. This keeps the experience fair, meaningful, and easy to return to.\n\nEmoji-style spatial cues are always visible to support orientation and memory. When progress slows, a minimal grid indicator appears to help players re-anchor themselves without revealing the correct path or reducing the challenge.\n\nLeaderboards are tied to each daily maze and are frozen once the day ends. Only plays completed on that day affect rankings. Your personal result is always visible for comparison.\n\nPast mazes that weren’t played on the day can be completed later from the archive. Each maze is a single attempt. Once finished, the result and that day’s leaderboard remain available for reflection and comparison, without altering history.\n\n\nLabyrnt is fully playable without sound. Optional sound and haptic feedback provide tactile confirmation, especially on Apple Watch, but are never required. System accessibility settings, such as Reduce Motion, are respected automatically.\n\nLabyrnt feels most natural on Apple Watch with one handed swipe controls and subtle haptics designed for short moments on the wrist. The same daily maze adapts naturally to iPhone and iPad, offering a comfortable experience on larger screens.\n\nThe daily maze is free to play. Signing in with Apple and Game Center is optional and only used for saving archive progress, tracking personal stats, and appearing on leaderboards.\n\nOne maze. Once per day.\nA small moment of focus, then you are done.",
-      "releaseNotes": "- UI improvements to the maze completion screen\n- Scoring refinements for a smoother experience\n- Bug fixes and layout adjustments for smaller displays\n- General polish and stability improvements",
-      "trackViewUrl": "https://apps.apple.com/us/app/labyrnt/id6757967711?uo=4",
+      "trackName": "Labyrinth Garden Midnight Maze",
+      "description": "You are in a garden maze at night. Your lantern shows one spot: the one you stand on.\n\nSwipe to take a step. Remember the turns. Look for the moth, the snail, the fox tracks. Find the way out in as few steps as you can. Once you are out, you see the whole maze and the way you took.\n\nTODAY'S MAZE\nOne maze a day, the same for everyone in the world. One try. See where you stand today, this week and of all time, or only among your friends.\n\n3,000 LEVELS\nEasy, Medium and Hard, garden after garden. Collect 50 stars and the next garden opens.\n\nGARDENS TO WALK IN\nA moonlit garden, a castle keep, first snow, golden autumn and more. Some open only in their season, and some you win by playing day after day.\n\nFOR IPHONE, IPAD, MAC AND APPLE WATCH\nYour progress follows you through iCloud. You can play offline. No adverts.\n\nThe daily maze and the first levels are free. One payment opens all levels, past mazes and more gardens.\n\nIf you know this game as Labyrnt: this is version 2.",
+      "releaseNotes": "Labyrnt is now Labyrinth Garden Midnight Maze.\n\nA new look, 3,000 levels, gardens for the seasons, 100 achievements and a new leaderboard. The iPad has its own layout, the watch app is new, and there is a Mac app.\n\nThe daily maze is still free.\n\nIf you had Labyrnt before this version: thank you. The full game is open for you. Just update and walk in.",
+      "trackViewUrl": "https://apps.apple.com/us/app/labyrinth-garden-midnight-maze/id6757967711?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Erkam Gundogdu",
       "genres": [
@@ -19,7 +19,7 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": "Daily Maze for Apple Watch"
+      "subtitle": "Daily puzzle by lantern light"
     },
     "zh": {
       "trackName": "Labyrnt",
@@ -39,10 +39,10 @@
       "subtitle": ""
     },
     "ja": {
-      "trackName": "Labyrnt",
-      "description": "Labyrnt is a daily maze puzzle designed as a small ritual. It is built with Apple Watch in mind, short, focused, and intentional, and carefully adapted to feel just as natural on iPhone and iPad.\n\nEach day presents a single shared maze, played one cell at a time. You only see your current position. There is no full map. Navigation is entirely swipe based, so every move is a decision made through memory, pattern, and feel.\n\nThe daily maze is designed for a quick, focused session rather than extended play. When the day ends, the challenge ends. This keeps the experience fair, meaningful, and easy to return to.\n\nEmoji-style spatial cues are always visible to support orientation and memory. When progress slows, a minimal grid indicator appears to help players re-anchor themselves without revealing the correct path or reducing the challenge.\n\nLeaderboards are tied to each daily maze and are frozen once the day ends. Only plays completed on that day affect rankings. Your personal result is always visible for comparison.\n\nPast mazes that weren’t played on the day can be completed later from the archive. Each maze is a single attempt. Once finished, the result and that day’s leaderboard remain available for reflection and comparison, without altering history.\n\n\nLabyrnt is fully playable without sound. Optional sound and haptic feedback provide tactile confirmation, especially on Apple Watch, but are never required. System accessibility settings, such as Reduce Motion, are respected automatically.\n\nLabyrnt feels most natural on Apple Watch with one handed swipe controls and subtle haptics designed for short moments on the wrist. The same daily maze adapts naturally to iPhone and iPad, offering a comfortable experience on larger screens.\n\nThe daily maze is free to play. Signing in with Apple and Game Center is optional and only used for saving archive progress, tracking personal stats, and appearing on leaderboards.\n\nOne maze. Once per day.\nA small moment of focus, then you are done.",
-      "releaseNotes": "- UI improvements to the maze completion screen\n- Scoring refinements for a smoother experience\n- Bug fixes and layout adjustments for smaller displays\n- General polish and stability improvements",
-      "trackViewUrl": "https://apps.apple.com/jp/app/labyrnt/id6757967711?uo=4",
+      "trackName": "Labyrinth Garden Midnight Maze",
+      "description": "You are in a garden maze at night. Your lantern shows one spot: the one you stand on.\n\nSwipe to take a step. Remember the turns. Look for the moth, the snail, the fox tracks. Find the way out in as few steps as you can. Once you are out, you see the whole maze and the way you took.\n\nTODAY'S MAZE\nOne maze a day, the same for everyone in the world. One try. See where you stand today, this week and of all time, or only among your friends.\n\n3,000 LEVELS\nEasy, Medium and Hard, garden after garden. Collect 50 stars and the next garden opens.\n\nGARDENS TO WALK IN\nA moonlit garden, a castle keep, first snow, golden autumn and more. Some open only in their season, and some you win by playing day after day.\n\nFOR IPHONE, IPAD, MAC AND APPLE WATCH\nYour progress follows you through iCloud. You can play offline. No adverts.\n\nThe daily maze and the first levels are free. One payment opens all levels, past mazes and more gardens.\n\nIf you know this game as Labyrnt: this is version 2.",
+      "releaseNotes": "Labyrnt is now Labyrinth Garden Midnight Maze.\n\nA new look, 3,000 levels, gardens for the seasons, 100 achievements and a new leaderboard. The iPad has its own layout, the watch app is new, and there is a Mac app.\n\nThe daily maze is still free.\n\nIf you had Labyrnt before this version: thank you. The full game is open for you. Just update and walk in.",
+      "trackViewUrl": "https://apps.apple.com/jp/app/labyrinth-garden-midnight-maze/id6757967711?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Erkam Gundogdu",
       "genres": [
@@ -56,10 +56,10 @@
       "subtitle": ""
     },
     "de": {
-      "trackName": "Labyrnt",
-      "description": "Labyrnt is a daily maze puzzle designed as a small ritual. It is built with Apple Watch in mind, short, focused, and intentional, and carefully adapted to feel just as natural on iPhone and iPad.\n\nEach day presents a single shared maze, played one cell at a time. You only see your current position. There is no full map. Navigation is entirely swipe based, so every move is a decision made through memory, pattern, and feel.\n\nThe daily maze is designed for a quick, focused session rather than extended play. When the day ends, the challenge ends. This keeps the experience fair, meaningful, and easy to return to.\n\nEmoji-style spatial cues are always visible to support orientation and memory. When progress slows, a minimal grid indicator appears to help players re-anchor themselves without revealing the correct path or reducing the challenge.\n\nLeaderboards are tied to each daily maze and are frozen once the day ends. Only plays completed on that day affect rankings. Your personal result is always visible for comparison.\n\nPast mazes that weren’t played on the day can be completed later from the archive. Each maze is a single attempt. Once finished, the result and that day’s leaderboard remain available for reflection and comparison, without altering history.\n\n\nLabyrnt is fully playable without sound. Optional sound and haptic feedback provide tactile confirmation, especially on Apple Watch, but are never required. System accessibility settings, such as Reduce Motion, are respected automatically.\n\nLabyrnt feels most natural on Apple Watch with one handed swipe controls and subtle haptics designed for short moments on the wrist. The same daily maze adapts naturally to iPhone and iPad, offering a comfortable experience on larger screens.\n\nThe daily maze is free to play. Signing in with Apple and Game Center is optional and only used for saving archive progress, tracking personal stats, and appearing on leaderboards.\n\nOne maze. Once per day.\nA small moment of focus, then you are done.",
-      "releaseNotes": "- UI improvements to the maze completion screen\n- Scoring refinements for a smoother experience\n- Bug fixes and layout adjustments for smaller displays\n- General polish and stability improvements",
-      "trackViewUrl": "https://apps.apple.com/de/app/labyrnt/id6757967711?uo=4",
+      "trackName": "Labyrinth Garden Midnight Maze",
+      "description": "You are in a garden maze at night. Your lantern shows one spot: the one you stand on.\n\nSwipe to take a step. Remember the turns. Look for the moth, the snail, the fox tracks. Find the way out in as few steps as you can. Once you are out, you see the whole maze and the way you took.\n\nTODAY'S MAZE\nOne maze a day, the same for everyone in the world. One try. See where you stand today, this week and of all time, or only among your friends.\n\n3,000 LEVELS\nEasy, Medium and Hard, garden after garden. Collect 50 stars and the next garden opens.\n\nGARDENS TO WALK IN\nA moonlit garden, a castle keep, first snow, golden autumn and more. Some open only in their season, and some you win by playing day after day.\n\nFOR IPHONE, IPAD, MAC AND APPLE WATCH\nYour progress follows you through iCloud. You can play offline. No adverts.\n\nThe daily maze and the first levels are free. One payment opens all levels, past mazes and more gardens.\n\nIf you know this game as Labyrnt: this is version 2.",
+      "releaseNotes": "Labyrnt is now Labyrinth Garden Midnight Maze.\n\nA new look, 3,000 levels, gardens for the seasons, 100 achievements and a new leaderboard. The iPad has its own layout, the watch app is new, and there is a Mac app.\n\nThe daily maze is still free.\n\nIf you had Labyrnt before this version: thank you. The full game is open for you. Just update and walk in.",
+      "trackViewUrl": "https://apps.apple.com/de/app/labyrinth-garden-midnight-maze/id6757967711?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Erkam Gundogdu",
       "genres": [
@@ -73,20 +73,20 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/2f/62/dd2f62d4-49bf-b1f3-36c5-254a2398b653/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/8a/d2/d48ad2a7-5599-7df0-b6fa-defd222870e1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "42117120",
+  "fileSizeBytes": "96303104",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.2",
-  "currentVersionReleaseDate": "2026-02-25T03:07:29Z",
+  "version": "2.0",
+  "currentVersionReleaseDate": "2026-12-24T05:03:44Z",
   "releaseDate": "2026-02-04T08:00:00Z",
   "artistId": 1868911474,
   "artistName": "Erkam Gundogdu",
   "artistViewUrl": "https://apps.apple.com/de/developer/erkam-gundogdu/id1868911474?uo=4",
-  "sellerUrl": "https://labyrnt.com",
+  "sellerUrl": "https://labyrinth.minyq.com/",
   "isGameCenterEnabled": true,
   "supportedDevices": [
     "iPhone5s-iPhone5s",
@@ -225,6 +225,42 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/b3/6a/57b36a74-2989-aa68-4a1c-e1717049c70e/ipad-1.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/11/71/d11171f8-008c-c0c2-5e40-e9aba9b1af29/ipad-2.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/39/8b/83398b3c-1c40-3d80-c576-71eba4adbaea/ipad-3.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/be/08/c9be0895-da53-0a0f-9e76-9fc3c2c79af1/ipad-4.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/5d/30/f65d3054-ba06-a069-00fb-ecbc979311bc/ipad-5.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/1f/c1/171fc180-6114-6b19-a15f-3738a8d9b23d/ipad-6.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/17/09/6c1709d0-e60a-9fb6-18eb-95d32528a26b/iphone-1.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/bc/75/08bc756c-36fc-5ae1-622f-0956f4430059/iphone-2.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/6a/ac/216aacfa-70d2-42b6-d618-f62031781c2d/iphone-3.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/37/f5/ef37f571-02b7-ae84-c43b-785864595008/iphone-4.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/10/5b/6a105bbf-7fbd-8b58-e6dc-60e9048e3388/iphone-5.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/26/30/3a2630f7-94dd-40d4-df9b-9ca6aac1257d/iphone-6.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/2c/14/a22c14fd-c0f1-dcb2-9cd1-9193c167868c/iphone-7.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/33/e0/8133e09b-a460-f6ab-7d41-909b51d7517e/iphone-8.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/2f/47/c62f47ce-e0a4-bdbb-7b21-d907438db168/iphone-1.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/47/20/9147200c-a307-dbac-5f9b-b7625c2836b0/iphone-2.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/d7/e8/9cd7e8e5-4d52-3634-c5e2-f39e3b8ead28/iphone-3.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/f2/6a/3af26a04-2fa6-4ec5-23e0-d4138a632c6d/iphone-4.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/b0/19/4bb019b3-ebd5-6e7f-a922-6bbd5da78f43/iphone-5.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/fc/3d/34fc3dc9-768f-1151-e394-ce71f1733b9a/iphone-6.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/10/fe/3410fe56-a50c-307e-279b-145a1e34d544/iphone-7.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/43/98/68439833-4f33-1d94-a4b2-c0ad39081a75/iphone-8.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/2f/47/c62f47ce-e0a4-bdbb-7b21-d907438db168/iphone-1.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/47/20/9147200c-a307-dbac-5f9b-b7625c2836b0/iphone-2.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/d7/e8/9cd7e8e5-4d52-3634-c5e2-f39e3b8ead28/iphone-3.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/f2/6a/3af26a04-2fa6-4ec5-23e0-d4138a632c6d/iphone-4.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/b0/19/4bb019b3-ebd5-6e7f-a922-6bbd5da78f43/iphone-5.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/fc/3d/34fc3dc9-768f-1151-e394-ce71f1733b9a/iphone-6.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/10/fe/3410fe56-a50c-307e-279b-145a1e34d544/iphone-7.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/43/98/68439833-4f33-1d94-a4b2-c0ad39081a75/iphone-8.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/b3/6a/57b36a74-2989-aa68-4a1c-e1717049c70e/ipad-1.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/11/71/d11171f8-008c-c0c2-5e40-e9aba9b1af29/ipad-2.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/39/8b/83398b3c-1c40-3d80-c576-71eba4adbaea/ipad-3.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/be/08/c9be0895-da53-0a0f-9e76-9fc3c2c79af1/ipad-4.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/5d/30/f65d3054-ba06-a069-00fb-ecbc979311bc/ipad-5.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/1f/c1/171fc180-6114-6b19-a15f-3738a8d9b23d/ipad-6.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/e8/5b/a7e85bfe-dc53-b5a3-2fbf-4a17befe2071/1-fulstart.png/2064x2752bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/33/e8/4333e850-c829-a2f8-da78-1ceeaa7c3046/2-ingame.png/2064x2752bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/27/86/68278608-1864-5c9d-9757-268aae6591ad/3-hints.png/2064x2752bb.png",
@@ -249,6 +285,10 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/92/13/7a9213d2-6ba1-e012-0250-62cde93949fe/5-archive.png/360x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/94/df/d294df90-70c0-0c04-146f-cdbe3be07923/watch-1.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/0f/9f/e10f9fbe-33fe-6af0-5791-aa22383801ae/watch-2.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/c3/c2/c7c3c258-21fe-ea5f-2b70-c1b483eced70/watch-3.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/b5/cf/f6b5cfd7-57f8-3da6-8955-8873a2dbf96f/watch-4.png/416x496bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/2a/33/c72a33c6-cbba-f3e3-8d28-c0f288fcce3e/1-start.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/fb/e5/d6fbe5ed-e253-cb3f-4c51-fe109fecd595/2-swipe.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/ed/3b/a4ed3b7f-7aae-916d-b5e8-6ced987289ff/3-play.png/422x514bb.png",
@@ -271,8 +311,13 @@
       "version": "1.2",
       "releaseNotes": "- UI improvements to the maze completion screen\n- Scoring refinements for a smoother experience\n- Bug fixes and layout adjustments for smaller displays\n- General polish and stability improvements",
       "seenAt": "2026-02-25T03:07:29Z"
+    },
+    {
+      "version": "2.0",
+      "releaseNotes": "Labyrnt is now Labyrinth Garden Midnight Maze.\n\nA new look, 3,000 levels, gardens for the seasons, 100 achievements and a new leaderboard. The iPad has its own layout, the watch app is new, and there is a Mac app.\n\nThe daily maze is still free.\n\nIf you had Labyrnt before this version: thank you. The full game is open for you. Just update and walk in.",
+      "seenAt": "2026-12-24T05:03:44Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:53:59.458Z",
+  "updatedAt": "2026-12-24T14:43:49.365Z",
   "isOwnApp": false
 }

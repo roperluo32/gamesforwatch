@@ -7,7 +7,7 @@
     "en": {
       "trackName": "STAR Ace: Space Shooter",
       "description": "STAR Ace is a fast arcade space shooter for iPhone and Apple Watch. Join Cosmo, the bravest otter pilot in the galaxy, and fly his starfighter through a full story of sectors and bosses, then take on a second galaxy.\n\nFEATURES\n- Rail-shooter action made for touch: drag to fly, hold to charge and lock on up to 6 targets, release to fire homing missiles.\n- Barrel rolls, boost, bombs and elemental weapons: water, lightning, fire, ice and wind.\n- Huge bosses that lose parts as you fight them, each with its own attacks and music.\n- Varied worlds: stormy seas, asteroid belts, a 3D magma tunnel, frozen nebulae, sky fortresses and the black-hole Devourer.\n- 2D anime cutscenes and a full story with Cosmo and his squadron.\n- Missions mode to replay any stage and beat your high score.\n- Versus and Co-op for 2 to 4 pilots, online with Game Center or on the same Wi-Fi.\n- Your progress syncs through iCloud between your devices.\n\nPLAY ANYWHERE\nOn iPhone with smooth high-frame-rate 3D graphics, or right on your wrist with Apple Watch and the Digital Crown.\n\nFree to download: try the first stages for free and unlock the full game with a single one-time purchase.",
-      "releaseNotes": "Holiday update: smoother game, a fairer price screen and the Galaxy Score leaderboard on Game Center. Play 3 sectors free, then unlock the full game.",
+      "releaseNotes": "• Bosses now make you fly: line up with the weak point and keep moving, because they lock on to you.\n• Fairer final bosses.\n• On Apple Watch, dialogue now fits on screen.\n• Smoother boss entrances.\n• Full Spanish translation.",
       "trackViewUrl": "https://apps.apple.com/us/app/star-ace-space-shooter/id6821445432?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Julio Aris Serey",
@@ -32,7 +32,7 @@
     "ja": {
       "trackName": "STAR Ace: Space Shooter",
       "description": "STAR Ace is a fast arcade space shooter for iPhone and Apple Watch. Join Cosmo, the bravest otter pilot in the galaxy, and fly his starfighter through a full story of sectors and bosses, then take on a second galaxy.\n\nFEATURES\n- Rail-shooter action made for touch: drag to fly, hold to charge and lock on up to 6 targets, release to fire homing missiles.\n- Barrel rolls, boost, bombs and elemental weapons: water, lightning, fire, ice and wind.\n- Huge bosses that lose parts as you fight them, each with its own attacks and music.\n- Varied worlds: stormy seas, asteroid belts, a 3D magma tunnel, frozen nebulae, sky fortresses and the black-hole Devourer.\n- 2D anime cutscenes and a full story with Cosmo and his squadron.\n- Missions mode to replay any stage and beat your high score.\n- Versus and Co-op for 2 to 4 pilots, online with Game Center or on the same Wi-Fi.\n- Your progress syncs through iCloud between your devices.\n\nPLAY ANYWHERE\nOn iPhone with smooth high-frame-rate 3D graphics, or right on your wrist with Apple Watch and the Digital Crown.\n\nFree to download: try the first stages for free and unlock the full game with a single one-time purchase.",
-      "releaseNotes": "Holiday update: smoother game, a fairer price screen and the Galaxy Score leaderboard on Game Center. Play 3 sectors free, then unlock the full game.",
+      "releaseNotes": "• Bosses now make you fly: line up with the weak point and keep moving, because they lock on to you.\n• Fairer final bosses.\n• On Apple Watch, dialogue now fits on screen.\n• Smoother boss entrances.\n• Full Spanish translation.",
       "trackViewUrl": "https://apps.apple.com/jp/app/star-ace-space-shooter/id6821445432?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Julio Aris Serey",
@@ -57,7 +57,7 @@
     "de": {
       "trackName": "STAR Ace: Space Shooter",
       "description": "STAR Ace is a fast arcade space shooter for iPhone and Apple Watch. Join Cosmo, the bravest otter pilot in the galaxy, and fly his starfighter through a full story of sectors and bosses, then take on a second galaxy.\n\nFEATURES\n- Rail-shooter action made for touch: drag to fly, hold to charge and lock on up to 6 targets, release to fire homing missiles.\n- Barrel rolls, boost, bombs and elemental weapons: water, lightning, fire, ice and wind.\n- Huge bosses that lose parts as you fight them, each with its own attacks and music.\n- Varied worlds: stormy seas, asteroid belts, a 3D magma tunnel, frozen nebulae, sky fortresses and the black-hole Devourer.\n- 2D anime cutscenes and a full story with Cosmo and his squadron.\n- Missions mode to replay any stage and beat your high score.\n- Versus and Co-op for 2 to 4 pilots, online with Game Center or on the same Wi-Fi.\n- Your progress syncs through iCloud between your devices.\n\nPLAY ANYWHERE\nOn iPhone with smooth high-frame-rate 3D graphics, or right on your wrist with Apple Watch and the Digital Crown.\n\nFree to download: try the first stages for free and unlock the full game with a single one-time purchase.",
-      "releaseNotes": "Holiday update: smoother game, a fairer price screen and the Galaxy Score leaderboard on Game Center. Play 3 sectors free, then unlock the full game.",
+      "releaseNotes": "• Bosses now make you fly: line up with the weak point and keep moving, because they lock on to you.\n• Fairer final bosses.\n• On Apple Watch, dialogue now fits on screen.\n• Smoother boss entrances.\n• Full Spanish translation.",
       "trackViewUrl": "https://apps.apple.com/de/app/star-ace-space-shooter/id6821445432?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Julio Aris Serey",
@@ -80,15 +80,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/3c/36/463c367f-7bdb-c6a2-7e68-54e444a05613/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/92/cb/d092cb1e-1cb8-7d1c-ca80-71d48af58c66/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "149027840",
+  "fileSizeBytes": "149097472",
   "contentAdvisoryRating": "9+",
   "minimumOsVersion": "17.0",
-  "version": "1.2.10",
-  "currentVersionReleaseDate": "2026-12-07T19:09:55Z",
+  "version": "1.2.12",
+  "currentVersionReleaseDate": "2026-12-23T07:00:57Z",
   "releaseDate": "2026-10-13T07:00:00Z",
   "artistId": 6806903578,
   "artistName": "Julio Aris Serey",
@@ -232,6 +232,16 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/71/bb/b171bb0a-145a-fffc-10d6-1db48956e462/starace_iphone69_1.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/7e/cd/e57ecde6-7a91-1725-fb0f-a3cc68ff6210/starace_iphone69_2.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/e3/21/24e32191-27ca-d03f-0728-c1daa8cdccc5/starace_iphone69_3.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/a5/e1/25a5e10b-e88a-5ecb-3f68-8164735dcdbf/starace_iphone69_4.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/e1/7d/24e17da5-eef8-719f-ec61-607bbbe2f6a4/starace_iphone69_5.jpg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/71/bb/b171bb0a-145a-fffc-10d6-1db48956e462/starace_iphone69_1.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/7e/cd/e57ecde6-7a91-1725-fb0f-a3cc68ff6210/starace_iphone69_2.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/e3/21/24e32191-27ca-d03f-0728-c1daa8cdccc5/starace_iphone69_3.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/a5/e1/25a5e10b-e88a-5ecb-3f68-8164735dcdbf/starace_iphone69_4.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/e1/7d/24e17da5-eef8-719f-ec61-607bbbe2f6a4/starace_iphone69_5.jpg/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/25/8f/6f258f10-7cf4-816b-629d-f7e2d7a3f173/3_stage1.png/2556x1179bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/df/31/b1df3177-e194-562c-3b05-fac3bd77168b/5_boss_lava.png/2556x1179bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/2c/ba/342cba8a-9d04-544e-ecca-ce62b344c00f/6_boss_ice.png/2556x1179bb.png",
@@ -288,6 +298,9 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/70/6e/f3706e01-9429-dd58-65e4-811b8ff34a28/1_menu.png/320x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/8c/b1/698cb102-da38-ceee-56f0-897ca21559e7/watch_1.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/82/42/6a8242be-bb98-e188-d52a-9da1bd0cd16e/watch_2.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/cb/27/aacb279e-0bce-3dd4-3b06-62e05d326dab/watch_3.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/a1/88/03a188ff-75ca-afd0-07bf-325f6d03232c/watch_1.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/9e/c2/d29ec258-0cc2-3e0f-5521-f06b14e98477/watch_2.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/e8/a1/b5e8a1dd-0dda-fc62-a433-2b7f79535d65/watch_3.png/422x514bb.png",
@@ -388,8 +401,18 @@
       "version": "1.2.10",
       "releaseNotes": "Holiday update: smoother game, a fairer price screen and the Galaxy Score leaderboard on Game Center. Play 3 sectors free, then unlock the full game.",
       "seenAt": "2026-12-07T19:09:55Z"
+    },
+    {
+      "version": "1.2.11",
+      "releaseNotes": "New look for our App Store page and general maintenance. Same game, with 3 sectors free to start.",
+      "seenAt": "2026-12-22T15:58:57Z"
+    },
+    {
+      "version": "1.2.12",
+      "releaseNotes": "• Bosses now make you fly: line up with the weak point and keep moving, because they lock on to you.\n• Fairer final bosses.\n• On Apple Watch, dialogue now fits on screen.\n• Smoother boss entrances.\n• Full Spanish translation.",
+      "seenAt": "2026-12-23T07:00:57Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:09:42.622Z",
+  "updatedAt": "2026-12-24T13:58:58.577Z",
   "isOwnApp": false
 }

@@ -201,15 +201,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/29/03/c3290394-a7d1-ac26-b970-6078cc531c10/AppIcon_3-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/d3/d8/81d3d810-0a9f-2dbd-14bf-d4f1ba835fd9/AppIcon_3-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.32432,
   "userRatingCount": 111,
   "price": 0,
-  "fileSizeBytes": "397895680",
+  "fileSizeBytes": "397928448",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "10.2",
-  "currentVersionReleaseDate": "2026-11-29T16:46:31Z",
+  "version": "10.3",
+  "currentVersionReleaseDate": "2026-12-24T00:25:15Z",
   "releaseDate": "2014-06-05T14:05:11Z",
   "artistId": 380879676,
   "artistName": "Beijing Elinasoft Technologies Company Limited",
@@ -888,8 +888,13 @@
       "version": "10.2",
       "releaseNotes": "Stability and performance improvements",
       "seenAt": "2026-11-29T16:46:31Z"
+    },
+    {
+      "version": "10.3",
+      "releaseNotes": "Stability and performance improvements",
+      "seenAt": "2026-12-24T00:25:15Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:36:04.092Z",
+  "updatedAt": "2026-12-24T14:25:11.351Z",
   "isOwnApp": false
 }

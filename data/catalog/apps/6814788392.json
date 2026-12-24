@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Marble run - Race adventure",
-      "description": "Race rival marbles through winding tracks, branching routes and daring jumps. Pick your path, dodge obstacles and collect homing shots to send opponents flying.\n\nSteer with the Digital Crown and tap to jump. Explore eight worlds, master the shortcuts and cross the finish line first.\n\nThe first two worlds are free. Unlock six more with a one-time purchase. No subscription.",
-      "releaseNotes": "- New Mechanical Factory course with slaloms, moving presses and industrial obstacles.\n- Adjustable Digital Crown sensitivity: Low, Normal and High.\n- Reverse Crown option to choose your steering direction.\n- Improved store connectivity and purchase loading.\n- Bug fixes and improved sound settings.",
+      "description": "Take the loop for 100 points or fly down the faster ramp for 40. On four of the eight courses, you choose your route just before the split. Both paths meet at the same checkpoint.\n\nChase a high score in a 300 m sprint or race three rivals to the finish over 720 m. Collect crystals in chains to build a multiplier of up to ×5. Complete a challenge in each section to earn points and recover a jump.\n\nOn iPhone, drag sideways to steer. Tap or swipe up to jump. On Apple Watch, turn the Digital Crown to steer and tap the screen to jump.\n\nForest Crossing and Neon Highway are free in both modes. Unlock six more courses with a single purchase. No subscription. Personal bests are saved on the device you play on.",
+      "releaseNotes": "• Play on iPhone and Apple Watch with a new retro arcade look.\n• Choose a 300 m sprint or a 720 m race.\n• Go left for a loop or right for a leap on four courses.\n• Complete section challenges and chain crystals for a multiplier of up to ×5.\n• Enjoy more precise touch controls on iPhone and a clearer starting line in Forest Crossing.",
       "trackViewUrl": "https://apps.apple.com/us/app/marble-run-race-adventure/id6814788392?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Tomasz Cichon",
@@ -16,14 +16,16 @@
         "Action"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "DE",
+        "PL"
       ],
-      "subtitle": "7 worlds. One marble legend."
+      "subtitle": "8 tracks, loops and jumps"
     },
     "ja": {
       "trackName": "Marble run - Race adventure",
-      "description": "Race rival marbles through winding tracks, branching routes and daring jumps. Pick your path, dodge obstacles and collect homing shots to send opponents flying.\n\nSteer with the Digital Crown and tap to jump. Explore eight worlds, master the shortcuts and cross the finish line first.\n\nThe first two worlds are free. Unlock six more with a one-time purchase. No subscription.",
-      "releaseNotes": "- New Mechanical Factory course with slaloms, moving presses and industrial obstacles.\n- Adjustable Digital Crown sensitivity: Low, Normal and High.\n- Reverse Crown option to choose your steering direction.\n- Improved store connectivity and purchase loading.\n- Bug fixes and improved sound settings.",
+      "description": "Take the loop for 100 points or fly down the faster ramp for 40. On four of the eight courses, you choose your route just before the split. Both paths meet at the same checkpoint.\n\nChase a high score in a 300 m sprint or race three rivals to the finish over 720 m. Collect crystals in chains to build a multiplier of up to ×5. Complete a challenge in each section to earn points and recover a jump.\n\nOn iPhone, drag sideways to steer. Tap or swipe up to jump. On Apple Watch, turn the Digital Crown to steer and tap the screen to jump.\n\nForest Crossing and Neon Highway are free in both modes. Unlock six more courses with a single purchase. No subscription. Personal bests are saved on the device you play on.",
+      "releaseNotes": "• Play on iPhone and Apple Watch with a new retro arcade look.\n• Choose a 300 m sprint or a 720 m race.\n• Go left for a loop or right for a leap on four courses.\n• Complete section challenges and chain crystals for a multiplier of up to ×5.\n• Enjoy more precise touch controls on iPhone and a clearer starting line in Forest Crossing.",
       "trackViewUrl": "https://apps.apple.com/jp/app/marble-run-race-adventure/id6814788392?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Tomasz Cichon",
@@ -32,14 +34,16 @@
         "アクション"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "DE",
+        "PL"
       ],
       "subtitle": ""
     },
     "de": {
       "trackName": "Marble run - Race adventure",
-      "description": "Race rival marbles through winding tracks, branching routes and daring jumps. Pick your path, dodge obstacles and collect homing shots to send opponents flying.\n\nSteer with the Digital Crown and tap to jump. Explore eight worlds, master the shortcuts and cross the finish line first.\n\nThe first two worlds are free. Unlock six more with a one-time purchase. No subscription.",
-      "releaseNotes": "- New Mechanical Factory course with slaloms, moving presses and industrial obstacles.\n- Adjustable Digital Crown sensitivity: Low, Normal and High.\n- Reverse Crown option to choose your steering direction.\n- Improved store connectivity and purchase loading.\n- Bug fixes and improved sound settings.",
+      "description": "Take the loop for 100 points or fly down the faster ramp for 40. On four of the eight courses, you choose your route just before the split. Both paths meet at the same checkpoint.\n\nChase a high score in a 300 m sprint or race three rivals to the finish over 720 m. Collect crystals in chains to build a multiplier of up to ×5. Complete a challenge in each section to earn points and recover a jump.\n\nOn iPhone, drag sideways to steer. Tap or swipe up to jump. On Apple Watch, turn the Digital Crown to steer and tap the screen to jump.\n\nForest Crossing and Neon Highway are free in both modes. Unlock six more courses with a single purchase. No subscription. Personal bests are saved on the device you play on.",
+      "releaseNotes": "• Play on iPhone and Apple Watch with a new retro arcade look.\n• Choose a 300 m sprint or a 720 m race.\n• Go left for a loop or right for a leap on four courses.\n• Complete section challenges and chain crystals for a multiplier of up to ×5.\n• Enjoy more precise touch controls on iPhone and a clearer starting line in Forest Crossing.",
       "trackViewUrl": "https://apps.apple.com/de/app/marble-run-race-adventure/id6814788392?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Tomasz Cichon",
@@ -48,20 +52,22 @@
         "Action"
       ],
       "languageCodesISO2A": [
-        "EN"
+        "EN",
+        "DE",
+        "PL"
       ],
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/42/d5/ec42d576-4f51-d080-def5-0a817159ff8b/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/70/63/0970630b-2295-7856-d60d-5c9f0b9e9f13/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "6240256",
+  "fileSizeBytes": "21750784",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "1.1.0",
-  "currentVersionReleaseDate": "2026-10-27T18:39:54Z",
+  "version": "1.2.0",
+  "currentVersionReleaseDate": "2026-12-23T21:14:30Z",
   "releaseDate": "2026-10-02T07:00:00Z",
   "artistId": 1855048058,
   "artistName": "Tomasz Cichon",
@@ -205,6 +211,21 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/20/b7/7920b756-ca45-89cb-f1be-d4fae9cd9aa9/01-hero.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/14/a5/cc14a5a4-40f8-d5c5-8989-552c9bb09063/02-loop.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/03/e4/aa03e498-7a37-9aa8-044b-06d04ba72b79/03-sprint.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/32/25/18322519-d549-a61a-71d5-111b286e83b5/04-junction.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/68/0e/bb680e43-c7cd-465e-64cd-e5a13ea89b9a/05-courses.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/b2/7f/cfb27fde-ceea-0c8b-8a1b-7614de2a163c/01-hero.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/d5/93/51d59347-a8e3-315b-5238-8944d894aa9b/02-loop.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/36/6c/f6366c3b-da5a-9bbe-9417-48b821f2f027/03-sprint.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/94/84/b094842d-a98a-d25f-8925-d4db54001a0e/04-junction.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/92/ec/f092ecf8-f4fe-6501-de23-0f5e2b5eb00e/05-courses.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/b2/7f/cfb27fde-ceea-0c8b-8a1b-7614de2a163c/01-hero.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/d5/93/51d59347-a8e3-315b-5238-8944d894aa9b/02-loop.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/36/6c/f6366c3b-da5a-9bbe-9417-48b821f2f027/03-sprint.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/94/84/b094842d-a98a-d25f-8925-d4db54001a0e/04-junction.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/92/ec/f092ecf8-f4fe-6501-de23-0f5e2b5eb00e/05-courses.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/de/1d/15de1dcb-99f9-a670-5ece-0a5123e51b3c/03-choose-your-route.png/1242x2688bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/32/ad/e332ad30-abdb-68aa-aa34-6b85a64e1915/01-home.png/1242x2688bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/4e/a3/e94ea363-812e-65f9-2f4f-099dbdb3713a/04-loop-leap-fly.png/1242x2688bb.png",
@@ -217,6 +238,11 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/a9/a9/b0a9a98e-cfcd-a40a-2583-b32ee887671c/05-neon-race.png/320x480bb.jpg"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/40/ff/4440ffb9-a37a-8261-d0ff-65ae489a4361/01-hero.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/de/3f/aade3f1d-7c3a-e046-22de-c786c36df78c/02-loop.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/67/c0/9367c020-3891-8740-32ea-c6ded7707523/03-sprint.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/d2/1a/98d21a7a-35a9-c7ef-6c6d-36eb58316b08/04-junction.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/e2/54/22e25463-37c6-55b5-4713-47e655e9c3ed/05-courses.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/dd/f9/3bddf97e-ae77-e067-0729-2dbc2724a11c/03-choose-your-route.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/2d/54/c12d54fe-2bb0-5d15-b697-486f89352f86/05-neon-race.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/9c/2b/c59c2b59-50d6-4881-1488-96cf1924081f/02-race-to-win.png/422x514bb.png",
@@ -238,8 +264,13 @@
       "version": "1.1.0",
       "releaseNotes": "- New Mechanical Factory course with slaloms, moving presses and industrial obstacles.\n- Adjustable Digital Crown sensitivity: Low, Normal and High.\n- Reverse Crown option to choose your steering direction.\n- Improved store connectivity and purchase loading.\n- Bug fixes and improved sound settings.",
       "seenAt": "2026-10-27T18:39:54Z"
+    },
+    {
+      "version": "1.2.0",
+      "releaseNotes": "• Play on iPhone and Apple Watch with a new retro arcade look.\n• Choose a 300 m sprint or a 720 m race.\n• Go left for a loop or right for a leap on four courses.\n• Complete section challenges and chain crystals for a multiplier of up to ×5.\n• Enjoy more precise touch controls on iPhone and a clearer starting line in Forest Crossing.",
+      "seenAt": "2026-12-23T21:14:30Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:13:44.826Z",
+  "updatedAt": "2026-12-24T14:03:03.299Z",
   "isOwnApp": false
 }

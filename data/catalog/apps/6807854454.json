@@ -69,15 +69,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/2c/05/232c0545-5aa1-b07c-85a4-449ffe8257a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/28/60/0d286018-3965-2c85-8fc8-0a4204bcef19/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "60935168",
+  "fileSizeBytes": "60967936",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "2.9",
-  "currentVersionReleaseDate": "2026-12-21T20:25:09Z",
+  "version": "3.0",
+  "currentVersionReleaseDate": "2026-12-23T08:44:03Z",
   "releaseDate": "2026-12-03T08:00:00Z",
   "artistId": 6807404786,
   "artistName": "Ningyue",
@@ -477,8 +477,13 @@
       "version": "2.9",
       "releaseNotes": "Meet Christmas Tree, a festive rotating-ring challenge for Apple Watch!\nIntroducing Prison Break, a new climbing mini-game for Apple Watch! Tap to jump between walls, dodge obstacles, and beat your best height. Collect gold keys, then tap the key icon to spend 3 keys on a 300-meter elevator ride. Includes a first-use guide and pause controls. Walls stay intact for the first 1,000 meters, giving you time to master your climb.\nAdded Game Center leaderboards to Christmas Gifts, featuring daily, weekly, and all-time rankings.\nSign in to Game Center and complete a 60-second challenge to automatically submit your score and check your rank.\nRefined the Christmas Gifts screen on Apple Watch with compact controls and clearer spacing between the cover and Play button.",
       "seenAt": "2026-12-21T20:25:09Z"
+    },
+    {
+      "version": "3.0",
+      "releaseNotes": "Meet Christmas Tree, a festive rotating-ring challenge for Apple Watch!\nIntroducing Prison Break, a new climbing mini-game for Apple Watch! Tap to jump between walls, dodge obstacles, and beat your best height. Collect gold keys, then tap the key icon to spend 3 keys on a 300-meter elevator ride. Includes a first-use guide and pause controls. Walls stay intact for the first 1,000 meters, giving you time to master your climb.\nAdded Game Center leaderboards to Christmas Gifts, featuring daily, weekly, and all-time rankings.\nSign in to Game Center and complete a 60-second challenge to automatically submit your score and check your rank.\nRefined the Christmas Gifts screen on Apple Watch with compact controls and clearer spacing between the cover and Play button.",
+      "seenAt": "2026-12-23T08:44:03Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:02:40.154Z",
+  "updatedAt": "2026-12-24T13:51:53.514Z",
   "isOwnApp": false
 }

@@ -1,0 +1,348 @@
+{
+  "trackId": "6787472388",
+  "bundleId": "com.jancordes.ChessPhone",
+  "slug": "chess-call",
+  "path": "/apps/6787472388-chess-call/",
+  "locales": {
+    "en": {
+      "trackName": "Chess Call",
+      "description": "ChessCall is the easy way to play chess with the people you already know. It works like a chat app: pick a contact, send them a link, and once they join you play a real game of chess while messaging back and forth with text and voice.\n\nCHALLENGE YOUR CONTACTS\nStart a chat with anyone in your contacts and challenge them to chess. They tap your invite link and you're playing, no usernames, no sign-ups, just your Apple devices and iCloud.\n\nA REAL GAME, WITH A CLOCK\nFull chess rules, castling, en passant, promotion, check and checkmate, plus a proper chess clock. Choose 3, 5, or 10 minutes, or play with no clock at all.\n\nCHAT WHILE YOU PLAY\nSend text and voice messages right inside the game. Voice notes can play automatically so you never miss a word, and you can turn that off whenever you like.\n\nYOUR PRIVATE RIVALRIES\nThere's no global leaderboard. Instead, ChessCall quietly keeps the head-to-head score between you and each contact, so you always know who's ahead.\n\nPRACTICE ANY TIME\nNo one around to play? Practice offline against the built-in opponent and set the strength anywhere from beginner to expert.\n\nON YOUR WRIST\nChessCall runs on Apple Watch too. Play a full practice game right on the watch, no iPhone needed. And when it is your move in a real game, the watch shows the board so you can answer from your wrist.\n\nWORKS EVERYWHERE\nA universal app for iPhone, iPad, Mac, and Apple Watch. Your games sync through your own iCloud.\n\nPRIVATE BY DESIGN\nChessCall has no servers of its own. Your games and messages live in your iCloud and are shared only with the people you play. No ads, no tracking, no analytics.\n\nRequires an iCloud account. Playing with others requires each player to have ChessCall and be signed into iCloud.",
+      "releaseNotes": "ChessCall now speaks Hindi. A new Language option in the menu switches between Hindi and English instantly.\n• On Apple Watch you can now delete games nobody plays any more, and decline invitations: swipe left on them in the Games list.\n• Your own contact card no longer shows up as an opponent, so an invite can't accidentally go to yourself.\n• The watch Games list opens faster.\n• The Connection Check is gone. If something doesn't work, use Send Bug Report.",
+      "trackViewUrl": "https://apps.apple.com/us/app/chess-call/id6787472388?uo=4",
+      "formattedPrice": "Free",
+      "sellerName": "Jan Cordes",
+      "genres": [
+        "Games",
+        "Board",
+        "Strategy"
+      ],
+      "languageCodesISO2A": [
+        "EN",
+        "HI"
+      ],
+      "subtitle": "Chess messenger and phone"
+    },
+    "ja": {
+      "trackName": "Chess Call",
+      "description": "ChessCall is the easy way to play chess with the people you already know. It works like a chat app: pick a contact, send them a link, and once they join you play a real game of chess while messaging back and forth with text and voice.\n\nCHALLENGE YOUR CONTACTS\nStart a chat with anyone in your contacts and challenge them to chess. They tap your invite link and you're playing, no usernames, no sign-ups, just your Apple devices and iCloud.\n\nA REAL GAME, WITH A CLOCK\nFull chess rules, castling, en passant, promotion, check and checkmate, plus a proper chess clock. Choose 3, 5, or 10 minutes, or play with no clock at all.\n\nCHAT WHILE YOU PLAY\nSend text and voice messages right inside the game. Voice notes can play automatically so you never miss a word, and you can turn that off whenever you like.\n\nYOUR PRIVATE RIVALRIES\nThere's no global leaderboard. Instead, ChessCall quietly keeps the head-to-head score between you and each contact, so you always know who's ahead.\n\nPRACTICE ANY TIME\nNo one around to play? Practice offline against the built-in opponent and set the strength anywhere from beginner to expert.\n\nON YOUR WRIST\nChessCall runs on Apple Watch too. Play a full multiplayer or practice game right on the watch, no iPhone needed. And when it is your move in a real game, the watch shows the board so you can answer from your wrist with or without the iphone near by.\n\nWORKS EVERYWHERE\nA universal app for iPhone, iPad, Mac, and Apple Watch. Your games sync through your own iCloud.\n\nPRIVATE BY DESIGN\nChessCall has no servers of its own. Your games and messages live in your iCloud and are shared only with the people you play. No ads, no tracking, no analytics.\n\nRequires an iCloud account. Playing with others requires each player to have ChessCall and be signed into iCloud.",
+      "releaseNotes": "Chats and old games can be deleted with a swipe on apple watch, now. Bug fixes.",
+      "trackViewUrl": "https://apps.apple.com/jp/app/chess-call/id6787472388?uo=4",
+      "formattedPrice": "無料",
+      "sellerName": "Jan Cordes",
+      "genres": [
+        "ゲーム",
+        "ボード",
+        "ストラテジー"
+      ],
+      "languageCodesISO2A": [
+        "EN",
+        "HI"
+      ],
+      "subtitle": ""
+    },
+    "de": {
+      "trackName": "Chess Call",
+      "description": "ChessCall is the easy way to play chess with the people you already know. It works like a chat app: pick a contact, send them a link, and once they join you play a real game of chess while messaging back and forth with text and voice.\n\nCHALLENGE YOUR CONTACTS\nStart a chat with anyone in your contacts and challenge them to chess. They tap your invite link and you're playing, no usernames, no sign-ups, just your Apple devices and iCloud.\n\nA REAL GAME, WITH A CLOCK\nFull chess rules, castling, en passant, promotion, check and checkmate, plus a proper chess clock. Choose 3, 5, or 10 minutes, or play with no clock at all.\n\nCHAT WHILE YOU PLAY\nSend text and voice messages right inside the game. Voice notes can play automatically so you never miss a word, and you can turn that off whenever you like.\n\nYOUR PRIVATE RIVALRIES\nThere's no global leaderboard. Instead, ChessCall quietly keeps the head-to-head score between you and each contact, so you always know who's ahead.\n\nPRACTICE ANY TIME\nNo one around to play? Practice offline against the built-in opponent and set the strength anywhere from beginner to expert.\n\nON YOUR WRIST\nChessCall runs on Apple Watch too. Play a full multiplayer or practice game right on the watch, no iPhone needed. And when it is your move in a real game, the watch shows the board so you can answer from your wrist with or without the iphone near by.\n\nWORKS EVERYWHERE\nA universal app for iPhone, iPad, Mac, and Apple Watch. Your games sync through your own iCloud.\n\nPRIVATE BY DESIGN\nChessCall has no servers of its own. Your games and messages live in your iCloud and are shared only with the people you play. No ads, no tracking, no analytics.\n\nRequires an iCloud account. Playing with others requires each player to have ChessCall and be signed into iCloud.",
+      "releaseNotes": "Chats and old games can be deleted with a swipe on apple watch, now. Bug fixes.",
+      "trackViewUrl": "https://apps.apple.com/de/app/chess-call/id6787472388?uo=4",
+      "formattedPrice": "Gratis",
+      "sellerName": "Jan Cordes",
+      "genres": [
+        "Spiele",
+        "Brettspiele",
+        "Strategie"
+      ],
+      "languageCodesISO2A": [
+        "EN",
+        "HI"
+      ],
+      "subtitle": ""
+    }
+  },
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/85/c7/1c85c706-9381-03e0-d457-bb591583217e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "averageUserRating": 5,
+  "userRatingCount": 4,
+  "price": 0,
+  "fileSizeBytes": "11191296",
+  "contentAdvisoryRating": "4+",
+  "minimumOsVersion": "17.0",
+  "version": "1.2.15",
+  "currentVersionReleaseDate": "2026-12-19T07:29:58Z",
+  "releaseDate": "2026-07-20T07:00:00Z",
+  "artistId": 6784176262,
+  "artistName": "Jan Cordes",
+  "artistViewUrl": "https://apps.apple.com/de/developer/jan-cordes/id6784176262?uo=4",
+  "sellerUrl": "https://joscp1.github.io/chesscall-site/",
+  "isGameCenterEnabled": false,
+  "supportedDevices": [
+    "MacDesktop-MacDesktop",
+    "iPhone5s-iPhone5s",
+    "iPadAir-iPadAir",
+    "iPadAirCellular-iPadAirCellular",
+    "iPadMiniRetina-iPadMiniRetina",
+    "iPadMiniRetinaCellular-iPadMiniRetinaCellular",
+    "iPhone6-iPhone6",
+    "iPhone6Plus-iPhone6Plus",
+    "iPadAir2-iPadAir2",
+    "iPadAir2Cellular-iPadAir2Cellular",
+    "iPadMini3-iPadMini3",
+    "iPadMini3Cellular-iPadMini3Cellular",
+    "iPodTouchSixthGen-iPodTouchSixthGen",
+    "iPhone6s-iPhone6s",
+    "iPhone6sPlus-iPhone6sPlus",
+    "iPadMini4-iPadMini4",
+    "iPadMini4Cellular-iPadMini4Cellular",
+    "iPadPro-iPadPro",
+    "iPadProCellular-iPadProCellular",
+    "iPadPro97-iPadPro97",
+    "iPadPro97Cellular-iPadPro97Cellular",
+    "iPhoneSE-iPhoneSE",
+    "iPhone7-iPhone7",
+    "iPhone7Plus-iPhone7Plus",
+    "iPad611-iPad611",
+    "iPad612-iPad612",
+    "iPad71-iPad71",
+    "iPad72-iPad72",
+    "iPad73-iPad73",
+    "iPad74-iPad74",
+    "iPhone8-iPhone8",
+    "iPhone8Plus-iPhone8Plus",
+    "iPhoneX-iPhoneX",
+    "iPad75-iPad75",
+    "iPad76-iPad76",
+    "iPhoneXS-iPhoneXS",
+    "iPhoneXSMax-iPhoneXSMax",
+    "iPhoneXR-iPhoneXR",
+    "iPad812-iPad812",
+    "iPad834-iPad834",
+    "iPad856-iPad856",
+    "iPad878-iPad878",
+    "Watch4-Watch4",
+    "iPadMini5-iPadMini5",
+    "iPadMini5Cellular-iPadMini5Cellular",
+    "iPadAir3-iPadAir3",
+    "iPadAir3Cellular-iPadAir3Cellular",
+    "iPodTouchSeventhGen-iPodTouchSeventhGen",
+    "iPhone11-iPhone11",
+    "iPhone11Pro-iPhone11Pro",
+    "iPadSeventhGen-iPadSeventhGen",
+    "iPadSeventhGenCellular-iPadSeventhGenCellular",
+    "iPhone11ProMax-iPhone11ProMax",
+    "iPhoneSESecondGen-iPhoneSESecondGen",
+    "iPadProSecondGen-iPadProSecondGen",
+    "iPadProSecondGenCellular-iPadProSecondGenCellular",
+    "iPadProFourthGen-iPadProFourthGen",
+    "iPadProFourthGenCellular-iPadProFourthGenCellular",
+    "iPhone12Mini-iPhone12Mini",
+    "iPhone12-iPhone12",
+    "iPhone12Pro-iPhone12Pro",
+    "iPhone12ProMax-iPhone12ProMax",
+    "iPadAir4-iPadAir4",
+    "iPadAir4Cellular-iPadAir4Cellular",
+    "iPadEighthGen-iPadEighthGen",
+    "iPadEighthGenCellular-iPadEighthGenCellular",
+    "iPadProThirdGen-iPadProThirdGen",
+    "iPadProThirdGenCellular-iPadProThirdGenCellular",
+    "iPadProFifthGen-iPadProFifthGen",
+    "iPadProFifthGenCellular-iPadProFifthGenCellular",
+    "iPhone13Pro-iPhone13Pro",
+    "iPhone13ProMax-iPhone13ProMax",
+    "iPhone13Mini-iPhone13Mini",
+    "iPhone13-iPhone13",
+    "iPadMiniSixthGen-iPadMiniSixthGen",
+    "iPadMiniSixthGenCellular-iPadMiniSixthGenCellular",
+    "iPadNinthGen-iPadNinthGen",
+    "iPadNinthGenCellular-iPadNinthGenCellular",
+    "iPhoneSEThirdGen-iPhoneSEThirdGen",
+    "iPadAirFifthGen-iPadAirFifthGen",
+    "iPadAirFifthGenCellular-iPadAirFifthGenCellular",
+    "iPhone14-iPhone14",
+    "iPhone14Plus-iPhone14Plus",
+    "iPhone14Pro-iPhone14Pro",
+    "iPhone14ProMax-iPhone14ProMax",
+    "iPadTenthGen-iPadTenthGen",
+    "iPadTenthGenCellular-iPadTenthGenCellular",
+    "iPadPro11FourthGen-iPadPro11FourthGen",
+    "iPadPro11FourthGenCellular-iPadPro11FourthGenCellular",
+    "iPadProSixthGen-iPadProSixthGen",
+    "iPadProSixthGenCellular-iPadProSixthGenCellular",
+    "iPhone15-iPhone15",
+    "iPhone15Plus-iPhone15Plus",
+    "iPhone15Pro-iPhone15Pro",
+    "iPhone15ProMax-iPhone15ProMax",
+    "iPadAir11M2-iPadAir11M2",
+    "iPadAir11M2Cellular-iPadAir11M2Cellular",
+    "iPadAir13M2-iPadAir13M2",
+    "iPadAir13M2Cellular-iPadAir13M2Cellular",
+    "iPadPro11M4-iPadPro11M4",
+    "iPadPro11M4Cellular-iPadPro11M4Cellular",
+    "iPadPro13M4-iPadPro13M4",
+    "iPadPro13M4Cellular-iPadPro13M4Cellular",
+    "iPhone16-iPhone16",
+    "iPhone16Plus-iPhone16Plus",
+    "iPhone16Pro-iPhone16Pro",
+    "iPhone16ProMax-iPhone16ProMax",
+    "iPadMiniA17Pro-iPadMiniA17Pro",
+    "iPadMiniA17ProCellular-iPadMiniA17ProCellular",
+    "iPhone16e-iPhone16e",
+    "iPadA16-iPadA16",
+    "iPadA16Cellular-iPadA16Cellular",
+    "iPadAir11M3-iPadAir11M3",
+    "iPadAir11M3Cellular-iPadAir11M3Cellular",
+    "iPadAir13M3-iPadAir13M3",
+    "iPadAir13M3Cellular-iPadAir13M3Cellular",
+    "iPhone17Pro-iPhone17Pro",
+    "iPhone17ProMax-iPhone17ProMax",
+    "iPhone17-iPhone17",
+    "iPhoneAir-iPhoneAir",
+    "iPadPro11M5-iPadPro11M5",
+    "iPadPro11M5Cellular-iPadPro11M5Cellular",
+    "iPadPro13M5-iPadPro13M5",
+    "iPadPro13M5Cellular-iPadPro13M5Cellular",
+    "iPhone17e-iPhone17e",
+    "iPadAir11M4-iPadAir11M4",
+    "iPadAir11M4Cellular-iPadAir11M4Cellular",
+    "iPadAir13M4-iPadAir13M4",
+    "iPadAir13M4Cellular-iPadAir13M4Cellular",
+    "iPhone18Pro-iPhone18Pro",
+    "iPhone18ProMax-iPhone18ProMax",
+    "iPhoneDuo-iPhoneDuo",
+    "iPadMiniA20Pro-iPadMiniA20Pro",
+    "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
+  ],
+  "hasWatch": true,
+  "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/66/8a/4d668a12-9c5e-d6b4-2615-0fb131fd8320/ipad13_practice.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/9f/55/a19f5584-0a9d-3d80-2a1a-959d86dd120e/ipad13_chatlist.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/95/59/8595593e-13cc-5280-14b5-c8547147cfbb/ipad13_game.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/88/8c/92888cab-844c-b513-0cf4-864da6714d9b/iphone_6.9.jpeg/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/f0/4b/07f04b99-910f-4b0f-6a03-c0e42fa6b98a/iphone69_game.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/44/10/8c4410d8-2711-2e6b-b653-933efd9f7677/iphone69_chatlist.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/d9/c2/bbd9c275-fe6c-6ad3-1212-c7e62e31c3e6/iphone69_practice.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/88/8c/92888cab-844c-b513-0cf4-864da6714d9b/iphone_6.9.jpeg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/f0/4b/07f04b99-910f-4b0f-6a03-c0e42fa6b98a/iphone69_game.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/44/10/8c4410d8-2711-2e6b-b653-933efd9f7677/iphone69_chatlist.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/d9/c2/bbd9c275-fe6c-6ad3-1212-c7e62e31c3e6/iphone69_practice.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/66/8a/4d668a12-9c5e-d6b4-2615-0fb131fd8320/ipad13_practice.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/9f/55/a19f5584-0a9d-3d80-2a1a-959d86dd120e/ipad13_chatlist.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/95/59/8595593e-13cc-5280-14b5-c8547147cfbb/ipad13_game.png/360x480bb.jpg"
+  ],
+  "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/24/16/9d2416ea-7bdb-4592-5be0-4bf10e374a56/watch_practice.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/be/99/1dbe99ce-bcaf-3c37-0752-20a3548b8db6/watch_home.png/416x496bb.png"
+  ],
+  "versionHistory": [
+    {
+      "version": "1.0",
+      "releaseNotes": "",
+      "seenAt": "2026-07-20T16:17:07Z"
+    },
+    {
+      "version": "1.1",
+      "releaseNotes": "ChessCall now runs natively on Apple Vision Pro, with its own spatial app icon.\n\nAlso new in this update:\n• A live win-probability bar during your games, updated as the position changes\n• Bigger, bolder pieces and a captured-pieces tray showing who's ahead on material\n• Smoother board updates and a handful of other under-the-hood fixes\n\nUpdate now for the best ChessCall yet.",
+      "seenAt": "2026-07-21T22:13:56Z"
+    },
+    {
+      "version": "1.1.1",
+      "releaseNotes": "ChessCall now runs natively on Apple Vision Pro, with its own spatial app icon.\nThis build contains many bug fixes.\n\nAlso new in this update:\n• A live win-probability bar during your games, updated as the position changes\n• Bigger, bolder pieces and a captured-pieces tray showing who's ahead on material\n• Smoother board updates and a handful of other under-the-hood fixes\n\nUpdate now for the best ChessCall yet.",
+      "seenAt": "2026-07-22T17:01:31Z"
+    },
+    {
+      "version": "1.1.2",
+      "releaseNotes": "Added history, analysis function  and solved bugs.",
+      "seenAt": "2026-07-23T21:03:17Z"
+    },
+    {
+      "version": "1.1.3",
+      "releaseNotes": "Bug fixes",
+      "seenAt": "2026-08-18T21:13:29Z"
+    },
+    {
+      "version": "1.1.5",
+      "releaseNotes": "Bug fixes",
+      "seenAt": "2026-08-20T21:21:38Z"
+    },
+    {
+      "version": "1.2.0",
+      "releaseNotes": "Apple watch version works now completely independent from phone.",
+      "seenAt": "2026-08-27T11:59:18Z"
+    },
+    {
+      "version": "1.2.1",
+      "releaseNotes": "Bugfixes for game control on watch.",
+      "seenAt": "2026-08-28T21:14:11Z"
+    },
+    {
+      "version": "1.2.2",
+      "releaseNotes": "Bug fixes to initiate game from Watch.",
+      "seenAt": "2026-08-29T23:52:43Z"
+    },
+    {
+      "version": "1.2.3",
+      "releaseNotes": "Bug fixes.",
+      "seenAt": "2026-09-01T13:50:08Z"
+    },
+    {
+      "version": "1.2.4",
+      "releaseNotes": "Bug fixes.",
+      "seenAt": "2026-09-03T20:48:03Z"
+    },
+    {
+      "version": "1.2.5",
+      "releaseNotes": "Bug fixes for watch os",
+      "seenAt": "2026-09-07T21:27:47Z"
+    },
+    {
+      "version": "1.2.6",
+      "releaseNotes": "WatchOs version is no longer beta.",
+      "seenAt": "2026-09-09T21:14:19Z"
+    },
+    {
+      "version": "1.2.7",
+      "releaseNotes": "Bug fixes for watch os.",
+      "seenAt": "2026-09-12T00:00:48Z"
+    },
+    {
+      "version": "1.2.8",
+      "releaseNotes": "Bug fixes.",
+      "seenAt": "2026-09-16T23:37:25Z"
+    },
+    {
+      "version": "1.2.9",
+      "releaseNotes": "Bug fixes.",
+      "seenAt": "2026-09-18T22:59:14Z"
+    },
+    {
+      "version": "1.2.10",
+      "releaseNotes": "Bug fixes.",
+      "seenAt": "2026-09-19T14:30:10Z"
+    },
+    {
+      "version": "1.2.11",
+      "releaseNotes": "Bug fixes.",
+      "seenAt": "2026-09-20T18:33:26Z"
+    },
+    {
+      "version": "1.1.12",
+      "releaseNotes": "Bug fixes.",
+      "seenAt": "2026-09-25T02:24:47Z"
+    },
+    {
+      "version": "1.1.13",
+      "releaseNotes": "Bug fixes.",
+      "seenAt": "2026-09-29T18:05:35Z"
+    },
+    {
+      "version": "1.1.14",
+      "releaseNotes": "Now available on all apple devices, incl TV, vision Pro Watch and Phone",
+      "seenAt": "2026-10-10T14:30:19Z"
+    },
+    {
+      "version": "1.2.15",
+      "releaseNotes": " ChessCall now speaks Hindi. A new Language option in the menu switches between Hindi and English instantly.\n• On Apple Watch you can now delete games nobody plays any more, and decline invitations: swipe left on them in the Games list.\n• Your own contact card no longer shows up as an opponent, so an invite can't accidentally go to yourself.\n• The watch Games list opens faster.\n• The Connection Check is gone. If something doesn't work, use Send Bug Report.",
+      "seenAt": "2026-12-19T07:29:58Z"
+    }
+  ],
+  "updatedAt": "2026-12-24T14:17:50.230Z",
+  "isOwnApp": false
+}

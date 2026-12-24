@@ -1,14 +1,14 @@
 {
   "trackId": "6800626046",
   "bundleId": "com.fed-republic.labyrinth",
-  "slug": "gyre-spin-ring-maze",
-  "path": "/apps/6800626046-gyre-spin-ring-maze/",
+  "slug": "spining-ring-multi-maze-gyre",
+  "path": "/apps/6800626046-spining-ring-multi-maze-gyre/",
   "locales": {
     "en": {
-      "trackName": "Gyre: Spin Ring Maze",
+      "trackName": "Spining Ring Multi Maze: Gyre",
       "description": "Six coloured rings stand between your marker and the compass in the middle. Turn the rings until the gaps line up, roll the marker through, and find the shortest way out. 99 mazes, on iPhone and Apple Watch.\n\nHOW TO PLAY\n\nSwipe anywhere on the maze to turn the selected ring. Tap a coloured thumb under the board to pick another ring. Swipe the marker up or down and it rolls along the top lane, as far as the open gaps let it.\n\nREAD THE DOTS\n\nSeveral rings can cover the same wall. The dots on the centre line show which rings still block the way. When a ring turns green, the path is open. Line up the gaps first, then move.\n\nEVERY MAZE IS FAIR\n\nNo luck, no dead ends. A solver checks every maze before it ships, so there is always a way through, and par is the fewest moves possible. Replay a level and you get the same maze, so you can learn it and beat your own best.\n\nTHREE STARS PER LEVEL\n\nFinish at or under par for three stars. One star unlocks the next maze, so you can keep going now and come back for a better route later. 99 mazes that get harder step by step, up to traps that run two rings deep.\n\nON YOUR WRIST\n\nGyre also runs on Apple Watch, no iPhone needed. Turn the rings with the Digital Crown and swipe to move the marker. Your stars sync both ways, so a maze you beat on the watch counts on the phone too. Levels 1-8 are free on the watch; one purchase unlocks the rest.\n\nMADE FOR QUIET MOMENTS\n\n- Works offline\n- No account, no sign-up\n- Light theme by day, dark theme at night\n- Pick your marker style and size, and how big the wall dots are\n- Sound, haptics and motion cues can all be turned off\n- No energy, no timers, no move limits\n\nFREE TO PLAY\n\nOn iPhone, Gyre is free with a small banner ad. One purchase removes the ad for good. The only other purchase is the watch level pack.\n\nLevel 1 is waiting. Start turning.",
-      "releaseNotes": "What's new in Gyre\n\n- 99 all-new mazes, up from 64, ordered from easiest to hardest.\n- A new kind of trap in the last section: wrong turns that lead two rings deep.\n- Cleaner boards: gaps and walls no longer crowd each other, and the inner rings have fewer gaps.\n- Stars you have earned stay on their level numbers; the mazes behind them are new.",
-      "trackViewUrl": "https://apps.apple.com/us/app/gyre-spin-ring-maze/id6800626046?uo=4",
+      "releaseNotes": "What's new in Gyre\n\n- A new app icon on iPhone and Apple Watch.\n- Performance improvements and bug fixes.",
+      "trackViewUrl": "https://apps.apple.com/us/app/spining-ring-multi-maze-gyre/id6800626046?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Viktor Slivinskyi",
       "genres": [
@@ -22,10 +22,10 @@
       "subtitle": "Circular labyrinth puzzle game"
     },
     "ja": {
-      "trackName": "Gyre: 回転リング迷路パズル",
+      "trackName": "マルチ迷路：リング回転パズル",
       "description": "6つの色付きリングが、コマと中心のコンパスを隔てている。リングを回して隙間を揃え、コマを通し、外へ出る最短ルートを見つけよう。全99迷路、iPhoneとApple Watchで。\n\n遊び方\n\n迷路のどこかをスワイプすると、選択中のリングが回る。盤の下にある色付きタブをタップすれば別のリングを選べる。コマを上下にスワイプすると、上のレーンを、開いた隙間が許すところまで転がっていく。\n\nドットを読む\n\n同じ壁を複数のリングが覆っていることがある。中心線のドットは、まだ道を塞いでいるリングを示す。リングが緑になれば道は開いている。まず隙間を揃え、それから動かそう。\n\nすべての迷路はフェア\n\n運任せも、詰みもなし。すべての迷路は公開前にソルバーで検証済み。必ず抜け道があり、パーは最少の手数だ。同じレベルをやり直せば迷路は同じ。覚えて、自分のベストを更新しよう。\n\n1レベルにつき星3つ\n\nパー以下でクリアすれば星3つ。星1つで次の迷路が開くので、先に進んで、あとでもっと良いルートを探しに戻ればいい。全99迷路。一歩ずつ難しくなり、最後はリング2つ分の深さの罠が待っている。\n\n手首の上で\n\nGyreはApple Watchでも動く。iPhoneは不要。リングはDigital Crownで回し、スワイプでコマを動かす。星はiPhoneとウォッチの間で双方向に同期されるので、ウォッチでクリアした迷路はiPhoneでもクリア扱いになる。ウォッチではレベル1〜8が無料。1回の購入で残りを解放。\n\n静かな時間のために\n\n- オフラインで遊べる\n- アカウント不要、登録不要\n- 昼はライトテーマ、夜はダークテーマ\n- コマの形とサイズ、壁のドットの大きさを選べる\n- サウンド、触覚フィードバック、モーション演出はすべてオフにできる\n- スタミナなし、タイマーなし、手数制限なし\n\n無料で遊べる\n\niPhoneではGyreは小さなバナー広告付きで無料。1回の購入で広告を永久に消せる。それ以外に販売するのはウォッチのレベルパックだけ。\n\nレベル1が待っている。回し始めよう。",
-      "releaseNotes": "Gyreの新機能\n\n- 迷路を64から99に増やし、すべて新しく作り直して、やさしい順に並べた。\n- 最後のセクションに新しい罠：リング2つ分の深さまで続く偽の道。\n- 見やすい盤面：隙間と壁が詰まらなくなり、内側のリングの隙間も少なくなった。\n- 獲得した星はレベル番号ごとにそのまま残る。その中身の迷路は新しくなった。",
-      "trackViewUrl": "https://apps.apple.com/jp/app/gyre-%E5%9B%9E%E8%BB%A2%E3%83%AA%E3%83%B3%E3%82%B0%E8%BF%B7%E8%B7%AF%E3%83%91%E3%82%BA%E3%83%AB/id6800626046?uo=4",
+      "releaseNotes": "Gyreの新機能\n\n- iPhoneとApple Watchのアプリアイコンを新しくした。\n- パフォーマンスの向上と不具合の修正。",
+      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%9E%E3%83%AB%E3%83%81%E8%BF%B7%E8%B7%AF-%E3%83%AA%E3%83%B3%E3%82%B0%E5%9B%9E%E8%BB%A2%E3%83%91%E3%82%BA%E3%83%AB/id6800626046?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Viktor Slivinskyi",
       "genres": [
@@ -39,10 +39,10 @@
       "subtitle": ""
     },
     "de": {
-      "trackName": "Gyre: Ring-Labyrinth drehen",
+      "trackName": "Multi-Labyrinth: Ringe drehen",
       "description": "Sechs farbige Ringe trennen deine Figur vom Kompass in der Mitte. Drehe die Ringe, bis die Lücken übereinanderliegen, rolle die Figur hindurch und finde den kürzesten Weg nach draußen. 99 Labyrinthe, auf iPhone und Apple Watch.\n\nSO WIRD GESPIELT\n\nWische irgendwo über das Labyrinth, um den ausgewählten Ring zu drehen. Tippe auf ein farbiges Feld unter dem Spielfeld, um einen anderen Ring zu wählen. Wische die Figur nach oben oder unten - sie rollt auf der oberen Bahn so weit, wie die offenen Lücken es zulassen.\n\nLIES DIE PUNKTE\n\nMehrere Ringe können dieselbe Wand bedecken. Die Punkte auf der Mittellinie zeigen, welche Ringe den Weg noch blockieren. Wird ein Ring grün, ist der Weg frei. Erst die Lücken ausrichten, dann ziehen.\n\nJEDES LABYRINTH IST FAIR\n\nKein Glück, keine Sackgassen. Ein Solver prüft jedes Labyrinth, bevor es erscheint. Es gibt also immer einen Weg hindurch, und das Par ist die kleinstmögliche Zahl an Zügen. Spielst du ein Level erneut, bekommst du dasselbe Labyrinth - du kannst es lernen und deine Bestleistung schlagen.\n\nDREI STERNE PRO LEVEL\n\nSchaffe es auf oder unter Par für drei Sterne. Ein Stern schaltet das nächste Labyrinth frei, du kannst also jetzt weiterspielen und später für einen besseren Weg zurückkommen. 99 Labyrinthe, die Schritt für Schritt schwerer werden, bis hin zu Fallen, die zwei Ringe tief reichen.\n\nAM HANDGELENK\n\nGyre läuft auch auf der Apple Watch, ganz ohne iPhone. Drehe die Ringe mit der Digital Crown und wische, um die Figur zu bewegen. Deine Sterne werden in beide Richtungen synchronisiert: Ein Labyrinth, das du auf der Watch schaffst, zählt auch auf dem iPhone. Level 1-8 sind auf der Watch gratis; ein Kauf schaltet den Rest frei.\n\nFÜR RUHIGE MOMENTE GEMACHT\n\n- Funktioniert offline\n- Kein Konto, keine Anmeldung\n- Helles Design am Tag, dunkles Design in der Nacht\n- Wähle Form und Größe deiner Figur und die Größe der Wandpunkte\n- Sound, Haptik und Bewegungshinweise lassen sich alle abschalten\n- Keine Energie, keine Timer, keine Zuglimits\n\nKOSTENLOS SPIELEN\n\nAuf dem iPhone ist Gyre gratis mit einem kleinen Werbebanner. Ein Kauf entfernt die Werbung für immer. Der einzige weitere Kauf ist das Levelpaket für die Watch.\n\nLevel 1 wartet. Fang an zu drehen.",
-      "releaseNotes": "Neu in Gyre\n\n- 99 brandneue Labyrinthe statt 64, sortiert von leicht bis schwer.\n- Eine neue Art Falle im letzten Abschnitt: Irrwege, die zwei Ringe tief führen.\n- Aufgeräumtere Spielfelder: Lücken und Wände drängen sich nicht mehr, und die inneren Ringe haben weniger Lücken.\n- Verdiente Sterne bleiben auf ihren Levelnummern, die Labyrinthe dahinter sind neu.",
-      "trackViewUrl": "https://apps.apple.com/de/app/gyre-ring-labyrinth-drehen/id6800626046?uo=4",
+      "releaseNotes": "Neu in Gyre\n\n- Ein neues App-Symbol auf iPhone und Apple Watch.\n- Leistungsverbesserungen und Fehlerbehebungen.",
+      "trackViewUrl": "https://apps.apple.com/de/app/multi-labyrinth-ringe-drehen/id6800626046?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Viktor Slivinskyi",
       "genres": [
@@ -56,15 +56,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/98/08/83980835-e4ed-39a9-05de-b2461be2502b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/e7/30/75e73013-54a5-ca0f-e5d9-957a0021151d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "52819968",
+  "fileSizeBytes": "52217856",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.4",
-  "version": "1.2.2",
-  "currentVersionReleaseDate": "2026-10-12T12:52:33Z",
+  "version": "1.3.0",
+  "currentVersionReleaseDate": "2026-12-22T18:18:44Z",
   "releaseDate": "2026-08-25T07:00:00Z",
   "artistId": 1890474000,
   "artistName": "Viktor Slivinskyi",
@@ -257,8 +257,13 @@
       "version": "1.2.2",
       "releaseNotes": "What's new in Gyre\n\n- 99 all-new mazes, up from 64, ordered from easiest to hardest.\n- A new kind of trap in the last section: wrong turns that lead two rings deep.\n- Cleaner boards: gaps and walls no longer crowd each other, and the inner rings have fewer gaps.\n- Stars you have earned stay on their level numbers; the mazes behind them are new.",
       "seenAt": "2026-10-12T12:52:33Z"
+    },
+    {
+      "version": "1.3.0",
+      "releaseNotes": "What's new in Gyre\n\n- A new app icon on iPhone and Apple Watch.\n- Performance improvements and bug fixes.",
+      "seenAt": "2026-12-22T18:18:44Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:42:19.227Z",
+  "updatedAt": "2026-12-24T14:31:31.360Z",
   "isOwnApp": false
 }

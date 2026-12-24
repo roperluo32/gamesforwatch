@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Snappy Word Search",
       "description": "Find words and exercise your brain in this fun word search game.\n\nFind all the hidden words by linking the letters. It's a word game that's addictive and educational!\n\nHOW TO PLAY\n* Swipe the letters to make words.\n* Find all hidden words to complete the level.\n* Earn hint Gems by making words that aren't in the hidden list.\n\nFEATURES\n* 600 challenging levels.\n* Play the full swipe game on Apple Watch.\n* Includes a four letter game mode.\n* Develop your vocabulary and train your brain!\n\nEnjoy!\n- Johnno",
-      "releaseNotes": "The full swipe game is now on Apple Watch, and there are 200 new levels!\n\n• Swipe Levels on Apple Watch: swipe letters on your wrist to find the hidden words, collect bonus words and use hints.\n• 200 new levels, for 600 in total.\n• New Full Game unlock: buy once to open every level on iPhone and Apple Watch, remove ads and get 1,000 bonus gems. The first 30 levels and the 4 letter games are free, and on iPhone you can watch a video to open 5 more levels at a time.\n• Had Snappy Word before this update? You get every level on your iPhone, new ones included, at no extra cost.\n• On iPhone, watch a video for a free hint when you're out of gems, or to double your stage clear gems.\n• Two new bigger gem packs.\n• Fixed: watching a video from the main menu shop now adds your gems.\n\nThanks for playing!\nJohn",
+      "releaseNotes": "Like word games? Try Brainiversity, my brain training app with Word Wheel and 25 more games. Free to try, no ads. Find it on the App Store.\n\n• You can now reopen What's New at any time from Settings.\n\nPREVIOUSLY\n\nThe full swipe game is now on Apple Watch, and there are 200 new levels!\n\n• Swipe Levels on Apple Watch: swipe letters on your wrist to find the hidden words, collect bonus words and use hints.\n• 200 new levels, for 600 in total.\n• New Full Game unlock: buy once to open every level on iPhone and Apple Watch, remove ads and get 1,000 bonus gems. The first 30 levels and the 4 letter games are free, and on iPhone you can watch a video to open 5 more levels at a time.\n• Had Snappy Word before this update? You get every level on your iPhone, new ones included, at no extra cost.\n• On iPhone, watch a video for a free hint when you're out of gems, or to double your stage clear gems.\n• Two new bigger gem packs.\n• Fixed: watching a video from the main menu shop now adds your gems.\n• Added a link to Brainiversity\n\nThanks for playing!\nJohn",
       "trackViewUrl": "https://apps.apple.com/us/app/snappy-word-search/id1143681780?uo=4",
       "formattedPrice": "Free",
       "sellerName": "RED SPRITE STUDIOS PTY LTD",
@@ -122,15 +122,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/9e/cc/869eccaf-6e41-3d78-0690-56931a3e8c3f/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/1b/a0/4b1ba06a-1a84-7cc1-13f9-f091740f210c/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.31579,
   "userRatingCount": 19,
   "price": 0,
-  "fileSizeBytes": "31686656",
+  "fileSizeBytes": "31707136",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "2026.2",
-  "currentVersionReleaseDate": "2026-12-17T00:41:22Z",
+  "version": "2026.3",
+  "currentVersionReleaseDate": "2026-12-22T20:21:55Z",
   "releaseDate": "2016-12-10T05:26:06Z",
   "artistId": 493770851,
   "artistName": "Red Sprite Studios",
@@ -559,8 +559,13 @@
       "version": "2026.2",
       "releaseNotes": "The full swipe game is now on Apple Watch, and there are 200 new levels!\n\n• Swipe Levels on Apple Watch: swipe letters on your wrist to find the hidden words, collect bonus words and use hints.\n• 200 new levels, for 600 in total.\n• New Full Game unlock: buy once to open every level on iPhone and Apple Watch, remove ads and get 1,000 bonus gems. The first 30 levels and the 4 letter games are free, and on iPhone you can watch a video to open 5 more levels at a time.\n• Had Snappy Word before this update? You get every level on your iPhone, new ones included, at no extra cost.\n• On iPhone, watch a video for a free hint when you're out of gems, or to double your stage clear gems.\n• Two new bigger gem packs.\n• Fixed: watching a video from the main menu shop now adds your gems.\n\nThanks for playing!\nJohn",
       "seenAt": "2026-12-17T00:41:22Z"
+    },
+    {
+      "version": "2026.3",
+      "releaseNotes": "Like word games? Try Brainiversity, my brain training app with Word Wheel and 25 more games. Free to try, no ads. Find it on the App Store.\n\n• You can now reopen What's New at any time from Settings.\n\nPREVIOUSLY\n\nThe full swipe game is now on Apple Watch, and there are 200 new levels!\n\n• Swipe Levels on Apple Watch: swipe letters on your wrist to find the hidden words, collect bonus words and use hints.\n• 200 new levels, for 600 in total.\n• New Full Game unlock: buy once to open every level on iPhone and Apple Watch, remove ads and get 1,000 bonus gems. The first 30 levels and the 4 letter games are free, and on iPhone you can watch a video to open 5 more levels at a time.\n• Had Snappy Word before this update? You get every level on your iPhone, new ones included, at no extra cost.\n• On iPhone, watch a video for a free hint when you're out of gems, or to double your stage clear gems.\n• Two new bigger gem packs.\n• Fixed: watching a video from the main menu shop now adds your gems.\n• Added a link to Brainiversity\n\nThanks for playing!\nJohn",
+      "seenAt": "2026-12-22T20:21:55Z"
     }
   ],
-  "updatedAt": "2026-12-22T14:06:08.322Z",
+  "updatedAt": "2026-12-24T13:55:15.623Z",
   "isOwnApp": false
 }
