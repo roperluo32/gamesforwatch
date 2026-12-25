@@ -578,8 +578,13 @@
       "version": "2.2.36",
       "releaseNotes": "--2.2.36--\nFixed minor bugs.\n\n--2.2.35--\nAdded support for news via push notifications.\n\n--2.2.34--\nMinor translation fixes. Fixed a combat-detection bug affecting translated languages.\n\n--2.2.33--\nMinor bug fixes.\n\n--2.2.32--\nAdded missing translations and fixed minor bugs.\n\n--2.2.31--\nAdded Hindi and Bengali language support.\n\n--2.2.30--\nAdded Portuguese and Thai language support.\n\n--2.2.29--\nAdded support for Italian and Spanish.\n\n--2.2.28--\nAdded support for iPhone Duo. When unfolded, you can also play in landscape.\n\n--2.2.27--\nAdded French language support.\n\n--2.2.26--\nAdded German language support. Minor bug fixes.\n\n--2.2.25--\nMinor bug fixes. iOS 27 support.\n\n--2.2.24--\nSignificantly improved the English translations.\n\n--2.2.23--\nScenarios and battle stages , translation improvements and additions.\n\n--2.2.22--\nMinor bug fixes, Scenarios and battle stages , translation improvements and additions.",
       "seenAt": "2026-12-04T22:52:49Z"
+    },
+    {
+      "version": "2.2.37",
+      "releaseNotes": "--2.2.37--\nTotal sorties have surpassed 100 million!\nYou can now cheer on your crew when they sortie.\n\n--2.2.36--\nFixed minor bugs.\n\n--2.2.35--\nAdded support for news via push notifications.\n\n--2.2.34--\nMinor translation fixes. Fixed a combat-detection bug affecting translated languages.\n\n--2.2.33--\nMinor bug fixes.\n\n--2.2.32--\nAdded missing translations and fixed minor bugs.\n\n--2.2.31--\nAdded Hindi and Bengali language support.\n\n--2.2.30--\nAdded Portuguese and Thai language support.\n\n--2.2.29--\nAdded support for Italian and Spanish.\n\n--2.2.28--\nAdded support for iPhone Duo. When unfolded, you can also play in landscape.\n\n--2.2.27--\nAdded French language support.\n\n--2.2.26--\nAdded German language support. Minor bug fixes.\n\n--2.2.25--\nMinor bug fixes. iOS 27 support.\n\n--2.2.24--\nSignificantly improved the English translations.\n\n--2.2.23--\nScenarios and battle stages , translation improvements and additions.\n\n--2.2.22--\nMinor bug fixes, Scenarios and battle stages , translation improvements and additions.",
+      "seenAt": "2026-12-24T15:01:49Z"
     }
   ],
-  "updatedAt": "2026-12-24T14:24:05.434Z",
+  "updatedAt": "2026-12-25T14:12:18.744Z",
   "isOwnApp": false
 }

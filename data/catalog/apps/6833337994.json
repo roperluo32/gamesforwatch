@@ -358,8 +358,13 @@
       "version": "1.6",
       "releaseNotes": "You can now change the app icon!",
       "seenAt": "2026-12-06T22:11:26Z"
+    },
+    {
+      "version": "1.7",
+      "releaseNotes": "Background music has been added!",
+      "seenAt": "2026-12-24T15:01:54Z"
     }
   ],
-  "updatedAt": "2026-12-24T14:23:24.550Z",
+  "updatedAt": "2026-12-25T14:11:47.241Z",
   "isOwnApp": false
 }
