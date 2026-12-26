@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/f0/bc/7ef0bcde-d9ea-8df6-72fd-ef5dd92884d7/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/ce/b3/36ceb34c-c1d9-ecaa-f129-ecbefcbc715d/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "61030400",
+  "fileSizeBytes": "61218816",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "2.0.0",
-  "currentVersionReleaseDate": "2026-12-24T05:45:38Z",
+  "version": "2.1.0",
+  "currentVersionReleaseDate": "2026-12-25T22:01:46Z",
   "releaseDate": "2026-10-13T07:00:00Z",
   "artistId": 1724655665,
   "artistName": "Ashish Kumar Baghel",
@@ -351,8 +351,13 @@
       "version": "2.0.0",
       "releaseNotes": "A fresh new look!\n\n• Hand-drawn art across the games: new characters, vehicles and objects replace the old emoji. Meet the new rickshaw, hill buggy, space ship, race cars, moles and more.\n• New backgrounds in 36 games: space, meadow, wooden tables, card felt, a quiz stage and others.\n• Clearer scores: hearts, coins, gems, fuel and stars now show as pictures next to your numbers.\n• Solitaire: cards in a three-card draw are easier to tell apart.\n• 2048: score pop-ups no longer pile on top of each other.\n• A brighter welcome screen on iPhone.\n• Smaller fixes and polish throughout.",
       "seenAt": "2026-12-24T05:45:38Z"
+    },
+    {
+      "version": "2.1.0",
+      "releaseNotes": "A fresh new look!\n\n• Hand-drawn art across the games: new characters, vehicles and objects replace the old emoji. Meet the new rickshaw, hill buggy, space ship, race cars, moles and more.\n• New backgrounds in 36 games: space, meadow, wooden tables, card felt, a quiz stage and others.\n• Clearer scores: hearts, coins, gems, fuel and stars now show as pictures next to your numbers.\n• Solitaire: cards in a three-card draw are easier to tell apart.\n• 2048: score pop-ups no longer pile on top of each other.\n• A brighter welcome screen on iPhone.\n• Smaller fixes and polish throughout.",
+      "seenAt": "2026-12-25T22:01:46Z"
     }
   ],
-  "updatedAt": "2026-12-25T13:32:54.281Z",
+  "updatedAt": "2026-12-26T12:50:58.503Z",
   "isOwnApp": false
 }

@@ -7,7 +7,7 @@
     "en": {
       "trackName": "PokoPet: Virtual Pet & Watch",
       "description": "100% Free Forever • Zero Ads • 100% Offline • Kid-Safe • iPhone, iPad & Apple Watch!\n\nMeet PokoPet, your charming modern virtual pet companion designed for iPhone, iPad, and Apple Watch — completely free with zero ads, zero logins, zero in-app purchases, and zero data tracking.\n\nHATCH & EVOLVE THROUGH 11 LIFE STAGES\n• Tap to warm your mystery egg and hatch an adorable animated PokoPet.\n• Watch your buddy grow across Egg, Baby, Toddler (3y), Kid (6y), Junior (10y), Teen, Adult, and Elder — plus playful secret Ghost and Vampire afterlife stages and multi-generation rebirth.\n• Choose your own pace: Demo (30 min), Short (1 day), Medium (7 days), or Long (30 days), or explore any stage instantly.\n\nSPEAKING PET VOICE IN 9 LANGUAGES\n• PokoPet reacts with expressive animated moods, custom sound effects, haptic feedback, and synthesized voice lines in 9 languages.\n• Feed, bathe, clean, tuck into bed, and heal your companion whenever it needs your care.\n\n13 OUTFITS, 6 WORLDS & 3 MINI-GAMES\n• Dress up in 13 themed outfits (Astronaut, Superhero, Wizard, Ninja, Pirate, Royal, Cyberpunk, Pajamas, Doctor, Christmas, New Year, Carnival & Classic) across 6 scenic worlds (Starry Sky, Cozy Room, Forest, Sunset Beach, Cyber Neon & Clean).\n• Play 3 built-in mini-games to boost happiness and earn XP: Memory Match, Guess the Side, and Catch Stars.\n\nAPPLE WATCH COMPANION SYNC\n• Take PokoPet right on your wrist! Feed, wash, play mini-games, change outfits, and sync progress automatically between iPhone and Apple Watch.\n• Supports Light & Dark Mode, adaptive iPhone/iPad layout, and 100% on-device privacy.",
-      "releaseNotes": "v1.0.1: 186 natural offline neural voices (EN/PT/ES), full Silent Mode respect on iPhone & Apple Watch, interactive snack tray & broom cleanup, responsive big-icon minigames, and zero unsolicited wrist audio.",
+      "releaseNotes": "Fixed custom background photo framing on iPhone/iPad/Watch so photos never overflow margins or menus, added Fill / Fit Whole framing modes, and added a 1-tap Remove Background Photo & Clean Background option.",
       "trackViewUrl": "https://apps.apple.com/us/app/pokopet-virtual-pet-watch/id6850689216?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Tiago Britto",
@@ -24,7 +24,7 @@
     "zh": {
       "trackName": "PokoPet：电子宠物与手表",
       "description": "永久 100% 免费 · 零广告 · 100% 离线 · 儿童安全 · 支持 iPhone、iPad 与 Apple Watch！\n\n欢迎领养 PokoPet —— 一款专为 iPhone、iPad 与 Apple Watch 打造的治愈系电子宠物伙伴。全程无广告、免登录、无内购、不收集任何数据。\n\n11 大成长阶段：从破壳到长老\n• 轻点蛋壳传递温暖，见证可爱的 PokoPet 破壳诞生！\n• 陪伴它经历蛋、宝宝、3岁、6岁、10岁、青少年、成年与长老阶段，还能解锁可游玩的小幽灵、小吸血鬼形态并开启下一代新蛋。\n• 自由选择成长速度：演示（30分钟）、短期（1天）、中期（7天）或长期（30天）。\n\n9 种语言语音、13 套时尚换装与 6 大场景\n• 支持含中文在内的 9 种语言宠物语音、丰富表情动画、趣味音效与触感反馈。\n• 随时喂食、洗澡、清理、哄睡与治疗，搭配宇航员、超级英雄、魔法师、忍者、海盗、赛博朋克等 13 套造型与 6 个精致世界。\n\n3 款内置小游戏 & Apple Watch 手表联动\n• 随时离线畅玩翻牌记忆、猜猜方向与接星星。\n• 搭载独立 Apple Watch 应用并与 iPhone 自动同步，抬腕即可喂养互动。",
-      "releaseNotes": "v1.0.1：新增 186 条自然离线语音、全面尊重 iPhone 与 Apple Watch 静音模式、互动投喂与扫帚清理及大图标小游戏。",
+      "releaseNotes": "Fixed custom background photo framing on iPhone/iPad/Watch so photos never overflow margins or menus, added Fill / Fit Whole framing modes, and added a 1-tap Remove Background Photo & Clean Background option.",
       "trackViewUrl": "https://apps.apple.com/cn/app/pokopet-%E7%94%B5%E5%AD%90%E5%AE%A0%E7%89%A9%E4%B8%8E%E6%89%8B%E8%A1%A8/id6850689216?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Tiago Britto",
@@ -41,7 +41,7 @@
     "ja": {
       "trackName": "PokoPet：育成ペット＆Watch",
       "description": "完全無料・広告ゼロ・100%オフライン・子ども安心・iPhone、iPad、Apple Watch対応！\n\nPokoPetは、アカウント登録も広告も課金も一切なしで楽しめる、かわいらしいバーチャル育成ペットゲームです。\n\nたまごからシニアまで全11段階の成長\n• たまごをタップしてあたためると、元気なPokoPetが誕生！\n• あかちゃん・3さい・6さい・10さい・ティーン・おとな・おとしよりへと成長し、おばけやバンパイアの秘密形態や次の世代への転生も楽しめます。\n• 成長スピードはデモ（30分）・1日・7日・30日から自由に選択可能。\n\n9言語ペットボイス・13種類の衣装・6つの世界\n• ごはん・おふろ・そうじ・睡眠・治療に9言語のボイスと豊かな表情で反応！\n• 宇宙飛行士、魔法使い、忍者、海賊、スーパーヒーロー、サイバーパンクなど13着の衣装と6つの背景ワールドを着せ替えできます。\n\n3つのミニゲーム＆Apple Watch連携\n• しんけいすいじゃく、どっちむいてホイ、ほしキャッチをいつでもオフラインでプレイ。\n• Apple Watchアプリと自動同期し、手首からそのままお世話やゲームが楽しめます。",
-      "releaseNotes": "v1.0.1：自然なオフライン音声186種、iPhoneとApple Watchの消音モード完全対応、トレイ給餌・ほうき掃除・見やすいミニゲームを実装。",
+      "releaseNotes": "Fixed custom background photo framing on iPhone/iPad/Watch so photos never overflow margins or menus, added Fill / Fit Whole framing modes, and added a 1-tap Remove Background Photo & Clean Background option.",
       "trackViewUrl": "https://apps.apple.com/jp/app/pokopet-%E8%82%B2%E6%88%90%E3%83%9A%E3%83%83%E3%83%88-watch/id6850689216?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Tiago Britto",
@@ -58,7 +58,7 @@
     "de": {
       "trackName": "PokoPet: Virtuelles Haustier",
       "description": "100% Dauerhaft Gratis • Keine Werbung • 100% Offline • Kinderfreundlich • iPhone, iPad & Apple Watch!\n\nLerne PokoPet kennen — dein liebenswertes virtuelles Haustier für iPhone, iPad und Apple Watch. Komplett kostenlos, werbefrei, ohne Konto und ohne Datensammlung.\n\nVOLLE EVOLUTION VOM EI BIS ZUM SENIOR\n• Wärme das Ei durch Tippen, bis dein PokoPet schlüpft.\n• Begleite es durch 11 Lebensphasen vom Baby über Kind, Teenie und Erwachsener bis zum Senior — inklusive spielbarer Geist- und Vampir-Formen.\n• Wähle dein Tempo: Demo (30 Min.), Kurz (1 Tag), Mittel (7 Tage) oder Lang (30 Tage).\n\nTIERSTIMME IN 9 SPRACHEN, 13 OUTFITS & 6 WELTEN\n• Dein Begleiter spricht in 9 Sprachen (inkl. Deutsch), zeigt lebendige Stimmungen und freut sich über Futter, Bad, Schlaf und Pflege.\n• Entdecke 13 kreative Outfits (Astronaut, Zauberer, Ninja, Pirat, Superheld, Cyberpunk u.v.m.) und 6 animierte Welten.\n\n3 MINISPIELE & APPLE WATCH BEGLEITER\n• Spiele Memory, Rate die Seite und Sterne fangen auf iPhone, iPad und direkt auf deiner Apple Watch.",
-      "releaseNotes": "v1.0.1: 186 natürliche Offline-Stimmen (EN/PT/ES), volle Unterstützung für Lautlos-Modus auf iPhone & Apple Watch, interaktive Fütterung, Besen-Modus und verbesserte Minispiele.",
+      "releaseNotes": "Fixed custom background photo framing on iPhone/iPad/Watch so photos never overflow margins or menus, added Fill / Fit Whole framing modes, and added a 1-tap Remove Background Photo & Clean Background option.",
       "trackViewUrl": "https://apps.apple.com/de/app/pokopet-virtuelles-haustier/id6850689216?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Tiago Britto",
@@ -73,15 +73,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/42/7e/b3427ec6-c891-c574-e430-40f7b8294bf5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/24/2c/ff242ce5-373d-b561-9c62-3e0111c74dce/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "7967744",
+  "fileSizeBytes": "8119296",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.0.1",
-  "currentVersionReleaseDate": "2026-12-24T05:40:02Z",
+  "version": "1.0.2",
+  "currentVersionReleaseDate": "2026-12-25T15:09:17Z",
   "releaseDate": "2026-12-23T08:00:00Z",
   "artistId": 1269219901,
   "artistName": "Tiago Britto",
@@ -259,8 +259,13 @@
       "version": "1.0.1",
       "releaseNotes": "v1.0.1: 186 natural offline neural voices (EN/PT/ES), full Silent Mode respect on iPhone & Apple Watch, interactive snack tray & broom cleanup, responsive big-icon minigames, and zero unsolicited wrist audio.",
       "seenAt": "2026-12-24T05:40:02Z"
+    },
+    {
+      "version": "1.0.2",
+      "releaseNotes": "Fixed custom background photo framing on iPhone/iPad/Watch so photos never overflow margins or menus, added Fill / Fit Whole framing modes, and added a 1-tap Remove Background Photo & Clean Background option.",
+      "seenAt": "2026-12-25T15:09:17Z"
     }
   ],
-  "updatedAt": "2026-12-25T13:42:19.983Z",
+  "updatedAt": "2026-12-26T13:00:12.549Z",
   "isOwnApp": false
 }

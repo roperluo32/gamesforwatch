@@ -9,7 +9,7 @@
       "description": "Star Invaders brings the excitement of retro arcade shooting to a new generation. Defend against waves of alien invaders, dodge incoming attacks, and blast your way through increasingly challenging formations.\n\nChoose between Retro Mode for a nostalgic, old-school arcade experience and Modern Mode for a fresh, updated visual style. Whether you love the charm of classic games or prefer a modern look, Invaders mini offers the best of both worlds.\n\nClassic arcade action, reimagined for today!",
       "releaseNotes": "Add 3 more powerups - rapid fire, twin shot and time freeze.\nAdd aliens that needs 2 hits to kill.\nSupports iOS 17.",
       "trackViewUrl": "https://apps.apple.com/us/app/star-invaders-arcade/id986212363?uo=4",
-      "formattedPrice": "Free",
+      "formattedPrice": "$1.99",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Games",
@@ -30,7 +30,7 @@
       "description": "『Star Invaders』は、レトロなアーケード・シューティングの興奮を、新しい世代にお届けします。次々と押し寄せるエイリアンの大群から地球を守り、迫りくる攻撃を回避しながら、難易度を増していく敵の編隊を打ち砕いて進みましょう。\n\n昔懐かしいアーケードの雰囲気を楽しめる「レトロモード」と、ビジュアルを一新した「モダンモード」の2種類から選択可能です。往年の名作の魅力を愛する方も、現代的なスタイルを好む方も、どちらの好みにも応える体験がここにあります。\n\nあの頃のアーケード・アクションが、現代版として鮮やかに蘇る！",
       "releaseNotes": "パワーアップをさらに3種類追加します――連射、ツインショット、タイムフリーズです。\n倒すのに2回の攻撃が必要なエイリアンを追加する。\niOS 17に対応しています。",
       "trackViewUrl": "https://apps.apple.com/jp/app/star-invaders/id986212363?uo=4",
-      "formattedPrice": "無料",
+      "formattedPrice": "¥300",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "ゲーム",
@@ -51,7 +51,7 @@
       "description": "Star Invaders brings the excitement of retro arcade shooting to a new generation. Defend against waves of alien invaders, dodge incoming attacks, and blast your way through increasingly challenging formations.\n\nChoose between Retro Mode for a nostalgic, old-school arcade experience and Modern Mode for a fresh, updated visual style. Whether you love the charm of classic games or prefer a modern look, Invaders mini offers the best of both worlds.\n\nClassic arcade action, reimagined for today!",
       "releaseNotes": "Add 3 more powerups - rapid fire, twin shot and time freeze.\nAdd aliens that needs 2 hits to kill.\nSupports iOS 17.",
       "trackViewUrl": "https://apps.apple.com/de/app/star-invaders-arcade/id986212363?uo=4",
-      "formattedPrice": "Gratis",
+      "formattedPrice": "1,99 €",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Spiele",
@@ -92,7 +92,7 @@
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/3e/63/9c3e63bc-7bf4-80d7-7b79-d658e54075f0/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 1.57143,
   "userRatingCount": 7,
-  "price": 0,
+  "price": 1.99,
   "fileSizeBytes": "26668032",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
@@ -428,6 +428,6 @@
       "seenAt": "2026-12-20T17:26:10Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:08:26.517Z",
+  "updatedAt": "2026-12-26T13:27:44.652Z",
   "isOwnApp": false
 }

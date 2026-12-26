@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Mushidoku",
       "description": "Mushidoku is a logic puzzle where you place cute bugs on a grid.\n\nTHREE SIMPLE RULES\n- One bug in every row\n- One bug in every column\n- One bug in every color region\nAnd no two bugs may touch, even diagonally.\n\n600 PUZZLES\nBoards from 5x5 to 10x10, in five difficulty levels from Easy to Master.\nEvery puzzle has exactly one solution and can be solved by logic alone. No guessing.\n\nBUG BOX\nClear a puzzle to catch a bug. 619 kinds to collect.\nHarder and bigger boards bring rarer bugs.\nSpin your bugs around in 3D and look at them from every side.\n\nEASY TO START\nA short tutorial teaches the rules while you solve your first puzzle.\n- Mark the cells where a bug cannot go with an × (tap or swipe)\n- Stuck? Watch a short video ad to get a hint that shows where to look next and why\n\nRELAXING\nMeadow, vacant lot, stream, sunflower field, woods. The scenery moves from morning to night as you progress.\nNo timers.\nYou can also play the 5x5 and 6x6 puzzles on Apple Watch.\n\nIN-APP PURCHASE\nAuto × (one-time purchase): when you place a bug, the cells it rules out are marked with an × automatically.",
-      "releaseNotes": "You can now change the app icon!",
+      "releaseNotes": "Background music has been added!",
       "trackViewUrl": "https://apps.apple.com/us/app/mushidoku/id6833337994?uo=4",
       "formattedPrice": "Free",
       "sellerName": "YUYE.CO",
@@ -35,7 +35,7 @@
     "ja": {
       "trackName": "むしどく",
       "description": "むしどくは、かわいい虫を盤面に置いていくロジックパズルです。\n\n【ルールは3つだけ】\n・各行に1匹\n・各列に1匹\n・各色に1匹\nそして、虫どうしは斜めも含めて隣り合えません。\n\n【600面】\n盤面は5×5から10×10まで。難易度は「やさしい」から「達人」まで5段階。\nすべての面は答えが1つだけで、当てずっぽうなしで論理だけで解けます。\n\n【虫かご】\n面をクリアすると、虫が1匹つかまります。ぜんぶで619種。\n難しい面・大きい面ほど、めずらしい虫が出やすくなります。\nつかまえた虫は、3Dで回して見られます。\n\n【はじめやすい】\n最初の1面を解きながら、チュートリアルで遊び方を覚えられます。\n・虫を置けないマスに × をつけて整理できます（タップかスワイプ）\n・行きづまったら、短い動画広告を見るとヒントを使えます。次にどこを見ればいいかと、その理由を教えます\n\n【のんびり遊べる】\n草原、空き地、小川、ひまわり畑、雑木林。進むにつれて朝から夜へ、景色が変わります。\n時間制限はありません。\nApple Watch でも、5×5 と 6×6 の面を遊べます。\n\n【アプリ内課金】\n自動で × をつける（買い切り）：虫を置くと、置けなくなったマスに自動で × がつきます。",
-      "releaseNotes": "アプリのアイコンを変えられるようになりました！",
+      "releaseNotes": "BGMが入りました！",
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%82%80%E3%81%97%E3%81%A9%E3%81%8F/id6833337994?uo=4",
       "formattedPrice": "無料",
       "sellerName": "YUYE.CO",
@@ -63,7 +63,7 @@
     "de": {
       "trackName": "Mushidoku",
       "description": "Mushidoku ist ein Logikrätsel, bei dem du süße Käfer auf ein Spielfeld setzt.\n\nNUR DREI REGELN\n- Ein Käfer in jeder Reihe\n- Ein Käfer in jeder Spalte\n- Ein Käfer in jeder Farbe\nUnd: Käfer dürfen sich nicht berühren, auch nicht schräg.\n\n600 LEVEL\nSpielfelder von 5×5 bis 10×10, in fünf Schwierigkeiten von „Leicht“ bis „Meister“.\nJedes Level hat genau eine Lösung und lässt sich allein mit Logik lösen. Ganz ohne Raten.\n\nKÄFERBOX\nFür jedes gelöste Level fängst du einen Käfer. Es gibt 619 Arten zu sammeln.\nJe schwerer und größer das Level, desto seltenere Käfer tauchen auf.\nDreh deine Käfer in 3D und sieh sie dir von allen Seiten an.\n\nLEICHTER EINSTIEG\nEin Tutorial erklärt dir das Spiel, während du dein erstes Level löst.\n- Markiere Felder, in die kein Käfer passt, mit einem × (Tippen oder Streichen)\n- Kommst du nicht weiter? Sieh dir ein kurzes Werbevideo an und hol dir einen Tipp. Er zeigt dir, wo du als Nächstes hinschauen solltest, und warum\n\nGANZ ENTSPANNT\nWiese, Brachfläche, Bach, Sonnenblumenfeld, Wäldchen. Je weiter du kommst, desto mehr wandelt sich die Landschaft vom Morgen zur Nacht.\nKein Zeitlimit.\nDie Level in 5×5 und 6×6 kannst du auch auf der Apple Watch spielen.\n\nIN-APP-KAUF\nAuto-× (Einmalkauf): Wenn du einen Käfer setzt, bekommen die Felder, in die nun kein Käfer mehr passt, automatisch ein ×.",
-      "releaseNotes": "Du kannst jetzt das App-Symbol ändern!",
+      "releaseNotes": "Jetzt mit Hintergrundmusik!",
       "trackViewUrl": "https://apps.apple.com/de/app/mushidoku/id6833337994?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "YUYE.CO",
@@ -89,15 +89,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/e2/50/26e25009-3e6c-4cb5-8387-7b10e61932e8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/12/3e/27123e3f-58a2-33c8-426e-6f06f0c83247/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "243689472",
+  "fileSizeBytes": "254992384",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.0",
-  "version": "1.6",
-  "currentVersionReleaseDate": "2026-12-06T22:11:26Z",
+  "version": "1.7",
+  "currentVersionReleaseDate": "2026-12-24T15:01:54Z",
   "releaseDate": "2026-11-16T08:00:00Z",
   "artistId": 911652551,
   "artistName": "株式会社ゆゑ",
@@ -365,6 +365,6 @@
       "seenAt": "2026-12-24T15:01:54Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:11:47.241Z",
+  "updatedAt": "2026-12-26T13:31:26.858Z",
   "isOwnApp": false
 }

@@ -9,7 +9,7 @@
       "description": "What happens when Space Invaders meets Galaxian? Welcome to Galaxia!\nJump into the cockpit, blast waves of aliens, dodge enemy fire, and grab power-ups along the way. Enjoy the fun of classic arcade shooters with a fresh new look!\n\n• Fast and fun arcade action.\n• Beautiful 3D space backgrounds.\n• Switch between modern and retro styles.\n• Collect exciting power-ups.\n• 3 difficulty levels to suit your skills.\n• Play on iPhone, iPhone Duo, iPad, and Apple Watch.\n\nReady to blast through the galaxy!",
       "releaseNotes": "Added asteroids.\nImprove game UI.",
       "trackViewUrl": "https://apps.apple.com/us/app/galaxia-arcade-game/id1153954222?uo=4",
-      "formattedPrice": "$1.99",
+      "formattedPrice": "Free",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Games",
@@ -30,7 +30,7 @@
       "description": "『スペースインベーダー』と『ギャラクシアン』が融合したらどうなるか？現代のAppleデバイス向けに再構築された、往年のアーケード・スペースシューティングを体験しよう！\n次々と押し寄せるエイリアンの軍勢を撃破し、攻撃を回避し、強力なボーナスを集めて激戦を生き残れ。\n\n特徴：\n• 往年のアーケード・シューティング・アクション\n• 美しい3Dの宇宙背景\n• モダンとレトロを融合させたビジュアルスタイル\n• 多彩なパワーアップ要素\n• 3段階の難易度設定\n• iPhone（Duoモデルを含む）、iPad、Apple Watchに対応\n\nさあ、銀河を駆け抜け、敵を撃ちまくれ！",
       "releaseNotes": "小惑星を追加。\nゲームUIを改善。",
       "trackViewUrl": "https://apps.apple.com/jp/app/galaxia-%E9%8A%80%E6%B2%B3%E6%88%A6%E6%A9%9F/id1153954222?uo=4",
-      "formattedPrice": "¥300",
+      "formattedPrice": "無料",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "ゲーム",
@@ -51,7 +51,7 @@
       "description": "What happens when Space Invaders meets Galaxian? Welcome to Galaxia!\nJump into the cockpit, blast waves of aliens, dodge enemy fire, and grab power-ups along the way. Enjoy the fun of classic arcade shooters with a fresh new look!\n\n• Fast and fun arcade action.\n• Beautiful 3D space backgrounds.\n• Switch between modern and retro styles.\n• Collect exciting power-ups.\n• 3 difficulty levels to suit your skills.\n• Play on iPhone, iPhone Duo, iPad, and Apple Watch.\n\nReady to blast through the galaxy!",
       "releaseNotes": "Added asteroids.\nImprove game UI.",
       "trackViewUrl": "https://apps.apple.com/de/app/galaxia-arcade-game/id1153954222?uo=4",
-      "formattedPrice": "1,99 €",
+      "formattedPrice": "Gratis",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Spiele",
@@ -69,8 +69,8 @@
     },
     "zh": {
       "trackName": "GALAXIA 银河战机",
-      "description": "当《太空侵略者》（Space Invaders）遇上《银河战士》（Galaxian）会擦出怎样的火花？快来体验这款专为现代苹果设备重塑的经典街机太空射击游戏！\n在如潮水般涌来的外星敌军中杀出重围，躲避猛烈攻击，收集强力增益道具，在激战中生存下来。\n\n游戏特色：\n• 经典的街机射击玩法\n• 精美的 3D 太空背景\n• 融合现代与复古的视觉风格\n• 多种强力增益道具\n• 两种难度等级可选\n• 支持 iPhone（含 Duo）、iPad 及 Apple Watch\n\n准备好在银河系中大杀四方吧！",
-      "releaseNotes": "针对 iPhone Duo 优化。\n全新的玩法与3D设计！",
+      "description": "当《太空侵略者》（Space Invaders）遇上《银河战士》（Galaxian）会擦出怎样的火花？\n驾驶你的战机，消灭一波又一波的外星敌人，灵活闪避攻击，收集各种强化道具！以全新的视觉体验，重温经典街机射击游戏的乐趣！\n\n• 紧张刺激的经典街机射击玩法\n• 精美的 3D 太空背景\n• 现代与复古两种视觉风格\n• 多种有趣的强化道具\n• 3种难度，轻松上手，自我挑战\n• 支持 iPhone、iPhone Duo、iPad 和 Apple Watch\n\n火力全开，横扫银河！",
+      "releaseNotes": "添加了小行星。\n优化游戏界面。",
       "trackViewUrl": "https://apps.apple.com/cn/app/galaxia-%E9%93%B6%E6%B2%B3%E6%88%98%E6%9C%BA/id1153954222?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Thye Chean Lim",
@@ -92,7 +92,7 @@
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/18/26/971826e8-3efa-a3ae-fd90-c093f5c99fa1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 2.8,
   "userRatingCount": 10,
-  "price": 1.99,
+  "price": 0,
   "fileSizeBytes": "41950208",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18",
@@ -612,6 +612,6 @@
       "seenAt": "2026-12-13T16:56:36Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:10:28.056Z",
+  "updatedAt": "2026-12-26T13:30:04.144Z",
   "isOwnApp": false
 }

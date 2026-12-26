@@ -9,7 +9,7 @@
       "description": "Wrist Pet – Raise a Tiny Cat or Dog on Your Apple Watch\nMeet your new furry best friend—right on your wrist! Hatch an egg and discover whether it’s a playful kitten or a loyal puppy. Care for your pet as it grows up in real time: feed it, clean it, play together, and don’t forget bedtime (10 PM sharp!).\n\nYour pet meows or barks for attention, gets moody when ignored, and evolves based on how well you care for it. The better the care, the cuter the pet!\n\n - Choose between a cat or a dog\n - Real-time growth and moods\n - Built just for Apple Watch\n - Bonus iPhone app for stats and progress",
       "releaseNotes": "You can now grow and take care of a doggy!",
       "trackViewUrl": "https://apps.apple.com/us/app/wrist-pet/id6746331999?uo=4",
-      "formattedPrice": "$2.99",
+      "formattedPrice": "Free",
       "sellerName": "Stanislav Surin",
       "genres": [
         "Games",
@@ -26,7 +26,7 @@
       "description": "Wrist Pet – Raise a Tiny Cat or Dog on Your Apple Watch\nMeet your new furry best friend—right on your wrist! Hatch an egg and discover whether it’s a playful kitten or a loyal puppy. Care for your pet as it grows up in real time: feed it, clean it, play together, and don’t forget bedtime (10 PM sharp!).\n\nYour pet meows or barks for attention, gets moody when ignored, and evolves based on how well you care for it. The better the care, the cuter the pet!\n\n - Choose between a cat or a dog\n - Real-time growth and moods\n - Built just for Apple Watch\n - Bonus iPhone app for stats and progress",
       "releaseNotes": "You can now grow and take care of a doggy!",
       "trackViewUrl": "https://apps.apple.com/jp/app/wrist-pet/id6746331999?uo=4",
-      "formattedPrice": "¥500",
+      "formattedPrice": "無料",
       "sellerName": "Stanislav Surin",
       "genres": [
         "ゲーム",
@@ -43,7 +43,7 @@
       "description": "Wrist Pet – Raise a Tiny Cat or Dog on Your Apple Watch\nMeet your new furry best friend—right on your wrist! Hatch an egg and discover whether it’s a playful kitten or a loyal puppy. Care for your pet as it grows up in real time: feed it, clean it, play together, and don’t forget bedtime (10 PM sharp!).\n\nYour pet meows or barks for attention, gets moody when ignored, and evolves based on how well you care for it. The better the care, the cuter the pet!\n\n - Choose between a cat or a dog\n - Real-time growth and moods\n - Built just for Apple Watch\n - Bonus iPhone app for stats and progress",
       "releaseNotes": "You can now grow and take care of a doggy!",
       "trackViewUrl": "https://apps.apple.com/de/app/wrist-pet/id6746331999?uo=4",
-      "formattedPrice": "2,99 €",
+      "formattedPrice": "Gratis",
       "sellerName": "Stanislav Surin",
       "genres": [
         "Spiele",
@@ -59,7 +59,7 @@
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/1a/c6/cf1ac65c-ac48-2133-83fc-1b2d66016949/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
-  "price": 2.99,
+  "price": 0,
   "fileSizeBytes": "14747648",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.6",
@@ -266,6 +266,6 @@
       "seenAt": "2025-10-28T09:03:48Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:31:17.099Z",
+  "updatedAt": "2026-12-26T13:52:56.848Z",
   "isOwnApp": false
 }

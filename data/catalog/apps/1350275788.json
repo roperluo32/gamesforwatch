@@ -137,15 +137,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/1c/24/071c24e5-dc06-0eef-b9c8-9e71fe61c99c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/33/79/6433795e-a2dd-70ef-37c6-4ee4a19b141b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 3.375,
   "userRatingCount": 8,
   "price": 0,
-  "fileSizeBytes": "86148096",
+  "fileSizeBytes": "86799360",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "2.2.0",
-  "currentVersionReleaseDate": "2026-12-01T21:37:15Z",
+  "version": "2.2.1",
+  "currentVersionReleaseDate": "2026-12-26T00:16:21Z",
   "releaseDate": "2018-02-23T07:21:48Z",
   "artistId": 1165588752,
   "artistName": "Mobilegion Yazılım Tasarım Ve Bilisim Sanayi Ticaret Limited Sirketi",
@@ -479,8 +479,13 @@
       "version": "2.2.0",
       "releaseNotes": "• Fully compatible with iOS 27: 8 Ball runs smoothly on the latest iOS.\n• Interactive widgets are here: tap the ball on your widget to get a new answer right there, without opening the app (iOS 17 and later).\n• On iPad, the layout adapts as you resize the window.\nThanks for your feedback, keep sharing your suggestions!",
       "seenAt": "2026-12-01T21:37:15Z"
+    },
+    {
+      "version": "2.2.1",
+      "releaseNotes": "• Fully compatible with iOS 27: 8 Ball runs smoothly on the latest iOS.\n• Interactive widgets are here: tap the ball on your widget to get a new answer right there, without opening the app (iOS 17 and later).\n• On iPad, the layout adapts as you resize the window.\nThanks for your feedback, keep sharing your suggestions!",
+      "seenAt": "2026-12-26T00:16:21Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:12:31.749Z",
+  "updatedAt": "2026-12-26T13:32:12.707Z",
   "isOwnApp": false
 }
