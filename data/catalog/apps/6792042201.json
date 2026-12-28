@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Pippet: Watch Pet Game",
       "description": "A tiny pixel pet that grows on your steps.\n\nPippet is a gentle virtual pet for iPhone and Apple Watch. Walk, work out and close your rings, and your pet stays full and happy. No watch? Play on iPhone alone. Have both? It's the same pet in both places.\n\nYOUR STEPS ARE ITS FOOD\nWalks, workouts and closed Activity rings feed your pet and lift its mood. It brings little treasures home from your walks, and three daily goals set around your usual pace each bring a present.\n\nRIGHT ON YOUR HOME SCREEN\nYour pet sits in a ring of today's steps. Stroke it or give it a treat from the widget, without opening the app. New letters from friends show up there too. On Apple Watch it lives on your watch face, and it sleeps when you do.\n\nBUILD ITS HOUSE\nEvery 1,000 steps is a brick. Build up to six rooms on three floors, from a cozy kitchen to an observatory, and choose the furniture and the walls. Everything in the house is something your pet uses: it naps in the armchair, bakes a pie, splashes in the bath.\n\nMAKE FRIENDS AROUND THE WORLD\nWave at pets on the world board, send yours to visit for a day, and become friends. The two play ball, fly a kite and drum together. Friends write each other letters in ready-made phrases, and each reads them in their own language.\n\nSTROKE IT, PLAY WITH IT\nStroke your pet with a finger on iPhone or with the Digital Crown on Apple Watch, and feel it purr. Hand it a teddy, a drum or a bubble wand. Play Catch the treats, Pairs and Bubbles. Or take one calm minute to breathe together on your wrist.\n\nEVERY PET IS ITS OWN\nFive species, two of them rare. Sleepy, playful, foodie, shy or curious, each pet has its own temper, a favourite treat and one it can't stand. How you care for it shapes who it grows up to be.\n\nKIND BY DESIGN\nYour pet never dies. Forget it for a while and it just naps until you're back. No guilt, no ads, no subscription, no paid revivals. Old friends rest in your codex, and you can call any of them home for free.\n\nPippet is free to play. Worlds and house styles are optional one-time purchases that only change how things look. Your pet is saved in your iCloud.",
-      "releaseNotes": "New: go on little walks with your pet, bring home finds to play with and get new outfits.",
+      "releaseNotes": "New: Pippet is now available in Arabic.",
       "trackViewUrl": "https://apps.apple.com/us/app/pippet-watch-pet-game/id6792042201?uo=4",
       "formattedPrice": "Free",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -17,6 +17,7 @@
         "Lifestyle"
       ],
       "languageCodesISO2A": [
+        "AR",
         "EN",
         "FR",
         "DE",
@@ -28,6 +29,7 @@
         "RU",
         "ZH",
         "ES",
+        "TH",
         "ZH",
         "TR",
         "VI"
@@ -59,7 +61,7 @@
     "ja": {
       "trackName": "Pippet：歩いて育てるペット",
       "description": "きみの歩数で育つ、ちいさなドット絵のペット。\n\nPippetはお散歩やワークアウトでおなかいっぱいになる、やさしいバーチャルペット。iPhoneだけでも遊べて、Apple Watchがあれば手首の上でいつもいっしょ。\n\n歩数がごはんになる\n歩いたり、ワークアウトしたり、アクティビティリングを完成させると、ペットはおなかいっぱいでごきげんに。お散歩から小さなたからものを持ち帰ってくることも。\n\n毎日の目標とプレゼント\n歩数・ムーブリング・ワークアウトの3つの目標は、きみのふだんのペースに合わせて決まります。達成するとプレゼント。3つそろえば、新しいおもちゃや服が入った大きなプレゼント！通知もペナルティもありません。\n\nなでて、あそんで\niPhoneでは指で、Apple WatchではDigital Crownでなでなで。くまのぬいぐるみ、太鼓、たこ、シャボン玉、こま — おもちゃで自分からあそびます。ミニゲームは「おやつキャッチ」「ペア」「バブル」。\n\n一匹一匹にちがう性格\nねぼすけ、あそび好き、くいしんぼう、はずかしがり、好奇心旺盛。好きなおやつも、にがてなおやつも、それぞれちがいます。\n\n友だちのおうちへおでかけ\nリンクを送ると、ペットが友だちのおうちに1日遊びにいきます。2匹でボールあそびやダンスも。\n\nやさしい設計\nペットは死にません。お世話を忘れても、眠ってきみを待っているだけ。サブスクなし、広告なし。データはきみのiCloudに保存されます。",
-      "releaseNotes": "新機能：ペットと「ちょこっとおさんぽ」に出かけて、いっしょに遊べるおみやげや新しい衣装を手に入れよう。",
+      "releaseNotes": "新機能：Pippetがアラビア語に対応しました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/pippet-%E6%AD%A9%E3%81%84%E3%81%A6%E8%82%B2%E3%81%A6%E3%82%8B%E3%83%9A%E3%83%83%E3%83%88/id6792042201?uo=4",
       "formattedPrice": "無料",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -69,6 +71,7 @@
         "ライフスタイル"
       ],
       "languageCodesISO2A": [
+        "AR",
         "EN",
         "FR",
         "DE",
@@ -80,6 +83,7 @@
         "RU",
         "ZH",
         "ES",
+        "TH",
         "ZH",
         "TR",
         "VI"
@@ -89,7 +93,7 @@
     "de": {
       "trackName": "Pippet — Pixel-Haustier",
       "description": "Ein winziges Pixel-Haustier, das mit deinen Schritten wächst.\n\nPippet ist ein liebevolles virtuelles Haustier: Spaziergänge und Trainings machen es satt und glücklich. Du kannst nur mit dem iPhone spielen, und mit der Apple Watch ist es immer bei dir, direkt am Handgelenk.\n\nDEINE SCHRITTE SIND SEIN FUTTER\nGehen, Training und geschlossene Aktivitätsringe machen dein Haustier satt und fröhlich. Von euren Spaziergängen bringt es kleine Schätze mit.\n\nBAU IHM EIN HAUS\nJe 1.000 Schritte gibt es einen Ziegel. Bau Küche, Schlafzimmer, Spielzimmer und Werkstatt, stell Möbel auf und wähl ihren Look. Jedes Ding ist eine neue Beschäftigung: Es isst am Tisch, schaukelt, malt an der Staffelei. Hausstile geben allem ein neues Aussehen.\n\nTAGESZIELE UND GESCHENKE\nDrei Ziele (Schritte, Bewegungsring und Training) passen sich deinem Tempo an. Jedes bringt ein Geschenk, alle drei ein großes mit neuem Spielzeug oder etwas zum Anziehen. Ohne Mitteilungen und ohne Strafen.\n\nWOCHENSTÄRKE UND LIGEN\nZiele, Schritte und Pflege werden zur Stärke deines Haustiers. Bronze, Silber, Gold und Legende, mit Ziegeln und einer Krone für jede Liga. In der Weltrangliste stehen nur Stärke und Aussehen: kein Name, keine Schritte.\n\nWINK HAUSTIEREN AUS ALLER WELT\nWink einem Haustier aus der Rangliste. Winkt es zurück, könnt ihr euch für einen Tag besuchen: Der Gast spielt mit deinem Haustier im Haus, isst mit ihm und schläft neben seinem Bett. Danach schickst du eine kleine Nachricht. Zwischen euch gehen nur ein Winken, Besuche und fertige Sätze, nie ein Name oder freier Text.\n\nSTREICHELN UND SPIELEN\nAuf dem iPhone mit dem Finger, auf der Apple Watch mit der Digital Crown, mit sanfter Vibration. Teddy, Trommel, Drachen, Seifenblasen und Kreisel: Es spielt auch allein. Minispiele: Leckerli fangen, Paare und Blasen.\n\nJEDES HAT SEINEN CHARAKTER\nVerschlafen, verspielt, verfressen, schüchtern oder neugierig. Jedes hat ein Lieblingsleckerli und eins, das es nicht ausstehen kann.\n\nBESUCHE BEI FREUNDEN\nSchick einen Link, und dein Haustier verbringt einen Tag bei einem Freund. Zusammen spielen sie Ball und tanzen.\n\nLIEB GEMACHT\nDein Haustier stirbt nie: Vergisst du es, schläft es einfach ein und wartet auf dich. Kein Abo, keine Werbung; Extra-Welten und Hausstile sind freiwillige Einmalkäufe. Deine Daten bleiben in deinem iCloud.",
-      "releaseNotes": "Neu: Mach kleine Spaziergänge mit deinem Haustier, bring Fundstücke zum Spielen mit und hol dir neue Outfits.",
+      "releaseNotes": "Neu: Pippet ist jetzt auf Arabisch verfügbar.",
       "trackViewUrl": "https://apps.apple.com/de/app/pippet-pixel-haustier/id6792042201?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "VLADIMIR GONCHARUK",
@@ -99,6 +103,7 @@
         "Lifestyle"
       ],
       "languageCodesISO2A": [
+        "AR",
         "EN",
         "FR",
         "DE",
@@ -110,6 +115,7 @@
         "RU",
         "ZH",
         "ES",
+        "TH",
         "ZH",
         "TR",
         "VI"
@@ -117,15 +123,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/ab/de/5babde0b-1a31-9475-6d81-714c8292abe3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/6c/86/946c86b3-1c6d-169f-19aa-787ab0ec54ff/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "25654272",
+  "fileSizeBytes": "26899456",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
-  "version": "1.15.0",
-  "currentVersionReleaseDate": "2026-12-25T03:33:30Z",
+  "version": "1.15.1",
+  "currentVersionReleaseDate": "2026-12-28T03:35:04Z",
   "releaseDate": "2026-10-30T07:00:00Z",
   "artistId": 6789844568,
   "artistName": "VLADIMIR GONCHARUK",
@@ -893,8 +899,13 @@
       "version": "1.15.0",
       "releaseNotes": "New: go on little walks with your pet, bring home finds to play with and get new outfits.",
       "seenAt": "2026-12-25T03:33:30Z"
+    },
+    {
+      "version": "1.15.1",
+      "releaseNotes": "New: Pippet is now available in Arabic.",
+      "seenAt": "2026-12-28T03:35:04Z"
     }
   ],
-  "updatedAt": "2026-12-26T13:27:10.484Z",
+  "updatedAt": "2026-12-28T16:44:15.300Z",
   "isOwnApp": false
 }

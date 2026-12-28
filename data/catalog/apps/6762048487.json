@@ -247,17 +247,6 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/12/37/ee123741-9635-64e3-9e49-f0eee951d0bf/1_ipad_recess_en-US.png/2048x2732bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/1c/b9/e61cb978-0d7d-ef17-c576-0728486fae6a/2_ipad_recess_en-US.png/2048x2732bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/21/cc/4421cca6-1e0d-c8d4-c00d-a68ace97f6a5/3_ipad_recess_en-US.png/2048x2732bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/07/88/3f0788a9-299b-1ea9-79de-fbb27f268ee6/4_ipad_recess_en-US.png/2048x2732bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/03/30/e50330d2-4722-c356-61c8-052a0adfb676/5_ipad_recess_en-US.png/2048x2732bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/bf/ac/97bfac79-3397-6389-d714-bb4798a070a6/1_recess_en-US.png/1284x2778bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/70/b4/3570b4f4-9132-9e29-174d-c711382d7b44/2_recess_en-US.png/1284x2778bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/09/25/9d0925ff-1991-270b-eef2-6250ee341798/3_recess_en-US.png/1284x2778bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/60/a9/9260a99d-7932-dc78-a4bf-0dca3a755852/4_recess_en-US.png/1284x2778bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/86/9b/cb869b0a-c548-4c49-fcd5-fc5b7d3982d9/5_recess_en-US.png/1284x2778bb.png",
-    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/b2/05/edb20583-f9af-bdb3-08ae-d791ab0cf63c/6_recess_en-US.png/1284x2778bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/99/5f/61995f10-9165-7bac-a6c1-aacf11ab426c/1_recess_de-DE.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/04/31/8c0431a6-61a0-2e14-3cc9-7b10c5411601/2_recess_de-DE.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/d6/3c/21d63c13-efd4-465f-6c46-cbb303879ee7/3_recess_de-DE.png/320x480bb.jpg",
@@ -280,6 +269,17 @@
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/07/d5/2b07d54f-9d44-ca54-e3a1-e021458d45d6/3_ipad_recess_ja.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/25/19/7325191e-4555-12df-2451-b92de2a1b612/4_ipad_recess_ja.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/f0/6f/00f06f52-db59-39dc-1554-aaa297ad3a24/5_ipad_recess_ja.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/12/37/ee123741-9635-64e3-9e49-f0eee951d0bf/1_ipad_recess_en-US.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/1c/b9/e61cb978-0d7d-ef17-c576-0728486fae6a/2_ipad_recess_en-US.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/21/cc/4421cca6-1e0d-c8d4-c00d-a68ace97f6a5/3_ipad_recess_en-US.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/07/88/3f0788a9-299b-1ea9-79de-fbb27f268ee6/4_ipad_recess_en-US.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/03/30/e50330d2-4722-c356-61c8-052a0adfb676/5_ipad_recess_en-US.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/bf/ac/97bfac79-3397-6389-d714-bb4798a070a6/1_recess_en-US.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/70/b4/3570b4f4-9132-9e29-174d-c711382d7b44/2_recess_en-US.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/09/25/9d0925ff-1991-270b-eef2-6250ee341798/3_recess_en-US.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/60/a9/9260a99d-7932-dc78-a4bf-0dca3a755852/4_recess_en-US.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/86/9b/cb869b0a-c548-4c49-fcd5-fc5b7d3982d9/5_recess_en-US.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/b2/05/edb20583-f9af-bdb3-08ae-d791ab0cf63c/6_recess_en-US.png/1284x2778bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/bf/ac/97bfac79-3397-6389-d714-bb4798a070a6/1_recess_en-US.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/70/b4/3570b4f4-9132-9e29-174d-c711382d7b44/2_recess_en-US.png/320x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/09/25/9d0925ff-1991-270b-eef2-6250ee341798/3_recess_en-US.png/320x480bb.jpg",
@@ -309,6 +309,6 @@
       "seenAt": "2026-06-16T16:23:06Z"
     }
   ],
-  "updatedAt": "2026-12-26T13:23:30.231Z",
+  "updatedAt": "2026-12-28T17:03:16.131Z",
   "isOwnApp": false
 }

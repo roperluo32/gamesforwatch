@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/fa/1a/f4fa1abb-78be-0fd9-50ef-6aa4916a1ee5/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.jpeg/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/f4/70/3ef4708b-909e-08f5-73f0-69371378e2ca/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.jpeg/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 1.99,
-  "fileSizeBytes": "57033728",
+  "fileSizeBytes": "57836544",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "1.6.7",
-  "currentVersionReleaseDate": "2026-12-16T06:53:11Z",
+  "version": "1.6.8",
+  "currentVersionReleaseDate": "2026-12-27T12:47:39Z",
   "releaseDate": "2024-11-01T07:00:00Z",
   "artistId": 1729068286,
   "artistName": "Nils Steffmann",
@@ -396,8 +396,13 @@
       "version": "1.6.7",
       "releaseNotes": "Minor app improvements & bug fixes. Thanks for playing Cookie Tapper!",
       "seenAt": "2026-12-16T06:53:11Z"
+    },
+    {
+      "version": "1.6.8",
+      "releaseNotes": "Minor app improvements & bug fixes. Thanks for playing Cookie Tapper!",
+      "seenAt": "2026-12-27T12:47:39Z"
     }
   ],
-  "updatedAt": "2026-12-26T13:29:01.071Z",
+  "updatedAt": "2026-12-28T16:47:22.816Z",
   "isOwnApp": false
 }

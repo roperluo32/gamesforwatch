@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Tank - Mini Battles",
-      "description": "Hey Commander! \nWe were looking for you for a long time! You are the best tank commander in our nation! \nHelp us save our nuclear reactor! The enemy is hitting us hard and we are doing our best to defend the reactor. Hurry! Enemy will not wait!",
-      "releaseNotes": "Hey Commanders! \nWe updated the game! \n- Minor UI enhancements. \n- Update the maps.",
+      "description": "Enemy tanks are coming for your reactor. Drive, shoot and defend it, right on your wrist.\n\n6 WORLDS, 50 LEVELS\nBase, snow, city, desert, jungle and volcano. Slide on ice, blow up parked cars, cross bridges and stay off the lava.\n\nEASY TO STEER\nSwipe or turn the Digital Crown. Tap to stop.\n\nCHALLENGE\nEnemies never stop coming. How many tanks can you destroy?",
+      "releaseNotes": "Tank 2.0 is here!\n• 5 new worlds with 30 new levels\n• Steer with the Digital Crown\n• New menus and stars to earn\n• Sharper pixel art and bigger explosions\n• New icon",
       "trackViewUrl": "https://apps.apple.com/us/app/tank-mini-battles/id6474074899?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "abedalkareem omreyh",
@@ -54,8 +54,8 @@
     },
     "ja": {
       "trackName": "タンク - ミニバトル",
-      "description": "司令官！\n長い間あなたを探していました！あなたは我が国最高の戦車指揮官です！\n原子炉を救ってください！敵が激しく攻撃してきており、我々は原子炉を守るために最善を尽くしています。急いでください！敵は待ってくれません！",
-      "releaseNotes": "司令官の皆さん！\nゲームをアップデートしました！\n- UIの小さな改善。\n- マップの更新。",
+      "description": "敵の戦車があなたの原子炉に迫っています。手首の上で戦車を操り、撃って守り抜きましょう。\n\n6つのワールド、50ステージ\n基地、雪、都市、砂漠、ジャングル、火山。氷の上をすべり、駐車中の車を爆破し、橋を渡り、溶岩を避けましょう。\n\nかんたん操作\nスワイプするか、Digital Crownを回して操作。タップで停止。\n\nチャレンジ\n敵は次々とやって来ます。何台の戦車を倒せますか？",
+      "releaseNotes": "バージョン2.0が登場！\n• 5つの新ワールドと30の新ステージ\n• Digital Crownで操作\n• 新しいメニューと集められる星\n• よりくっきりしたドット絵と大きな爆発\n• 新しいアイコン",
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%82%BF%E3%83%B3%E3%82%AF-%E3%83%9F%E3%83%8B%E3%83%90%E3%83%88%E3%83%AB/id6474074899?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "abedalkareem omreyh",
@@ -102,8 +102,8 @@
     },
     "de": {
       "trackName": "Panzer - Mini Kriege",
-      "description": "Hey Kommandant!\nWir haben dich lange gesucht! Du bist der beste Panzerkommandant unserer Nation!\nHilf uns, unseren Atomreaktor zu retten! Der Feind greift uns hart an und wir tun unser Bestes, um den Reaktor zu verteidigen. Beeil dich! Der Feind wird nicht warten!",
-      "releaseNotes": "Hey Kommandanten!\nWir haben das Spiel aktualisiert!\n- Kleinere UI-Verbesserungen.\n- Karten aktualisiert.",
+      "description": "Feindliche Panzer rollen auf deinen Reaktor zu. Fahre, schieße und verteidige ihn direkt am Handgelenk.\n\n6 WELTEN, 50 LEVEL\nBasis, Schnee, Stadt, Wüste, Dschungel und Vulkan. Rutsche über Eis, sprenge geparkte Autos, fahre über Brücken und meide die Lava.\n\nEINFACH ZU STEUERN\nWische oder drehe die Digital Crown. Tippe zum Anhalten.\n\nHERAUSFORDERUNG\nDie Gegner hören nie auf. Wie viele Panzer kannst du zerstören?",
+      "releaseNotes": "Panzer 2.0 ist da!\n• 5 neue Welten mit 30 neuen Leveln\n• Steuerung mit der Digital Crown\n• Neue Menüs und Sterne zum Sammeln\n• Schärfere Pixelgrafik und größere Explosionen\n• Neues Symbol",
       "trackViewUrl": "https://apps.apple.com/de/app/panzer-mini-kriege/id6474074899?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "abedalkareem omreyh",
@@ -149,15 +149,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/92/b8/8c92b896-262f-6ee1-8620-b1c84a9941b4/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/a2/fe/49a2fefc-ecd2-c48d-12ae-796ecc9251b3/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
-  "fileSizeBytes": "11741184",
+  "fileSizeBytes": "11379712",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "13.0",
-  "version": "1.6",
-  "currentVersionReleaseDate": "2026-01-23T20:13:18Z",
+  "minimumOsVersion": "15.0",
+  "version": "2.0",
+  "currentVersionReleaseDate": "2026-12-27T01:09:46Z",
   "releaseDate": "2023-12-12T08:00:00Z",
   "artistId": 928910207,
   "artistName": "abedalkareem omreyh",
@@ -302,6 +302,14 @@
   "hasWatch": true,
   "phoneScreenshots": [],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/28/0f/aa280f08-41e6-c30a-e9b4-248d5b4bef17/tank-1.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/31/2d/1b312d5d-8b14-8d10-13d3-97f7e6bb8aee/tank-2.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/b8/f1/57b8f112-8af9-a644-a75a-19ba65897c1c/tank-3.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/19/17/5f1917cc-396f-d40e-06d8-3c383a75dc34/tank-4.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/e9/6c/48e96c8c-116b-ee63-7700-08f9e4d30194/tank-5.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/90/7c/3e907c65-1c1f-7fc8-0fac-5dd4fc82de1f/tank-6.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/38/c3/f138c30a-184d-1594-4119-189837830826/tank-7.png/410x502bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/57/f6/4757f6ec-5a2f-4c9b-6a3f-ab6e658d6c26/tank-8.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/0c/53/f80c53c3-5b80-6f45-e34a-b8eeeb8f9e9e/Simulator_Screenshot_-_Apple_Watch_Ultra_2__U002849mm_U0029_-_2024-11-08_at_14.20.23.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/92/00/6292008a-48a8-3369-0213-8f202519c02e/Simulator_Screenshot_-_Apple_Watch_Ultra_2__U002849mm_U0029_-_2024-11-08_at_14.20.43.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/58/47/4c5847d7-180a-e18c-fc22-5bdf0ebb6570/Simulator_Screenshot_-_Apple_Watch_Ultra_2__U002849mm_U0029_-_2024-11-08_at_14.19.53.png/410x502bb.png",
@@ -339,8 +347,13 @@
       "version": "1.6",
       "releaseNotes": "Hey Commanders! \nWe updated the game! \n- Minor UI enhancements. \n- Update the maps.",
       "seenAt": "2026-01-23T20:13:18Z"
+    },
+    {
+      "version": "2.0",
+      "releaseNotes": "Tank 2.0 is here!\n• 5 new worlds with 30 new levels\n• Steer with the Digital Crown\n• New menus and stars to earn\n• Sharper pixel art and bigger explosions\n• New icon",
+      "seenAt": "2026-12-27T01:09:46Z"
     }
   ],
-  "updatedAt": "2026-12-26T13:53:01.248Z",
+  "updatedAt": "2026-12-28T17:10:52.880Z",
   "isOwnApp": false
 }

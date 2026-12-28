@@ -1,0 +1,437 @@
+{
+  "trackId": "6759676286",
+  "bundleId": "com.syncboy.app",
+  "slug": "phosphor-emulator",
+  "path": "/apps/6759676286-phosphor-emulator/",
+  "locales": {
+    "en": {
+      "trackName": "Phosphor Emulator",
+      "description": "Phosphor is a free retro game emulator for Game Boy, Game Boy Color and Game Boy Advance. Play Nintendo DS games on iPhone and iPad, too. Import your own games, choose touch controls or a controller, and pick up where you left off with quick resume.\n\nNo ads, subscriptions, account or tracking. No games or ROMs are included.\n\nYOUR HANDHELD LIBRARY\n\nOpen a compatible .gb, .gbc, .gba or .nds file from Files, iCloud Drive or AirDrop. You can also import supported ZIP archives. Search your library, open a game’s details to check its saves and mods, or jump straight back into play.\n\nPLAY AT YOUR PACE\n\n• Save before a tricky section and keep several save states for different points in the game.\n• Hold rewind to try a jump again, or fast-forward through a familiar stretch at up to 15× where supported.\n• Sync compatible saves through iCloud. If two devices have different progress, choose which copy to keep.\n• Use cheat codes with supported games on the standard emulator core.\n\nTOUCH CONTROLS AND CONTROLLERS\n\nPlay in portrait or landscape. Choose a classic console layout with the controls below the screen, or put the buttons over a full-screen game. Adjust the look with color themes, scanlines, a dot grid or phosphor glow. Connect a compatible controller when you want physical buttons.\n\nTWO SCREENS FOR DS\n\nShow both screens at once or focus on one and swap as you play. Use touch input and microphone controls on iPhone and iPad. On iPhone Duo, open the device to put a screen on each side of the fold.\n\nCOMMUNITY MODS IN WORKSHOP\n\nExplore new ways to play supported games with the experimental Gen1Recomp engine. Workshop shows which games a mod supports and what else it needs. Check which mods are active in Game Details, or play once without mods while keeping your usual setup.\n\nTry a compatible voxel mod to see a familiar route in 3D. In first or third person, drag to look around and hold Up to walk in the direction you’re looking.\n\nTRADE AND PLAY ACROSS DEVICES\n\nUse Link Cable trading over the same Wi-Fi network in supported games. Normal in-game trading requirements apply. Play compatible titles on Mac and Apple Watch, too. Features vary by game, device and emulator core.\n\nBRING YOUR OWN GAMES\n\nUse legally obtained, compatible game files. iCloud save sync does not include your ROMs. Keep a copy of your games and reimport them with their original filenames after reinstalling.\n\nGen1Recomp keeps separate progress. Mod compatibility varies by game and engine version. Live rewind and cheat codes are available on the standard emulator core.",
+      "releaseNotes": "Fixed a bug in Game Boy and Game Boy Color trades that could leave an evolved Pokémon with its old name and stats. New trades now update the default name and battle stats while keeping custom nicknames. The trade summary also tells you what your Pokémon evolved into.\n\nThe Home TV is more compact and stays visible when you filter by platform or Favorites. Drag sideways across the screen for a moment of old-school TV static, then let go to bring the picture back into focus.\n\nPlay and More now have separate, raised buttons with extra space between them. At larger accessibility text sizes, they move below the game title.",
+      "trackViewUrl": "https://apps.apple.com/us/app/phosphor-emulator/id6759676286?uo=4",
+      "formattedPrice": "Free",
+      "sellerName": "SquatchCraft LLC",
+      "genres": [
+        "Games"
+      ],
+      "languageCodesISO2A": [
+        "AR",
+        "NL",
+        "EN",
+        "FR",
+        "DE",
+        "HI",
+        "IT",
+        "JA",
+        "KO",
+        "PT",
+        "RU",
+        "ZH",
+        "ES",
+        "TH",
+        "TR"
+      ],
+      "subtitle": "Game Boy, GBA & Nintendo DS"
+    },
+    "zh": {
+      "trackName": "Phosphor Emulator",
+      "description": "Phosphor is a free retro game emulator for Game Boy, Game Boy Color and Game Boy Advance. Play Nintendo DS games on iPhone and iPad, too. Import your own games, choose touch controls or a controller, and pick up where you left off with quick resume.\n\nNo ads, subscriptions, account or tracking. No games or ROMs are included.\n\nYOUR HANDHELD LIBRARY\n\nOpen a compatible .gb, .gbc, .gba or .nds file from Files, iCloud Drive or AirDrop. You can also import supported ZIP archives. Search your library, open a game’s details to check its saves and mods, or jump straight back into play.\n\nPLAY AT YOUR PACE\n\n• Save before a tricky section and keep several save states for different points in the game.\n• Hold rewind to try a jump again, or fast-forward through a familiar stretch at up to 15× where supported.\n• Sync compatible saves through iCloud. If two devices have different progress, choose which copy to keep.\n• Use cheat codes with supported games on the standard emulator core.\n\nTOUCH CONTROLS AND CONTROLLERS\n\nPlay in portrait or landscape. Choose a classic console layout with the controls below the screen, or put the buttons over a full-screen game. Adjust the look with color themes, scanlines, a dot grid or phosphor glow. Connect a compatible controller when you want physical buttons.\n\nTWO SCREENS FOR DS\n\nShow both screens at once or focus on one and swap as you play. Use touch input and microphone controls on iPhone and iPad. On iPhone Duo, open the device to put a screen on each side of the fold.\n\nCOMMUNITY MODS IN WORKSHOP\n\nExplore new ways to play supported games with the experimental Gen1Recomp engine. Workshop shows which games a mod supports and what else it needs. Check which mods are active in Game Details, or play once without mods while keeping your usual setup.\n\nTry a compatible voxel mod to see a familiar route in 3D. In first or third person, drag to look around and hold Up to walk in the direction you’re looking.\n\nTRADE AND PLAY ACROSS DEVICES\n\nUse Link Cable trading over the same Wi-Fi network in supported games. Normal in-game trading requirements apply. Play compatible titles on Mac and Apple Watch, too. Features vary by game, device and emulator core.\n\nBRING YOUR OWN GAMES\n\nUse legally obtained, compatible game files. iCloud save sync does not include your ROMs. Keep a copy of your games and reimport them with their original filenames after reinstalling.\n\nGen1Recomp keeps separate progress. Mod compatibility varies by game and engine version. Live rewind and cheat codes are available on the standard emulator core.",
+      "releaseNotes": "Fixed a bug in Game Boy and Game Boy Color trades that could leave an evolved Pokémon with its old name and stats. New trades now update the default name and battle stats while keeping custom nicknames. The trade summary also tells you what your Pokémon evolved into.\n\nThe Home TV is more compact and stays visible when you filter by platform or Favorites. Drag sideways across the screen for a moment of old-school TV static, then let go to bring the picture back into focus.\n\nPlay and More now have separate, raised buttons with extra space between them. At larger accessibility text sizes, they move below the game title.",
+      "trackViewUrl": "https://apps.apple.com/cn/app/phosphor-emulator/id6759676286?uo=4",
+      "formattedPrice": "免费",
+      "sellerName": "SquatchCraft LLC",
+      "genres": [
+        "游戏"
+      ],
+      "languageCodesISO2A": [
+        "AR",
+        "NL",
+        "EN",
+        "FR",
+        "DE",
+        "HI",
+        "IT",
+        "JA",
+        "KO",
+        "PT",
+        "RU",
+        "ZH",
+        "ES",
+        "TH",
+        "TR"
+      ],
+      "subtitle": ""
+    },
+    "ja": {
+      "trackName": "Phosphor Emulator",
+      "description": "Phosphor is a free retro game emulator for Game Boy, Game Boy Color and Game Boy Advance. Play Nintendo DS games on iPhone and iPad, too. Import your own games, choose touch controls or a controller, and pick up where you left off with quick resume.\n\nNo ads, subscriptions, account or tracking. No games or ROMs are included.\n\nYOUR HANDHELD LIBRARY\n\nOpen a compatible .gb, .gbc, .gba or .nds file from Files, iCloud Drive or AirDrop. You can also import supported ZIP archives. Search your library, open a game’s details to check its saves and mods, or jump straight back into play.\n\nPLAY AT YOUR PACE\n\n• Save before a tricky section and keep several save states for different points in the game.\n• Hold rewind to try a jump again, or fast-forward through a familiar stretch at up to 15× where supported.\n• Sync compatible saves through iCloud. If two devices have different progress, choose which copy to keep.\n• Use cheat codes with supported games on the standard emulator core.\n\nTOUCH CONTROLS AND CONTROLLERS\n\nPlay in portrait or landscape. Choose a classic console layout with the controls below the screen, or put the buttons over a full-screen game. Adjust the look with color themes, scanlines, a dot grid or phosphor glow. Connect a compatible controller when you want physical buttons.\n\nTWO SCREENS FOR DS\n\nShow both screens at once or focus on one and swap as you play. Use touch input and microphone controls on iPhone and iPad. On iPhone Duo, open the device to put a screen on each side of the fold.\n\nCOMMUNITY MODS IN WORKSHOP\n\nExplore new ways to play supported games with the experimental Gen1Recomp engine. Workshop shows which games a mod supports and what else it needs. Check which mods are active in Game Details, or play once without mods while keeping your usual setup.\n\nTry a compatible voxel mod to see a familiar route in 3D. In first or third person, drag to look around and hold Up to walk in the direction you’re looking.\n\nTRADE AND PLAY ACROSS DEVICES\n\nUse Link Cable trading over the same Wi-Fi network in supported games. Normal in-game trading requirements apply. Play compatible titles on Mac and Apple Watch, too. Features vary by game, device and emulator core.\n\nBRING YOUR OWN GAMES\n\nUse legally obtained, compatible game files. iCloud save sync does not include your ROMs. Keep a copy of your games and reimport them with their original filenames after reinstalling.\n\nGen1Recomp keeps separate progress. Mod compatibility varies by game and engine version. Live rewind and cheat codes are available on the standard emulator core.",
+      "releaseNotes": "Fixed a bug in Game Boy and Game Boy Color trades that could leave an evolved Pokémon with its old name and stats. New trades now update the default name and battle stats while keeping custom nicknames. The trade summary also tells you what your Pokémon evolved into.\n\nThe Home TV is more compact and stays visible when you filter by platform or Favorites. Drag sideways across the screen for a moment of old-school TV static, then let go to bring the picture back into focus.\n\nPlay and More now have separate, raised buttons with extra space between them. At larger accessibility text sizes, they move below the game title.",
+      "trackViewUrl": "https://apps.apple.com/jp/app/phosphor-emulator/id6759676286?uo=4",
+      "formattedPrice": "無料",
+      "sellerName": "SquatchCraft LLC",
+      "genres": [
+        "ゲーム"
+      ],
+      "languageCodesISO2A": [
+        "AR",
+        "NL",
+        "EN",
+        "FR",
+        "DE",
+        "HI",
+        "IT",
+        "JA",
+        "KO",
+        "PT",
+        "RU",
+        "ZH",
+        "ES",
+        "TH",
+        "TR"
+      ],
+      "subtitle": ""
+    },
+    "de": {
+      "trackName": "Phosphor Emulator",
+      "description": "Phosphor is a free retro game emulator for Game Boy, Game Boy Color and Game Boy Advance. Play Nintendo DS games on iPhone and iPad, too. Import your own games, choose touch controls or a controller, and pick up where you left off with quick resume.\n\nNo ads, subscriptions, account or tracking. No games or ROMs are included.\n\nYOUR HANDHELD LIBRARY\n\nOpen a compatible .gb, .gbc, .gba or .nds file from Files, iCloud Drive or AirDrop. You can also import supported ZIP archives. Search your library, open a game’s details to check its saves and mods, or jump straight back into play.\n\nPLAY AT YOUR PACE\n\n• Save before a tricky section and keep several save states for different points in the game.\n• Hold rewind to try a jump again, or fast-forward through a familiar stretch at up to 15× where supported.\n• Sync compatible saves through iCloud. If two devices have different progress, choose which copy to keep.\n• Use cheat codes with supported games on the standard emulator core.\n\nTOUCH CONTROLS AND CONTROLLERS\n\nPlay in portrait or landscape. Choose a classic console layout with the controls below the screen, or put the buttons over a full-screen game. Adjust the look with color themes, scanlines, a dot grid or phosphor glow. Connect a compatible controller when you want physical buttons.\n\nTWO SCREENS FOR DS\n\nShow both screens at once or focus on one and swap as you play. Use touch input and microphone controls on iPhone and iPad. On iPhone Duo, open the device to put a screen on each side of the fold.\n\nCOMMUNITY MODS IN WORKSHOP\n\nExplore new ways to play supported games with the experimental Gen1Recomp engine. Workshop shows which games a mod supports and what else it needs. Check which mods are active in Game Details, or play once without mods while keeping your usual setup.\n\nTry a compatible voxel mod to see a familiar route in 3D. In first or third person, drag to look around and hold Up to walk in the direction you’re looking.\n\nTRADE AND PLAY ACROSS DEVICES\n\nUse Link Cable trading over the same Wi-Fi network in supported games. Normal in-game trading requirements apply. Play compatible titles on Mac and Apple Watch, too. Features vary by game, device and emulator core.\n\nBRING YOUR OWN GAMES\n\nUse legally obtained, compatible game files. iCloud save sync does not include your ROMs. Keep a copy of your games and reimport them with their original filenames after reinstalling.\n\nGen1Recomp keeps separate progress. Mod compatibility varies by game and engine version. Live rewind and cheat codes are available on the standard emulator core.",
+      "releaseNotes": "Fixed a bug in Game Boy and Game Boy Color trades that could leave an evolved Pokémon with its old name and stats. New trades now update the default name and battle stats while keeping custom nicknames. The trade summary also tells you what your Pokémon evolved into.\n\nThe Home TV is more compact and stays visible when you filter by platform or Favorites. Drag sideways across the screen for a moment of old-school TV static, then let go to bring the picture back into focus.\n\nPlay and More now have separate, raised buttons with extra space between them. At larger accessibility text sizes, they move below the game title.",
+      "trackViewUrl": "https://apps.apple.com/de/app/phosphor-emulator/id6759676286?uo=4",
+      "formattedPrice": "Gratis",
+      "sellerName": "SquatchCraft LLC",
+      "genres": [
+        "Spiele"
+      ],
+      "languageCodesISO2A": [
+        "AR",
+        "NL",
+        "EN",
+        "FR",
+        "DE",
+        "HI",
+        "IT",
+        "JA",
+        "KO",
+        "PT",
+        "RU",
+        "ZH",
+        "ES",
+        "TH",
+        "TR"
+      ],
+      "subtitle": ""
+    }
+  },
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/59/e7/2c59e795-5b41-2438-490d-53bff187bbea/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "averageUserRating": 4.2,
+  "userRatingCount": 5,
+  "price": 0,
+  "fileSizeBytes": "84120576",
+  "contentAdvisoryRating": "4+",
+  "minimumOsVersion": "17.0",
+  "version": "5.10.4",
+  "currentVersionReleaseDate": "2026-12-28T03:43:44Z",
+  "releaseDate": "2026-02-27T08:00:00Z",
+  "artistId": 1440325922,
+  "artistName": "SquatchCraft LLC",
+  "artistViewUrl": "https://apps.apple.com/de/developer/squatchcraft-llc/id1440325922?uo=4",
+  "sellerUrl": "https://www.squatchcraft.com/phosphor.html",
+  "isGameCenterEnabled": false,
+  "supportedDevices": [
+    "MacDesktop-MacDesktop",
+    "iPhone5s-iPhone5s",
+    "iPadAir-iPadAir",
+    "iPadAirCellular-iPadAirCellular",
+    "iPadMiniRetina-iPadMiniRetina",
+    "iPadMiniRetinaCellular-iPadMiniRetinaCellular",
+    "iPhone6-iPhone6",
+    "iPhone6Plus-iPhone6Plus",
+    "iPadAir2-iPadAir2",
+    "iPadAir2Cellular-iPadAir2Cellular",
+    "iPadMini3-iPadMini3",
+    "iPadMini3Cellular-iPadMini3Cellular",
+    "iPodTouchSixthGen-iPodTouchSixthGen",
+    "iPhone6s-iPhone6s",
+    "iPhone6sPlus-iPhone6sPlus",
+    "iPadMini4-iPadMini4",
+    "iPadMini4Cellular-iPadMini4Cellular",
+    "iPadPro-iPadPro",
+    "iPadProCellular-iPadProCellular",
+    "iPadPro97-iPadPro97",
+    "iPadPro97Cellular-iPadPro97Cellular",
+    "iPhoneSE-iPhoneSE",
+    "iPhone7-iPhone7",
+    "iPhone7Plus-iPhone7Plus",
+    "iPad611-iPad611",
+    "iPad612-iPad612",
+    "iPad71-iPad71",
+    "iPad72-iPad72",
+    "iPad73-iPad73",
+    "iPad74-iPad74",
+    "iPhone8-iPhone8",
+    "iPhone8Plus-iPhone8Plus",
+    "iPhoneX-iPhoneX",
+    "iPad75-iPad75",
+    "iPad76-iPad76",
+    "iPhoneXS-iPhoneXS",
+    "iPhoneXSMax-iPhoneXSMax",
+    "iPhoneXR-iPhoneXR",
+    "iPad812-iPad812",
+    "iPad834-iPad834",
+    "iPad856-iPad856",
+    "iPad878-iPad878",
+    "Watch4-Watch4",
+    "iPadMini5-iPadMini5",
+    "iPadMini5Cellular-iPadMini5Cellular",
+    "iPadAir3-iPadAir3",
+    "iPadAir3Cellular-iPadAir3Cellular",
+    "iPodTouchSeventhGen-iPodTouchSeventhGen",
+    "iPhone11-iPhone11",
+    "iPhone11Pro-iPhone11Pro",
+    "iPadSeventhGen-iPadSeventhGen",
+    "iPadSeventhGenCellular-iPadSeventhGenCellular",
+    "iPhone11ProMax-iPhone11ProMax",
+    "iPhoneSESecondGen-iPhoneSESecondGen",
+    "iPadProSecondGen-iPadProSecondGen",
+    "iPadProSecondGenCellular-iPadProSecondGenCellular",
+    "iPadProFourthGen-iPadProFourthGen",
+    "iPadProFourthGenCellular-iPadProFourthGenCellular",
+    "iPhone12Mini-iPhone12Mini",
+    "iPhone12-iPhone12",
+    "iPhone12Pro-iPhone12Pro",
+    "iPhone12ProMax-iPhone12ProMax",
+    "iPadAir4-iPadAir4",
+    "iPadAir4Cellular-iPadAir4Cellular",
+    "iPadEighthGen-iPadEighthGen",
+    "iPadEighthGenCellular-iPadEighthGenCellular",
+    "iPadProThirdGen-iPadProThirdGen",
+    "iPadProThirdGenCellular-iPadProThirdGenCellular",
+    "iPadProFifthGen-iPadProFifthGen",
+    "iPadProFifthGenCellular-iPadProFifthGenCellular",
+    "iPhone13Pro-iPhone13Pro",
+    "iPhone13ProMax-iPhone13ProMax",
+    "iPhone13Mini-iPhone13Mini",
+    "iPhone13-iPhone13",
+    "iPadMiniSixthGen-iPadMiniSixthGen",
+    "iPadMiniSixthGenCellular-iPadMiniSixthGenCellular",
+    "iPadNinthGen-iPadNinthGen",
+    "iPadNinthGenCellular-iPadNinthGenCellular",
+    "iPhoneSEThirdGen-iPhoneSEThirdGen",
+    "iPadAirFifthGen-iPadAirFifthGen",
+    "iPadAirFifthGenCellular-iPadAirFifthGenCellular",
+    "iPhone14-iPhone14",
+    "iPhone14Plus-iPhone14Plus",
+    "iPhone14Pro-iPhone14Pro",
+    "iPhone14ProMax-iPhone14ProMax",
+    "iPadTenthGen-iPadTenthGen",
+    "iPadTenthGenCellular-iPadTenthGenCellular",
+    "iPadPro11FourthGen-iPadPro11FourthGen",
+    "iPadPro11FourthGenCellular-iPadPro11FourthGenCellular",
+    "iPadProSixthGen-iPadProSixthGen",
+    "iPadProSixthGenCellular-iPadProSixthGenCellular",
+    "iPhone15-iPhone15",
+    "iPhone15Plus-iPhone15Plus",
+    "iPhone15Pro-iPhone15Pro",
+    "iPhone15ProMax-iPhone15ProMax",
+    "iPadAir11M2-iPadAir11M2",
+    "iPadAir11M2Cellular-iPadAir11M2Cellular",
+    "iPadAir13M2-iPadAir13M2",
+    "iPadAir13M2Cellular-iPadAir13M2Cellular",
+    "iPadPro11M4-iPadPro11M4",
+    "iPadPro11M4Cellular-iPadPro11M4Cellular",
+    "iPadPro13M4-iPadPro13M4",
+    "iPadPro13M4Cellular-iPadPro13M4Cellular",
+    "iPhone16-iPhone16",
+    "iPhone16Plus-iPhone16Plus",
+    "iPhone16Pro-iPhone16Pro",
+    "iPhone16ProMax-iPhone16ProMax",
+    "iPadMiniA17Pro-iPadMiniA17Pro",
+    "iPadMiniA17ProCellular-iPadMiniA17ProCellular",
+    "iPhone16e-iPhone16e",
+    "iPadA16-iPadA16",
+    "iPadA16Cellular-iPadA16Cellular",
+    "iPadAir11M3-iPadAir11M3",
+    "iPadAir11M3Cellular-iPadAir11M3Cellular",
+    "iPadAir13M3-iPadAir13M3",
+    "iPadAir13M3Cellular-iPadAir13M3Cellular",
+    "iPhone17Pro-iPhone17Pro",
+    "iPhone17ProMax-iPhone17ProMax",
+    "iPhone17-iPhone17",
+    "iPhoneAir-iPhoneAir",
+    "iPadPro11M5-iPadPro11M5",
+    "iPadPro11M5Cellular-iPadPro11M5Cellular",
+    "iPadPro13M5-iPadPro13M5",
+    "iPadPro13M5Cellular-iPadPro13M5Cellular",
+    "iPhone17e-iPhone17e",
+    "iPadAir11M4-iPadAir11M4",
+    "iPadAir11M4Cellular-iPadAir11M4Cellular",
+    "iPadAir13M4-iPadAir13M4",
+    "iPadAir13M4Cellular-iPadAir13M4Cellular",
+    "iPhone18Pro-iPhone18Pro",
+    "iPhone18ProMax-iPhone18ProMax",
+    "iPhoneDuo-iPhoneDuo",
+    "iPadMiniA20Pro-iPadMiniA20Pro",
+    "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
+  ],
+  "hasWatch": true,
+  "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/7a/f8/047af8ac-4b88-42f4-2bba-a15b799f6032/01-ds-clamshell.jpg/2007x2853bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/cc/3b/8bcc3bd2-a9f8-e166-5983-d3f2de2291c0/02-gba-closed.jpg/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/b7/86/ecb7867e-bd73-fb41-4167-2475016a2118/03-gameboy-closed.jpg/1398x2034bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/8d/f6/4b8df619-4ce9-b8d3-1ba4-98c7cdde3ce7/04-gba-open.jpg/2007x2853bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/9f/93/089f93f9-a3d6-c24d-1070-5ee95601ccb2/05-gameboy-open.jpg/2007x2853bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/93/35/989335f6-0a34-494e-e3d1-7e904d3ef176/iPad_13-inch_2064x2752.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/5c/a3/7a5ca372-ef30-00b3-7788-5ac322993626/01-television-library.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/5f/6c/ea5f6c9b-df54-694f-8b4c-d34a78e484c1/02-featured-packs.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/89/31/8189316b-902c-45af-78b2-9dc31f564f3e/03-battles-in-3d.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/af/48/84af484f-e11c-5cf8-03a8-fb02df983715/04-3d-pack.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/a8/36/c6a83608-fba7-6b5a-b29f-d29e71601382/ds-dual-generic.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/35/a8/0335a8cf-a308-0266-c6ae-57a2734cc2f5/ds-single-generic.png/1284x2778bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/a3/f2/c8a3f2cd-6cec-e3e2-9409-bacb2c7def9d/Frame_24.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/74/ec/1674ecc1-e375-bf52-f4f5-c632ac09ed06/Simulator_Screenshot_-_iPhone_17_Pro_-_2026-05-11_at_15.27.50_1.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/a9/8c/56a98cb8-e853-6612-b1ab-3a0705d9b53f/Frame_27.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/35/4a083594-a41d-f8e6-c158-0a456c7926e4/Frame_25.jpg/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/5c/a3/7a5ca372-ef30-00b3-7788-5ac322993626/01-television-library.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/5f/6c/ea5f6c9b-df54-694f-8b4c-d34a78e484c1/02-featured-packs.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/89/31/8189316b-902c-45af-78b2-9dc31f564f3e/03-battles-in-3d.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/af/48/84af484f-e11c-5cf8-03a8-fb02df983715/04-3d-pack.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/a8/36/c6a83608-fba7-6b5a-b29f-d29e71601382/ds-dual-generic.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/35/a8/0335a8cf-a308-0266-c6ae-57a2734cc2f5/ds-single-generic.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/a3/f2/c8a3f2cd-6cec-e3e2-9409-bacb2c7def9d/Frame_24.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/74/ec/1674ecc1-e375-bf52-f4f5-c632ac09ed06/Simulator_Screenshot_-_iPhone_17_Pro_-_2026-05-11_at_15.27.50_1.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/a9/8c/56a98cb8-e853-6612-b1ab-3a0705d9b53f/Frame_27.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/35/4a083594-a41d-f8e6-c158-0a456c7926e4/Frame_25.jpg/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/93/35/989335f6-0a34-494e-e3d1-7e904d3ef176/iPad_13-inch_2064x2752.png/360x480bb.jpg"
+  ],
+  "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/52/8b/64528b2d-6ec4-1703-b1d5-9d4085b847bd/Apple_Watch_Ultra_3_422x514.png/422x514bb.png"
+  ],
+  "versionHistory": [
+    {
+      "version": "4.0",
+      "releaseNotes": "Fixed aspect ratios for some game modes that stretched screens\nBug fixes",
+      "seenAt": "2026-08-30T16:05:32Z"
+    },
+    {
+      "version": "4.1",
+      "releaseNotes": "Bug fixes",
+      "seenAt": "2026-09-01T04:37:42Z"
+    },
+    {
+      "version": "4.2",
+      "releaseNotes": "Fixed save bug for EU games\nHide menu option is available while playing gen1recomp games",
+      "seenAt": "2026-09-03T15:51:28Z"
+    },
+    {
+      "version": "4.3",
+      "releaseNotes": "Fixed trading bug\nOther bug fixes",
+      "seenAt": "2026-09-05T20:57:09Z"
+    },
+    {
+      "version": "4.4",
+      "releaseNotes": "Bug fixes",
+      "seenAt": "2026-09-08T17:20:18Z"
+    },
+    {
+      "version": "4.5",
+      "releaseNotes": "Bug fixes\nGen1Recomp updates",
+      "seenAt": "2026-09-13T02:05:10Z"
+    },
+    {
+      "version": "4.6",
+      "releaseNotes": "Broader mod support\nBug fixes",
+      "seenAt": "2026-09-18T01:11:53Z"
+    },
+    {
+      "version": "4.7",
+      "releaseNotes": "Bug fixes\nMod support",
+      "seenAt": "2026-09-20T03:19:48Z"
+    },
+    {
+      "version": "4.8",
+      "releaseNotes": "Latest support for everything Gen1Recomp\nBug Fixes \nAuto mode for some games",
+      "seenAt": "2026-09-24T19:47:09Z"
+    },
+    {
+      "version": "4.9",
+      "releaseNotes": "• RetroAchievements: improved Hardcore mode, a full achievement list with challenges and leaderboards, on-screen progress, and unlocks earned offline are sent later.\n• Gen 3 trading fixed across FireRed, LeafGreen, Ruby, Sapphire and Emerald.\n• Ruby, Sapphire and Emerald keep their clock after you resume.",
+      "seenAt": "2026-09-29T23:48:44Z"
+    },
+    {
+      "version": "5.0",
+      "releaseNotes": "• Added Nintendo DS support with single-screen and dual-screen layouts.\n• Added wireless trading for Pokémon Ruby, Sapphire, Emerald, FireRed, and LeafGreen.\n• Refreshed landscape controls for Game Boy, Game Boy Color, and Game Boy Advance.\n• Improved speed controls and made the game-search keyboard easier to dismiss.\n• Updated the game engine and fixed bugs for a smoother experience.",
+      "seenAt": "2026-10-01T01:43:56Z"
+    },
+    {
+      "version": "5.1",
+      "releaseNotes": "Bug fixes",
+      "seenAt": "2026-10-02T00:08:08Z"
+    },
+    {
+      "version": "5.2",
+      "releaseNotes": "• Full screen in landscape for GB, GBC, GBA and single-screen DS games, with a slider for how visible the controls are. At 0% they vanish and still work.\n• Phosphor Console: a new way to play games in 3D mode, with the game inside the regular Phosphor console and your skin's controls around it. The full-screen style is still there, now called Phosphor Full Screen.\n• Choose your vibration strength: Light, Medium or Strong, from Settings or from any game's menu.\n• 3D mode vibrates with short taps instead of one long buzz, and follows your Haptics setting.\n• A phone call, Siri, an alarm or unplugging your headphones no longer stops a game in 3D mode.\n• Respect Silent Mode now applies to 3D mode too.\n• Two more Gen 3 games can be played in 3D mode, on a newer engine with faster rendering, shoulder buttons on the touch pad, and many fixes.\n• Import a whole folder or a zip of games at once. Duplicates are skipped, and files that can't be used are listed instead of silently dropped.\n• Apply xdelta patches, including large DS hacks, with a progress bar and Cancel. Find the patcher under Patch a Game in the Add menu, in Game Details, or by opening a patch file in Phosphor.\n• Taps on a game's menu are no longer lost while the library refreshes behind it.\n• iCloud: quick saves reach your other devices, a sync conflict waits for your answer even across a relaunch, and Keep iCloud waits for a running game to finish.",
+      "seenAt": "2026-10-10T03:05:41Z"
+    },
+    {
+      "version": "5.3",
+      "releaseNotes": "Bug fixes",
+      "seenAt": "2026-10-14T16:47:25Z"
+    },
+    {
+      "version": "5.4",
+      "releaseNotes": "Bug fixes\nGen1Recomp updates",
+      "seenAt": "2026-10-23T21:27:11Z"
+    },
+    {
+      "version": "5.5",
+      "releaseNotes": "Meet Phosphor on iPhone Duo.\n\n• Game Boy, Game Boy Color, and Game Boy Advance layouts adapt when Duo is closed, standing, or fully open.\n• A centered cover-screen console and repositioned D-pad and A/B buttons make better use of the closed display. GBA shoulder buttons sit above each thumb group, with clearer Select, Start, Rewind, and Menu controls below.\n• Nintendo DS gets a refined clamshell layout, with a screen on each side of the fold, recessed frames, and controls beside the touch screen. Close Duo to close the DS lid.\n• 3D mode fills the cover screen, and compact menus fit comfortably on smaller displays.\n\nMore improvements:\n• Import matching .sav files through the new Drop Saves Here folder in Files. Previous progress is kept in Earlier Saves.\n• Performance Mode limits ProMotion displays to 60 Hz during standard emulation. The same limit applies when iOS reports serious thermal pressure, reducing unnecessary display work.\n• Updated the integrated gen1recomp engine to 0.4.8, with compatibility fixes and improvements to supported 3D games and mods.\n• Improved Gold compatibility for Terrarium and the run bridge.\n• DS save states from another Phosphor version are preserved when they cannot be loaded.\n\nPhosphor does not include games or ROMs. Bring your own compatible, legally obtained game files.",
+      "seenAt": "2026-11-19T22:07:31Z"
+    },
+    {
+      "version": "5.6",
+      "releaseNotes": "New dark mode icon\nImproved streaming experience\nUpdated to latest Gen1Recomp version",
+      "seenAt": "2026-11-29T16:48:57Z"
+    },
+    {
+      "version": "5.7",
+      "releaseNotes": "Phosphor's icon now has every Home Screen look on iOS 26 and later. Dark gives you a green screen on black, and Clear and Tinted turn the whole console, screen and P into glass.\n\nUpdated the 3D engine to gen1recomp 0.4.10, with fixes from upstream:\n- Opening the PC in Gold, Silver or Crystal no longer crashes.\n- FireRed and LeafGreen get their missing tile animations, and script menus no longer skip on the press that opened them (the Seagallop ferry and elevators).\n- Substitute, Pokémon abilities, trainer music and the Pokédex's seen list are fixed in Gen 3, and Strength can be found in Emerald.\n- Stat increases show when a Pokémon levels up from a Rare Candy, and Flamethrower no longer stutters.\n\nThe first time you open Gold, Silver, Crystal, FireRed or LeafGreen in 3D after updating, it rebuilds its data from your cartridge, so that first launch takes a little longer.\n\nEleven new mods in Discover, including Day & Night for Ruby, Sapphire and Emerald and a door randomizer for Gold, Silver and Crystal. Fifteen listed mods are updated to their creators' latest releases.",
+      "seenAt": "2026-12-13T16:52:06Z"
+    },
+    {
+      "version": "5.8",
+      "releaseNotes": "Workshop now shows which games a mod supports, what else it needs, and how it fits your engine version. You can see what will change before updating, and eligible downloads take one tap.\n\nGame Details makes it easier to see which mods are on for each game. You can also play once without mods and keep your usual choices.\n\nGen1Recomp is updated to 0.4.16. Home and More now respond in Crystal, Gold and Silver. Open Menu and tap Home to return to your library. We also improved game screenshots and Workshop previews.\n\nGen1Recomp is experimental. The first launch after an engine update may take longer while the game rebuilds.",
+      "seenAt": "2026-12-17T01:33:32Z"
+    },
+    {
+      "version": "5.9.1",
+      "releaseNotes": "Hold Up and drag to look around. In first- and third-person voxel play, the D-pad now follows the camera even when Free Roam is enabled. Turning a corner no longer means guessing which direction to press.\n\nMenu taps now reach Home and More when the camera is active. Tap Home to return to your library or More to open the session controls.\n\nThis update includes Gen1Recomp 0.4.18. The first launch after updating may take longer while your game rebuilds.",
+      "seenAt": "2026-12-17T23:51:42Z"
+    },
+    {
+      "version": "5.10",
+      "releaseNotes": "Open Hunt & Loop from the in-game menu in supported games. Record your inputs once and replay them to look for a shiny encounter, starter, or prize. The loop pauses when it finds a shiny or encounters an unexpected result.\n\nYou can also set a level gain goal for training or play the Game Corner slots until you stop or run out of coins. The menu shows the goals available for your game.",
+      "seenAt": "2026-12-20T00:30:24Z"
+    },
+    {
+      "version": "5.10.1",
+      "releaseNotes": "Fixed an issue that could stop a loop as soon as recording started after a restart or when rewind memory had been released.\n\nHunt & Loop now separates shiny hunting from recording your own inputs. Choose a goal to see how to get started, then follow the prompt while you play. For level training, Repeat appears when you return to your starting tile and release the buttons.",
+      "seenAt": "2026-12-22T01:21:15Z"
+    },
+    {
+      "version": "5.10.2",
+      "releaseNotes": "Hunt all three starters now rolls a fresh trio on each retry in the supported English version of SoulSilver. Face the closed machine in Elm’s lab and press A once. The hunt stops when it finds a shiny so you can choose it yourself.\n\nA quick tap during a rewind now stops playback before the next attempt.\n\nOn Apple Watch, games running on the watch now pause when you open the menu and save your place when you lower your wrist. Save slots are easier to tap, and games use less processing power.",
+      "seenAt": "2026-12-22T16:21:41Z"
+    },
+    {
+      "version": "5.10.3",
+      "releaseNotes": "New in the Workshop: Featured Packs, sets of mods with screenshots and credit to every creator. Start with the 3D Pack. One tap puts FireRed and LeafGreen in 3D, battles included. It installs Papermon and its Battle Scenes add-on by Nexhas28, which now work in Phosphor, plus Running Shoes. The Gen1Recomp engine is updated to 0.4.20.\n\nEvery Gen1Recomp game has a pack now, suggested right on its Mods screen: Hoenn in 3D, wild Pokémon you can see on the map, or better boxes and a picture Pokédex.\n\nPhosphor's main buttons press down like real keys, with a tick. Games switch on like an old television and fold away when you leave. Saving drops the frame into its slot, and achievements land like a struck coin.\n\nYour library opens on a television showing the last place you saved, or the game's name, and the game lights up the set around it. Drag to look around it.\n\nThe in-game menu is smaller and quicker: Save, Load, Speed and more are one tap away with your game still in view. Gen1Recomp games get the same menu.\n\nPick a skin and see it as a real controller you can turn and press.\n\nPhosphor Full Screen has new controls that leave more of the game in view. Clear is the new look, and you can switch to Cartridge, in your game's colors, or Pixel.\n\nFixed: saving FireRed, LeafGreen, Emerald, Ruby and Sapphire from Phosphor's menu, or by leaving the game, in Gen1Recomp. Their saves now carry over between the emulator and Gen1Recomp.\n\nFixed: Tilt could switch off a Gen1Recomp mod's 3D view for good. It can't any more, and Reset View puts everything back.\n\nFixed: a folder named Saves that was already on your device could be imported over newer saves. The library also uses less power while you browse.\n",
+      "seenAt": "2026-12-25T23:10:07Z"
+    },
+    {
+      "version": "5.10.4",
+      "releaseNotes": "Fixed a bug in Game Boy and Game Boy Color trades that could leave an evolved Pokémon with its old name and stats. New trades now update the default name and battle stats while keeping custom nicknames. The trade summary also tells you what your Pokémon evolved into.\n\nThe Home TV is more compact and stays visible when you filter by platform or Favorites. Drag sideways across the screen for a moment of old-school TV static, then let go to bring the picture back into focus.\n\nPlay and More now have separate, raised buttons with extra space between them. At larger accessibility text sizes, they move below the game title.",
+      "seenAt": "2026-12-28T03:43:44Z"
+    }
+  ],
+  "updatedAt": "2026-12-28T16:40:21.177Z",
+  "isOwnApp": false
+}

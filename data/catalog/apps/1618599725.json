@@ -1,0 +1,382 @@
+{
+  "trackId": "1618599725",
+  "bundleId": "com.AlroviAps.-",
+  "slug": "rogold",
+  "path": "/apps/1618599725-rogold/",
+  "locales": {
+    "en": {
+      "trackName": "RoGold",
+      "description": "RoGold - Roblox, Your Way. The first Roblox extension on iOS Safari, now with the full RoGold V2 experience built right into the app.\n\nGet the entire RoGold redesign on your iPhone and iPad, alongside home screen widgets, event reminders, trade and outage alerts, and a brand-new Apple Watch app.\n\nThe Full RoGold Experience:\n- On iOS 18.4 and later, the full RoGold V2 extension opens full-screen inside the app\n- Signed in automatically, with full-width layouts on iPad\n- The Safari extension has been updated to RoGold V2\n- My Roblox, Passports, trading tools, the Points shop, themes and much more, right on your phone\n\nA Redesigned App:\n- A new Liquid Glass tab bar\n- Dark, Light, AMOLED and System themes\n- A built-in Robux Calculator\n\nHome Screen Widgets:\n- Playtime Widget - See how much you've been playing at a glance\n- Next Event Widget - Never miss the next Roblox event you're following\n- Roblox Status Widget - Check whether Roblox is up or down\n- Recently Played Widget - Jump back into the games you played last\n- Friends Online Widget - See which of your friends are online\n- Trade Widget - See your incoming trade totals\n- Game Stats Widget - Monitor player counts, visits, and favorites for your favorite games with beautiful thumbnails\n- Game Launcher Widget - Quick launch up to 20 games (per widget) directly from your home screen with customizable layouts\n- Group Stats Widget - Track member counts for any Roblox group with live group thumbnails\n- Collectibles Widget - View your total RAP, item count, and top collectibles by value\n- Stat Widget - Check your Robux balance, friend count, or pending trades without opening Roblox\n\nRoblox Events:\n- Follow Roblox events, with reminders and Live Activities\n- Search for events, or paste a game link to find its events\n- Followed events sync with RoGold on your PC\n\nAlerts:\n- Get notified when you receive new inbound trade requests\n- Outage alerts when Roblox is having problems\n\nSiri And Shortcuts:\n- Ask \"Is Roblox down?\" with Siri and Shortcuts\n- A Control Center button for RoGold\n\nApple Watch:\n- Your avatar, friends, games and items on your wrist\n- Your RoGold level and daily reward\n- Live Roblox status, with watch face complications\n- Sign in to RoGold right on your watch\n- Developer Edition adds Launch on PC, dev stats, the Studio console and agent notes\n\nAuthentication:\n- Connect your Roblox account via OAuth or cookie login\n- Securely access your personal stats across the app, widgets and Apple Watch\n\nSome features require RoGold Ultimate or Developer Edition.\n\nTransform your Roblox experience on iPhone, iPad and Apple Watch with the full RoGold redesign, home screen widgets, event reminders and alerts - all in one app!",
+      "releaseNotes": "Updated to RoGold Extension v2.1.2 and a bunch of iOS bug fixes.",
+      "trackViewUrl": "https://apps.apple.com/us/app/rogold/id1618599725?uo=4",
+      "formattedPrice": "$0.99",
+      "sellerName": "Alrovi Aps",
+      "genres": [
+        "Games",
+        "Casual",
+        "Family",
+        "Utilities"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": "Roblox, Your Way"
+    },
+    "ja": {
+      "trackName": "RoGold",
+      "description": "RoGold - Roblox, Your Way. The first Roblox extension on iOS Safari, now with the full RoGold V2 experience built right into the app.\n\nGet the entire RoGold redesign on your iPhone and iPad, alongside home screen widgets, event reminders, trade and outage alerts, and a brand-new Apple Watch app.\n\nThe Full RoGold Experience:\n- On iOS 18.4 and later, the full RoGold V2 extension opens full-screen inside the app\n- Signed in automatically, with full-width layouts on iPad\n- The Safari extension has been updated to RoGold V2\n- My Roblox, Passports, trading tools, the Points shop, themes and much more, right on your phone\n\nA Redesigned App:\n- A new Liquid Glass tab bar\n- Dark, Light, AMOLED and System themes\n- A built-in Robux Calculator\n\nHome Screen Widgets:\n- Playtime Widget - See how much you've been playing at a glance\n- Next Event Widget - Never miss the next Roblox event you're following\n- Roblox Status Widget - Check whether Roblox is up or down\n- Recently Played Widget - Jump back into the games you played last\n- Friends Online Widget - See which of your friends are online\n- Trade Widget - See your incoming trade totals\n- Game Stats Widget - Monitor player counts, visits, and favorites for your favorite games with beautiful thumbnails\n- Game Launcher Widget - Quick launch up to 20 games (per widget) directly from your home screen with customizable layouts\n- Group Stats Widget - Track member counts for any Roblox group with live group thumbnails\n- Collectibles Widget - View your total RAP, item count, and top collectibles by value\n- Stat Widget - Check your Robux balance, friend count, or pending trades without opening Roblox\n\nRoblox Events:\n- Follow Roblox events, with reminders and Live Activities\n- Search for events, or paste a game link to find its events\n- Followed events sync with RoGold on your PC\n\nAlerts:\n- Get notified when you receive new inbound trade requests\n- Outage alerts when Roblox is having problems\n\nSiri And Shortcuts:\n- Ask \"Is Roblox down?\" with Siri and Shortcuts\n- A Control Center button for RoGold\n\nApple Watch:\n- Your avatar, friends, games and items on your wrist\n- Your RoGold level and daily reward\n- Live Roblox status, with watch face complications\n- Sign in to RoGold right on your watch\n- Developer Edition adds Launch on PC, dev stats, the Studio console and agent notes\n\nAuthentication:\n- Connect your Roblox account via OAuth or cookie login\n- Securely access your personal stats across the app, widgets and Apple Watch\n\nSome features require RoGold Ultimate or Developer Edition.\n\nTransform your Roblox experience on iPhone, iPad and Apple Watch with the full RoGold redesign, home screen widgets, event reminders and alerts - all in one app!",
+      "releaseNotes": "Updated to RoGold Extension v2.1.2 and a bunch of iOS bug fixes.",
+      "trackViewUrl": "https://apps.apple.com/jp/app/rogold/id1618599725?uo=4",
+      "formattedPrice": "¥150",
+      "sellerName": "Alrovi Aps",
+      "genres": [
+        "ゲーム",
+        "カジュアル",
+        "ファミリー",
+        "ユーティリティ"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": ""
+    },
+    "de": {
+      "trackName": "RoGold",
+      "description": "RoGold - Roblox, Your Way. The first Roblox extension on iOS Safari, now with the full RoGold V2 experience built right into the app.\n\nGet the entire RoGold redesign on your iPhone and iPad, alongside home screen widgets, event reminders, trade and outage alerts, and a brand-new Apple Watch app.\n\nThe Full RoGold Experience:\n- On iOS 18.4 and later, the full RoGold V2 extension opens full-screen inside the app\n- Signed in automatically, with full-width layouts on iPad\n- The Safari extension has been updated to RoGold V2\n- My Roblox, Passports, trading tools, the Points shop, themes and much more, right on your phone\n\nA Redesigned App:\n- A new Liquid Glass tab bar\n- Dark, Light, AMOLED and System themes\n- A built-in Robux Calculator\n\nHome Screen Widgets:\n- Playtime Widget - See how much you've been playing at a glance\n- Next Event Widget - Never miss the next Roblox event you're following\n- Roblox Status Widget - Check whether Roblox is up or down\n- Recently Played Widget - Jump back into the games you played last\n- Friends Online Widget - See which of your friends are online\n- Trade Widget - See your incoming trade totals\n- Game Stats Widget - Monitor player counts, visits, and favorites for your favorite games with beautiful thumbnails\n- Game Launcher Widget - Quick launch up to 20 games (per widget) directly from your home screen with customizable layouts\n- Group Stats Widget - Track member counts for any Roblox group with live group thumbnails\n- Collectibles Widget - View your total RAP, item count, and top collectibles by value\n- Stat Widget - Check your Robux balance, friend count, or pending trades without opening Roblox\n\nRoblox Events:\n- Follow Roblox events, with reminders and Live Activities\n- Search for events, or paste a game link to find its events\n- Followed events sync with RoGold on your PC\n\nAlerts:\n- Get notified when you receive new inbound trade requests\n- Outage alerts when Roblox is having problems\n\nSiri And Shortcuts:\n- Ask \"Is Roblox down?\" with Siri and Shortcuts\n- A Control Center button for RoGold\n\nApple Watch:\n- Your avatar, friends, games and items on your wrist\n- Your RoGold level and daily reward\n- Live Roblox status, with watch face complications\n- Sign in to RoGold right on your watch\n- Developer Edition adds Launch on PC, dev stats, the Studio console and agent notes\n\nAuthentication:\n- Connect your Roblox account via OAuth or cookie login\n- Securely access your personal stats across the app, widgets and Apple Watch\n\nSome features require RoGold Ultimate or Developer Edition.\n\nTransform your Roblox experience on iPhone, iPad and Apple Watch with the full RoGold redesign, home screen widgets, event reminders and alerts - all in one app!",
+      "releaseNotes": "Updated to RoGold Extension v2.1.2 and a bunch of iOS bug fixes.",
+      "trackViewUrl": "https://apps.apple.com/de/app/rogold/id1618599725?uo=4",
+      "formattedPrice": "0,99 €",
+      "sellerName": "Alrovi Aps",
+      "genres": [
+        "Spiele",
+        "Gelegenheits­spiele",
+        "Familie",
+        "Dienst­programme"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": ""
+    }
+  },
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/37/bf/1937bf04-e152-4b14-f328-5e960cba6476/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+  "averageUserRating": 4.4,
+  "userRatingCount": 20,
+  "price": 0.99,
+  "fileSizeBytes": "101122048",
+  "contentAdvisoryRating": "4+",
+  "minimumOsVersion": "15.0",
+  "version": "2.1.2",
+  "currentVersionReleaseDate": "2026-12-17T21:41:31Z",
+  "releaseDate": "2022-04-21T07:00:00Z",
+  "artistId": 1618599907,
+  "artistName": "Alrovi Aps",
+  "artistViewUrl": "https://apps.apple.com/de/developer/alrovi-aps/id1618599907?uo=4",
+  "sellerUrl": "https://rogold.live",
+  "isGameCenterEnabled": false,
+  "supportedDevices": [
+    "iPhone5s-iPhone5s",
+    "iPadAir-iPadAir",
+    "iPadAirCellular-iPadAirCellular",
+    "iPadMiniRetina-iPadMiniRetina",
+    "iPadMiniRetinaCellular-iPadMiniRetinaCellular",
+    "iPhone6-iPhone6",
+    "iPhone6Plus-iPhone6Plus",
+    "iPadAir2-iPadAir2",
+    "iPadAir2Cellular-iPadAir2Cellular",
+    "iPadMini3-iPadMini3",
+    "iPadMini3Cellular-iPadMini3Cellular",
+    "iPodTouchSixthGen-iPodTouchSixthGen",
+    "iPhone6s-iPhone6s",
+    "iPhone6sPlus-iPhone6sPlus",
+    "iPadMini4-iPadMini4",
+    "iPadMini4Cellular-iPadMini4Cellular",
+    "iPadPro-iPadPro",
+    "iPadProCellular-iPadProCellular",
+    "iPadPro97-iPadPro97",
+    "iPadPro97Cellular-iPadPro97Cellular",
+    "iPhoneSE-iPhoneSE",
+    "iPhone7-iPhone7",
+    "iPhone7Plus-iPhone7Plus",
+    "iPad611-iPad611",
+    "iPad612-iPad612",
+    "iPad71-iPad71",
+    "iPad72-iPad72",
+    "iPad73-iPad73",
+    "iPad74-iPad74",
+    "iPhone8-iPhone8",
+    "iPhone8Plus-iPhone8Plus",
+    "iPhoneX-iPhoneX",
+    "iPad75-iPad75",
+    "iPad76-iPad76",
+    "iPhoneXS-iPhoneXS",
+    "iPhoneXSMax-iPhoneXSMax",
+    "iPhoneXR-iPhoneXR",
+    "iPad812-iPad812",
+    "iPad834-iPad834",
+    "iPad856-iPad856",
+    "iPad878-iPad878",
+    "Watch4-Watch4",
+    "iPadMini5-iPadMini5",
+    "iPadMini5Cellular-iPadMini5Cellular",
+    "iPadAir3-iPadAir3",
+    "iPadAir3Cellular-iPadAir3Cellular",
+    "iPodTouchSeventhGen-iPodTouchSeventhGen",
+    "iPhone11-iPhone11",
+    "iPhone11Pro-iPhone11Pro",
+    "iPadSeventhGen-iPadSeventhGen",
+    "iPadSeventhGenCellular-iPadSeventhGenCellular",
+    "iPhone11ProMax-iPhone11ProMax",
+    "iPhoneSESecondGen-iPhoneSESecondGen",
+    "iPadProSecondGen-iPadProSecondGen",
+    "iPadProSecondGenCellular-iPadProSecondGenCellular",
+    "iPadProFourthGen-iPadProFourthGen",
+    "iPadProFourthGenCellular-iPadProFourthGenCellular",
+    "iPhone12Mini-iPhone12Mini",
+    "iPhone12-iPhone12",
+    "iPhone12Pro-iPhone12Pro",
+    "iPhone12ProMax-iPhone12ProMax",
+    "iPadAir4-iPadAir4",
+    "iPadAir4Cellular-iPadAir4Cellular",
+    "iPadEighthGen-iPadEighthGen",
+    "iPadEighthGenCellular-iPadEighthGenCellular",
+    "iPadProThirdGen-iPadProThirdGen",
+    "iPadProThirdGenCellular-iPadProThirdGenCellular",
+    "iPadProFifthGen-iPadProFifthGen",
+    "iPadProFifthGenCellular-iPadProFifthGenCellular",
+    "iPhone13Pro-iPhone13Pro",
+    "iPhone13ProMax-iPhone13ProMax",
+    "iPhone13Mini-iPhone13Mini",
+    "iPhone13-iPhone13",
+    "iPadMiniSixthGen-iPadMiniSixthGen",
+    "iPadMiniSixthGenCellular-iPadMiniSixthGenCellular",
+    "iPadNinthGen-iPadNinthGen",
+    "iPadNinthGenCellular-iPadNinthGenCellular",
+    "iPhoneSEThirdGen-iPhoneSEThirdGen",
+    "iPadAirFifthGen-iPadAirFifthGen",
+    "iPadAirFifthGenCellular-iPadAirFifthGenCellular",
+    "iPhone14-iPhone14",
+    "iPhone14Plus-iPhone14Plus",
+    "iPhone14Pro-iPhone14Pro",
+    "iPhone14ProMax-iPhone14ProMax",
+    "iPadTenthGen-iPadTenthGen",
+    "iPadTenthGenCellular-iPadTenthGenCellular",
+    "iPadPro11FourthGen-iPadPro11FourthGen",
+    "iPadPro11FourthGenCellular-iPadPro11FourthGenCellular",
+    "iPadProSixthGen-iPadProSixthGen",
+    "iPadProSixthGenCellular-iPadProSixthGenCellular",
+    "iPhone15-iPhone15",
+    "iPhone15Plus-iPhone15Plus",
+    "iPhone15Pro-iPhone15Pro",
+    "iPhone15ProMax-iPhone15ProMax",
+    "iPadAir11M2-iPadAir11M2",
+    "iPadAir11M2Cellular-iPadAir11M2Cellular",
+    "iPadAir13M2-iPadAir13M2",
+    "iPadAir13M2Cellular-iPadAir13M2Cellular",
+    "iPadPro11M4-iPadPro11M4",
+    "iPadPro11M4Cellular-iPadPro11M4Cellular",
+    "iPadPro13M4-iPadPro13M4",
+    "iPadPro13M4Cellular-iPadPro13M4Cellular",
+    "iPhone16-iPhone16",
+    "iPhone16Plus-iPhone16Plus",
+    "iPhone16Pro-iPhone16Pro",
+    "iPhone16ProMax-iPhone16ProMax",
+    "iPadMiniA17Pro-iPadMiniA17Pro",
+    "iPadMiniA17ProCellular-iPadMiniA17ProCellular",
+    "iPhone16e-iPhone16e",
+    "iPadA16-iPadA16",
+    "iPadA16Cellular-iPadA16Cellular",
+    "iPadAir11M3-iPadAir11M3",
+    "iPadAir11M3Cellular-iPadAir11M3Cellular",
+    "iPadAir13M3-iPadAir13M3",
+    "iPadAir13M3Cellular-iPadAir13M3Cellular",
+    "iPhone17Pro-iPhone17Pro",
+    "iPhone17ProMax-iPhone17ProMax",
+    "iPhone17-iPhone17",
+    "iPhoneAir-iPhoneAir",
+    "iPadPro11M5-iPadPro11M5",
+    "iPadPro11M5Cellular-iPadPro11M5Cellular",
+    "iPadPro13M5-iPadPro13M5",
+    "iPadPro13M5Cellular-iPadPro13M5Cellular",
+    "iPhone17e-iPhone17e",
+    "iPadAir11M4-iPadAir11M4",
+    "iPadAir11M4Cellular-iPadAir11M4Cellular",
+    "iPadAir13M4-iPadAir13M4",
+    "iPadAir13M4Cellular-iPadAir13M4Cellular",
+    "iPhone18Pro-iPhone18Pro",
+    "iPhone18ProMax-iPhone18ProMax",
+    "iPhoneDuo-iPhoneDuo",
+    "iPadMiniA20Pro-iPadMiniA20Pro",
+    "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
+  ],
+  "hasWatch": true,
+  "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/58/42/f658420a-e36f-05c3-81f6-5dd6e70907ab/9cfae17d-9b7c-4035-9f41-6b62b9342f8a_ipad1.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/91/e2/c291e21d-3af5-8057-8d1f-03eee403e97a/7c195620-19f2-4967-a077-082b40f0543b_ipad2.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/35/bc/2035bc90-12e2-3003-d6a7-cb0bf6bf166c/5e39fac1-878a-4341-a10e-f45320c01503_ipad3.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/10/5e/6e105e13-9144-7684-afdf-651dad2ca592/a3533e80-14bd-496d-bfe4-2bcea93ab998_ipad4.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/78/2b/3e782b32-a4c2-9fa2-7b11-577825e1b909/image-1793033086586.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/67/0e/0a670e44-0d92-1c7d-3f37-5d5fda99ab4d/image-1793033008835.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/02/66/17026647-d0d8-62f6-9763-065c2d87dd99/image-1793033012381.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/df/da/7edfdac1-b003-55e6-e78c-48860b98eba9/image-1793033015773.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/d7/57/1dd75712-ce5d-c49d-0b6b-727dc0035f77/image-1793033279391.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/cf/da/34cfda6a-8f73-e6fc-9c5a-ee418dc74261/2862e7ef-2b0a-4906-b963-eddb5ffaf28a_rgmb1.png/1242x2208bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/bc/28/d1bc2804-1a2d-e984-5264-8edd754fc7e6/4e65d9f5-1567-47fb-8b2a-f0d6b572ca60_rgmb2.png/1242x2208bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/eb/df/3bebdf82-c296-9414-e39c-90f6422144af/a91d4d40-38d0-474d-9553-4ee3ce7e88be_rgmb3.png/1242x2208bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/2d/39/d72d3991-7ee5-07a3-4d7c-589a9bee9b02/56442c7c-eed2-4385-b3e0-7cbb896b2aae_rgmb4.png/1242x2208bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/cd/dd/6bcddddb-0071-edb0-9cbc-0073827690fe/3159125c-83bf-4f58-89a1-e209023dd8e5_E07DBFCF-0D83-4F9B-9F6F-D1383C43FFC2.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/5b/83/995b83f9-4dd9-e552-5322-0eee361a40b0/8332443e-9ef4-4c07-9cac-51fa76cbf20e_1F3DE79D-CFAD-42AA-ADA3-2DD7A7B5196E.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/9c/55/eb9c552a-71a6-5f5a-91d3-7f0d57865545/4e68c03d-2515-44e6-9e8a-e969b613c22a_6563C613-1D6F-48A4-A1C0-E25002580895.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/92/06/01920667-221a-57d6-106d-4f083cd66565/9376722b-9f36-4d16-90ca-753cc5597d13_E165C594-A61B-4E1C-AE86-75AAA97CD514.png/1242x2688bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/29/c5/3e29c5bd-6bc2-cf9b-fb47-78bf1079c2a8/image-1793031151113.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/28/33/ea/2833ea5c-856b-88ce-6512-5d8555ba5c18/image-1793031154114.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/93/2b/b8932b52-0633-15e5-57a5-539316390e9b/image-1793031157260.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/0f/1d/810f1d00-9801-7c7e-51ef-43d7efa747c4/image-1793031160174.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/09/f1/9509f1c1-6576-8a83-a477-dc008e2816be/image-1793031163442.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/47/64/a14764f1-748e-1260-ffe8-d527c546f668/image-1793031166976.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/cf/da/34cfda6a-8f73-e6fc-9c5a-ee418dc74261/2862e7ef-2b0a-4906-b963-eddb5ffaf28a_rgmb1.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/bc/28/d1bc2804-1a2d-e984-5264-8edd754fc7e6/4e65d9f5-1567-47fb-8b2a-f0d6b572ca60_rgmb2.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/eb/df/3bebdf82-c296-9414-e39c-90f6422144af/a91d4d40-38d0-474d-9553-4ee3ce7e88be_rgmb3.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/2d/39/d72d3991-7ee5-07a3-4d7c-589a9bee9b02/56442c7c-eed2-4385-b3e0-7cbb896b2aae_rgmb4.png/392x696bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/58/42/f658420a-e36f-05c3-81f6-5dd6e70907ab/9cfae17d-9b7c-4035-9f41-6b62b9342f8a_ipad1.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/91/e2/c291e21d-3af5-8057-8d1f-03eee403e97a/7c195620-19f2-4967-a077-082b40f0543b_ipad2.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/35/bc/2035bc90-12e2-3003-d6a7-cb0bf6bf166c/5e39fac1-878a-4341-a10e-f45320c01503_ipad3.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/10/5e/6e105e13-9144-7684-afdf-651dad2ca592/a3533e80-14bd-496d-bfe4-2bcea93ab998_ipad4.png/576x768bb.png"
+  ],
+  "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/f7/89/1af789be-938c-f1bb-a24d-65a525652b45/image-1793031507235.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/97/4c/44974cde-a7c4-c3a1-8c49-37121b40c488/image-1793031510398.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/88/1e/0b881e36-8be5-23c0-66bc-aecbb805b71c/image-1793031517467.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/1c/50/3a1c50a5-7776-995b-ae67-863601ecbd74/image-1793031514180.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/f1/b6/3af1b6e2-5368-9c43-53da-8877738d683a/image-1793031520984.png/422x514bb.png"
+  ],
+  "versionHistory": [
+    {
+      "version": "1.3.6",
+      "releaseNotes": "- Shorten any Group, Profile, Game or Catalog Item link\n- New refreshed RoGold popup window\n- New install tutorial video\n- New \"Questions\" button in app for common questions\n- Bug fixes",
+      "seenAt": "2022-09-11T21:25:39Z"
+    },
+    {
+      "version": "1.4.0",
+      "releaseNotes": "Trading Update! We are trying out a trading system for RoGold, which is enabled by default. Go to your trades tab to access the new system. The current trading features are:\n- View total losses/gains for a trade\n- View individual trade values for specific rare/demand items\n- View the total value of both the receiving and giving parts of a trade\n- View trend, demand, acronym, and more attributes of some items\n\nWe need feedback on this new system and what you would like to see next in it! Any other general feedback for the mobile extension, is appreciated too. Give feedback here: discord.gg/rogold",
+      "seenAt": "2022-11-06T15:48:38Z"
+    },
+    {
+      "version": "1.4.1",
+      "releaseNotes": "- RoGold now uses Rolimons values!\n- Performance improvements\n- Bug fixes",
+      "seenAt": "2022-12-10T23:53:41Z"
+    },
+    {
+      "version": "1.4.5",
+      "releaseNotes": "- Trading values in create trade window\n- Trading bug fixes\n- General bug fixes",
+      "seenAt": "2023-02-01T14:28:06Z"
+    },
+    {
+      "version": "1.5.0",
+      "releaseNotes": "- Added values to profiles and limited item pages\n- Fixed some trading bugs\n- Fixed original finder\n- Fixed last online on home & friends page\n- Fixed theme creator\n- Many bug fixes and feature improvements",
+      "seenAt": "2023-05-14T09:43:36Z"
+    },
+    {
+      "version": "1.5.1",
+      "releaseNotes": "- Settings page fix",
+      "seenAt": "2023-06-02T11:57:52Z"
+    },
+    {
+      "version": "1.5.2",
+      "releaseNotes": "- Now equip multiple accessories (Up to 10 accessories, or what Roblox allows)\n- Trade % win\n- Other bug fixes",
+      "seenAt": "2023-08-29T18:28:26Z"
+    },
+    {
+      "version": "1.5.3",
+      "releaseNotes": "- Fixes for upcoming Roblox security features\r\n- Updated conversion rates (Updated manually now)\r\n- Fixed quick buy\r\n- Other bug fixes",
+      "seenAt": "2023-10-06T15:12:12Z"
+    },
+    {
+      "version": "1.5.4",
+      "releaseNotes": "- Fixed multiple hairs/accessories not working",
+      "seenAt": "2023-10-07T08:55:34Z"
+    },
+    {
+      "version": "1.5.6",
+      "releaseNotes": "- Bug fixes",
+      "seenAt": "2024-01-11T15:17:42Z"
+    },
+    {
+      "version": "1.5.7",
+      "releaseNotes": "- Fix access to settings",
+      "seenAt": "2024-02-05T10:11:49Z"
+    },
+    {
+      "version": "1.5.8",
+      "releaseNotes": "- Bug fixes",
+      "seenAt": "2024-03-11T10:06:23Z"
+    },
+    {
+      "version": "1.7.1",
+      "releaseNotes": "- Syncing with the desktop version\n- Lots of changes and some new features\n- Bug fixes",
+      "seenAt": "2024-12-11T18:14:48Z"
+    },
+    {
+      "version": "1.8.0",
+      "releaseNotes": "- Two new widgets: Game Launcher and Game Stats. Requires iOS 17+\n- Updated App looks\n- Updated extension to latest version",
+      "seenAt": "2025-06-21T08:49:57Z"
+    },
+    {
+      "version": "1.9.0",
+      "releaseNotes": "Version 1.9.0\n\nNEW: Roblox Account Authentication\n- Connect your Roblox account via OAuth or cookie login\n- Securely access personal stats across all widgets\n\nNEW: 3 Widgets\n- Group Stats Widget - Track member counts for any Roblox group with live thumbnails\n- Collectibles Widget - View your total RAP and top collectibles ranked by value\n- Stat Widget - Check your Robux balance, friend count, or pending inbound trades\n\nNEW: Trade Notifications\n- Get notified when you receive new inbound trade requests\n\nIMPROVED: Existing Widgets\n- Refreshed design across all widgets\n- Better error handling and reliability\n\nIMPROVED: Safari Extension\n- Updated to latest version with bug fixes",
+      "seenAt": "2026-03-22T17:14:28Z"
+    },
+    {
+      "version": "1.9.1",
+      "releaseNotes": "- Bug fixes",
+      "seenAt": "2026-03-26T22:57:39Z"
+    },
+    {
+      "version": "1.9.2",
+      "releaseNotes": "- Community picks on home page\n- Outfit joins\n- Improved bulk unfriend\n- Bug fixes",
+      "seenAt": "2026-08-11T21:03:17Z"
+    },
+    {
+      "version": "1.9.4",
+      "releaseNotes": "Bug fixes",
+      "seenAt": "2026-08-26T22:17:22Z"
+    },
+    {
+      "version": "2.0.0",
+      "releaseNotes": "RoGold V2 is here, our biggest update ever.\n\n- The full RoGold V2 extension now opens full-screen inside the app on iOS 18.4 and later, signed in automatically and full width on iPad\n- The Safari extension has been updated to RoGold V2\n- A redesigned app with a Liquid Glass tab bar and Dark, Light, AMOLED and System themes\n- A built-in Robux Calculator\n- New Playtime, Next Event, Roblox Status, Recently Played and Friends Online widgets\n- The trade widget now shows your incoming totals\n- Follow Roblox events with reminders and Live Activities, synced with RoGold on your PC\n- Outage alerts when Roblox is having problems\n- Ask Siri \"Is Roblox down?\", plus Shortcuts support and a Control Center button\n- A brand-new Apple Watch app with your avatar, friends, games, items, RoGold level, daily reward and live Roblox status\n- And much more!",
+      "seenAt": "2026-10-28T11:21:21Z"
+    },
+    {
+      "version": "2.0.1",
+      "releaseNotes": "Updated to Extension V2.0.1",
+      "seenAt": "2026-10-30T19:53:02Z"
+    },
+    {
+      "version": "2.0.2",
+      "releaseNotes": "A whole bunch of extension bug fixes",
+      "seenAt": "2026-11-02T21:17:15Z"
+    },
+    {
+      "version": "2.0.4",
+      "releaseNotes": "Updated to RoGold Extension v2.0.4",
+      "seenAt": "2026-11-14T20:34:40Z"
+    },
+    {
+      "version": "2.1.0",
+      "releaseNotes": "Updated to RoGold Extension v2.1.0",
+      "seenAt": "2026-11-28T18:23:15Z"
+    },
+    {
+      "version": "2.1.1",
+      "releaseNotes": "Updated to RoGold Extension v2.1.1",
+      "seenAt": "2026-12-08T21:53:05Z"
+    },
+    {
+      "version": "2.1.2",
+      "releaseNotes": "Updated to RoGold Extension v2.1.2 and a bunch of iOS bug fixes.",
+      "seenAt": "2026-12-17T21:41:31Z"
+    }
+  ],
+  "updatedAt": "2026-12-28T16:43:03.163Z",
+  "isOwnApp": false
+}

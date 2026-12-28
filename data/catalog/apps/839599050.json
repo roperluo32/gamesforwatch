@@ -149,15 +149,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/7f/79/537f7956-0ffc-802d-4697-c5d8c5409680/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/b4/4e/77b44ed0-3d0c-5212-6f42-7de9e9374722/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.38636,
   "userRatingCount": 572,
   "price": 0,
-  "fileSizeBytes": "353186816",
+  "fileSizeBytes": "354120704",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.0",
-  "version": "9.0",
-  "currentVersionReleaseDate": "2026-12-18T22:31:03Z",
+  "version": "9.0.1",
+  "currentVersionReleaseDate": "2026-12-27T14:26:16Z",
   "releaseDate": "2014-04-01T14:56:36Z",
   "artistId": 376871239,
   "artistName": "Space Inch, LLC",
@@ -643,8 +643,13 @@
       "version": "9.0",
       "releaseNotes": "Meet Money Match Odyssey, a new match-3 game inside Make It Rain!\n\nFollow a pig in a spacesuit across 300 levels on a brand-new map. Swap pieces in six directions on a hexagonal board. Line up three to make a match or four to build a rocket.\n\nEarn stars, open treasure chests and bring the bonus cash back to your empire. Then challenge a friend to beat your best score.",
       "seenAt": "2026-12-18T22:31:03Z"
+    },
+    {
+      "version": "9.0.1",
+      "releaseNotes": "Meet Money Match Odyssey, a new match-3 game inside Make It Rain!\n\nFollow a pig in a spacesuit across 300 levels on a brand-new map. Swap pieces in six directions on a hexagonal board. Line up three to make a match or four to build a rocket.\n\nEarn stars, open treasure chests and bring the bonus cash back to your empire. Then challenge a friend to beat your best score.",
+      "seenAt": "2026-12-27T14:26:16Z"
     }
   ],
-  "updatedAt": "2026-12-26T12:59:13.393Z",
+  "updatedAt": "2026-12-28T16:17:09.819Z",
   "isOwnApp": false
 }

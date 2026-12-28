@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Dungeon Crawler RPG Watch",
       "description": "Step off the beaten path — your epic quest begins now.\n\nDungeon Crawler RPG is a true old-school dungeon crawler, rebuilt with depth, strategy, and survival at its core. No shortcuts. No gimmicks. Just thoughtful exploration and tactical combat in a rich fantasy world.\n\nYou play as Oro, a renegade wizard on a desperate mission to stop The Death and its necromantic horde before a world-ending ritual is completed. Every step matters. Every encounter demands strategy. Every decision can mean life or death.\n\n* Turn-based battles with real tactical depth \n* A large hand-crafted world explored tile by tile \n* Elemental spells and evolving abilities \n* Villages, dungeons, guardians, and powerful bosses \n* Designed for immersive, focused play sessions\n\nCreated for players who crave challenge, strategy, and classic RPG depth, Dungeon Crawler RPG delivers a complete fantasy adventure in a compact, accessible format.",
-      "releaseNotes": "Minor bug fixes and improvements",
+      "releaseNotes": "A major update for Apple Watch!\n\n• Explore with a redesigned map and more flexible movement.\n• Follow footprints earned in random encounters to discover hidden enemies.\n• Face more varied, progressively challenging battles. Defeated bosses leave tombstones.\n• Discover the Monster Codex, powers and skills collections.\n• Customize music and sound effects independently, and restart your adventure if you choose.\n• Improved map loading and layouts for different Apple Watch screen sizes.\n• Existing adventures are supported through save migration.",
       "trackViewUrl": "https://apps.apple.com/us/app/dungeon-crawler-rpg-watch/id6746684307?uo=4",
       "formattedPrice": "$0.99",
       "sellerName": "Virginie Barok",
@@ -24,7 +24,7 @@
     "ja": {
       "trackName": "Dungeon Crawler RPG Watch",
       "description": "Step off the beaten path — your epic quest begins now.\n\nDungeon Crawler RPG is a true old-school dungeon crawler, rebuilt with depth, strategy, and survival at its core. No shortcuts. No gimmicks. Just thoughtful exploration and tactical combat in a rich fantasy world.\n\nYou play as Oro, a renegade wizard on a desperate mission to stop The Death and its necromantic horde before a world-ending ritual is completed. Every step matters. Every encounter demands strategy. Every decision can mean life or death.\n\n* Turn-based battles with real tactical depth \n* A large hand-crafted world explored tile by tile \n* Elemental spells and evolving abilities \n* Villages, dungeons, guardians, and powerful bosses \n* Designed for immersive, focused play sessions\n\nCreated for players who crave challenge, strategy, and classic RPG depth, Dungeon Crawler RPG delivers a complete fantasy adventure in a compact, accessible format.",
-      "releaseNotes": "Minor bug fixes and improvements",
+      "releaseNotes": "A major update for Apple Watch!\n\n• Explore with a redesigned map and more flexible movement.\n• Follow footprints earned in random encounters to discover hidden enemies.\n• Face more varied, progressively challenging battles. Defeated bosses leave tombstones.\n• Discover the Monster Codex, powers and skills collections.\n• Customize music and sound effects independently, and restart your adventure if you choose.\n• Improved map loading and layouts for different Apple Watch screen sizes.\n• Existing adventures are supported through save migration.",
       "trackViewUrl": "https://apps.apple.com/jp/app/dungeon-crawler-rpg-watch/id6746684307?uo=4",
       "formattedPrice": "¥150",
       "sellerName": "Virginie Barok",
@@ -41,7 +41,7 @@
     "de": {
       "trackName": "Dungeon Crawler RPG Watch",
       "description": "Step off the beaten path — your epic quest begins now.\n\nDungeon Crawler RPG is a true old-school dungeon crawler, rebuilt with depth, strategy, and survival at its core. No shortcuts. No gimmicks. Just thoughtful exploration and tactical combat in a rich fantasy world.\n\nYou play as Oro, a renegade wizard on a desperate mission to stop The Death and its necromantic horde before a world-ending ritual is completed. Every step matters. Every encounter demands strategy. Every decision can mean life or death.\n\n* Turn-based battles with real tactical depth \n* A large hand-crafted world explored tile by tile \n* Elemental spells and evolving abilities \n* Villages, dungeons, guardians, and powerful bosses \n* Designed for immersive, focused play sessions\n\nCreated for players who crave challenge, strategy, and classic RPG depth, Dungeon Crawler RPG delivers a complete fantasy adventure in a compact, accessible format.",
-      "releaseNotes": "Minor bug fixes and improvements",
+      "releaseNotes": "A major update for Apple Watch!\n\n• Explore with a redesigned map and more flexible movement.\n• Follow footprints earned in random encounters to discover hidden enemies.\n• Face more varied, progressively challenging battles. Defeated bosses leave tombstones.\n• Discover the Monster Codex, powers and skills collections.\n• Customize music and sound effects independently, and restart your adventure if you choose.\n• Improved map loading and layouts for different Apple Watch screen sizes.\n• Existing adventures are supported through save migration.",
       "trackViewUrl": "https://apps.apple.com/de/app/dungeon-crawler-rpg-watch/id6746684307?uo=4",
       "formattedPrice": "0,99 €",
       "sellerName": "Virginie Barok",
@@ -56,15 +56,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/00/6d/4a006d58-df81-d1fe-7f1a-f0f34b2fbefa/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/ca/77/26ca7746-1f60-b80d-962b-34e89ae2ee95/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0.99,
-  "fileSizeBytes": "103099392",
-  "contentAdvisoryRating": "4+",
+  "fileSizeBytes": "42949632",
+  "contentAdvisoryRating": "12+",
   "minimumOsVersion": "15.6",
-  "version": "1.6",
-  "currentVersionReleaseDate": "2026-02-21T01:19:45Z",
+  "version": "2.1",
+  "currentVersionReleaseDate": "2026-12-28T03:39:55Z",
   "releaseDate": "2025-06-06T07:00:00Z",
   "artistId": 1816071936,
   "artistName": "Virginie Barok",
@@ -250,8 +250,13 @@
       "version": "1.6",
       "releaseNotes": "Minor bug fixes and improvements",
       "seenAt": "2026-02-21T01:19:45Z"
+    },
+    {
+      "version": "2.1",
+      "releaseNotes": "A major update for Apple Watch!\n\n• Explore with a redesigned map and more flexible movement.\n• Follow footprints earned in random encounters to discover hidden enemies.\n• Face more varied, progressively challenging battles. Defeated bosses leave tombstones.\n• Discover the Monster Codex, powers and skills collections.\n• Customize music and sound effects independently, and restart your adventure if you choose.\n• Improved map loading and layouts for different Apple Watch screen sizes.\n• Existing adventures are supported through save migration.",
+      "seenAt": "2026-12-28T03:39:55Z"
     }
   ],
-  "updatedAt": "2026-12-26T13:50:34.612Z",
+  "updatedAt": "2026-12-28T17:08:27.694Z",
   "isOwnApp": false
 }
