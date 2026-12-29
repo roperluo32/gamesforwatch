@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "WristRoad",
-      "description": "Wrist Road - FREE Endless Racing Fun on your Apple Watch!\nRev up your wrist! Wrist Road brings FREE high-speed arcade racing to your Apple Watch. Experience smooth controls and addictive gameplay in a beautifully designed miniature world.\nKey features:\n\nFREE to play: Endless racing excitement at no cost!\nDynamic Controls: Use the Digital Crown and Drag Gesture for precise steering\nDiverse Power-Ups: Collect coins and shields for score boosts and invincibility\nImmersive Gameplay: Beautiful roadside views and twisty roads on your wrist\nPerformance Tracking: Monitor your best scores, speed, and game duration\nInstant Access: Perfect for quick races or extended gameplay sessions\n\nDodge obstacles, grab power-ups, and challenge yourself in this FREE racing adventure. Whether you have a minute or an hour, Wrist Road offers thrilling races anytime, anywhere.\nDownload now and transform your Apple Watch into a FREE pocket-sized racing arena. It's not just a game, it's a race against time!",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nWhat's New in This Version:\n\nWrist Road is now FREE to play! \nUpdated app description for clarity\nRefined feature list to highlight key gameplay elements\nEnhanced keywords for better discoverability\nNo changes to core gameplay - enjoy the same great racing experience!",
+      "description": "A real 3D arcade racer, made for Apple Watch.\n\nTurn the Digital Crown or tap a side of the screen to change lanes. Slip through traffic, grab coins, and see how far you get before the road wins. A race takes a minute or two, so there's always time for one more.\n\nDRIVE THROUGH THE DAY\nStart at noon on Sunset Coast. Race through Downtown and Red Canyon as the sun goes down, climb Alpine Pass at dusk, and reach Neon City after dark. Keep going and the road starts over, faster.\n\nGET CLOSE, SCORE BIG\nLeave a lane at the last moment for a close call. Chain them to push your multiplier up to ×9. Fill the boost bar, hit BOOST, and smash straight through traffic.\n\nPICK UP POWER\n• Shield: survive one crash\n• Magnet: pull in nearby coins\n• 2×: double your score\n• Bolt: a full boost, right away\n\nEARN EVERY CAR\n12 cars, from a blue surf car to a fire truck, a formula racer and the glowing Cyber GT. Each one handles differently, and you unlock them all with coins you earn on the road.\n\nCOME BACK TOMORROW\n• Daily Run: one try a day, on the same road for everyone\n• Three new missions every day\n• Online leaderboards for today, this week and all time\n\nNo ads. Nothing to buy. Just drive.",
+      "releaseNotes": "WristRoad is a whole new game.\n\n• The race is now full 3D, with five places to drive through and a sky that turns from noon to night\n• 12 new 3D cars, all earned with coins\n• Boost: fill the bar, then smash through traffic\n• Close calls, a multiplier up to ×9, and four power-ups\n• A Daily Run on the same road for everyone\n• Daily missions, upgrades and new leaderboards\n• New music, sounds and app icon\n\nThanks for playing. See you on the road!",
       "trackViewUrl": "https://apps.apple.com/us/app/wristroad/id6468395372?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Hidai Bar-Mor",
@@ -20,7 +20,7 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "subtitle": ""
+      "subtitle": "3D arcade racing on your wrist"
     },
     "zh": {
       "trackName": "WristRoad",
@@ -42,8 +42,8 @@
     },
     "ja": {
       "trackName": "WristRoad",
-      "description": "Wrist Road - FREE Endless Racing Fun on your Apple Watch!\nRev up your wrist! Wrist Road brings FREE high-speed arcade racing to your Apple Watch. Experience smooth controls and addictive gameplay in a beautifully designed miniature world.\nKey features:\n\nFREE to play: Endless racing excitement at no cost!\nDynamic Controls: Use the Digital Crown and Drag Gesture for precise steering\nDiverse Power-Ups: Collect coins and shields for score boosts and invincibility\nImmersive Gameplay: Beautiful roadside views and twisty roads on your wrist\nPerformance Tracking: Monitor your best scores, speed, and game duration\nInstant Access: Perfect for quick races or extended gameplay sessions\n\nDodge obstacles, grab power-ups, and challenge yourself in this FREE racing adventure. Whether you have a minute or an hour, Wrist Road offers thrilling races anytime, anywhere.\nDownload now and transform your Apple Watch into a FREE pocket-sized racing arena. It's not just a game, it's a race against time!",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nWhat's New in This Version:\n\nWrist Road is now FREE to play! \nUpdated app description for clarity\nRefined feature list to highlight key gameplay elements\nEnhanced keywords for better discoverability\nNo changes to core gameplay - enjoy the same great racing experience!",
+      "description": "A real 3D arcade racer, made for Apple Watch.\n\nTurn the Digital Crown or tap a side of the screen to change lanes. Slip through traffic, grab coins, and see how far you get before the road wins. A race takes a minute or two, so there's always time for one more.\n\nDRIVE THROUGH THE DAY\nStart at noon on Sunset Coast. Race through Downtown and Red Canyon as the sun goes down, climb Alpine Pass at dusk, and reach Neon City after dark. Keep going and the road starts over, faster.\n\nGET CLOSE, SCORE BIG\nLeave a lane at the last moment for a close call. Chain them to push your multiplier up to ×9. Fill the boost bar, hit BOOST, and smash straight through traffic.\n\nPICK UP POWER\n• Shield: survive one crash\n• Magnet: pull in nearby coins\n• 2×: double your score\n• Bolt: a full boost, right away\n\nEARN EVERY CAR\n12 cars, from a blue surf car to a fire truck, a formula racer and the glowing Cyber GT. Each one handles differently, and you unlock them all with coins you earn on the road.\n\nCOME BACK TOMORROW\n• Daily Run: one try a day, on the same road for everyone\n• Three new missions every day\n• Online leaderboards for today, this week and all time\n\nNo ads. Nothing to buy. Just drive.",
+      "releaseNotes": "WristRoad is a whole new game.\n\n• The race is now full 3D, with five places to drive through and a sky that turns from noon to night\n• 12 new 3D cars, all earned with coins\n• Boost: fill the bar, then smash through traffic\n• Close calls, a multiplier up to ×9, and four power-ups\n• A Daily Run on the same road for everyone\n• Daily missions, upgrades and new leaderboards\n• New music, sounds and app icon\n\nThanks for playing. See you on the road!",
       "trackViewUrl": "https://apps.apple.com/jp/app/wristroad/id6468395372?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Hidai Bar-Mor",
@@ -60,8 +60,8 @@
     },
     "de": {
       "trackName": "WristRoad",
-      "description": "Wrist Road - FREE Endless Racing Fun on your Apple Watch!\nRev up your wrist! Wrist Road brings FREE high-speed arcade racing to your Apple Watch. Experience smooth controls and addictive gameplay in a beautifully designed miniature world.\nKey features:\n\nFREE to play: Endless racing excitement at no cost!\nDynamic Controls: Use the Digital Crown and Drag Gesture for precise steering\nDiverse Power-Ups: Collect coins and shields for score boosts and invincibility\nImmersive Gameplay: Beautiful roadside views and twisty roads on your wrist\nPerformance Tracking: Monitor your best scores, speed, and game duration\nInstant Access: Perfect for quick races or extended gameplay sessions\n\nDodge obstacles, grab power-ups, and challenge yourself in this FREE racing adventure. Whether you have a minute or an hour, Wrist Road offers thrilling races anytime, anywhere.\nDownload now and transform your Apple Watch into a FREE pocket-sized racing arena. It's not just a game, it's a race against time!",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nWhat's New in This Version:\n\nWrist Road is now FREE to play! \nUpdated app description for clarity\nRefined feature list to highlight key gameplay elements\nEnhanced keywords for better discoverability\nNo changes to core gameplay - enjoy the same great racing experience!",
+      "description": "A real 3D arcade racer, made for Apple Watch.\n\nTurn the Digital Crown or tap a side of the screen to change lanes. Slip through traffic, grab coins, and see how far you get before the road wins. A race takes a minute or two, so there's always time for one more.\n\nDRIVE THROUGH THE DAY\nStart at noon on Sunset Coast. Race through Downtown and Red Canyon as the sun goes down, climb Alpine Pass at dusk, and reach Neon City after dark. Keep going and the road starts over, faster.\n\nGET CLOSE, SCORE BIG\nLeave a lane at the last moment for a close call. Chain them to push your multiplier up to ×9. Fill the boost bar, hit BOOST, and smash straight through traffic.\n\nPICK UP POWER\n• Shield: survive one crash\n• Magnet: pull in nearby coins\n• 2×: double your score\n• Bolt: a full boost, right away\n\nEARN EVERY CAR\n12 cars, from a blue surf car to a fire truck, a formula racer and the glowing Cyber GT. Each one handles differently, and you unlock them all with coins you earn on the road.\n\nCOME BACK TOMORROW\n• Daily Run: one try a day, on the same road for everyone\n• Three new missions every day\n• Online leaderboards for today, this week and all time\n\nNo ads. Nothing to buy. Just drive.",
+      "releaseNotes": "WristRoad is a whole new game.\n\n• The race is now full 3D, with five places to drive through and a sky that turns from noon to night\n• 12 new 3D cars, all earned with coins\n• Boost: fill the bar, then smash through traffic\n• Close calls, a multiplier up to ×9, and four power-ups\n• A Daily Run on the same road for everyone\n• Daily missions, upgrades and new leaderboards\n• New music, sounds and app icon\n\nThanks for playing. See you on the road!",
       "trackViewUrl": "https://apps.apple.com/de/app/wristroad/id6468395372?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Hidai Bar-Mor",
@@ -77,21 +77,21 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/17/9d/bd179d10-be43-5487-f9fc-f6df021221b1/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/f7/c6/0bf7c698-e7bb-40f6-9de8-0848fd85d28b/AppIcon-0-0-1x_U007ewatch-0-1-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "28881920",
+  "fileSizeBytes": "12248064",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "13.0",
-  "version": "1.0.1",
-  "currentVersionReleaseDate": "2024-10-02T16:10:23Z",
+  "minimumOsVersion": "15.0",
+  "version": "1.1",
+  "currentVersionReleaseDate": "2026-12-29T13:53:20Z",
   "releaseDate": "2023-10-07T07:00:00Z",
   "artistId": 1691792937,
   "artistName": "Hidai Bar-Mor",
   "artistViewUrl": "https://apps.apple.com/de/developer/hidai-bar-mor/id1691792937?uo=4",
   "sellerUrl": "",
-  "isGameCenterEnabled": true,
+  "isGameCenterEnabled": false,
   "supportedDevices": [
     "iPhone5s-iPhone5s",
     "iPadAir-iPadAir",
@@ -230,6 +230,13 @@
   "hasWatch": true,
   "phoneScreenshots": [],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/a3/f4/b4a3f4f3-3ecd-3947-b0db-530b2bebdab5/1-squeeze.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/0c/9f/140c9f82-b753-6346-f2de-3dec03993989/2-boost.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/2f/24/292f248f-6d6d-0f10-fa32-3cf71f97822c/3-canyon.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/6e/d2/4c6ed29e-9680-2edc-3683-1dc1a9efbc97/4-neon.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/7c/7f/b07c7f80-df00-8912-e286-ae4dc984a740/5-jump.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/22/0a/45220a5a-22c7-2444-f4c0-3602164393f2/6-garage.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/0e/35/b00e35b5-7a5c-4b5c-8c15-1e918d04e0ae/7-alps.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/f3/68/ec/f368ec57-ed7d-9c4d-29bb-efa52451716c/fea5e44d-21f4-4101-8b97-6746bb9f99c2_Simulator_Screenshot_-_Apple_Watch_Ultra_2__U002849mm_U0029_-_2023-10-01_at_12.46.52.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/74/ab/89/74ab8910-31f9-56b0-7891-54de22db4e48/16f449eb-b275-4d42-b660-752633bdb3e7_Simulator_Screenshot_-_Apple_Watch_Ultra_2__U002849mm_U0029_-_2023-10-01_at_12.45.18.png/410x502bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/8c/10/9b/8c109b2e-8236-550f-c80d-cb111423b74c/e3f86d7b-5a8c-4f8b-b722-31404b984643_ultralevel3.png/410x502bb.png",
@@ -245,8 +252,13 @@
       "version": "1.0.1",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nWhat's New in This Version:\n\nWrist Road is now FREE to play! \nUpdated app description for clarity\nRefined feature list to highlight key gameplay elements\nEnhanced keywords for better discoverability\nNo changes to core gameplay - enjoy the same great racing experience!",
       "seenAt": "2024-10-02T16:10:23Z"
+    },
+    {
+      "version": "1.1",
+      "releaseNotes": "WristRoad is a whole new game.\n\n• The race is now full 3D, with five places to drive through and a sky that turns from noon to night\n• 12 new 3D cars, all earned with coins\n• Boost: fill the bar, then smash through traffic\n• Close calls, a multiplier up to ×9, and four power-ups\n• A Daily Run on the same road for everyone\n• Daily missions, upgrades and new leaderboards\n• New music, sounds and app icon\n\nThanks for playing. See you on the road!",
+      "seenAt": "2026-12-29T13:53:20Z"
     }
   ],
-  "updatedAt": "2026-12-28T17:17:17.605Z",
+  "updatedAt": "2026-12-29T16:03:22.916Z",
   "isOwnApp": false
 }

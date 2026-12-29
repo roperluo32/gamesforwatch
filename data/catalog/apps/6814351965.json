@@ -6,8 +6,8 @@
   "locales": {
     "en": {
       "trackName": "Fi6een فطين: Arabic Trivia",
-      "description": "Answer Arabic trivia and play with friends in Fi6een فطين. Try a solo round as a guest, or sign in, create a private room and share its code. The interface, questions and word content are in Arabic.\n\nTRIVIA AND DAILY CHALLENGES\nAnswer quiz questions across different topics. Try a round where you give your own answer before revealing the solution, or play the daily challenge.\n\nJACKAROO\nChoose classic or fast Jackaroo. Play offline against computer opponents, or join an online table with friends. Pick your cards, move your marbles and get them safely home.\n\nKUWAITI WORD GAMES\n• Crossword: solve clues and connect the words.\n• Hangman: guess the hidden word before your attempts run out.\n• Missing Proverb: complete Kuwaiti proverbs.\n• First Letter and Speed: find suitable words before time runs out.\n\nPLAY WITH FRIENDS\nCreate a private room and share its code, or try Royale competitions. Online play requires an account and internet access. Opponent availability and waiting times depend on players online.\n\nGUEST PLAY AND CREDITS\nTry solo games as a guest. Trial limits are shown in the app; some games or options require credits or Plus. Credits can be purchased without a subscription. Costs are shown before purchase.\n\nFi6een PLUS\nPlus is an optional monthly subscription with topic selection, a profile photo, and 50 credits with the first paid subscription and each paid monthly renewal. It removes ads when ads are enabled. Local pricing and benefits are shown before purchase confirmation.\n\nPayment is charged to your Apple Account. The subscription renews automatically each month unless renewal is cancelled at least 24 hours before the current period ends. Manage or cancel it in Apple subscription settings. Restore purchases from the Plus screen. Deleting the app or your Fi6een account does not cancel the subscription.\n\nAPPLE WATCH\nPlay the daily challenge, Missing Proverb and Hangman on a compatible Apple Watch after linking your account.\n\nACCOUNT DELETION\nTo permanently delete your account, open Profile (ملفي), then Account & Privacy (الحساب والخصوصية), choose Delete my account (احذف حسابي), and confirm deletion.\n\nPrivacy: https://fi6een.com/privacy\nTerms: https://fi6een.com/terms\nAccount deletion: https://fi6een.com/delete-account\nApple EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "releaseNotes": "The free Plus period has ended. You can keep playing without a subscription. Some rounds require credits. You will only be charged if you choose to subscribe or buy credits. This update also improves how Fi6een handles your ad measurement preferences.",
+      "description": "Answer Arabic trivia and play with friends in Fi6een فطين. Try a solo round as a guest, or sign in, create a private room and share its code. The interface, questions and word content are in Arabic.\n\nTRIVIA AND DAILY CHALLENGES\nAnswer quiz questions across different topics. Try a round where you give your own answer before revealing the solution, or play the daily challenge.\n\nJACKAROO\nChoose classic or fast Jackaroo. Play offline against computer opponents, or join an online table with friends. Pick your cards, move your marbles and get them safely home.\n\nKUWAITI WORD GAMES\n• Crossword: solve clues and connect the words.\n• Hangman: guess the hidden word before your attempts run out.\n• Missing Proverb: complete Kuwaiti proverbs.\n• First Letter and Speed: find suitable words before time runs out.\n\nPLAY WITH FRIENDS\nCreate a private room and share its code, or try Royale competitions. Online play requires an account and internet access. Opponent availability and waiting times depend on players online.\n\nGUEST PLAY AND CREDITS\nTry solo games as a guest. Trial limits are shown in the app; some games or options require credits or Plus. Credits can be purchased without a subscription. Costs are shown before purchase.\n\nFi6een PLUS\nPlus is an optional monthly subscription with topic selection, a profile photo, and 400 credits with the first paid subscription and each paid monthly renewal. It removes ads when ads are enabled. Local pricing and benefits are shown before purchase confirmation.\n\nPayment is charged to your Apple Account. The subscription renews automatically each month unless renewal is cancelled at least 24 hours before the current period ends. Manage or cancel it in Apple subscription settings. Restore purchases from the Plus screen. Deleting the app or your Fi6een account does not cancel the subscription.\n\nAPPLE WATCH\nPlay the daily challenge, Missing Proverb and Hangman on a compatible Apple Watch after linking your account.\n\nACCOUNT DELETION\nTo permanently delete your account, open Profile (ملفي), then Account & Privacy (الحساب والخصوصية), choose Delete my account (احذف حسابي), and confirm deletion.\n\nPrivacy: https://fi6een.com/privacy\nTerms: https://fi6een.com/terms\nAccount deletion: https://fi6een.com/delete-account\nApple EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "releaseNotes": "Play three free random Hangman rounds each day. On iPhone and Apple Watch, you can see how many free rounds you have left and confirm the cost before spending credits.",
       "trackViewUrl": "https://apps.apple.com/us/app/fi6een-%D9%81%D8%B7%D9%8A%D9%86-arabic-trivia/id6814351965?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Mohammad Alfoudari",
@@ -26,7 +26,7 @@
     "ja": {
       "trackName": "Fi6een: アラビア語クイズ",
       "description": "Fi6een فطينでアラビア語のクイズに答えて、友達と一緒に遊ぼう。\n\nJackaroo、クイズ、クウェートの言葉を使ったパズルを楽しもう。画面表示、問題、単語はアラビア語です。ゲストとして1人で遊べます。オンライン対戦にはアカウントとインターネット接続が必要です。Plusは自動更新の任意の月額サブスクリプションです。ストアのアカウントで管理・解約できます。アプリを削除しても解約されません。\n\nFi6een فطين\n• さまざまなテーマのクイズに答えたり、毎日のチャレンジに挑戦したりできます。\n• クロスワードを解き、ハングマンで単語を当て、クウェートのことわざを完成させましょう。\n• Jackarooはクラシックと高速モードから選択。オフラインでコンピューターと対戦したり、オンラインの卓に参加したりできます。\n• 非公開ルームを作り、コードを友達に共有できます。オンラインプレイにはアカウントとインターネット接続が必要です。\n\nhttps://fi6een.com/privacy\nhttps://fi6een.com/terms\nhttps://fi6een.com/delete-account",
-      "releaseNotes": "不具合の修正と改善。",
+      "releaseNotes": "ハングマンのランダム出題は毎日3回まで無料です。残りの無料回数を表示し、クレジットを使う前に必要な数を確認できるようになりました。",
       "trackViewUrl": "https://apps.apple.com/jp/app/fi6een-%E3%82%A2%E3%83%A9%E3%83%93%E3%82%A2%E8%AA%9E%E3%82%AF%E3%82%A4%E3%82%BA/id6814351965?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Mohammad Alfoudari",
@@ -45,7 +45,7 @@
     "de": {
       "trackName": "Fi6een: Arabische Quizspiele",
       "description": "Fi6een فطين: Beantworte Quizfragen auf Arabisch und spiele mit Freunden.\n\nSpiele Jackaroo, beantworte Quizfragen und löse kuwaitische Worträtsel. Oberfläche, Fragen und Wörter sind auf Arabisch. Spiele allein als Gast; für Online-Spiele brauchst du ein Konto und Internet. Plus ist ein optionales Monatsabo mit automatischer Verlängerung. Verwalte oder kündige es in deinem Store-Konto. Das Löschen der App kündigt das Abo nicht.\n\nFi6een فطين\n• Beantworte Quizfragen aus verschiedenen Themen oder spiele die tägliche Herausforderung.\n• Löse Kreuzworträtsel, errate das gesuchte Wort beim Galgenmännchen und vervollständige kuwaitische Sprichwörter.\n• Wähle klassisches oder schnelles Jackaroo: offline gegen den Computer oder online am Spieltisch.\n• Erstelle einen privaten Raum und teile den Code mit Freunden. Online-Spiele benötigen ein Konto und Internet.\n\nhttps://fi6een.com/privacy\nhttps://fi6een.com/terms\nhttps://fi6een.com/delete-account",
-      "releaseNotes": "Fehlerbehebungen und Verbesserungen.",
+      "releaseNotes": "Spiele täglich drei kostenlose Runden Galgenmännchen mit zufälligen Wörtern. Du siehst, wie viele Gratisrunden dir noch bleiben, und bestätigst die Kosten, bevor du Guthaben einsetzt.",
       "trackViewUrl": "https://apps.apple.com/de/app/fi6een-arabische-quizspiele/id6814351965?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Mohammad Alfoudari",
@@ -62,15 +62,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/81/be/9b81be85-4e69-0485-85ff-e28327d3cb5c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/92/6a/88926a62-bf77-9c2e-5092-b72dc469b69d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "120031232",
+  "fileSizeBytes": "120150016",
   "contentAdvisoryRating": "12+",
   "minimumOsVersion": "16.4",
-  "version": "1.3.15",
-  "currentVersionReleaseDate": "2026-12-27T09:23:29Z",
+  "version": "1.3.16",
+  "currentVersionReleaseDate": "2026-12-29T07:48:00Z",
   "releaseDate": "2026-10-23T07:00:00Z",
   "artistId": 1869639926,
   "artistName": "Mohammad Alfoudari",
@@ -313,8 +313,13 @@
       "version": "1.3.15",
       "releaseNotes": "The free Plus period has ended. You can keep playing without a subscription. Some rounds require credits. You will only be charged if you choose to subscribe or buy credits. This update also improves how Fi6een handles your ad measurement preferences.",
       "seenAt": "2026-12-27T09:23:29Z"
+    },
+    {
+      "version": "1.3.16",
+      "releaseNotes": "Play three free random Hangman rounds each day. On iPhone and Apple Watch, you can see how many free rounds you have left and confirm the cost before spending credits.",
+      "seenAt": "2026-12-29T07:48:00Z"
     }
   ],
-  "updatedAt": "2026-12-28T16:47:06.364Z",
+  "updatedAt": "2026-12-29T15:31:25.721Z",
   "isOwnApp": false
 }
