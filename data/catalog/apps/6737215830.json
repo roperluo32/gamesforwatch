@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Block puzzle pro Gem for watch",
       "description": "Release all your stresses in this world of brain-teasing fun with this app packed full of puzzles! From logic challenges to color riddles, this app offers a wide variety of gameplay designed to sharpen your mind and keep you entertained. Perfect for puzzle enthusiasts of all ages, it’s your go-to companion for endless hours of engaging joy.\n\nThe game can be played on phone, tablet or smartwatch. No ads, only fun.",
-      "releaseNotes": "Improved stability.",
+      "releaseNotes": "Add more levels.",
       "trackViewUrl": "https://apps.apple.com/us/app/block-puzzle-pro-gem-for-watch/id6737215830?uo=4",
       "formattedPrice": "$2.99",
       "sellerName": "Gosiha Pte. Ltd.",
@@ -25,7 +25,7 @@
     "ja": {
       "trackName": "Block puzzle pro Gem for watch",
       "description": "Release all your stresses in this world of brain-teasing fun with this app packed full of puzzles! From logic challenges to color riddles, this app offers a wide variety of gameplay designed to sharpen your mind and keep you entertained. Perfect for puzzle enthusiasts of all ages, it’s your go-to companion for endless hours of engaging joy.\n\nThe game can be played on phone, tablet or smartwatch. No ads, only fun.",
-      "releaseNotes": "Improved stability.",
+      "releaseNotes": "Add more levels.",
       "trackViewUrl": "https://apps.apple.com/jp/app/block-puzzle-pro-gem-for-watch/id6737215830?uo=4",
       "formattedPrice": "¥500",
       "sellerName": "Gosiha Pte. Ltd.",
@@ -43,7 +43,7 @@
     "de": {
       "trackName": "Block puzzle pro Gem for watch",
       "description": "Release all your stresses in this world of brain-teasing fun with this app packed full of puzzles! From logic challenges to color riddles, this app offers a wide variety of gameplay designed to sharpen your mind and keep you entertained. Perfect for puzzle enthusiasts of all ages, it’s your go-to companion for endless hours of engaging joy.\n\nThe game can be played on phone, tablet or smartwatch. No ads, only fun.",
-      "releaseNotes": "Improved stability.",
+      "releaseNotes": "Add more levels.",
       "trackViewUrl": "https://apps.apple.com/de/app/block-puzzle-pro-gem-for-watch/id6737215830?uo=4",
       "formattedPrice": "2,99 €",
       "sellerName": "Gosiha Pte. Ltd.",
@@ -59,15 +59,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/95/b4/6295b4a2-d8ed-e2c0-8c3f-b956658f94b6/proAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/d3/b4/bed3b423-a024-3028-66bc-246105065e37/proAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 2.99,
-  "fileSizeBytes": "180933632",
+  "fileSizeBytes": "183514112",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "15.3",
-  "version": "1.37",
-  "currentVersionReleaseDate": "2026-11-08T22:37:40Z",
+  "version": "1.38",
+  "currentVersionReleaseDate": "2026-12-30T07:16:01Z",
   "releaseDate": "2024-11-07T08:00:00Z",
   "artistId": 1452132143,
   "artistName": "Gosiha Pte. Ltd",
@@ -374,8 +374,13 @@
       "version": "1.37",
       "releaseNotes": "Improved stability.",
       "seenAt": "2026-11-08T22:37:40Z"
+    },
+    {
+      "version": "1.38",
+      "releaseNotes": "Add more levels.",
+      "seenAt": "2026-12-30T07:16:01Z"
     }
   ],
-  "updatedAt": "2026-12-29T15:01:01.419Z",
+  "updatedAt": "2026-12-30T14:52:00.900Z",
   "isOwnApp": false
 }

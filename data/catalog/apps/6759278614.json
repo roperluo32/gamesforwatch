@@ -54,6 +54,23 @@
         "EN"
       ],
       "subtitle": ""
+    },
+    "zh": {
+      "trackName": "Cyber Rush – 手表跑酷游戏",
+      "description": "你能撑多久？\n\nCyber Rush是专为Apple Watch打造的纯粹反应力游戏。一个球，两条轨道，点击切换。其他的，都是阻碍。\n\n• 闪避障碍 — 每轮循环速度更快、间距更窄\n• 连击近误，激活分数倍率（1.5x → 2x → 3x）\n• 途中拾取道具：护盾抵挡一次碰撞，磁铁自动吸引金币\n• 收集金币获得额外积分 — 连击≥3时磁铁自动激活，持续3秒\n• 突破最高记录 — 压力越大，通道越窄\n\n操作\n点击屏幕或转动Digital Crown，一键完全操控。\n\n难度\n简单、普通、困难三种模式。每种模式按热身、紧张、巅峰、休息四个阶段循环，难度有节奏地变化，通道本身也会随压力收窄。\n\n连击系统\n连续近误积累倍率。连击3 = 1.5倍。连击5 = 2倍。连击8 = 3倍。失误即重置。连击≥3时磁铁自动触发，持续3秒吸引金币。\n\n道具\n护盾 — 轨道上出现的六边形拾取物，抵挡一次碰撞，短暂无敌。\n磁铁 — 连击自动触发，无需拾取，激活时球体发出金色光芒。\n\n统计\n总局数、总时长、金币数、近误次数、最佳连击、总分数，全部本地存储，无需账号。\n\n零广告。零内购。零数据收集。只有你、轨道和时间。\n\n支持英语、西班牙语、日语、中文、法语、德语、意大利语。",
+      "releaseNotes": "",
+      "trackViewUrl": "https://apps.apple.com/cn/app/cyber-rush-%E6%89%8B%E8%A1%A8%E8%B7%91%E9%85%B7%E6%B8%B8%E6%88%8F/id6759278614?uo=4",
+      "formattedPrice": "免费",
+      "sellerName": "VICTOR SALVADOR DOMINGUEZ ARAGON",
+      "genres": [
+        "游戏",
+        "休闲",
+        "竞速"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": ""
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/3f/1a/473f1a3a-07ff-7234-c48b-8aa80ceffc1c/AppIcon-0-0-1x_U007ewatch-0-1-85-220.png/512x512bb.jpg",
@@ -233,6 +250,6 @@
       "seenAt": "2026-03-05T16:25:17Z"
     }
   ],
-  "updatedAt": "2026-12-29T15:53:42.278Z",
+  "updatedAt": "2026-12-30T15:05:18.665Z",
   "isOwnApp": false
 }
