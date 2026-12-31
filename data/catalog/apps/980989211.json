@@ -140,15 +140,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/b9/13/1ab913aa-122e-ddcd-fd0a-59746bc5479d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/28/14/d7281414-cb33-0d8f-0ffc-b8d3bc49f40c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.91667,
   "userRatingCount": 12,
   "price": 0,
-  "fileSizeBytes": "59197440",
+  "fileSizeBytes": "59451392",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "18.0",
-  "version": "13.2",
-  "currentVersionReleaseDate": "2026-12-28T00:14:09Z",
+  "version": "13.2.1",
+  "currentVersionReleaseDate": "2026-12-30T22:56:59Z",
   "releaseDate": "2015-04-11T21:31:04Z",
   "artistId": 563997356,
   "artistName": "Ignacio Soto Bustos",
@@ -956,8 +956,13 @@
       "version": "13.2",
       "releaseNotes": "• Filter games to show only your favorite players.\n• New tournament filters.\n• Improved Game Reports.\n• Smarter notifications.\n• Bug fixes and performance improvements.",
       "seenAt": "2026-12-28T00:14:09Z"
+    },
+    {
+      "version": "13.2.1",
+      "releaseNotes": "• Filter games to show only your favorite players.\n• New tournament filters.\n• Improved Game Reports.\n• Smarter notifications.\n• Bug fixes and performance improvements.",
+      "seenAt": "2026-12-30T22:56:59Z"
     }
   ],
-  "updatedAt": "2026-12-30T14:25:09.356Z",
+  "updatedAt": "2026-12-31T14:48:19.320Z",
   "isOwnApp": false
 }

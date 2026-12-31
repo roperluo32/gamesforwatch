@@ -1,0 +1,359 @@
+{
+  "trackId": "6642665445",
+  "bundleId": "com.kishannareshpal.sudoku",
+  "slug": "sudoku-for-all",
+  "path": "/apps/6642665445-sudoku-for-all/",
+  "locales": {
+    "en": {
+      "trackName": "Sudoku for all",
+      "description": "Sudoku, reimagined for every device. Play for free on your phone, as well as on your watch with intuitive controls designed to make every puzzle feel effortless. Whether you have a few minutes or want a longer challenge, Sudoku is always within reach. Oh, and you can play with your friends cooperatively.",
+      "releaseNotes": "More ways to make Sudoku your own, and a smoother experience wherever you play.\n\n• A refreshed theme gallery with new pastel themes, clouds and more ways to style your board\n• Redesigned Live Activities for races, playing together and paused games on the Lock Screen, Dynamic Island, CarPlay and Apple Watch\n• Redesigned invites, QR code scanning and puzzle sharing, with print options\n• Clearer puzzle checks that explain what they found before revealing wrong numbers\n• New celebrations for completed puzzles and lines, with simpler feedback options\n• Settings search that takes you straight to the option you need, and settings that sync across your devices\n• A refreshed profile with editable display names\n• Daily puzzles with streaks, landscape play on iPhone and iPad, and a customizable toolbar\n• More reliable multiplayer, smoother theme changes and lots of fixes and polish",
+      "trackViewUrl": "https://apps.apple.com/us/app/sudoku-for-all/id6642665445?uo=4",
+      "formattedPrice": "Free",
+      "sellerName": "Kishan Jadav",
+      "genres": [
+        "Games",
+        "Entertainment",
+        "Puzzle",
+        "Board"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": "Sudoku on the go, reimagined."
+    },
+    "ja": {
+      "trackName": "Sudoku for all",
+      "description": "Sudoku, reimagined for every device. Play for free on your phone, as well as on your watch with intuitive controls designed to make every puzzle feel effortless. Whether you have a few minutes or want a longer challenge, Sudoku is always within reach. Oh, and you can play with your friends cooperatively.",
+      "releaseNotes": "More ways to make Sudoku your own, and a smoother experience wherever you play.\n\n• A refreshed theme gallery with new pastel themes, clouds and more ways to style your board\n• Redesigned Live Activities for races, playing together and paused games on the Lock Screen, Dynamic Island, CarPlay and Apple Watch\n• Redesigned invites, QR code scanning and puzzle sharing, with print options\n• Clearer puzzle checks that explain what they found before revealing wrong numbers\n• New celebrations for completed puzzles and lines, with simpler feedback options\n• Settings search that takes you straight to the option you need, and settings that sync across your devices\n• A refreshed profile with editable display names\n• Daily puzzles with streaks, landscape play on iPhone and iPad, and a customizable toolbar\n• More reliable multiplayer, smoother theme changes and lots of fixes and polish",
+      "trackViewUrl": "https://apps.apple.com/jp/app/sudoku-for-all/id6642665445?uo=4",
+      "formattedPrice": "無料",
+      "sellerName": "Kishan Jadav",
+      "genres": [
+        "ゲーム",
+        "エンターテインメント",
+        "パズル",
+        "ボード"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": ""
+    },
+    "de": {
+      "trackName": "Sudoku for all",
+      "description": "Sudoku, reimagined for every device. Play for free on your phone, as well as on your watch with intuitive controls designed to make every puzzle feel effortless. Whether you have a few minutes or want a longer challenge, Sudoku is always within reach. Oh, and you can play with your friends cooperatively.",
+      "releaseNotes": "More ways to make Sudoku your own, and a smoother experience wherever you play.\n\n• A refreshed theme gallery with new pastel themes, clouds and more ways to style your board\n• Redesigned Live Activities for races, playing together and paused games on the Lock Screen, Dynamic Island, CarPlay and Apple Watch\n• Redesigned invites, QR code scanning and puzzle sharing, with print options\n• Clearer puzzle checks that explain what they found before revealing wrong numbers\n• New celebrations for completed puzzles and lines, with simpler feedback options\n• Settings search that takes you straight to the option you need, and settings that sync across your devices\n• A refreshed profile with editable display names\n• Daily puzzles with streaks, landscape play on iPhone and iPad, and a customizable toolbar\n• More reliable multiplayer, smoother theme changes and lots of fixes and polish",
+      "trackViewUrl": "https://apps.apple.com/de/app/sudoku-for-all/id6642665445?uo=4",
+      "formattedPrice": "Gratis",
+      "sellerName": "Kishan Jadav",
+      "genres": [
+        "Spiele",
+        "Unterhaltung",
+        "Puzzle",
+        "Brettspiele"
+      ],
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "subtitle": ""
+    }
+  },
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/8d/b1/6f8db159-1124-3bdc-44c3-daf58cbf878d/app-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "averageUserRating": 0,
+  "userRatingCount": 0,
+  "price": 0,
+  "fileSizeBytes": "20556800",
+  "contentAdvisoryRating": "4+",
+  "minimumOsVersion": "16.0",
+  "version": "2.2026.18",
+  "currentVersionReleaseDate": "2026-10-05T09:01:19Z",
+  "releaseDate": "2024-11-28T08:00:00Z",
+  "artistId": 1763445891,
+  "artistName": "Kishan Jadav",
+  "artistViewUrl": "https://apps.apple.com/de/developer/kishan-jadav/id1763445891?uo=4",
+  "sellerUrl": "https://kishanjadav.com",
+  "isGameCenterEnabled": true,
+  "supportedDevices": [
+    "iPhone5s-iPhone5s",
+    "iPadAir-iPadAir",
+    "iPadAirCellular-iPadAirCellular",
+    "iPadMiniRetina-iPadMiniRetina",
+    "iPadMiniRetinaCellular-iPadMiniRetinaCellular",
+    "iPhone6-iPhone6",
+    "iPhone6Plus-iPhone6Plus",
+    "iPadAir2-iPadAir2",
+    "iPadAir2Cellular-iPadAir2Cellular",
+    "iPadMini3-iPadMini3",
+    "iPadMini3Cellular-iPadMini3Cellular",
+    "iPodTouchSixthGen-iPodTouchSixthGen",
+    "iPhone6s-iPhone6s",
+    "iPhone6sPlus-iPhone6sPlus",
+    "iPadMini4-iPadMini4",
+    "iPadMini4Cellular-iPadMini4Cellular",
+    "iPadPro-iPadPro",
+    "iPadProCellular-iPadProCellular",
+    "iPadPro97-iPadPro97",
+    "iPadPro97Cellular-iPadPro97Cellular",
+    "iPhoneSE-iPhoneSE",
+    "iPhone7-iPhone7",
+    "iPhone7Plus-iPhone7Plus",
+    "iPad611-iPad611",
+    "iPad612-iPad612",
+    "iPad71-iPad71",
+    "iPad72-iPad72",
+    "iPad73-iPad73",
+    "iPad74-iPad74",
+    "iPhone8-iPhone8",
+    "iPhone8Plus-iPhone8Plus",
+    "iPhoneX-iPhoneX",
+    "iPad75-iPad75",
+    "iPad76-iPad76",
+    "iPhoneXS-iPhoneXS",
+    "iPhoneXSMax-iPhoneXSMax",
+    "iPhoneXR-iPhoneXR",
+    "iPad812-iPad812",
+    "iPad834-iPad834",
+    "iPad856-iPad856",
+    "iPad878-iPad878",
+    "Watch4-Watch4",
+    "iPadMini5-iPadMini5",
+    "iPadMini5Cellular-iPadMini5Cellular",
+    "iPadAir3-iPadAir3",
+    "iPadAir3Cellular-iPadAir3Cellular",
+    "iPodTouchSeventhGen-iPodTouchSeventhGen",
+    "iPhone11-iPhone11",
+    "iPhone11Pro-iPhone11Pro",
+    "iPadSeventhGen-iPadSeventhGen",
+    "iPadSeventhGenCellular-iPadSeventhGenCellular",
+    "iPhone11ProMax-iPhone11ProMax",
+    "iPhoneSESecondGen-iPhoneSESecondGen",
+    "iPadProSecondGen-iPadProSecondGen",
+    "iPadProSecondGenCellular-iPadProSecondGenCellular",
+    "iPadProFourthGen-iPadProFourthGen",
+    "iPadProFourthGenCellular-iPadProFourthGenCellular",
+    "iPhone12Mini-iPhone12Mini",
+    "iPhone12-iPhone12",
+    "iPhone12Pro-iPhone12Pro",
+    "iPhone12ProMax-iPhone12ProMax",
+    "iPadAir4-iPadAir4",
+    "iPadAir4Cellular-iPadAir4Cellular",
+    "iPadEighthGen-iPadEighthGen",
+    "iPadEighthGenCellular-iPadEighthGenCellular",
+    "iPadProThirdGen-iPadProThirdGen",
+    "iPadProThirdGenCellular-iPadProThirdGenCellular",
+    "iPadProFifthGen-iPadProFifthGen",
+    "iPadProFifthGenCellular-iPadProFifthGenCellular",
+    "iPhone13Pro-iPhone13Pro",
+    "iPhone13ProMax-iPhone13ProMax",
+    "iPhone13Mini-iPhone13Mini",
+    "iPhone13-iPhone13",
+    "iPadMiniSixthGen-iPadMiniSixthGen",
+    "iPadMiniSixthGenCellular-iPadMiniSixthGenCellular",
+    "iPadNinthGen-iPadNinthGen",
+    "iPadNinthGenCellular-iPadNinthGenCellular",
+    "iPhoneSEThirdGen-iPhoneSEThirdGen",
+    "iPadAirFifthGen-iPadAirFifthGen",
+    "iPadAirFifthGenCellular-iPadAirFifthGenCellular",
+    "iPhone14-iPhone14",
+    "iPhone14Plus-iPhone14Plus",
+    "iPhone14Pro-iPhone14Pro",
+    "iPhone14ProMax-iPhone14ProMax",
+    "iPadTenthGen-iPadTenthGen",
+    "iPadTenthGenCellular-iPadTenthGenCellular",
+    "iPadPro11FourthGen-iPadPro11FourthGen",
+    "iPadPro11FourthGenCellular-iPadPro11FourthGenCellular",
+    "iPadProSixthGen-iPadProSixthGen",
+    "iPadProSixthGenCellular-iPadProSixthGenCellular",
+    "iPhone15-iPhone15",
+    "iPhone15Plus-iPhone15Plus",
+    "iPhone15Pro-iPhone15Pro",
+    "iPhone15ProMax-iPhone15ProMax",
+    "iPadAir11M2-iPadAir11M2",
+    "iPadAir11M2Cellular-iPadAir11M2Cellular",
+    "iPadAir13M2-iPadAir13M2",
+    "iPadAir13M2Cellular-iPadAir13M2Cellular",
+    "iPadPro11M4-iPadPro11M4",
+    "iPadPro11M4Cellular-iPadPro11M4Cellular",
+    "iPadPro13M4-iPadPro13M4",
+    "iPadPro13M4Cellular-iPadPro13M4Cellular",
+    "iPhone16-iPhone16",
+    "iPhone16Plus-iPhone16Plus",
+    "iPhone16Pro-iPhone16Pro",
+    "iPhone16ProMax-iPhone16ProMax",
+    "iPadMiniA17Pro-iPadMiniA17Pro",
+    "iPadMiniA17ProCellular-iPadMiniA17ProCellular",
+    "iPhone16e-iPhone16e",
+    "iPadA16-iPadA16",
+    "iPadA16Cellular-iPadA16Cellular",
+    "iPadAir11M3-iPadAir11M3",
+    "iPadAir11M3Cellular-iPadAir11M3Cellular",
+    "iPadAir13M3-iPadAir13M3",
+    "iPadAir13M3Cellular-iPadAir13M3Cellular",
+    "iPhone17Pro-iPhone17Pro",
+    "iPhone17ProMax-iPhone17ProMax",
+    "iPhone17-iPhone17",
+    "iPhoneAir-iPhoneAir",
+    "iPadPro11M5-iPadPro11M5",
+    "iPadPro11M5Cellular-iPadPro11M5Cellular",
+    "iPadPro13M5-iPadPro13M5",
+    "iPadPro13M5Cellular-iPadPro13M5Cellular",
+    "iPhone17e-iPhone17e",
+    "iPadAir11M4-iPadAir11M4",
+    "iPadAir11M4Cellular-iPadAir11M4Cellular",
+    "iPadAir13M4-iPadAir13M4",
+    "iPadAir13M4Cellular-iPadAir13M4Cellular",
+    "iPhone18Pro-iPhone18Pro",
+    "iPhone18ProMax-iPhone18ProMax",
+    "iPhoneDuo-iPhoneDuo",
+    "iPadMiniA20Pro-iPadMiniA20Pro",
+    "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
+  ],
+  "hasWatch": true,
+  "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/6c/2c/ff6c2c6c-7164-1011-f795-16fb3578f275/IMG_0312_1.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/7d/a4/f37da412-a615-46f0-5391-e7fe736e46e4/IMG_0313_1.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/01/78/d9017881-3364-b9cb-2d59-001dc5b9305e/IMG_0314_1.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/31/d0/8e31d094-de3f-75b3-248e-db9dbf727378/IMG_0322_1.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/00/28/b3002845-89f0-6031-88b1-4934e8260d7b/IMG_0318_1.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/e6/4b/17e64bd3-651a-e87b-385d-3a7ef28275e6/IMG_0320_1.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/47/fc/5e47fc3e-ae30-88f7-90e0-7cdec567149a/IMG_0317_1.png/2752x2064bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/b9/a8/56b9a813-a4ed-f78c-6b48-6be724402d78/IMG_4667.PNG/1260x2736bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/59/bb/e459bbf0-bfe9-91b4-aa46-9fb6d468132b/IMG_4467.PNG/1260x2736bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/13/23/82132373-ed73-6bb8-317c-286c01810896/IMG_4464.PNG/1260x2736bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/45/6b/ea456b13-fa7e-1e19-0416-78b46bb499fa/IMG_4458.PNG/1260x2736bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/8a/d8/9b8ad852-8b28-e3bc-ad7c-bc1271545e0f/IMG_4459.PNG/1260x2736bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/74/78/a27478be-b85a-4762-ce90-60751f6194b5/IMG_4460.PNG/1260x2736bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/87/c2/bd87c28c-5aac-bc2f-84c6-fb445966b82d/IMG_4463.PNG/1260x2736bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/13/9d/35139d67-2924-da93-45f4-7387045838f6/IMG_4457.PNG/1260x2736bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/a3/db/32a3dbda-4dd8-fb9f-fee5-682e66788807/IMG_4462.PNG/1260x2736bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/5f/14/655f1400-cacc-2325-0702-988eeb31d334/IMG_4454.PNG/1260x2736bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/b9/a8/56b9a813-a4ed-f78c-6b48-6be724402d78/IMG_4667.PNG/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/59/bb/e459bbf0-bfe9-91b4-aa46-9fb6d468132b/IMG_4467.PNG/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/13/23/82132373-ed73-6bb8-317c-286c01810896/IMG_4464.PNG/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/45/6b/ea456b13-fa7e-1e19-0416-78b46bb499fa/IMG_4458.PNG/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/8a/d8/9b8ad852-8b28-e3bc-ad7c-bc1271545e0f/IMG_4459.PNG/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/74/78/a27478be-b85a-4762-ce90-60751f6194b5/IMG_4460.PNG/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/87/c2/bd87c28c-5aac-bc2f-84c6-fb445966b82d/IMG_4463.PNG/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/13/9d/35139d67-2924-da93-45f4-7387045838f6/IMG_4457.PNG/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/a3/db/32a3dbda-4dd8-fb9f-fee5-682e66788807/IMG_4462.PNG/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/5f/14/655f1400-cacc-2325-0702-988eeb31d334/IMG_4454.PNG/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/6c/2c/ff6c2c6c-7164-1011-f795-16fb3578f275/IMG_0312_1.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/7d/a4/f37da412-a615-46f0-5391-e7fe736e46e4/IMG_0313_1.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/01/78/d9017881-3364-b9cb-2d59-001dc5b9305e/IMG_0314_1.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/31/d0/8e31d094-de3f-75b3-248e-db9dbf727378/IMG_0322_1.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/00/28/b3002845-89f0-6031-88b1-4934e8260d7b/IMG_0318_1.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/e6/4b/17e64bd3-651a-e87b-385d-3a7ef28275e6/IMG_0320_1.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/47/fc/5e47fc3e-ae30-88f7-90e0-7cdec567149a/IMG_0317_1.png/360x480bb.jpg"
+  ],
+  "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/52/38/4a52385e-5821-1a75-0f8b-81d671295408/Home.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/8c/eb/668ceb49-7e27-7f41-2899-bb14d373123e/Gameplay.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/96/00/a596007b-1b54-bc24-c5d9-3df1c668ef1e/Simulator_Screenshot_-_Apple_Watch_Series_10__U002842mm_U0029_-_2025-05-20_at_10.11.03_1.png/416x496bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/45/ba/1745bab4-d698-dc5c-340b-73a50278be7b/Simulator_Screenshot_-_Apple_Watch_Series_10__U002842mm_U0029_-_2025-05-20_at_09.48.33_1.png/416x496bb.png"
+  ],
+  "versionHistory": [
+    {
+      "version": "1.0",
+      "releaseNotes": "",
+      "seenAt": "2024-11-29T06:26:18Z"
+    },
+    {
+      "version": "1.1",
+      "releaseNotes": "Fixed alignment issues with the toolabr buttons on different sized watches and Resolved an issue where new games would regenerate (losing all progress) when the app moved off-screen—such as during Always-On activation, opening Control Center, or minimizing it.",
+      "seenAt": "2025-01-02T14:39:38Z"
+    },
+    {
+      "version": "1.2",
+      "releaseNotes": "This updates introduces a few new feaures and enhancements:\n\n- Gameplay Duration Tracking: Easily monitor how long you've been playing and challenge yourself to beat your best times!\n- Difficulty-Based Scoring: Enjoy a revamped scoring system tailored to your selected difficulty level. Aim for higher scores as you tackle tougher challenges!\n- Clear Notes with Ease: Long-press on a cell to instantly clear all its notes—making your gameplay smoother and more efficient.\n- Improved User Experience: Paging through numbers? Notes for a cell now temporarily hide, giving you a cleaner, distraction-free view.",
+      "seenAt": "2025-01-04T01:33:14Z"
+    },
+    {
+      "version": "1.3",
+      "releaseNotes": "User experience improvements:\n- Added a new settings menu with the ability to switch the highlight orientation on crown wheel rotation.",
+      "seenAt": "2025-01-09T00:58:25Z"
+    },
+    {
+      "version": "1.4",
+      "releaseNotes": "Formerly MiniSudoku, now available on your iPhone and called \"Sudoku for all\". The same game you know and love available on any of your apple devices.",
+      "seenAt": "2025-05-19T09:13:58Z"
+    },
+    {
+      "version": "1.5",
+      "releaseNotes": "Instant theme change, enable syncing across your devices and fixes some settings toggles.",
+      "seenAt": "2025-05-21T08:16:04Z"
+    },
+    {
+      "version": "1.6",
+      "releaseNotes": "General app improvements, including:\n- Adds ability to restart an existing game by long pressing on the continue button in the home screen – Clearing previous progress.\n- Refine controls for Mac, iPad and Vision Pro\n- Resolves issues on movement history tracking (undo/redo)\n- Resolves the index orientation setting on the Apple Watch.",
+      "seenAt": "2025-05-23T09:47:49Z"
+    },
+    {
+      "version": "1.7",
+      "releaseNotes": "Loads of improvements for all devices!\n\nGeneral bug fixes and improvements:\n- Fixes an issue where deleting a value from a cell would not reactivate the number pad.\n- Fixes an issue causing reset games not fully restoring the moves index to the beginning.\n- Tweaks to the theming system for consistency between devices\n- Ensure the default starting mode is \"Numbers mode\". You can change this in settings.\n- Truncated text to auto-scale in smaller screens\n- Fix board outer stroke appearing outside of the canvas\n\nFor keyboard supported devices (iPad, MacOS, iPhoen with external iPad accessory connected):\n- Supports WASD cursor moement\n- Hold the Shift key to enter notes while in numbers mode\n- Press \"h\" or \"space\" to toggle between notes / number mode",
+      "seenAt": "2025-05-25T13:12:21Z"
+    },
+    {
+      "version": "1.2026.4",
+      "releaseNotes": "This update includes a lot of customisation and quality of life improvements based on a lot of feedback from users all over the world. I think you'll like it.",
+      "seenAt": "2026-07-07T23:35:19Z"
+    },
+    {
+      "version": "1.2026.5",
+      "releaseNotes": "Multiplayer experience improvements and bug fixes.",
+      "seenAt": "2026-07-09T15:53:14Z"
+    },
+    {
+      "version": "1.2026.6",
+      "releaseNotes": "Here's everything new for you in the latest version:\n• Apple Pencil support. Write numbers and notes directly on the board, sketch in draw mode, squeeze to erase, and hover to preview. Works in the builder too.\n• Prism, a new win animation. A wave of glass bursts from your winning cell and sweeps the board. Rows, columns and boxes now celebrate with a soft ripple of their own.\n• Celebrations are yours to tune. Pick your win and completion animations, preview them live, and feel them too with new celebration haptics.\n• Google Fonts on the board. Choose from the entire Google Fonts catalog for your numbers. Fonts download instantly when picked, nothing bloats the app.\n• Daily puzzles. A fresh puzzle every day with streaks, a week calendar, and shareable links so friends can play the same board.\n• Surprise difficulty. Start a game and only find out how hard it was when you finish.\n• A smarter puzzle engine. Every puzzle now has exactly one solution, and difficulty is rated by the techniques you actually need to solve it.\n• The number dial. Hold a cell and slide to enter a number. Ring or square, your choice.\n• VoiceOver support. The whole board is now readable and playable with VoiceOver, including announcements as youuzzles.\n• Landscape layouts. Put the controls at the bottom, left, or right.\n• Name your puzzles, send named duel invites, and challenge friends to rematches.\n• Plus: settings search, animation toggles with full Reduce Motion support, history filters and bulk clear, stathome screen, and lots of polish.",
+      "seenAt": "2026-07-21T16:43:50Z"
+    },
+    {
+      "version": "2.2026.8",
+      "releaseNotes": "- Replay completed games with a step by step tutor that explains techniques and mistakes.\n- Personalize notes and digits with new color and handwriting options. \n- Improved landscape play on iPads\n- Fixes to celebrations, history tracking, and other gameplay tweaks to make it as nice as possible for you to play.",
+      "seenAt": "2026-07-26T17:27:05Z"
+    },
+    {
+      "version": "2.2026.9",
+      "releaseNotes": "Lots of bug fixes and improvements for multiplayer games.",
+      "seenAt": "2026-07-27T14:06:32Z"
+    },
+    {
+      "version": "2.2026.10",
+      "releaseNotes": "* Rebuilt multiplayer for more reliable, consistent syncing, reconnecting, rematches and FaceTime SharePlay.\n* Redesigned multiplayer Live Activities.\n* Added full daily killer puzzles, calendar streaks and widget support. Similar to daily classic puzzles added last time.\n* Improved daily puzzle navigation, including yesterday and the last unsolved puzzle from the home screen.\n* Added easy pinning and unpinning puzzles on Home. Previously this was called “mark as active” but this term could be confusing for some.\n* Added an even more compact single-row number pad with more board space.\n* Fixed long-press number entry, notes, number locking and cursor feedback.\n* Expanded theme customisation, including cursor stroke, clue numbers and multicolour note hue.\n* Improved scoring security, explanations and score-reset controls.\n* Improved Settings search with more related terms.\n* Fixed reported crashes and numerous animation, layout and interaction issues. Crashes that would happen on boot, mainly due to how the internal sound effect player was initialised",
+      "seenAt": "2026-08-02T17:25:35Z"
+    },
+    {
+      "version": "2.2026.11",
+      "releaseNotes": "- Optional cell colouring mode\n- Faster game loading and smoother rendering\n- Improved keypad, cursor, theme and animation customisation\n- Refined cage visuals and gameplay feedback",
+      "seenAt": "2026-08-04T16:19:25Z"
+    },
+    {
+      "version": "2.2026.12",
+      "releaseNotes": "- Refreshed app icon\n- New theme editor\n- Added a new assist to auto-fill final cells.\n- Opt-in customisable daily puzzle reminders push notification.",
+      "seenAt": "2026-08-10T21:47:29Z"
+    },
+    {
+      "version": "2.2026.14",
+      "releaseNotes": "- Adds a new Mini Sudoku puzzle. A faster 6×6 challenge with 2×3 boxes.\n- General app polish and bug fixes",
+      "seenAt": "2026-08-21T22:00:02Z"
+    },
+    {
+      "version": "2.2026.15",
+      "releaseNotes": "More ways to customise your board and smoother gameplay:\n\n* Refreshed Customize screen with Appearance and Behaviours sections and puzzle previews.\n* Drag to select multiple cells, with optional automatic Notes mode and selection filters.\n* New note cursor styles, colours and stronger selection highlights.\n* Smarter number dial, improved undo and more reliable automatic final-cell completion.\n* New celebration styles and improved ripple effects.\n* Improved multiplayer reliability across Classic, Killer and Mini, including FaceTime play.\n* Faster selection, smoother keyboard navigation and fixes when starting or resuming games.",
+      "seenAt": "2026-09-07T18:14:13Z"
+    },
+    {
+      "version": "2.2026.16",
+      "releaseNotes": "Keyboard shortcuts, and a fix to the daily games iCloud sync across devices:\n\n- Cmd + arrows jump to row/column ends.\n- Option + arrows move one box, preserving position.\n- Shift selection preserves notes mode.\n- Improved Apple daily-progress reconciliation through iCloud.",
+      "seenAt": "2026-09-10T03:30:08Z"
+    },
+    {
+      "version": "2.2026.18",
+      "releaseNotes": "More ways to make Sudoku your own, and a smoother experience wherever you play.\n\n• A refreshed theme gallery with new pastel themes, clouds and more ways to style your board\n• Redesigned Live Activities for races, playing together and paused games on the Lock Screen, Dynamic Island, CarPlay and Apple Watch\n• Redesigned invites, QR code scanning and puzzle sharing, with print options\n• Clearer puzzle checks that explain what they found before revealing wrong numbers\n• New celebrations for completed puzzles and lines, with simpler feedback options\n• Settings search that takes you straight to the option you need, and settings that sync across your devices\n• A refreshed profile with editable display names\n• Daily puzzles with streaks, landscape play on iPhone and iPad, and a customizable toolbar\n• More reliable multiplayer, smoother theme changes and lots of fixes and polish",
+      "seenAt": "2026-10-05T09:01:19Z"
+    }
+  ],
+  "updatedAt": "2026-12-31T14:40:25.723Z",
+  "isOwnApp": false
+}
