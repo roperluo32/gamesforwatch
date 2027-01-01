@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Cylinders",
       "description": "Build up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nBuild up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
+      "releaseNotes": "Build up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
       "trackViewUrl": "https://apps.apple.com/us/app/cylinders/id1123511564?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Khang Le",
@@ -25,7 +25,7 @@
     "zh": {
       "trackName": "Cylinders",
       "description": "Build up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nBuild up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
+      "releaseNotes": "Build up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
       "trackViewUrl": "https://apps.apple.com/cn/app/cylinders/id1123511564?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Khang Le",
@@ -43,7 +43,7 @@
     "ja": {
       "trackName": "Cylinders",
       "description": "Build up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nBuild up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
+      "releaseNotes": "Build up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
       "trackViewUrl": "https://apps.apple.com/jp/app/cylinders/id1123511564?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Khang Le",
@@ -61,7 +61,7 @@
     "de": {
       "trackName": "Cylinders",
       "description": "Build up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nBuild up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
+      "releaseNotes": "Build up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
       "trackViewUrl": "https://apps.apple.com/de/app/cylinders/id1123511564?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Khang Le",
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/4f/cc/05/4fcc05a6-d552-74eb-4c5b-1d6808b87850/AppIcon-1x_U007emarketing-0-7-0-0-85-220-0.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/63/43/fe634399-7e8a-c843-e5ae-7d63a28efcc0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.375,
   "userRatingCount": 8,
   "price": 0,
-  "fileSizeBytes": "56611840",
+  "fileSizeBytes": "13151232",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "12.0",
-  "version": "1.9",
-  "currentVersionReleaseDate": "2024-01-21T17:27:04Z",
+  "minimumOsVersion": "16.0",
+  "version": "2.0",
+  "currentVersionReleaseDate": "2027-01-01T07:01:57Z",
   "releaseDate": "2017-01-24T16:16:53Z",
   "artistId": 1078541780,
   "artistName": "Khang Le",
@@ -229,6 +229,18 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/9d/76/ab9d7684-98ef-00b0-410a-633d4342e0bc/01-Hero.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/2b/3c/c42b3c4f-d663-32a6-d37c-d677932ac5e5/02-Play.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/01/05/4401054a-8196-7461-3534-d0e4e789d336/03-Atmosphere.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/08/53/4e085348-f41d-52cc-86ac-e7ea09882dc1/01-Hero.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/f7/a6/d4f7a68f-9bc1-bbe7-1645-de0c73e01179/02-Play.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/41/5b/70415b32-5a23-2810-cf64-d3ebddf400d6/03-Atmosphere.png/1320x2868bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/08/53/4e085348-f41d-52cc-86ac-e7ea09882dc1/01-Hero.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/f7/a6/d4f7a68f-9bc1-bbe7-1645-de0c73e01179/02-Play.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/41/5b/70415b32-5a23-2810-cf64-d3ebddf400d6/03-Atmosphere.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/9d/76/ab9d7684-98ef-00b0-410a-633d4342e0bc/01-Hero.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/2b/3c/c42b3c4f-d663-32a6-d37c-d677932ac5e5/02-Play.png/360x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/01/05/4401054a-8196-7461-3534-d0e4e789d336/03-Atmosphere.png/360x480bb.jpg",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/6a/d7/2d/6ad72d57-445b-b318-656a-3a481f7f9256/mzl.oupyuood.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/63/97/5d/63975d29-9b4a-f71f-1c74-37b28a5dff41/mzl.cyvnioab.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/4e/4c/ee/4e4ceecc-b292-a141-8731-4421d18d63dc/mzl.zrgwwgtt.png/2048x2732bb.png",
@@ -263,6 +275,9 @@
     "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/55/66/3b/55663b7c-4a2e-4fe5-e5b4-48caeb315522/mzl.urwgxoec.png/576x768bb.png"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/e2/27/20e22759-a9ce-171f-6dcb-faa012497155/01-Hero.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/24/f6/ee24f6fb-cf13-1bf1-2867-debfa0624f0e/02-Play.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/2e/36/e82e36fc-4667-bd26-eae8-07a40db5ac0b/03-NewBest.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/22/91/90/22919014-3d1c-e2d1-e808-12b43ccfc7d8/mzl.eatciphr.png/312x390bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/0d/8c/d8/0d8cd8f6-5bae-4e3b-1787-1b283d308dbf/mzl.glxcuyri.png/312x390bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/9d/13/a8/9d13a8e2-a195-e58f-d479-3baaec953092/mzl.bmugmvah.png/312x390bb.png",
@@ -319,8 +334,13 @@
       "version": "1.9",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nBuild up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
       "seenAt": "2024-01-21T17:27:04Z"
+    },
+    {
+      "version": "2.0",
+      "releaseNotes": "Build up the cylinders as high as you can!\n\nReach the highest score and challenge your friends.",
+      "seenAt": "2027-01-01T07:01:57Z"
     }
   ],
-  "updatedAt": "2026-12-31T14:36:17.023Z",
+  "updatedAt": "2027-01-01T15:07:45.734Z",
   "isOwnApp": false
 }

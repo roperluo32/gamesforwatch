@@ -9,7 +9,7 @@
       "description": "Experience classic Reversi reimagined in a futuristic cosmic adventure! \nCommand your fleet, outsmart your opponents, and turn the tide of battle with every strategic move.\n\nChallenge a friend or test your skills against the AI with three difficulty levels.\nConquer the galaxy on iPhone (including Duo), iPad, and Apple Watch. Supports multiple languages.",
       "releaseNotes": "Supports iOS 17.",
       "trackViewUrl": "https://apps.apple.com/us/app/neonflip-space-reversi/id6761420728?uo=4",
-      "formattedPrice": "$0.99",
+      "formattedPrice": "Free",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Games",
@@ -31,7 +31,7 @@
       "description": "近未来の宇宙を舞台にしたリバーシゲームで、銀河の覇権を懸けて戦おう！\niPad、iPhone（Duoを含む）、Apple Watchで艦隊を指揮し、銀河を征服せよ。\n\n友達と対戦したり、3段階の難易度から選べるAIと戦ったりすることができます。多言語対応！",
       "releaseNotes": "iOS 17に対応しています。",
       "trackViewUrl": "https://apps.apple.com/jp/app/neonflip-reversi-game/id6761420728?uo=4",
-      "formattedPrice": "¥150",
+      "formattedPrice": "無料",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "ゲーム",
@@ -53,7 +53,7 @@
       "description": "Kämpfe um die galaktische Vorherrschaft in einem futuristischen Reversi-Spiel im Weltraum-Setting!\nBefehlige deine Flotte und erobere die Galaxie – auf iPad, iPhone (einschließlich Duo-Modus) und Apple Watch.\n\nFordere einen Freund heraus oder tritt gegen die KI an, die über drei Schwierigkeitsgrade verfügt. Unterstützt mehrere Sprachen!",
       "releaseNotes": "Unterstützt iOS 17.",
       "trackViewUrl": "https://apps.apple.com/de/app/neonflip-reversi-game/id6761420728?uo=4",
-      "formattedPrice": "0,99 €",
+      "formattedPrice": "Gratis",
       "sellerName": "Thye Chean Lim",
       "genres": [
         "Spiele",
@@ -73,7 +73,7 @@
     "zh": {
       "trackName": "星际黑白棋",
       "description": "在这款以太空为背景的黑白棋游戏中，争夺银河系的统治权！\n您可以在 iPad、iPhone（含 Duo）及 Apple Watch 上指挥舰队，征服银河系。\n\n既可与好友对弈，也能挑战设有 3 种难度等级的 AI。支持多种语言！",
-      "releaseNotes": "改进设计与性能。\n提升人工智能的智能水平。",
+      "releaseNotes": "支持 iOS 17。",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E6%98%9F%E9%99%85%E9%BB%91%E7%99%BD%E6%A3%8B/id6761420728?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Thye Chean Lim",
@@ -96,7 +96,7 @@
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/61/ee/e561eed7-812c-a504-0530-52a4bc354761/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
-  "price": 0.99,
+  "price": 0,
   "fileSizeBytes": "29671424",
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "17.0",
@@ -490,6 +490,6 @@
       "seenAt": "2026-12-11T14:46:05Z"
     }
   ],
-  "updatedAt": "2026-12-31T14:59:25.263Z",
+  "updatedAt": "2027-01-01T15:34:30.528Z",
   "isOwnApp": false
 }
