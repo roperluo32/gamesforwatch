@@ -1,9 +1,13 @@
 ---
 import { Icon } from "astro-icon/components";
-import IPhoneDevice from "~/components/iphone-device.astro";
 import PostHogAnalytics from "~/components/posthog-analytics.astro";
 import WatchDevice from "~/components/watch-device.astro";
-import { getArticleIndexPathForLanding } from "~/data/articles";
+import {
+  articleUiByLocale,
+  getArticleIndexPathForLanding,
+  getArticlePath,
+  getPublishedArticles,
+} from "~/data/articles";
 import {
   gamesUiByLocale,
   getGamesIndexPathForLanding,
@@ -37,6 +41,13 @@ const posthogHost =
 const gamesIndexPath = getGamesIndexPathForLanding(page.locale);
 const articlesIndexPath = getArticleIndexPathForLanding(page.locale);
 const gamesUi = gamesUiByLocale[page.locale] ?? gamesUiByLocale.en;
+const articleUi = articleUiByLocale[page.locale] ?? articleUiByLocale.en;
+const recentLocaleArticles = (await getPublishedArticles())
+  .filter((entry) => entry.data.locale === page.locale)
+  .sort(
+    (a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime(),
+  )
+  .slice(0, 4);
 const guideSurface = `guide_${page.id}`;
 const headerStoreUrl = getGameHubAppStoreUrl({
   locale: page.locale,
@@ -74,6 +85,7 @@ const exampleGameSlugMap: Record<string, string> = {
   "ゴールドマイナー": "dig_gold",
   "黄金矿工": "dig_gold",
   "brick breaker": "brick_breaker",
+  "ziegelbrecher": "brick_breaker",
   "ブロック崩し": "brick_breaker",
   "打砖块": "brick_breaker",
   sokoban: "sokoban",
@@ -91,6 +103,42 @@ const exampleGameSlugMap: Record<string, string> = {
   "扫雷": "minesweeper",
   "space invaders": "space_invaders",
   "スペースインベーダー": "space_invaders",
+  "pocket fishing": "pocket-fishing",
+  "ポケット釣り": "pocket-fishing",
+  "口袋钓鱼": "pocket-fishing",
+  "taschenangeln": "pocket-fishing",
+  "hungry hole": "hungry-hole",
+  "danger hole": "hungry-hole",
+  "はらぺこホール": "hungry-hole",
+  "吞噬黑洞": "hungry-hole",
+  "hungriges loch": "hungry-hole",
+  "speed road": "speed-road",
+  "スピードロード": "speed-road",
+  "极速公路": "speed-road",
+  "tempostraße": "speed-road",
+  "cat stack": "cat-stack",
+  "ねこ重ねパズル": "cat-stack",
+  "猫咪叠叠消": "cat-stack",
+  "katzenstapel": "cat-stack",
+  "pocket fossils": "pocket-fossil",
+  "ポケット化石発掘": "pocket-fossil",
+  "口袋考古": "pocket-fossil",
+  "taschenfossilien": "pocket-fossil",
+  "gate heroes": "tower-heroes",
+  "城門ヒーローズ": "tower-heroes",
+  "塔防英雄": "tower-heroes",
+  "torhelden": "tower-heroes",
+  "snake arena": "snake2",
+  "スネークアリーナ": "snake2",
+  "贪吃蛇2": "snake2",
+  "rolling ball": "rolling-ball",
+  "コロコロボール": "rolling-ball",
+  "滚滚球": "rolling-ball",
+  "kugelrollen": "rolling-ball",
+  chess: "chess",
+  "チェス": "chess",
+  "国际象棋": "chess",
+  schach: "chess",
 };
 
 const getExampleGameHref = (label: string) => {
@@ -133,6 +181,7 @@ const softwareSchema = {
   alternateName: "Games for Watch",
   applicationCategory: "GameApplication",
   operatingSystem: "iOS, watchOS",
+  softwareVersion: "1.7.2",
   url: pageUrl.href,
   downloadUrl: heroStoreUrl,
   inLanguage: page.langAttr,
@@ -376,26 +425,29 @@ const faqSchema = {
             <div class="relative min-w-0">
               <div class="guide-orb guide-orb--pink"></div>
               <div class="guide-orb guide-orb--blue"></div>
-              <div class="grid items-end gap-5 sm:grid-cols-[1fr_0.8fr]">
+              <div class="grid items-end gap-5 sm:grid-cols-[0.95fr_1.05fr]">
                 <div class="glass-panel rounded-[2rem] p-5 sm:p-6">
                   <WatchDevice
                     src={page.watchImage.src}
                     alt={page.watchImage.alt}
+                    width={422}
+                    height={514}
                     showBands={false}
-                    className="[--device-transform:rotate(-8deg)] [--device-width:min(100%,18rem)]"
+                    className="[--device-transform:rotate(-6deg)] [--device-width:min(100%,16rem)]"
                     loading="eager"
                     decoding="sync"
                     fetchpriority="high"
                   />
                 </div>
-                <div class="glass-panel rounded-[2rem] p-4 sm:p-5">
-                  <IPhoneDevice
+                <div class="glass-panel overflow-hidden rounded-[2rem] p-3 sm:p-4">
+                  <img
                     src={page.phoneImage.src}
                     alt={page.phoneImage.alt}
-                    className="[--device-transform:translateY(0.6rem)] [--device-width:min(100%,12rem)]"
+                    width="1600"
+                    height="1126"
                     loading="eager"
-                    decoding="sync"
-                    fetchpriority="high"
+                    decoding="async"
+                    class="block h-auto w-full rounded-2xl object-cover shadow-md"
                   />
                 </div>
               </div>
@@ -641,6 +693,43 @@ const faqSchema = {
                 </span>
               </a>
             </div>
+
+            {
+              recentLocaleArticles.length > 0 && (
+                <div class="mt-12">
+                  <div class="flex flex-wrap items-center justify-between gap-3">
+                    <p class="section-label">{articleUi.eyebrow}</p>
+                    <a
+                      href={articlesIndexPath}
+                      class="text-black/70 text-sm font-semibold hover:text-black hover:underline"
+                    >
+                      {gamesUi.blogNav} →
+                    </a>
+                  </div>
+                  <div class="mt-5 grid gap-4 md:grid-cols-2">
+                    {recentLocaleArticles.map((entry) => (
+                      <a
+                        href={getArticlePath(
+                          entry.data.locale,
+                          entry.data.articleSlug,
+                        )}
+                        class="guide-link-card"
+                      >
+                        <h3 class="font-semibold tracking-tight text-black text-xl">
+                          {entry.data.title}
+                        </h3>
+                        <p class="text-black/56 mt-2 line-clamp-2 leading-6 text-sm">
+                          {entry.data.description}
+                        </p>
+                        <span class="text-black/70 mt-4 inline-flex font-semibold text-sm">
+                          {articleUi.readArticleLabel} →
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              )
+            }
           </div>
         </section>
 

@@ -3,6 +3,15 @@ import { getArticleIndexPathForLanding } from "~/data/articles";
 import { ownGames, ownGamesMeta, type OwnGame } from "~/lib/catalog";
 
 export type GamesLocale = LandingLocale;
+export type GameCategory =
+  | "arcade"
+  | "puzzle"
+  | "match"
+  | "board"
+  | "reflex"
+  | "sport"
+  | "casual";
+export type GameControl = "digital_crown" | "tap" | "swipe" | "tilt";
 
 interface GamesLocaleConfig {
   segment: string;
@@ -34,6 +43,11 @@ export interface GamesUi {
   badgeNew: string;
   badgeVip: string;
   badgeFeatured: string;
+  offlineBadge: string;
+  widgetBadge: string;
+  leaderboardBadge: string;
+  categories: Record<GameCategory, string>;
+  controls: Record<GameControl, string>;
   syncedLabel: string;
   homeLabel: string;
   noPreview: string;
@@ -49,7 +63,14 @@ export interface LocalizedOwnGame {
   title: string;
   subtitle: string;
   description: string;
-  preview: string;
+  preview: string | null;
+  category: GameCategory;
+  categoryLabel: string;
+  controls: GameControl[];
+  controlLabels: string[];
+  offline: boolean;
+  hasWidget: boolean;
+  hasLeaderboard: boolean;
   isNew: boolean;
   isVip: boolean;
   isFeatured: boolean;
@@ -191,28 +212,47 @@ export const gamesUiByLocale: Record<GamesLocale, GamesUi> = {
     languageLabel: "Language",
     contactLabel: "Contact",
     storeLabel: "App Store",
-    footerNote: "Games for Watch · Discover Apple Watch games",
-    listEyebrow: "GameHub collection",
-    listTitle: "All playable Watch mini games in GameHub",
+    footerNote: "Games for Watch · Discover 60+ Apple Watch games (v1.7.2)",
+    listEyebrow: "GameHub 1.7.2 · 60+ Watch Arcade",
+    listTitle: "All 60+ playable Watch mini games in GameHub",
     listLead:
-      "Browse all {count} wrist-ready mini games included inside GameHub — Mini Games for Watch, playable offline with Digital Crown & tap controls.",
-    listMetaTitle: "All 39 Playable Watch Mini Games in GameHub | Games for Watch",
+      "Browse all {count} wrist-ready mini games included inside GameHub 1.7.2 — playable 100% offline with Digital Crown controls, Watch face widgets, and Game Center leaderboards.",
+    listMetaTitle:
+      "All 60+ Playable Apple Watch Mini Games in GameHub (v1.7.2) | Games for Watch",
     listMetaDescription:
-      "Browse the full lineup of 39 playable Apple Watch mini games inside GameHub — 2048, Tetris, Sudoku, Snake, Gomoku & arcade classics with offline play and no ads.",
-    downloadCta: "Download on the App Store",
-    badgeNew: "New",
-    badgeVip: "VIP",
-    badgeFeatured: "Featured",
-    syncedLabel: "Synced from GameHub",
+      "Browse all 60+ playable Apple Watch mini games in GameHub 1.7.2 — Pocket Fishing, Danger Hole, Speed Road, Cat Stack, Pocket Fossils, 2048, Tetris & Sudoku. Offline, Watch widgets & no ads.",
+    downloadCta: "Download Free on the App Store",
+    badgeNew: "New in 1.7.2",
+    badgeVip: "Pro",
+    badgeFeatured: "Popular",
+    offlineBadge: "100% Offline",
+    widgetBadge: "Watch & Home Widget",
+    leaderboardBadge: "Game Center Rank",
+    categories: {
+      arcade: "Arcade",
+      puzzle: "Puzzle & Logic",
+      match: "Match & Merge",
+      board: "Board & Strategy",
+      reflex: "Reflex",
+      sport: "Sports & Racing",
+      casual: "Casual & Collect",
+    },
+    controls: {
+      digital_crown: "Digital Crown",
+      tap: "Tap",
+      swipe: "Swipe",
+      tilt: "Wrist Tilt",
+    },
+    syncedLabel: "Synced from GameHub v1.7.2",
     homeLabel: "Home",
     noPreview: "No preview",
     playCta: "Play in GameHub on Apple Watch",
     playSupport:
-      "Included in GameHub — Mini Games for Watch. Offline play, Watch-first controls.",
-    moreGames: "More GameHub games",
+      "Included in GameHub 1.7.2 — Mini Games for Watch. 100% offline, one-tap Watch widgets, and global leaderboards.",
+    moreGames: "More GameHub Watch games",
     detailTitleSuffix: "for Apple Watch | Games for Watch",
     detailDescriptionFallback: (name) =>
-      `Play ${name} on Apple Watch with GameHub — offline mini games for your wrist.`,
+      `Play ${name} offline on Apple Watch with GameHub 1.7.2 — Digital Crown & tap mini games with Watch widgets and zero ads.`,
   },
   "zh-CN": {
     brandTagline: "Apple Watch 游戏",
@@ -225,66 +265,104 @@ export const gamesUiByLocale: Record<GamesLocale, GamesUi> = {
     languageLabel: "语言",
     contactLabel: "联系我",
     storeLabel: "App Store",
-    footerNote: "Games for Watch · 发现更多 Apple Watch 游戏",
-    listEyebrow: "GameHub 合集",
-    listTitle: "我们的 Watch 游戏",
+    footerNote: "Games for Watch · 60+ 款 Apple Watch 单机小游戏合集 (v1.7.2)",
+    listEyebrow: "GameHub 1.7.2 合集",
+    listTitle: "全部 60+ 款 Apple Watch 小游戏",
     listLead:
-      "共 {count} 款专为 Apple Watch 打造的小游戏。在 GameHub — Mini Games for Watch 中离线畅玩。",
-    listMetaTitle: "我们的 Apple Watch 游戏 | Games for Watch",
+      "共 {count} 款专为 Apple Watch 打造的腕上小游戏。支持表盘与桌面小组件一键秒开、离线畅玩与 Game Center 全球排行榜。",
+    listMetaTitle:
+      "全部 60+ 款 Apple Watch 小游戏一览（v1.7.2）| 单机游戏大全 Games for Watch",
     listMetaDescription:
-      "用 GameHub 在 Apple Watch 上玩 30+ 经典小游戏——离线、无广告、手表优先。",
-    downloadCta: "前往 App Store 下载",
-    badgeNew: "新",
-    badgeVip: "VIP",
-    badgeFeatured: "精选",
-    syncedLabel: "同步自 GameHub",
+      "浏览单机游戏大全（GameHub 1.7.2）内置全部 60+ 款 Apple Watch 小游戏：口袋考古、猫咪叠叠消、口袋钓鱼、吞噬黑洞、极速公路、塔防英雄、2048、俄罗斯方块等，离线无广告。",
+    downloadCta: "前往 App Store 免费下载",
+    badgeNew: "1.7.2 新游",
+    badgeVip: "会员",
+    badgeFeatured: "热门",
+    offlineBadge: "离线畅玩",
+    widgetBadge: "支持表盘/桌面小组件",
+    leaderboardBadge: "全球排行榜",
+    categories: {
+      arcade: "街机动作",
+      puzzle: "益智解谜",
+      match: "合成消除",
+      board: "棋牌博弈",
+      reflex: "反应挑战",
+      sport: "运动竞速",
+      casual: "休闲收集",
+    },
+    controls: {
+      digital_crown: "数码表冠",
+      tap: "点击",
+      swipe: "滑动",
+      tilt: "手腕倾斜",
+    },
+    syncedLabel: "同步自 GameHub v1.7.2",
     homeLabel: "首页",
     noPreview: "暂无预览",
-    playCta: "在 Apple Watch 的 GameHub 中游玩",
+    playCta: "在 Apple Watch 的 GameHub 中开玩",
     playSupport:
-      "收录于 GameHub — Mini Games for Watch。离线可玩，专为手表操控优化。",
-    moreGames: "更多 GameHub 游戏",
-    detailTitleSuffix: "Apple Watch 版 | Games for Watch",
+      "收录于单机游戏大全（GameHub 1.7.2）。支持离线畅玩、小组件一键直达与日榜/周榜/总榜。",
+    moreGames: "更多同合集 Apple Watch 游戏",
+    detailTitleSuffix: "Apple Watch 手表版 | Games for Watch",
     detailDescriptionFallback: (name) =>
-      `用 GameHub 在 Apple Watch 上玩${name}——手腕上的离线小游戏。`,
+      `用 GameHub 1.7.2 在 Apple Watch 上离线畅玩《${name}》——无广告、支持小组件与全球排行榜。`,
   },
   ja: {
     brandTagline: "Apple Watchゲーム",
-    gamesNav: "収録ゲーム",
+    gamesNav: "収録ゲーム一覧",
     appsNav: "Watchアプリ",
     updatedNav: "更新",
     freeNav: "無料",
     blogNav: "ブログ",
-    downloadNav: "ダウンロード",
+    downloadNav: "無料入手",
     languageLabel: "言語",
     contactLabel: "お問い合わせ",
     storeLabel: "App Store",
-    footerNote: "Games for Watch · Apple Watchゲームを探す",
-    listEyebrow: "GameHubコレクション",
-    listTitle: "GameHub収録のApple Watch対応ゲーム一覧",
+    footerNote: "Games for Watch · Apple Watch対応ミニゲーム60種以上 (v1.7.2)",
+    listEyebrow: "GameHub 1.7.2 コレクション",
+    listTitle: "GameHub収録のApple Watch対応ゲーム一覧（60種以上）",
     listLead:
-      "Apple Watch（アップルウォッチ）で遊べるミニゲーム全{count}本。GameHub — Mini Games for Watchでオフライン・広告なしプレイ。",
-    listMetaTitle: "Apple Watch対応ゲーム一覧（全39種）｜GameHub収録ミニゲーム集",
+      "Apple Watch（アップルウォッチ）で遊べるミニゲーム全{count}本。文字盤ウィジェットから1タップ起動、完全オフライン・広告なし・Game Centerランキング対応。",
+    listMetaTitle:
+      "Apple Watch対応ゲーム一覧（60種以上・v1.7.2）｜GameHub収録ミニゲーム集",
     listMetaDescription:
-      "Apple Watch（アップルウォッチ）で遊べる全39種類のミニゲーム一覧。2048・テトリス・数独・五目並べ・倉庫番・スネークなど無料＆オフライン対応の定番ゲームを収録。",
-    downloadCta: "App Storeでダウンロード",
-    badgeNew: "新着",
+      "Apple Watch（アップルウォッチ）で遊べる全60種以上のミニゲーム一覧。ポケット釣り・はらぺこホール・ねこ重ねパズル・化石発掘・2048・テトリス・数独などオフライン＆文字盤ウィジェット対応。",
+    downloadCta: "App Storeで無料ダウンロード",
+    badgeNew: "新作",
     badgeVip: "VIP",
-    badgeFeatured: "注目",
-    syncedLabel: "GameHubから同期",
+    badgeFeatured: "人気",
+    offlineBadge: "完全オフライン",
+    widgetBadge: "文字盤ウィジェット対応",
+    leaderboardBadge: "世界ランキング",
+    categories: {
+      arcade: "アーケード",
+      puzzle: "パズル・脳トレ",
+      match: "マッチ＆合体",
+      board: "ボード・定番",
+      reflex: "反射・アクション",
+      sport: "スポーツ・レース",
+      casual: "カジュアル・収集",
+    },
+    controls: {
+      digital_crown: "Digital Crown",
+      tap: "タップ",
+      swipe: "スワイプ",
+      tilt: "手首の傾き",
+    },
+    syncedLabel: "GameHub v1.7.2から同期",
     homeLabel: "ホーム",
     noPreview: "プレビューなし",
     playCta: "Apple WatchのGameHubで遊ぶ",
     playSupport:
-      "GameHub — Mini Games for Watchに収録。オフライン対応、Watch向け操作。",
-    moreGames: "ほかのGameHubゲーム",
+      "GameHub 1.7.2 — Mini Games for Watchに収録。オフライン・文字盤ウィジェット・ランキング対応。",
+    moreGames: "ほかのGameHub収録ゲーム",
     detailTitleSuffix: "Apple Watch版 | Games for Watch",
     detailDescriptionFallback: (name) =>
-      `GameHubでApple Watchの${name}をプレイ——手首で遊べるオフラインミニゲーム。`,
+      `GameHub 1.7.2でApple Watchの「${name}」をオフライン＆広告なしでプレイ。Digital Crown・ウィジェット対応。`,
   },
   ko: {
     brandTagline: "Apple Watch 게임",
-    gamesNav: "우리 게임",
+    gamesNav: "수록 게임",
     appsNav: "Watch 앱",
     updatedNav: "업데이트",
     freeNav: "무료",
@@ -293,66 +371,104 @@ export const gamesUiByLocale: Record<GamesLocale, GamesUi> = {
     languageLabel: "언어",
     contactLabel: "문의",
     storeLabel: "App Store",
-    footerNote: "Games for Watch · Apple Watch 게임 발견",
-    listEyebrow: "GameHub 컬렉션",
-    listTitle: "우리 Watch 게임",
+    footerNote: "Games for Watch · 60개 이상의 Apple Watch 미니게임 (v1.7.2)",
+    listEyebrow: "GameHub 1.7.2 컬렉션",
+    listTitle: "GameHub 수록 Apple Watch 미니게임 60+ 전체 목록",
     listLead:
-      "Apple Watch용 미니게임 {count}개. GameHub — Mini Games for Watch에서 오프라인으로 플레이하세요.",
-    listMetaTitle: "우리 Apple Watch 게임 | Games for Watch",
+      "Apple Watch용 미니게임 총 {count}개. 워치 페이스·홈 위젯 원탭 실행, 오프라인 플레이, Game Center 글로벌 랭킹을 지원합니다.",
+    listMetaTitle:
+      "60개 이상의 Apple Watch 미니게임 전체 목록 (v1.7.2) | Games for Watch",
     listMetaDescription:
-      "GameHub로 Apple Watch에서 클래식 미니게임 30개 이상 — 오프라인, 광고 없음, Watch 우선.",
-    downloadCta: "App Store에서 다운로드",
+      "GameHub 1.7.2로 Apple Watch에서 포켓 낚시, 먹보 블랙홀, 고양이 타일 쌓기, 2048, 테트리스, 스도쿠 등 60개 이상의 미니게임을 오프라인·광고 없이 즐기세요.",
+    downloadCta: "App Store에서 무료 다운로드",
     badgeNew: "신규",
     badgeVip: "VIP",
-    badgeFeatured: "추천",
-    syncedLabel: "GameHub에서 동기화",
+    badgeFeatured: "인기",
+    offlineBadge: "100% 오프라인",
+    widgetBadge: "위젯 원탭 실행",
+    leaderboardBadge: "글로벌 랭킹",
+    categories: {
+      arcade: "아케이드",
+      puzzle: "퍼즐 & 두뇌",
+      match: "매치 & 머지",
+      board: "보드 & 전략",
+      reflex: "순발력",
+      sport: "스포츠 & 레이싱",
+      casual: "캐주얼 & 수집",
+    },
+    controls: {
+      digital_crown: "디지털 크라운",
+      tap: "탭",
+      swipe: "스와이프",
+      tilt: "기울이기",
+    },
+    syncedLabel: "GameHub v1.7.2 동기화",
     homeLabel: "홈",
     noPreview: "미리보기 없음",
     playCta: "Apple Watch의 GameHub에서 플레이",
     playSupport:
-      "GameHub — Mini Games for Watch에 포함. 오프라인 플레이, Watch 우선 조작.",
+      "GameHub 1.7.2 — Mini Games for Watch 수록. 오프라인·위젯·글로벌 랭킹 지원.",
     moreGames: "더 많은 GameHub 게임",
     detailTitleSuffix: "Apple Watch용 | Games for Watch",
     detailDescriptionFallback: (name) =>
-      `GameHub로 Apple Watch에서 ${name} 플레이 — 손목용 오프라인 미니게임.`,
+      `GameHub 1.7.2로 Apple Watch에서 ${name} 플레이 — 오프라인·무광고 손목용 미니게임.`,
   },
   fr: {
     brandTagline: "Jeux Apple Watch",
-    gamesNav: "Nos jeux",
+    gamesNav: "Nos 60+ jeux",
     appsNav: "Apps Watch",
-    updatedNav: "Mis a jour",
+    updatedNav: "Mis à jour",
     freeNav: "Gratuit",
     blogNav: "Blog",
-    downloadNav: "Telecharger",
+    downloadNav: "Télécharger",
     languageLabel: "Langue",
     contactLabel: "Contact",
     storeLabel: "App Store",
-    footerNote: "Games for Watch · Decouvrir des jeux Apple Watch",
-    listEyebrow: "Collection GameHub",
-    listTitle: "Nos jeux Watch",
+    footerNote: "Games for Watch · 60+ jeux Apple Watch hors ligne (v1.7.2)",
+    listEyebrow: "Collection GameHub 1.7.2",
+    listTitle: "Les 60+ mini-jeux Apple Watch inclus dans GameHub",
     listLead:
-      "{count} mini-jeux concus pour Apple Watch. Jouez hors ligne dans GameHub — Mini Games for Watch.",
-    listMetaTitle: "Nos jeux Apple Watch | Games for Watch",
+      "Découvrez les {count} mini-jeux conçus pour Apple Watch dans GameHub 1.7.2 : widgets cadran/accueil en un geste, Digital Crown, 100 % hors ligne et classements Game Center.",
+    listMetaTitle:
+      "Les 60+ Mini-Jeux Apple Watch dans GameHub (v1.7.2) | Games for Watch",
     listMetaDescription:
-      "Jouez a plus de 30 mini-jeux classiques sur Apple Watch avec GameHub — hors ligne, sans pub, Watch d’abord.",
-    downloadCta: "Telecharger sur l’App Store",
+      "Jouez à plus de 60 mini-jeux sur Apple Watch avec GameHub 1.7.2 : Pêche de poche, Trou gourmand, Route Rapide, 2048, Tetris, Sudoku — hors ligne, widgets et sans pub.",
+    downloadCta: "Télécharger gratuitement sur l’App Store",
     badgeNew: "Nouveau",
     badgeVip: "VIP",
-    badgeFeatured: "A la une",
-    syncedLabel: "Synchronise depuis GameHub",
+    badgeFeatured: "Populaire",
+    offlineBadge: "100 % Hors ligne",
+    widgetBadge: "Widget 1-Tap",
+    leaderboardBadge: "Classements",
+    categories: {
+      arcade: "Arcade",
+      puzzle: "Puzzle & Logique",
+      match: "Match & Fusion",
+      board: "Plateau & Stratégie",
+      reflex: "Réflexes",
+      sport: "Sport & Course",
+      casual: "Détente & Collection",
+    },
+    controls: {
+      digital_crown: "Digital Crown",
+      tap: "Toucher",
+      swipe: "Glisser",
+      tilt: "Inclinaison",
+    },
+    syncedLabel: "Synchronisé depuis GameHub v1.7.2",
     homeLabel: "Accueil",
-    noPreview: "Pas d’apercu",
+    noPreview: "Pas d’aperçu",
     playCta: "Jouer dans GameHub sur Apple Watch",
     playSupport:
-      "Inclus dans GameHub — Mini Games for Watch. Hors ligne, commandes pensees pour la Watch.",
+      "Inclus dans GameHub 1.7.2 — Mini Games for Watch. Hors ligne, widgets cadran et classements.",
     moreGames: "Plus de jeux GameHub",
     detailTitleSuffix: "pour Apple Watch | Games for Watch",
     detailDescriptionFallback: (name) =>
-      `Jouez a ${name} sur Apple Watch avec GameHub — mini-jeux hors ligne au poignet.`,
+      `Jouez à ${name} hors ligne sur Apple Watch avec GameHub 1.7.2 — mini-jeux sans pub au poignet.`,
   },
   de: {
     brandTagline: "Apple-Watch-Spiele",
-    gamesNav: "Unsere Spiele",
+    gamesNav: "Alle 60+ Spiele",
     appsNav: "Watch Apps",
     updatedNav: "Aktualisiert",
     freeNav: "Kostenlos",
@@ -361,32 +477,51 @@ export const gamesUiByLocale: Record<GamesLocale, GamesUi> = {
     languageLabel: "Sprache",
     contactLabel: "Kontakt",
     storeLabel: "App Store",
-    footerNote: "Games for Watch · Apple-Watch-Spiele entdecken",
-    listEyebrow: "GameHub-Sammlung",
-    listTitle: "Unsere Watch-Spiele",
+    footerNote: "Games for Watch · 60+ Apple-Watch-Minispiele entdecken (v1.7.2)",
+    listEyebrow: "GameHub 1.7.2 Sammlung",
+    listTitle: "Alle 60+ spielbaren Apple-Watch-Minispiele in GameHub",
     listLead:
-      "{count} Minispiele für die Apple Watch. Offline spielen in GameHub — Mini Games for Watch.",
-    listMetaTitle: "Alle 39 Apple-Watch-Minispiele in GameHub | Games for Watch",
+      "Alle {count} Minispiele für die Apple Watch in GameHub 1.7.2: 100 % offline, ohne Werbung, mit Digital-Crown-Steuerung, Zifferblatt-Widgets und Game-Center-Bestenlisten.",
+    listMetaTitle:
+      "Alle 60+ Apple-Watch-Minispiele in GameHub (v1.7.2) | Games for Watch",
     listMetaDescription:
-      "Entdecke alle 39 spielbaren Minispiele für die Apple Watch in GameHub — Puzzle-, Denk- und Action-Klassiker wie 2048, Tetris, Sudoku & Snake, komplett offline und ohne Werbung.",
-    downloadCta: "Im App Store laden",
-    badgeNew: "Neu",
+      "Entdecke alle 60+ spielbaren Minispiele für die Apple Watch in GameHub 1.7.2 — Taschenangeln, Hungriges Loch, Katzenstapel, Taschenfossilien, 2048, Tetris & Sudoku komplett offline.",
+    downloadCta: "Kostenlos im App Store laden",
+    badgeNew: "Neu in 1.7.2",
     badgeVip: "VIP",
-    badgeFeatured: "Empfohlen",
-    syncedLabel: "Aus GameHub synchronisiert",
+    badgeFeatured: "Beliebt",
+    offlineBadge: "100 % Offline",
+    widgetBadge: "Zifferblatt-Widget",
+    leaderboardBadge: "Bestenlisten",
+    categories: {
+      arcade: "Arcade & Action",
+      puzzle: "Puzzle & Denksport",
+      match: "Match & Merge",
+      board: "Brett & Strategie",
+      reflex: "Reaktion",
+      sport: "Sport & Rennen",
+      casual: "Casual & Sammeln",
+    },
+    controls: {
+      digital_crown: "Digital Crown",
+      tap: "Tippen",
+      swipe: "Wischen",
+      tilt: "Neigen",
+    },
+    syncedLabel: "Aus GameHub v1.7.2 synchronisiert",
     homeLabel: "Startseite",
     noPreview: "Keine Vorschau",
     playCta: "In GameHub auf der Apple Watch spielen",
     playSupport:
-      "Enthalten in GameHub — Mini Games for Watch. Offline spielbar, Steuerung für die Watch optimiert.",
+      "Enthalten in GameHub 1.7.2 — Mini Games for Watch. Offline spielbar, Widget-Schnellstart & Bestenlisten.",
     moreGames: "Weitere GameHub-Spiele",
     detailTitleSuffix: "für die Apple Watch | Games for Watch",
     detailDescriptionFallback: (name) =>
-      `Spiele ${name} auf der Apple Watch mit GameHub — Offline-Minispiele ohne Werbung direkt am Handgelenk.`,
+      `Spiele ${name} auf der Apple Watch mit GameHub 1.7.2 — Offline-Minispiele ohne Werbung direkt am Handgelenk.`,
   },
   es: {
     brandTagline: "Juegos para Apple Watch",
-    gamesNav: "Nuestros juegos",
+    gamesNav: "60+ Juegos",
     appsNav: "Apps Watch",
     updatedNav: "Actualizados",
     freeNav: "Gratis",
@@ -395,96 +530,154 @@ export const gamesUiByLocale: Record<GamesLocale, GamesUi> = {
     languageLabel: "Idioma",
     contactLabel: "Contacto",
     storeLabel: "App Store",
-    footerNote: "Games for Watch · Descubre juegos para Apple Watch",
-    listEyebrow: "Coleccion GameHub",
-    listTitle: "Nuestros juegos Watch",
+    footerNote:
+      "Games for Watch · 60+ juegos para Apple Watch gratis y sin internet (v1.7.2)",
+    listEyebrow: "Colección GameHub 1.7.2 · 60+ Juegos",
+    listTitle: "Los 60+ juegos para Apple Watch gratis y sin internet en GameHub",
     listLead:
-      "{count} minijuegos pensados para Apple Watch. Juega sin conexion en GameHub — Mini Games for Watch.",
-    listMetaTitle: "Nuestros juegos para Apple Watch | Games for Watch",
+      "Explora los {count} juegos para Apple Watch incluidos en GameHub 1.7.2: juega sin conexión (sin Wi-Fi ni iPhone), sin anuncios, con Digital Crown, widgets en la esfera y rankings mundiales.",
+    listMetaTitle:
+      "60+ Juegos para Apple Watch Gratis y Sin Internet (v1.7.2) | GameHub",
     listMetaDescription:
-      "Juega mas de 30 minijuegos clasicos en Apple Watch con GameHub — sin conexion, sin anuncios, Watch primero.",
-    downloadCta: "Descargar en el App Store",
-    badgeNew: "Nuevo",
+      "Catálogo completo de 60+ juegos Apple Watch gratis para probar y 100 % sin internet en GameHub 1.7.2: Pesca de bolsillo, Agujero voraz, Ruta Veloz, 2048, Tetris, Sudoku y Ajedrez.",
+    downloadCta: "Descargar gratis en el App Store",
+    badgeNew: "Nuevo 1.7.2",
     badgeVip: "VIP",
-    badgeFeatured: "Destacado",
-    syncedLabel: "Sincronizado desde GameHub",
+    badgeFeatured: "Popular",
+    offlineBadge: "Sin internet",
+    widgetBadge: "Widget 1 toque",
+    leaderboardBadge: "Rankings Game Center",
+    categories: {
+      arcade: "Arcade",
+      puzzle: "Puzles y Lógica",
+      match: "Combinar y Fusión",
+      board: "Mesa y Estrategia",
+      reflex: "Reflejos",
+      sport: "Deportes y Carreras",
+      casual: "Casual y Colección",
+    },
+    controls: {
+      digital_crown: "Digital Crown",
+      tap: "Toque",
+      swipe: "Deslizar",
+      tilt: "Inclinación",
+    },
+    syncedLabel: "Sincronizado desde GameHub v1.7.2",
     homeLabel: "Inicio",
     noPreview: "Sin vista previa",
-    playCta: "Jugar en GameHub en Apple Watch",
+    playCta: "Jugar gratis en GameHub para Apple Watch",
     playSupport:
-      "Incluido en GameHub — Mini Games for Watch. Sin conexion, controles pensados para el Watch.",
-    moreGames: "Mas juegos de GameHub",
-    detailTitleSuffix: "para Apple Watch | Games for Watch",
+      "Incluido en GameHub 1.7.2 — Juegos para Apple Watch sin internet, sin anuncios y con widgets.",
+    moreGames: "Más juegos para Apple Watch en GameHub",
+    detailTitleSuffix: "para Apple Watch (Sin Internet) | Games for Watch",
     detailDescriptionFallback: (name) =>
-      `Juega a ${name} en Apple Watch con GameHub — minijuegos sin conexion en la muneca.`,
+      `Juega a ${name} en Apple Watch sin internet y sin anuncios con GameHub 1.7.2 — colección de 60+ minijuegos en tu muñeca.`,
   },
   pt: {
     brandTagline: "Jogos para Apple Watch",
-    gamesNav: "Nossos jogos",
+    gamesNav: "60+ Jogos",
     appsNav: "Apps Watch",
     updatedNav: "Atualizados",
-    freeNav: "Gratis",
+    freeNav: "Grátis",
     blogNav: "Blog",
     downloadNav: "Baixar",
     languageLabel: "Idioma",
     contactLabel: "Contato",
     storeLabel: "App Store",
-    footerNote: "Games for Watch · Descubra jogos para Apple Watch",
-    listEyebrow: "Colecao GameHub",
-    listTitle: "Nossos jogos Watch",
+    footerNote: "Games for Watch · 60+ jogos offline para Apple Watch (v1.7.2)",
+    listEyebrow: "Coleção GameHub 1.7.2",
+    listTitle: "Todos os 60+ minijogos para Apple Watch no GameHub",
     listLead:
-      "{count} minijogos feitos para Apple Watch. Jogue offline no GameHub — Mini Games for Watch.",
-    listMetaTitle: "Nossos jogos para Apple Watch | Games for Watch",
+      "Confira todos os {count} minijogos feitos para Apple Watch no GameHub 1.7.2: 100 % offline, sem anúncios, com Digital Crown, widgets no mostrador e rankings no Game Center.",
+    listMetaTitle:
+      "Todos os 60+ Jogos para Apple Watch no GameHub (v1.7.2) | Games for Watch",
     listMetaDescription:
-      "Jogue mais de 30 minijogos classicos no Apple Watch com o GameHub — offline, sem anuncios, Watch em primeiro lugar.",
-    downloadCta: "Baixar na App Store",
+      "Jogue mais de 60 minijogos no Apple Watch com o GameHub 1.7.2 — Pesca de Bolso, Buraco Voraz, Estrada Veloz, 2048, Tetris e Sudoku offline, sem anúncios e com widgets.",
+    downloadCta: "Baixar grátis na App Store",
     badgeNew: "Novo",
     badgeVip: "VIP",
     badgeFeatured: "Destaque",
-    syncedLabel: "Sincronizado do GameHub",
-    homeLabel: "Inicio",
-    noPreview: "Sem previa",
+    offlineBadge: "100 % Offline",
+    widgetBadge: "Widget 1 Toque",
+    leaderboardBadge: "Rankings",
+    categories: {
+      arcade: "Arcade",
+      puzzle: "Quebra-Cabeças",
+      match: "Combinar e Fusão",
+      board: "Tabuleiro e Cartas",
+      reflex: "Reflexos",
+      sport: "Esporte e Corrida",
+      casual: "Casual e Coleção",
+    },
+    controls: {
+      digital_crown: "Digital Crown",
+      tap: "Toque",
+      swipe: "Deslizar",
+      tilt: "Inclinação",
+    },
+    syncedLabel: "Sincronizado do GameHub v1.7.2",
+    homeLabel: "Início",
+    noPreview: "Sem prévia",
     playCta: "Jogar no GameHub no Apple Watch",
     playSupport:
-      "Incluido no GameHub — Mini Games for Watch. Offline, controles pensados para o Watch.",
+      "Incluído no GameHub 1.7.2 — Mini Games for Watch. Offline, widgets e rankings globais.",
     moreGames: "Mais jogos do GameHub",
     detailTitleSuffix: "para Apple Watch | Games for Watch",
     detailDescriptionFallback: (name) =>
-      `Jogue ${name} no Apple Watch com o GameHub — minijogos offline no pulso.`,
+      `Jogue ${name} offline no Apple Watch com o GameHub 1.7.2 — 60+ minijogos sem anúncios no pulso.`,
   },
   ru: {
     brandTagline: "Игры для Apple Watch",
-    gamesNav: "Наши игры",
+    gamesNav: "Все 60+ игр",
     appsNav: "Watch Apps",
     updatedNav: "Обновления",
     freeNav: "Бесплатно",
-    blogNav: "Blog",
+    blogNav: "Блог",
     downloadNav: "Скачать",
     languageLabel: "Язык",
     contactLabel: "Контакт",
     storeLabel: "App Store",
-    footerNote: "Games for Watch · Открывайте игры для Apple Watch",
-    listEyebrow: "Коллекция GameHub",
-    listTitle: "Все мини-игры для Apple Watch в GameHub",
+    footerNote: "Games for Watch · 60+ мини-игр для Apple Watch офлайн (v1.7.2)",
+    listEyebrow: "Коллекция GameHub 1.7.2",
+    listTitle: "Все 60+ мини-игр для Apple Watch в GameHub",
     listLead:
-      "Полный список из {count} мини-игр для Apple Watch (Эпл Вотч). Играйте офлайн без интернета и рекламы в GameHub.",
-    listMetaTitle: "Все 39 игр на Apple Watch (Эпл Вотч) в GameHub | Games for Watch",
+      "Полный каталог из {count} мини-игр для Apple Watch (Эпл Вотч) в GameHub 1.7.2: офлайн без интернета, без рекламы, с виджетами на циферблате, Digital Crown и рейтингами Game Center.",
+    listMetaTitle:
+      "Все 60+ игр на Apple Watch (Эпл Вотч) в GameHub 1.7.2 | Games for Watch",
     listMetaDescription:
-      "Полный каталог из 39 мини-игр для Apple Watch (Эпл Вотч) в приложении GameHub: 2048, Тетрис, Судоку, Гомоку, Змейка и аркады офлайн без рекламы.",
-    downloadCta: "Скачать в App Store",
-    badgeNew: "Новое",
+      "Полный список из 60+ мини-игр для Apple Watch (Эпл Вотч) в GameHub 1.7.2: Карманная рыбалка, Голодная дыра, Скоростное шоссе, 2048, Тетрис, Судоку и Шахматы офлайн без рекламы.",
+    downloadCta: "Скачать бесплатно в App Store",
+    badgeNew: "Новинка 1.7.2",
     badgeVip: "VIP",
-    badgeFeatured: "Избранное",
-    syncedLabel: "Синхронизировано из GameHub",
+    badgeFeatured: "Хит",
+    offlineBadge: "100 % Офлайн",
+    widgetBadge: "Виджет на циферблат",
+    leaderboardBadge: "Рейтинги Game Center",
+    categories: {
+      arcade: "Аркады",
+      puzzle: "Головоломки",
+      match: "Три в ряд и слияние",
+      board: "Настольные и стратегия",
+      reflex: "На реакцию",
+      sport: "Спорт и гонки",
+      casual: "Казуальные",
+    },
+    controls: {
+      digital_crown: "Digital Crown",
+      tap: "Касание",
+      swipe: "Свайп",
+      tilt: "Наклон",
+    },
+    syncedLabel: "Синхронизировано из GameHub v1.7.2",
     homeLabel: "Главная",
     noPreview: "Нет превью",
     playCta: "Играть в GameHub на Apple Watch",
     playSupport:
-      "Входит в GameHub — Mini Games for Watch. Офлайн, управление под Watch.",
+      "Входит в GameHub 1.7.2 — Mini Games for Watch. Офлайн, виджеты быстрого запуска и таблицы рекордов.",
     moreGames: "Ещё игры GameHub",
     detailTitleSuffix: "для Apple Watch | Games for Watch",
     detailDescriptionFallback: (name) =>
-      `Играйте в ${name} на Apple Watch с GameHub — офлайн мини-игры на запястье.`,
+      `Играйте в ${name} офлайн на Apple Watch с GameHub 1.7.2 — более 60 мини-игр на запястье без рекламы.`,
   },
 };
 
@@ -510,184 +703,88 @@ export function getGamesIndexPathForLanding(locale: LandingLocale | string) {
   return isGamesLocale(locale) ? getGamesIndexPath(locale) : "/games/";
 }
 
-const localizedGameTitles: Partial<
-  Record<GamesLocale, Record<string, string>>
-> = {
-  ja: {
-    space_invaders: "スペースインベーダー",
-    reversi: "リバーシ（オセロ）",
-    air_gesture: "エアジェスチャー",
-    frogger: "フロッガー",
-    watermelon: "スイカ＆トマト合体パズル",
-    asteroids: "アステロイド",
-    lunar_lander: "ムーンランダー（月面着陸）",
-    pipe_connect: "パイプつなぎ",
-    doudizhu: "闘地主（トランプ）",
-    sokoban: "倉庫番（Sokoban）",
-    tetris: "テトリス",
-    game2048: "2048",
-    wuziqi: "五目並べ",
-    minesweeper: "マインスイーパー",
-    brick_breaker: "ブロック崩し",
-    dig_gold: "ゴールドマイナー",
-    knife_hit: "ナイフヒット",
-    jump_jump: "ジャンプジャンプ",
-    memory_match: "神経衰弱（メモリーマッチ）",
-    soccer_star: "サッカースター",
-    ball_sort: "ボールソートパズル",
-    racing_car: "シティレーサー",
-    pong: "クラシックポン",
-    color_reaction: "カラー反射テスト",
-    dodge_blocks: "ブロック回避",
-    tictactoe: "三目並べ（〇×ゲーム）",
-    sudoku: "数独（ナンプレ）",
-    hua_rong_dao: "15パズル（スライドパズル）",
-    snake: "スネーク（ヘビゲーム）",
-    dadishu: "モグラたたき",
-    bubble_shooter: "バブルシューター",
-    plane_battle: "シューティング戦機",
-    click_plane: "飛行機アドベンチャー",
-    tap_black: "ピアノタイル（黒マス連打）",
-    put_wood: "タワー積み木",
-    cut_fruit: "フルーツカット",
-    lianliankan: "二角取り（ペアマッチ）",
-    xiaoxiaole: "3マッチパズル",
-    qiaomuyu: "リラックス木魚",
-  },
-  de: {
-    watermelon: "Frucht-Merge (2048-Physik)",
-    lunar_lander: "Mondlandung (Lunar Lander)",
-    pipe_connect: "Rohr-Puzzle (Pipe Connect)",
-    sokoban: "Sokoban (Kisten schieben)",
-    wuziqi: "Gomoku (Fünf in einer Reihe)",
-    minesweeper: "Minesweeper",
-    brick_breaker: "Brick Breaker",
-    dig_gold: "Goldgräber (Gold Miner)",
-    memory_match: "Memory-Paare",
-    ball_sort: "Bälle sortieren (Ball Sort)",
-    racing_car: "City Racer",
-    pong: "Klassisches Pong",
-    color_reaction: "Farbreaktion",
-    dodge_blocks: "Blöcken ausweichen",
-    tictactoe: "Tic-Tac-Toe",
-    sudoku: "Sudoku",
-    hua_rong_dao: "15er-Schiebepuzzle",
-    snake: "Snake Klassiker",
-    dadishu: "Maulwurf klopfen",
-    bubble_shooter: "Bubble Shooter",
-  },
-  ru: {
-    space_invaders: "Космические захватчики (Space Invaders)",
-    reversi: "Реверси",
-    air_gesture: "Жесты на часах",
-    frogger: "Лягушка (Frogger)",
-    watermelon: "Слияние фруктов",
-    asteroids: "Астероиды (Asteroids)",
-    lunar_lander: "Посадка на Луну",
-    pipe_connect: "Водопровод (Pipe Connect)",
-    doudizhu: "Карточная игра Dou Dizhu",
-    sokoban: "Сокобан",
-    tetris: "Тетрис",
-    game2048: "2048",
-    wuziqi: "Гомоку (Пять в ряд)",
-    minesweeper: "Сапёр",
-    brick_breaker: "Арканоид (Brick Breaker)",
-    dig_gold: "Золотоискатель (Gold Miner)",
-    knife_hit: "Метание ножей (Knife Hit)",
-    jump_jump: "Прыг-скок",
-    memory_match: "Найди пару (Память)",
-    soccer_star: "Футбольная звезда",
-    ball_sort: "Сортировка шариков",
-    racing_car: "Городские гонки",
-    pong: "Классический Понг",
-    color_reaction: "Реакция на цвет",
-    dodge_blocks: "Увернись от блоков",
-    tictactoe: "Крестики-нолики",
-    sudoku: "Судоку",
-    hua_rong_dao: "Пятнашки",
-    snake: "Змейка",
-    dadishu: "Поймай крота",
-    bubble_shooter: "Шарики (Bubble Shooter)",
-    plane_battle: "Воздушный бой",
-    click_plane: "Полёт самолёта",
-    tap_black: "Не нажимай на белую плитку",
-    put_wood: "Башня из блоков",
-    cut_fruit: "Фруктовый ниндзя",
-    lianliankan: "Соедини пары",
-    xiaoxiaole: "Три в ряд",
-    qiaomuyu: "Дзен-рыбка",
-  },
-};
+const hasHanChars = (text: string) => /[\u4e00-\u9fff]/.test(text);
 
-const englishDescriptionsBySlug: Record<string, string> = {
-  watermelon:
-    "Drop and merge matching produce to build the biggest combo score right on your Apple Watch.",
-  game2048:
-    "Slide and merge number tiles to reach 2048 in a crisp, offline-ready watchOS puzzle layout.",
-  brick_breaker:
-    "Bounce the ball with Digital Crown or touch controls to clear every brick on Apple Watch.",
-  pong:
-    "Control your paddle with smooth wrist input and outscore your opponent in classic Pong.",
-  color_reaction:
-    "Spot the target color and tap fast in quick 30-second reflex rounds built for Apple Watch.",
-  dodge_blocks:
-    "Move left and right to dodge falling obstacles in an instant arcade survival loop.",
-  hua_rong_dao:
-    "Slide numbered tiles 1–15 back into order in this classic brain-training sliding puzzle.",
-  snake:
-    "Guide the snake to grow longer without hitting walls or your own tail — offline on your wrist.",
-  dadishu:
-    "Tap popping moles quickly for high scores in short, satisfying reaction bursts on watchOS.",
+type ExtendedOwnGame = OwnGame & {
+  category?: GameCategory;
+  controls?: GameControl[];
+  offline?: boolean;
+  hasWidget?: boolean;
+  hasLeaderboard?: boolean;
+  locales?: Partial<
+    Record<GamesLocale, { title: string; description: string }>
+  >;
 };
-
-const hasCjkChars = (text: string) => /[\u4e00-\u9fff]/.test(text);
 
 export function localizeOwnGame(
-  game: OwnGame,
+  rawGame: OwnGame,
   locale: GamesLocale,
 ): LocalizedOwnGame {
+  const game = rawGame as ExtendedOwnGame;
   const ui = gamesUiByLocale[locale];
+  const category: GameCategory = game.category || "arcade";
+  const controls: GameControl[] =
+    Array.isArray(game.controls) && game.controls.length
+      ? game.controls
+      : ["tap"];
+  const localizedEntry = game.locales?.[locale];
+
   if (locale === "zh-CN") {
+    const title = localizedEntry?.title || game.name;
+    const description =
+      localizedEntry?.description ||
+      game.descriptionZh ||
+      (hasHanChars(game.description)
+        ? game.description
+        : ui.detailDescriptionFallback(title));
+
     return {
       slug: game.slug,
-      title: game.name,
-      subtitle: game.nameEn,
-      description:
-        game.descriptionZh ||
-        (hasCjkChars(game.description)
-          ? game.description
-          : ui.detailDescriptionFallback(game.name)),
+      title,
+      subtitle: `${game.nameEn} · ${ui.categories[category]}`,
+      description,
       preview: game.preview,
+      category,
+      categoryLabel: ui.categories[category],
+      controls,
+      controlLabels: controls.map((c) => ui.controls[c]),
+      offline: game.offline !== false,
+      hasWidget: game.hasWidget !== false,
+      hasLeaderboard: game.hasLeaderboard !== false,
       isNew: game.isNew,
       isVip: game.isVip,
       isFeatured: game.isFeatured,
     };
   }
 
-  const localizedTitle =
-    localizedGameTitles[locale]?.[game.slug] || game.nameEn;
-  const subtitle =
-    localizedTitle !== game.nameEn ? game.nameEn : ui.brandTagline;
+  const allowHan = locale === "ja";
+  const rawTitle = localizedEntry?.title || game.nameEn;
+  const safeTitle =
+    !allowHan && hasHanChars(rawTitle) ? game.nameEn : rawTitle;
+  const rawDesc = localizedEntry?.description || "";
+  const safeDesc =
+    rawDesc && (allowHan || !hasHanChars(rawDesc))
+      ? rawDesc
+      : ui.detailDescriptionFallback(safeTitle);
 
-  let description: string;
-  if (locale === "en") {
-    const cleanRaw =
-      englishDescriptionsBySlug[game.slug] ||
-      (!hasCjkChars(game.description) ? game.description : "");
-    description =
-      cleanRaw && !cleanRaw.endsWith("for Apple Watch.")
-        ? cleanRaw
-        : ui.detailDescriptionFallback(localizedTitle);
-  } else {
-    description = ui.detailDescriptionFallback(localizedTitle);
-  }
+  const subtitle =
+    safeTitle !== game.nameEn
+      ? `${game.nameEn} · ${ui.categories[category]}`
+      : `${ui.categories[category]} · ${ui.brandTagline}`;
 
   return {
     slug: game.slug,
-    title: localizedTitle,
+    title: safeTitle,
     subtitle,
-    description,
+    description: safeDesc,
     preview: game.preview,
+    category,
+    categoryLabel: ui.categories[category],
+    controls,
+    controlLabels: controls.map((c) => ui.controls[c]),
+    offline: game.offline !== false,
+    hasWidget: game.hasWidget !== false,
+    hasLeaderboard: game.hasLeaderboard !== false,
     isNew: game.isNew,
     isVip: game.isVip,
     isFeatured: game.isFeatured,
@@ -749,8 +846,17 @@ export function getGamesDetailPage(
 
   const ui = gamesUiByLocale[locale];
   const game = localizeOwnGame(raw, locale);
-  const related = ownGames
-    .filter((item) => item.slug !== slug)
+  const sameCategory = ownGames.filter(
+    (item) =>
+      item.slug !== slug &&
+      ((item as ExtendedOwnGame).category || "arcade") === game.category,
+  );
+  const otherFeatured = ownGames.filter(
+    (item) =>
+      item.slug !== slug &&
+      ((item as ExtendedOwnGame).category || "arcade") !== game.category,
+  );
+  const related = [...sameCategory, ...otherFeatured]
     .slice(0, 6)
     .map((item) => localizeOwnGame(item, locale));
 

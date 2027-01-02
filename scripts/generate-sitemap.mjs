@@ -57,7 +57,15 @@ const articleLocaleSegment = {
   de: "/de",
 };
 
-function loadArticlePaths() {
+function getPublishAsOfDate() {
+  const envVal = (process.env.PUBLISH_AS_OF_DATE || "").trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(envVal)) {
+    return envVal;
+  }
+  return new Date().toISOString().slice(0, 10);
+}
+
+function loadArticlePaths(asOfDate = getPublishAsOfDate()) {
   const articlesRoot = path.join(ROOT, "src/content/articles");
   if (!fs.existsSync(articlesRoot)) return [];
 
@@ -76,6 +84,12 @@ function loadArticlePaths() {
       if (!fmMatch) continue;
       const fm = fmMatch[1];
       if (/^draft:\s*true\b/m.test(fm)) continue;
+
+      const dateMatch = fm.match(/^publishDate:\s*["']?(\d{4}-\d{2}-\d{2})/m);
+      if (dateMatch) {
+        const publishDate = dateMatch[1].trim();
+        if (publishDate > asOfDate) continue;
+      }
 
       const localeMatch = fm.match(/^locale:\s*["']?([^"'\r\n]+)["']?/m);
       const slugMatch = fm.match(/^articleSlug:\s*["']?([^"'\r\n]+)["']?/m);
@@ -135,4 +149,6 @@ ${body}
 `;
 
 fs.writeFileSync(path.join(ROOT, "public/sitemap.xml"), xml);
-console.log(`sitemap.xml written with ${urls.length} URLs`);
+console.log(
+  `sitemap.xml written with ${urls.length} URLs (asOfDate=${getPublishAsOfDate()})`,
+);

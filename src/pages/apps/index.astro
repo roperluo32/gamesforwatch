@@ -1,16 +1,16 @@
 ---
 import AppList from "~/components/catalog/app-list.astro";
-import { getSortedCatalogIndex } from "~/lib/catalog";
+import { getSortedCatalogIndex, ownGames } from "~/lib/catalog";
 
 const apps = getSortedCatalogIndex();
 ---
 
 <AppList
   title="Apple Watch Games Directory | Games for Watch"
-  description="Browse curated Apple Watch games — ratings, watchOS screenshots, offline capabilities, and version updates."
+  description={`Browse curated Apple Watch games — ratings, watchOS screenshots, offline capabilities, and how they compare with GameHub's ${ownGames.length}-in-1 Watch arcade.`}
   path="/apps/"
   robots="index,follow"
   heading="Apple Watch games directory"
-  lead="Curated watchOS-capable games compared side by side — starting with our 39-in-1 offline Watch arcade."
+  lead={`Curated watchOS-capable games compared side by side — starting with our ${ownGames.length}-in-1 (v1.7.2) offline Watch arcade.`}
   apps={apps}
 />

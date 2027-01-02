@@ -1,437 +1,3496 @@
 {
-  "source": "/Users/happyyan/work/ios/game-box/Games/GameModel.swift",
-  "exportedAt": "2026-08-04T03:42:49.001Z",
+  "source": "GameHub iOS/watchOS Client v1.7.2",
+  "version": "1.7.2",
+  "exportedAt": "2027-01-02T15:40:00.000Z",
   "appStoreId": "6752821820",
   "appStoreUrl": "https://geo.itunes.apple.com/app/id6752821820",
   "games": [
     {
-      "slug": "space_invaders",
-      "name": "太空侵略者",
-      "nameEn": "Space Invaders",
-      "description": "Space Invaders for Apple Watch.",
-      "descriptionZh": "",
+      "slug": "tower-heroes",
+      "name": "塔防英雄",
+      "nameEn": "Gate Heroes",
+      "description": "Build towers, lead your hero and hold the gate.",
+      "descriptionZh": "建塔、指挥英雄，守住城门",
+      "category": "arcade",
+      "controls": [
+        "digital_crown",
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": true,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/space_invaders.png"
+      "preview": "/games/previews/tower-heroes.webp",
+      "locales": {
+        "en": {
+          "title": "Gate Heroes",
+          "description": "Build towers, lead your hero and hold the gate."
+        },
+        "zh-CN": {
+          "title": "塔防英雄",
+          "description": "建塔、指挥英雄，守住城门"
+        },
+        "ja": {
+          "title": "城門ヒーローズ",
+          "description": "塔を建て、英雄を率いて城門を守ろう。"
+        },
+        "ko": {
+          "title": "성문 히어로즈",
+          "description": "타워를 짓고 영웅을 이끌어 성문을 지키세요."
+        },
+        "fr": {
+          "title": "Héros de la Porte",
+          "description": "Bâtissez des tours, menez votre héros et tenez la porte."
+        },
+        "de": {
+          "title": "Torhelden",
+          "description": "Baue Türme, führe deinen Helden und halte das Tor."
+        },
+        "es": {
+          "title": "Héroes del Portón",
+          "description": "Construye torres, guía a tu héroe y defiende el portón."
+        },
+        "pt": {
+          "title": "Heróis do Portão (Tower Defense)",
+          "description": "Construa torres de arqueiros, canhões e gelo, comande seu herói no campo e defenda o portão contra ondas de inimigos com zoom na Digital Crown."
+        },
+        "ru": {
+          "title": "Герои ворот (Tower Defense)",
+          "description": "Стройте башни лучников, пушек и льда, управляйте героем на поле боя и удерживайте ворота от волн врагов с зумом через Digital Crown."
+        }
+      }
+    },
+    {
+      "slug": "pocket-fossil",
+      "name": "口袋考古",
+      "nameEn": "Pocket Fossils",
+      "description": "Crack the soil, brush out the bones and piece fossils together",
+      "descriptionZh": "敲开土块，刷出骨头，拼成完整的化石",
+      "category": "casual",
+      "controls": [
+        "digital_crown",
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": true,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/pocket-fossil.webp",
+      "locales": {
+        "en": {
+          "title": "Pocket Fossils",
+          "description": "Crack the soil, brush out the bones and piece fossils together"
+        },
+        "zh-CN": {
+          "title": "口袋考古",
+          "description": "敲开土块，刷出骨头，拼成完整的化石"
+        },
+        "ja": {
+          "title": "ポケット化石発掘",
+          "description": "土を割って骨をブラシで掘り出し、化石を完成させよう"
+        },
+        "ko": {
+          "title": "포켓 화석 발굴",
+          "description": "흙을 깨고 뼈를 털어 내 화석을 완성하세요"
+        },
+        "fr": {
+          "title": "Fossiles de poche",
+          "description": "Brisez la terre, brossez les os et reconstituez des fossiles"
+        },
+        "de": {
+          "title": "Taschenfossilien",
+          "description": "Erde aufklopfen, Knochen freibürsten und Fossilien zusammensetzen"
+        },
+        "es": {
+          "title": "Fósiles de bolsillo",
+          "description": "Rompe la tierra, cepilla los huesos y arma fósiles completos"
+        },
+        "pt": {
+          "title": "Fósseis de Bolso",
+          "description": "Quebre blocos de rocha com toques, gire a Digital Crown para limpar a terra com o pincel e monte esqueletos completos de dinossauros no museu."
+        },
+        "ru": {
+          "title": "Карманная палеонтология",
+          "description": "Раскалывайте породу касаниями, счищайте грунт вращением Digital Crown и собирайте полные скелеты динозавров для музея."
+        }
+      }
+    },
+    {
+      "slug": "rolling-ball",
+      "name": "滚滚球",
+      "nameEn": "Rolling Ball",
+      "description": "Dodge obstacles, grab coins and roll as far as you can",
+      "descriptionZh": "躲开障碍、吃金币，看你能滚多远",
+      "category": "sport",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": true,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/rolling-ball.webp",
+      "locales": {
+        "en": {
+          "title": "Rolling Ball",
+          "description": "Dodge obstacles, grab coins and roll as far as you can"
+        },
+        "zh-CN": {
+          "title": "滚滚球",
+          "description": "躲开障碍、吃金币，看你能滚多远"
+        },
+        "ja": {
+          "title": "コロコロボール",
+          "description": "障害物をよけてコインを集め、どこまで転がれるか挑戦"
+        },
+        "ko": {
+          "title": "데굴데굴 볼",
+          "description": "장애물을 피하고 코인을 모으며 최대한 멀리 굴러가세요"
+        },
+        "fr": {
+          "title": "Boule qui roule",
+          "description": "Évitez les obstacles, ramassez les pièces et roulez le plus loin possible"
+        },
+        "de": {
+          "title": "Kugelrollen",
+          "description": "Weiche Hindernissen aus, sammle Münzen und rolle so weit du kannst"
+        },
+        "es": {
+          "title": "Bola Rodante",
+          "description": "Esquiva obstáculos, junta monedas y rueda lo más lejos que puedas"
+        },
+        "pt": {
+          "title": "Bola Rolante",
+          "description": "Troque de pista com a Digital Crown ou toques rápidos, desvie de obstáculos no último segundo e colete moedas pela trilha segura."
+        },
+        "ru": {
+          "title": "Катящийся шар (Rolling Ball)",
+          "description": "Меняйте полосу поворотом Digital Crown или касанием, уклоняйтесь от преград в последний миг и собирайте монеты."
+        }
+      }
+    },
+    {
+      "slug": "cat-stack",
+      "name": "猫咪叠叠消",
+      "nameEn": "Cat Stack",
+      "description": "Two stacked triple-match levels a day. Level 2 is brutal; clear it and come back tomorrow.",
+      "descriptionZh": "每天两关的叠牌三消，第二关超难，过了明天再来",
+      "category": "match",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": true,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/cat-stack.webp",
+      "locales": {
+        "en": {
+          "title": "Cat Stack",
+          "description": "Two stacked triple-match levels a day. Level 2 is brutal; clear it and come back tomorrow."
+        },
+        "zh-CN": {
+          "title": "猫咪叠叠消",
+          "description": "每天两关的叠牌三消，第二关超难，过了明天再来"
+        },
+        "ja": {
+          "title": "ねこ重ねパズル",
+          "description": "1日2面の重ね牌3枚消し。2面は激ムズ、クリアしたらまた明日。"
+        },
+        "ko": {
+          "title": "고양이 타일 쌓기",
+          "description": "하루 두 판, 겹친 타일 3개 맞추기. 2단계는 아주 어려워요. 깨면 내일 또 만나요."
+        },
+        "fr": {
+          "title": "Pile de chats",
+          "description": "Deux niveaux par jour : associez 3 tuiles empilées. Le niveau 2 est redoutable ; réussi, revenez demain."
+        },
+        "de": {
+          "title": "Katzenstapel",
+          "description": "Zwei Stapel-Level pro Tag: 3 gleiche Steine finden. Level 2 ist knallhart. Geschafft? Bis morgen!"
+        },
+        "es": {
+          "title": "Pila de gatos",
+          "description": "Dos niveles al día: une 3 fichas apiladas. El nivel 2 es durísimo; si lo superas, vuelve mañana."
+        },
+        "pt": {
+          "title": "Pilha de Gatos (Cat Stack)",
+          "description": "Desafio diário de combinar 3 peças empilhadas: use a Digital Crown para dar zoom nas camadas e supere o temido Nível 2 todos os dias."
+        },
+        "ru": {
+          "title": "Кошачья башня (Cat Stack)",
+          "description": "Ежедневная многослойная головоломка «три в ряд»: приближайте стопку плиток через Digital Crown и попробуйте пройти хардкорный 2-й уровень дня."
+        }
+      }
+    },
+    {
+      "slug": "pocket-fishing",
+      "name": "口袋钓鱼",
+      "nameEn": "Pocket Fishing",
+      "description": "Explore fishing spots and collect fish and curios",
+      "descriptionZh": "探索不同钓场，收集鱼类和奇物",
+      "category": "casual",
+      "controls": [
+        "digital_crown"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": true,
+      "isFeatured": true,
+      "isVip": true,
+      "preview": "/games/previews/pocket-fishing.webp",
+      "locales": {
+        "en": {
+          "title": "Pocket Fishing",
+          "description": "Explore fishing spots and collect fish and curios"
+        },
+        "zh-CN": {
+          "title": "口袋钓鱼",
+          "description": "探索不同钓场，收集鱼类和奇物"
+        },
+        "ja": {
+          "title": "ポケット釣り",
+          "description": "釣り場を巡り、魚とお宝を集めよう"
+        },
+        "ko": {
+          "title": "포켓 낚시",
+          "description": "여러 낚시터에서 물고기와 보물을 모으세요"
+        },
+        "fr": {
+          "title": "Pêche de poche",
+          "description": "Explorez les sites et collectionnez poissons et trésors"
+        },
+        "de": {
+          "title": "Taschenangeln",
+          "description": "Entdecke Angelplätze und sammle Fische und Schätze"
+        },
+        "es": {
+          "title": "Pesca de bolsillo",
+          "description": "Explora lugares de pesca y colecciona peces y tesoros"
+        },
+        "pt": {
+          "title": "Pesca de Bolso",
+          "description": "Ajuste a força do arremesso com a Digital Crown, fisgue no momento exato e colecione mais de 200 espécies de peixes e raridades em 14 pesqueiros."
+        },
+        "ru": {
+          "title": "Карманная рыбалка (Pocket Fishing)",
+          "description": "Дозируйте силу заброса колёсиком Digital Crown, подсекайте вовремя и соберите коллекцию из 200+ видов рыб в 14 водоёмах."
+        }
+      }
+    },
+    {
+      "slug": "hungry-hole",
+      "name": "吞噬黑洞",
+      "nameEn": "Hungry Hole (Danger Hole)",
+      "description": "Grow big in the toy room",
+      "descriptionZh": "在玩具乐园里越吃越大",
+      "category": "casual",
+      "controls": [
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": true,
+      "isFeatured": true,
+      "isVip": true,
+      "preview": "/games/previews/hungry-hole.webp",
+      "locales": {
+        "en": {
+          "title": "Hungry Hole (Danger Hole)",
+          "description": "Grow big in the toy room"
+        },
+        "zh-CN": {
+          "title": "吞噬黑洞",
+          "description": "在玩具乐园里越吃越大"
+        },
+        "ja": {
+          "title": "はらぺこホール",
+          "description": "おもちゃを飲み込んで成長しよう"
+        },
+        "ko": {
+          "title": "먹보 블랙홀",
+          "description": "장난감을 삼키며 커져요"
+        },
+        "fr": {
+          "title": "Trou gourmand",
+          "description": "Dévore les jouets et grandis"
+        },
+        "de": {
+          "title": "Hungriges Loch",
+          "description": "Wachse im Spielzimmer"
+        },
+        "es": {
+          "title": "Agujero voraz",
+          "description": "Devora juguetes y crece"
+        },
+        "pt": {
+          "title": "Buraco Voraz (Danger Hole)",
+          "description": "Deslize para guiar o buraco negro pela sala de brinquedos, engula tudo em combos rápidos e cresça até devorar os brinquedos gigantes."
+        },
+        "ru": {
+          "title": "Голодная дыра (Danger Hole)",
+          "description": "Управляйте чёрной дырой в комнате игрушек, поглощайте предметы сериями для комбо ×3 и растите до гигантских размеров."
+        }
+      }
+    },
+    {
+      "slug": "speed-road",
+      "name": "极速公路",
+      "nameEn": "Speed Road",
+      "description": "Race against the clock through desert, forest, beach, snow peaks, cherry blossoms and a neon city. Pass close for bonus points and finish early for a bigger reward.",
+      "descriptionZh": "在限时内穿越沙漠、森林、海边、雪山、樱花和霓虹夜城，超车贴得越近分越高，冲线越早奖励越多。",
+      "category": "sport",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": true,
+      "isFeatured": true,
+      "isVip": true,
+      "preview": "/games/previews/speed-road.webp",
+      "locales": {
+        "en": {
+          "title": "Speed Road",
+          "description": "Race against the clock through desert, forest, beach, snow peaks, cherry blossoms and a neon city. Pass close for bonus points and finish early for a bigger reward."
+        },
+        "zh-CN": {
+          "title": "极速公路",
+          "description": "在限时内穿越沙漠、森林、海边、雪山、樱花和霓虹夜城，超车贴得越近分越高，冲线越早奖励越多。"
+        },
+        "ja": {
+          "title": "スピードロード",
+          "description": "制限時間内に砂漠・森・海辺・雪山・桜・ネオンの夜街を駆け抜けよう。ぎりぎりで追い越すほど高得点、早くゴールするほどボーナスアップ。"
+        },
+        "ko": {
+          "title": "스피드 로드",
+          "description": "제한 시간 안에 사막, 숲, 해변, 설산, 벚꽃길, 네온 야경 도시를 달리세요. 아슬아슬하게 추월할수록 점수가 높고, 빨리 결승선을 통과할수록 보너스가 커집니다."
+        },
+        "fr": {
+          "title": "Route Rapide",
+          "description": "Foncez contre la montre à travers désert, forêt, plage, montagnes enneigées, cerisiers en fleurs et ville néon. Dépassez au plus près pour marquer, finissez tôt pour un plus gros bonus."
+        },
+        "de": {
+          "title": "Tempostraße",
+          "description": "Rase gegen die Uhr durch Wüste, Wald, Strand, Schneeberge, Kirschblüten und eine Neonstadt. Knappe Überholmanöver bringen Punkte, ein frühes Ziel einen größeren Bonus."
+        },
+        "es": {
+          "title": "Ruta Veloz",
+          "description": "Corre contra el reloj por desierto, bosque, playa, montañas nevadas, cerezos en flor y una ciudad neón. Rebasa de cerca para sumar puntos y llega antes para un bono mayor."
+        },
+        "pt": {
+          "title": "Estrada Veloz (Speed Road)",
+          "description": "Pilote contra o relógio por deserto, floresta, praia, neve, cerejeiras e cidade neon com a Digital Crown, ganhando bônus por ultrapassagens rentes."
+        },
+        "ru": {
+          "title": "Скоростное шоссе (Speed Road)",
+          "description": "Мчитесь на время через пустыню, лес, пляж, снежные пики, сакуру и неоновый мегаполис с управлением Digital Crown и бонусами за близкий обгон."
+        }
+      }
+    },
+    {
+      "slug": "artillery",
+      "name": "炮火对决",
+      "nameEn": "Artillery Duel",
+      "description": "Set the angle and power, use the wind, and defeat your opponent.",
+      "descriptionZh": "调整角度与力度，借助风势击败对手。",
+      "category": "arcade",
+      "controls": [
+        "digital_crown",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": true,
+      "preview": "/games/previews/artillery.webp",
+      "locales": {
+        "en": {
+          "title": "Artillery Duel",
+          "description": "Set the angle and power, use the wind, and defeat your opponent."
+        },
+        "zh-CN": {
+          "title": "炮火对决",
+          "description": "调整角度与力度，借助风势击败对手。"
+        },
+        "ja": {
+          "title": "砲撃対決",
+          "description": "角度と威力を調整し、風を読んで相手を倒そう。"
+        },
+        "ko": {
+          "title": "포격 대결",
+          "description": "각도와 세기를 조절하고 바람을 이용해 상대를 물리치세요."
+        },
+        "fr": {
+          "title": "Duel d’artillerie",
+          "description": "Réglez l’angle et la puissance, maîtrisez le vent et battez votre adversaire."
+        },
+        "de": {
+          "title": "Artillerieduell",
+          "description": "Stelle Winkel und Kraft ein, nutze den Wind und besiege deinen Gegner."
+        },
+        "es": {
+          "title": "Duelo de artillería",
+          "description": "Ajusta el ángulo y la potencia, aprovecha el viento y derrota a tu rival."
+        },
+        "pt": {
+          "title": "Duelo de Artilharia",
+          "description": "Ajuste ângulo e potência com a Digital Crown, calcule a força do vento e derrote o adversário em batalhas táticas por turnos."
+        },
+        "ru": {
+          "title": "Артиллерийская дуэль",
+          "description": "Выставляйте угол и силу выстрела через Digital Crown, учитывайте ветер и побеждайте соперника в пошаговой дуэли."
+        }
+      }
+    },
+    {
+      "slug": "shaft-drop",
+      "name": "勇往直下",
+      "nameEn": "Shaft Drop",
+      "description": "Drop through rising platforms and dodge the spikes above",
+      "descriptionZh": "挡板不断上升，左右移动往下掉，躲开顶部尖刺",
+      "category": "reflex",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": true,
+      "preview": "/games/previews/shaft-drop.webp",
+      "locales": {
+        "en": {
+          "title": "Shaft Drop",
+          "description": "Drop through rising platforms and dodge the spikes above"
+        },
+        "zh-CN": {
+          "title": "勇往直下",
+          "description": "挡板不断上升，左右移动往下掉，躲开顶部尖刺"
+        },
+        "ja": {
+          "title": "真下へ進め",
+          "description": "上昇する足場を落ちながら天井のトゲを避けよう"
+        },
+        "ko": {
+          "title": "아래로 돌진",
+          "description": "상승하는 발판을 타고 떨어지며 천장 가시를 피하세요"
+        },
+        "fr": {
+          "title": "Chute Libre",
+          "description": "Descendez sur des plateformes montantes et évitez les pics"
+        },
+        "de": {
+          "title": "Schachtsturz",
+          "description": "Fall über steigende Plattformen und weiche den Spikes aus"
+        },
+        "es": {
+          "title": "Caída Libre",
+          "description": "Cae por plataformas que suben y evita las púas de arriba"
+        },
+        "pt": {
+          "title": "Queda Livre",
+          "description": "Desça pelas plataformas que sobem sem parar e gire a Digital Crown para escapar dos espinhos no topo da tela."
+        },
+        "ru": {
+          "title": "Прыжок в шахту (Shaft Drop)",
+          "description": "Спрыгивайте вниз по поднимающимся платформам с помощью Digital Crown, не задевая шипы под потолком."
+        }
+      }
+    },
+    {
+      "slug": "bomb-catcher",
+      "name": "接炸弹",
+      "nameEn": "Bomb Catcher",
+      "description": "Slide the catcher, grab falling bombs, and chase a higher score.",
+      "descriptionZh": "移动接盘接住不断落下的炸弹，挑战更高分数。",
+      "category": "reflex",
+      "controls": [
+        "digital_crown",
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/bomb-catcher.webp",
+      "locales": {
+        "en": {
+          "title": "Bomb Catcher",
+          "description": "Slide the catcher, grab falling bombs, and chase a higher score."
+        },
+        "zh-CN": {
+          "title": "接炸弹",
+          "description": "移动接盘接住不断落下的炸弹，挑战更高分数。"
+        },
+        "ja": {
+          "title": "爆弾キャッチ",
+          "description": "キャッチャーを動かして落ちる爆弾を受け止め、ハイスコアを目指そう。"
+        },
+        "ko": {
+          "title": "폭탄 받기",
+          "description": "받침을 움직여 떨어지는 폭탄을 받고 더 높은 점수에 도전하세요."
+        },
+        "fr": {
+          "title": "Attrape-bombes",
+          "description": "Déplacez le panier, attrapez les bombes et visez un meilleur score."
+        },
+        "de": {
+          "title": "Bombenfänger",
+          "description": "Bewege den Fänger, fange fallende Bomben und jage einen höheren Punktestand."
+        },
+        "es": {
+          "title": "Atrapa Bombas",
+          "description": "Mueve el receptor, atrapa las bombas que caen y busca una puntuación mayor."
+        },
+        "pt": {
+          "title": "Pega-Bombas",
+          "description": "Deslize o cesto com precisão pela Digital Crown para aparar bombas cada vez mais rápidas e bater seu recorde."
+        },
+        "ru": {
+          "title": "Ловец бомб",
+          "description": "Плавно двигайте корзину колёсиком Digital Crown, перехватывайте падающие бомбы и ставьте новые рекорды."
+        }
+      }
+    },
+    {
+      "slug": "tempest",
+      "name": "风暴追击",
+      "nameEn": "Storm Chase",
+      "description": "Move along the tube wall, fire into the center, and stop enemies from breaking out.",
+      "descriptionZh": "沿管壁移动，向管心射击，阻止敌人冲出管道。",
+      "category": "arcade",
+      "controls": [
+        "digital_crown",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": true,
+      "preview": "/games/previews/tempest.webp",
+      "locales": {
+        "en": {
+          "title": "Storm Chase",
+          "description": "Move along the tube wall, fire into the center, and stop enemies from breaking out."
+        },
+        "zh-CN": {
+          "title": "风暴追击",
+          "description": "沿管壁移动，向管心射击，阻止敌人冲出管道。"
+        },
+        "ja": {
+          "title": "ストームチェイス",
+          "description": "管壁に沿って移動し、中心へ撃ち込み、敵の突破を防げ。"
+        },
+        "ko": {
+          "title": "폭풍 추격",
+          "description": "관벽 위를 이동하며 중심으로 사격해, 적의 돌파를 막으세요."
+        },
+        "fr": {
+          "title": "Chasse à la Tempête",
+          "description": "Déplacez-vous sur la paroi du tube, tirez vers le centre et stoppez les ennemis."
+        },
+        "de": {
+          "title": "Sturmjagd",
+          "description": "Bewege dich entlang der Röhrenwand, schieße zur Mitte und halte Feinde auf."
+        },
+        "es": {
+          "title": "Caza de la Tormenta",
+          "description": "Muévete por la pared del tubo, dispara al centro y detén a los enemigos."
+        },
+        "pt": {
+          "title": "Caça à Tempestade",
+          "description": "Percorra a borda do túnel espacial com a Digital Crown, dispare rumo ao centro e impeça que os inimigos escapem."
+        },
+        "ru": {
+          "title": "Штормовой перехват (Storm Chase)",
+          "description": "Скользите по контуру туннеля с помощью Digital Crown, ведите огонь в центр и не дайте врагам прорваться наружу."
+        }
+      }
+    },
+    {
+      "slug": "snake2",
+      "name": "贪吃蛇2",
+      "nameEn": "Snake Arena",
+      "description": "Large-map battle: steer, eat, grow, and outlast AI snakes",
+      "descriptionZh": "大地图对战：转向、吃豆、变长，击败 AI 蛇",
+      "category": "arcade",
+      "controls": [
+        "digital_crown",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": false,
+      "preview": "/games/previews/snake2.webp",
+      "locales": {
+        "en": {
+          "title": "Snake Arena",
+          "description": "Large-map battle: steer, eat, grow, and outlast AI snakes"
+        },
+        "zh-CN": {
+          "title": "贪吃蛇2",
+          "description": "大地图对战：转向、吃豆、变长，击败 AI 蛇"
+        },
+        "ja": {
+          "title": "スネークアリーナ（Snake Arena）",
+          "description": "広大なマップでAIヘビと競い、食べて成長しよう"
+        },
+        "ko": {
+          "title": "스네이크 아레나 (Snake Arena)",
+          "description": "큰 맵에서 AI 뱀과 경쟁하며 먹고 성장하세요"
+        },
+        "fr": {
+          "title": "Snake Arena",
+          "description": "Grande carte : dirige, mange, grandis et bats les serpents IA"
+        },
+        "de": {
+          "title": "Snake Arena",
+          "description": "Große Karte: Steuern, fressen, wachsen und AI-Schlangen überleben"
+        },
+        "es": {
+          "title": "Snake Arena",
+          "description": "Mapa grande: dirige, come, crece y supera a las serpientes IA"
+        },
+        "pt": {
+          "title": "Snake Arena",
+          "description": "Batalha de cobras em mapa amplo: gire a Digital Crown em 360 graus, colete energia para crescer e cerque as cobras controladas por IA."
+        },
+        "ru": {
+          "title": "Змеиная арена (Snake Arena)",
+          "description": "Битва змеек на большой карте: рулите на 360° через Digital Crown, собирайте сферы, растите и переигрывайте ИИ-соперников."
+        }
+      }
+    },
+    {
+      "slug": "one_line",
+      "name": "一笔画",
+      "nameEn": "One Line",
+      "description": "Start from the marked tile and draw one path through every open tile.",
+      "descriptionZh": "从指定起点出发，一笔连完所有格子。",
+      "category": "puzzle",
+      "controls": [
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/one_line.webp",
+      "locales": {
+        "en": {
+          "title": "One Line",
+          "description": "Start from the marked tile and draw one path through every open tile."
+        },
+        "zh-CN": {
+          "title": "一笔画",
+          "description": "从指定起点出发，一笔连完所有格子。"
+        },
+        "ja": {
+          "title": "一筆書き",
+          "description": "指定されたスタートから、空いているすべてのマスを一筆でつなぎます。"
+        },
+        "ko": {
+          "title": "한붓그리기",
+          "description": "표시된 시작 칸에서 출발해 모든 열린 칸을 한 번에 이어 보세요."
+        },
+        "fr": {
+          "title": "Un seul trait",
+          "description": "Partez de la case marquée et tracez un seul chemin sur toutes les cases libres."
+        },
+        "de": {
+          "title": "Ein Strich",
+          "description": "Starte auf dem markierten Feld und zeichne einen einzigen Weg über alle freien Felder."
+        },
+        "es": {
+          "title": "Un solo trazo",
+          "description": "Empieza en la casilla marcada y traza un solo camino por todas las casillas libres."
+        },
+        "pt": {
+          "title": "Um Só Traço",
+          "description": "Parta do bloco inicial e conecte todas as casas abertas do tabuleiro com um único traço contínuo sem repetir caminho."
+        },
+        "ru": {
+          "title": "Одна линия (One Line)",
+          "description": "Проведите непрерывный маршрут от стартовой клетки через всё поле одним росчерком без повторных ходов."
+        }
+      }
+    },
+    {
+      "slug": "penguin_run",
+      "name": "企鹅快跑",
+      "nameEn": "Penguin Run",
+      "description": "Tap to jump over hazards, keep the penguin running faster, and chase a high score.",
+      "descriptionZh": "点击跳跃躲开障碍，带着企鹅越跑越快，挑战最高分。",
+      "category": "sport",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": true,
+      "preview": "/games/previews/penguin_run.webp",
+      "locales": {
+        "en": {
+          "title": "Penguin Run",
+          "description": "Tap to jump over hazards, keep the penguin running faster, and chase a high score."
+        },
+        "zh-CN": {
+          "title": "企鹅快跑",
+          "description": "点击跳跃躲开障碍，带着企鹅越跑越快，挑战最高分。"
+        },
+        "ja": {
+          "title": "ペンギンラン",
+          "description": "タップでジャンプして障害物を避け、どんどん速くなるランでハイスコアを狙おう。"
+        },
+        "ko": {
+          "title": "펭귄 달리기",
+          "description": "탭해서 장애물을 뛰어넘고, 점점 빨라지는 펭귄과 함께 최고 점수에 도전하세요."
+        },
+        "fr": {
+          "title": "Course du pingouin",
+          "description": "Touchez pour sauter par-dessus les dangers, gardez le pingouin en course et visez le meilleur score."
+        },
+        "de": {
+          "title": "Pinguinlauf",
+          "description": "Tippe zum Springen, weiche Hindernissen aus und jage mit dem immer schnelleren Pinguin den Highscore."
+        },
+        "es": {
+          "title": "Carrera Pingüino",
+          "description": "Toca para saltar obstáculos, mantén al pingüino corriendo cada vez más rápido y busca una puntuación alta."
+        },
+        "pt": {
+          "title": "Corrida do Pinguim",
+          "description": "Toque para saltar sobre obstáculos gelados enquanto o pinguim acelera cada vez mais em busca da maior distância."
+        },
+        "ru": {
+          "title": "Забег пингвина",
+          "description": "Прыгайте через ледяные преграды одним касанием, разгоняйтесь всё быстрее и бейте рекорды дистанции."
+        }
+      }
+    },
+    {
+      "slug": "eight-ball",
+      "name": "黑八台球",
+      "nameEn": "Eight Ball Pool",
+      "description": "Rotate to aim, hold to charge, and play a polished wrist-sized game of eight-ball with a friend.",
+      "descriptionZh": "旋转瞄准、长按蓄力，和朋友来一局程序绘制的腕上黑八。",
+      "category": "sport",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": true,
+      "preview": "/games/previews/eight-ball.webp",
+      "locales": {
+        "en": {
+          "title": "Eight Ball Pool",
+          "description": "Rotate to aim, hold to charge, and play a polished wrist-sized game of eight-ball with a friend."
+        },
+        "zh-CN": {
+          "title": "黑八台球",
+          "description": "旋转瞄准、长按蓄力，和朋友来一局程序绘制的腕上黑八。"
+        },
+        "ja": {
+          "title": "エイトボール",
+          "description": "回して狙い、長押しでショットをためて、友だちと手元で遊べるエイトボールです。"
+        },
+        "ko": {
+          "title": "8볼 당구",
+          "description": "회전으로 조준하고 길게 눌러 힘을 모아, 친구와 함께 손목 위 8볼 당구를 즐겨보세요."
+        },
+        "fr": {
+          "title": "Billard 8",
+          "description": "Visez en tournant, maintenez pour charger, puis jouez une partie de billard 8 miniature avec un ami."
+        },
+        "de": {
+          "title": "8-Ball-Billard",
+          "description": "Durch Drehen zielen, gedrückt halten zum Aufladen und mit Freunden eine kompakte Runde 8-Ball spielen."
+        },
+        "es": {
+          "title": "Billar Bola 8",
+          "description": "Gira para apuntar, mantén presionado para cargar y juega una partida compacta de bola 8 con un amigo."
+        },
+        "pt": {
+          "title": "Sinuca Bola 8",
+          "description": "Gire a Digital Crown para mirar com precisão, segure para carregar a tacada e jogue sinuca Bola 8 direto no pulso."
+        },
+        "ru": {
+          "title": "Бильярд «Восьмёрка»",
+          "description": "Прицеливайтесь вращением Digital Crown, удерживайте удар для выбора силы и играйте в пул прямо на часах."
+        }
+      }
+    },
+    {
+      "slug": "dotdotstar",
+      "name": "点点星星",
+      "nameEn": "DotDotStar",
+      "description": "Tap connected same-color star tiles, clear the board, and chase the best score in 2 minutes.",
+      "descriptionZh": "点击相连同色星星方块进行消除，2 分钟内尽可能清版冲高分。",
+      "category": "match",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/dotdotstar.webp",
+      "locales": {
+        "en": {
+          "title": "DotDotStar",
+          "description": "Tap connected same-color star tiles, clear the board, and chase the best score in 2 minutes."
+        },
+        "zh-CN": {
+          "title": "点点星星",
+          "description": "点击相连同色星星方块进行消除，2 分钟内尽可能清版冲高分。"
+        },
+        "ja": {
+          "title": "ドットスター（星消しパズル）",
+          "description": "同じ色でつながった星タイルをタップして消し、2分間でハイスコアを狙うゲーム。"
+        },
+        "ko": {
+          "title": "닷닷스타 (별 맞추기)",
+          "description": "같은 색으로 연결된 별 타일을 탭해 지우며 2분 동안 최고 점수를 노리는 게임."
+        },
+        "fr": {
+          "title": "DotDotStar (Étoiles)",
+          "description": "Touchez des étoiles adjacentes de même couleur pour les effacer et viser le meilleur score en 2 minutes."
+        },
+        "de": {
+          "title": "DotDotStar",
+          "description": "Tippe verbundene Sterne derselben Farbe an, räume das Feld und jage in 2 Minuten die Bestpunktzahl."
+        },
+        "es": {
+          "title": "DotDotStar",
+          "description": "Toca grupos conectados de estrellas del mismo color y busca la mejor puntuación en 2 minutos."
+        },
+        "pt": {
+          "title": "Estrelas Conectadas (DotDotStar)",
+          "description": "Toque em grupos de estrelas da mesma cor para limpar o tabuleiro e buscar a pontuação máxima em partidas rápidas de 2 minutos."
+        },
+        "ru": {
+          "title": "Звёздные плитки (DotDotStar)",
+          "description": "Нажимайте на группы одноцветных звёзд, очищайте поле и наберите максимум очков за 2 минуты."
+        }
+      }
+    },
+    {
+      "slug": "xiangqi",
+      "name": "中国象棋",
+      "nameEn": "Xiangqi",
+      "description": "Command the riverfront, outmaneuver the AI, and win across the Xiangqi board.",
+      "descriptionZh": "运筹帷幄、调兵遣将，在楚河汉界间击败 AI。",
+      "category": "board",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/xiangqi.webp",
+      "locales": {
+        "en": {
+          "title": "Xiangqi",
+          "description": "Command the riverfront, outmaneuver the AI, and win across the Xiangqi board."
+        },
+        "zh-CN": {
+          "title": "中国象棋",
+          "description": "运筹帷幄、调兵遣将，在楚河汉界间击败 AI。"
+        },
+        "ja": {
+          "title": "シャンチー",
+          "description": "楚河漢界を挟んで駒を操り、AIを打ち破って連勝を目指しましょう。"
+        },
+        "ko": {
+          "title": "샹치",
+          "description": "초하한계 사이에서 수를 읽고 AI를 꺾으며 연승을 이어가세요."
+        },
+        "fr": {
+          "title": "Xiangqi",
+          "description": "Commandez vos pièces de part et d’autre du fleuve et battez l’IA au xiangqi."
+        },
+        "de": {
+          "title": "Xiangqi",
+          "description": "Führe deine Armee über den Fluss, überliste die KI und sammle Siege im Xiangqi."
+        },
+        "es": {
+          "title": "Xiangqi",
+          "description": "Cruza el río con estrategia, supera a la IA y encadena victorias en xiangqi."
+        },
+        "pt": {
+          "title": "Xiangqi (Xadrez Chinês)",
+          "description": "Domine a travessia do rio e vença a inteligência artificial em partidas táticas de xadrez tradicional chinês no Apple Watch."
+        },
+        "ru": {
+          "title": "Сянци (Китайские шахматы)",
+          "description": "Командуйте фигурами у реки и обыгрывайте ИИ в классических китайских шахматах на экране Apple Watch."
+        }
+      }
+    },
+    {
+      "slug": "go",
+      "name": "围棋",
+      "nameEn": "Go",
+      "description": "Build territory on a 13x13 board in a lighter Go match against AI or a friend.",
+      "descriptionZh": "在 13x13 棋盘上布局围空，和 AI 或好友来一盘轻量围棋。",
+      "category": "board",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/go.webp",
+      "locales": {
+        "en": {
+          "title": "Go",
+          "description": "Build territory on a 13x13 board in a lighter Go match against AI or a friend."
+        },
+        "zh-CN": {
+          "title": "围棋",
+          "description": "在 13x13 棋盘上布局围空，和 AI 或好友来一盘轻量围棋。"
+        },
+        "ja": {
+          "title": "囲碁",
+          "description": "13x13 盤で地を囲い、AI や友だちと気軽に囲碁を楽しめます。"
+        },
+        "ko": {
+          "title": "바둑",
+          "description": "13x13 보드에서 집을 만들며 AI 또는 친구와 가볍게 바둑을 즐기세요."
+        },
+        "fr": {
+          "title": "Go",
+          "description": "Construisez du territoire sur un plateau 13x13 contre l’IA ou un ami."
+        },
+        "de": {
+          "title": "Go",
+          "description": "Baue Gebiet auf einem 13x13-Brett gegen die KI oder einen Freund."
+        },
+        "es": {
+          "title": "Go",
+          "description": "Forma territorio en un tablero 13x13 contra la IA o un amigo."
+        },
+        "pt": {
+          "title": "Go (13×13)",
+          "description": "Cerque territórios em um tabuleiro 13×13 ágil e legível no pulso contra a IA ou um amigo, mesmo sem internet."
+        },
+        "ru": {
+          "title": "Го (13×13)",
+          "description": "Захватывайте территорию на удобной для часов доске 13×13 в партиях против ИИ или друга офлайн."
+        }
+      }
+    },
+    {
+      "slug": "rotating_maze_ball",
+      "name": "旋转迷宫球",
+      "nameEn": "Rotating Maze Ball",
+      "description": "Tilt the device to roll the ball through a fixed maze, avoid holes, and reach the goal.",
+      "descriptionZh": "倾斜设备，让小球穿过固定迷宫、避开洞口并滚入终点。",
+      "category": "puzzle",
+      "controls": [
+        "digital_crown",
+        "tilt",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/rotating_maze_ball.webp",
+      "locales": {
+        "en": {
+          "title": "Rotating Maze Ball",
+          "description": "Tilt the device to roll the ball through a fixed maze, avoid holes, and reach the goal."
+        },
+        "zh-CN": {
+          "title": "旋转迷宫球",
+          "description": "倾斜设备，让小球穿过固定迷宫、避开洞口并滚入终点。"
+        },
+        "ja": {
+          "title": "回転迷路ボール",
+          "description": "デバイスを傾けてボールを固定迷路の中で転がし、穴を避けてゴールを目指します。"
+        },
+        "ko": {
+          "title": "회전 미로 볼",
+          "description": "기기를 기울여 고정된 미로에서 공을 굴리고, 구멍을 피해 목표 지점에 도달하세요."
+        },
+        "fr": {
+          "title": "Bille du labyrinthe rotatif",
+          "description": "Inclinez l’appareil pour faire rouler la bille dans un labyrinthe fixe, éviter les trous et atteindre l’arrivée."
+        },
+        "de": {
+          "title": "Drehendes Labyrinth",
+          "description": "Neige das Gerät, um die Kugel durch ein festes Labyrinth zu rollen, Löcher zu meiden und das Ziel zu erreichen."
+        },
+        "es": {
+          "title": "Bola del laberinto giratorio",
+          "description": "Inclina el dispositivo para hacer rodar la bola por un laberinto fijo, evitar los agujeros y llegar a la meta."
+        },
+        "pt": {
+          "title": "Labirinto Giratório",
+          "description": "Incline o pulso ou use a Digital Crown para guiar a esfera pelo labirinto, evitando buracos até alcançar a saída."
+        },
+        "ru": {
+          "title": "Шар в лабиринте",
+          "description": "Наклоняйте запястье или вращайте Digital Crown, чтобы провести шар по лабиринту мимо ловушек к финишу."
+        }
+      }
+    },
+    {
+      "slug": "chess",
+      "name": "国际象棋",
+      "nameEn": "Chess",
+      "description": "Command the board, protect your king, and chain checkmates against the AI.",
+      "descriptionZh": "调兵遣将、保护国王，连续将死 AI 挑战更高胜场。",
+      "category": "board",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/chess.webp",
+      "locales": {
+        "en": {
+          "title": "Chess",
+          "description": "Command the board, protect your king, and chain checkmates against the AI."
+        },
+        "zh-CN": {
+          "title": "国际象棋",
+          "description": "调兵遣将、保护国王，连续将死 AI 挑战更高胜场。"
+        },
+        "ja": {
+          "title": "チェス",
+          "description": "キングを守り、AIをチェックメイトして連勝を伸ばしましょう。"
+        },
+        "ko": {
+          "title": "체스",
+          "description": "왕을 지키고 AI를 체크메이트하며 연승에 도전하세요."
+        },
+        "fr": {
+          "title": "Échecs",
+          "description": "Protégez votre roi, matez l’IA et enchaînez les victoires."
+        },
+        "de": {
+          "title": "Schach",
+          "description": "Schütze deinen König, setze die KI schachmatt und sammle Siegesserien."
+        },
+        "es": {
+          "title": "Ajedrez",
+          "description": "Protege al rey, da mate a la IA y encadena victorias."
+        },
+        "pt": {
+          "title": "Xadrez",
+          "description": "Comande suas peças, proteja o rei e conquiste sequências de xeque-mate contra a IA em partidas offline no Apple Watch."
+        },
+        "ru": {
+          "title": "Шахматы",
+          "description": "Разыгрывайте тактические комбинации, защищайте короля и ставьте мат ИИ в полноценных офлайн-шахматах на часах."
+        }
+      }
+    },
+    {
+      "slug": "space_invaders",
+      "name": "太空侵略者",
+      "nameEn": "Space Invaders",
+      "description": "Move the cannon with the Crown, clear the fleet, and survive one-life stages.",
+      "descriptionZh": "转动表冠横移炮台，清空敌群；一命闯关，30 关后进入大师循环。",
+      "category": "arcade",
+      "controls": [
+        "digital_crown",
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/space_invaders.webp",
+      "locales": {
+        "en": {
+          "title": "Space Invaders",
+          "description": "Move the cannon with the Crown, clear the fleet, and survive one-life stages."
+        },
+        "zh-CN": {
+          "title": "太空侵略者",
+          "description": "转动表冠横移炮台，清空敌群；一命闯关，30 关后进入大师循环。"
+        },
+        "ja": {
+          "title": "スペースインベーダー",
+          "description": "Crown で砲台を動かし、敵編隊を一掃。一機だけでステージを生き残ろう。"
+        },
+        "ko": {
+          "title": "스페이스 인베이더",
+          "description": "Crown으로 포대를 움직여 적 편대를 처치하고 한 목숨으로 스테이지를 버티세요."
+        },
+        "fr": {
+          "title": "Space Invaders",
+          "description": "Déplacez le canon avec la Crown, éliminez la flotte et survivez aux niveaux à une vie."
+        },
+        "de": {
+          "title": "Space Invaders",
+          "description": "Bewege die Kanone mit der Crown, räume die Flotte ab und überlebe Ein-Leben-Level."
+        },
+        "es": {
+          "title": "Invasores espaciales",
+          "description": "Mueve el cañón con la Crown, limpia la flota y sobrevive niveles de una vida."
+        },
+        "pt": {
+          "title": "Invasores do Espaço (Space Invaders)",
+          "description": "Mova o canhão com a Digital Crown, elimine esquadrões alienígenas e sobreviva às fases clássicas de arcade."
+        },
+        "ru": {
+          "title": "Космические захватчики (Space Invaders)",
+          "description": "Двигайте лазерную пушку колёсиком Digital Crown, отражайте волны пришельцев и проходите аркадные этапы."
+        }
+      }
     },
     {
       "slug": "reversi",
       "name": "黑白棋",
       "nameEn": "Reversi",
-      "description": "Reversi for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": true,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/reversi.png"
-    },
-    {
-      "slug": "air_gesture",
-      "name": "空气手势",
-      "nameEn": "Air Gesture",
-      "description": "Air Gesture for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/air_gesture.png"
-    },
-    {
-      "slug": "frogger",
-      "name": "青蛙过河",
-      "nameEn": "Frogger",
-      "description": "Frogger for Apple Watch.",
-      "descriptionZh": "",
+      "description": "Flip discs, control the board, and chain wins against the AI.",
+      "descriptionZh": "翻转棋子，占据棋盘；连续击败 AI 挑战更高胜场。",
+      "category": "board",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/frogger.png"
+      "preview": "/games/previews/reversi.webp",
+      "locales": {
+        "en": {
+          "title": "Reversi",
+          "description": "Flip discs, control the board, and chain wins against the AI."
+        },
+        "zh-CN": {
+          "title": "黑白棋",
+          "description": "翻转棋子，占据棋盘；连续击败 AI 挑战更高胜场。"
+        },
+        "ja": {
+          "title": "リバーシ（オセロ）",
+          "description": "石を裏返して盤面を制し、AI相手に連勝を目指しましょう。"
+        },
+        "ko": {
+          "title": "리버시",
+          "description": "돌을 뒤집어 판을 장악하고 AI를 상대로 연승에 도전하세요."
+        },
+        "fr": {
+          "title": "Reversi",
+          "description": "Retournez les pions, contrôlez le plateau et enchaînez les victoires contre l’IA."
+        },
+        "de": {
+          "title": "Reversi",
+          "description": "Drehe Steine um, kontrolliere das Brett und sammle Siege gegen die KI."
+        },
+        "es": {
+          "title": "Reversi",
+          "description": "Voltea fichas, controla el tablero y encadena victorias contra la IA."
+        },
+        "pt": {
+          "title": "Reversi (Othello)",
+          "description": "Vire as peças adversárias, controle os cantos do tabuleiro e acumule vitórias consecutivas contra a IA."
+        },
+        "ru": {
+          "title": "Реверси",
+          "description": "Переворачивайте фишки соперника, занимайте углы доски и собирайте победные серии против ИИ."
+        }
+      }
     },
     {
       "slug": "watermelon",
       "name": "合成西红柿",
       "nameEn": "Watermelon Merge",
-      "description": "投掷蔬菜、合并升级，挑战最高分和最大西红柿",
+      "description": "Drop veggies, merge up, chase huge tomatoes",
       "descriptionZh": "投掷蔬菜、合并升级，挑战最高分和最大西红柿",
+      "category": "match",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": false,
+      "preview": "/games/previews/watermelon.webp",
+      "locales": {
+        "en": {
+          "title": "Watermelon Merge",
+          "description": "Drop veggies, merge up, chase huge tomatoes"
+        },
+        "zh-CN": {
+          "title": "合成西红柿",
+          "description": "投掷蔬菜、合并升级，挑战最高分和最大西红柿"
+        },
+        "ja": {
+          "title": "スイカ＆トマト合体パズル",
+          "description": "野菜を落とし、合体させて巨大トマトを目指せ"
+        },
+        "ko": {
+          "title": "토마토 합체",
+          "description": "채소를 떨어뜨려 합체시키고 거대한 토마토를 목표로"
+        },
+        "fr": {
+          "title": "Fusion Tomates",
+          "description": "Lâchez légumes, fusionnez, visez tomates géantes"
+        },
+        "de": {
+          "title": "Tomaten-Fusion",
+          "description": "Lass Gemüse fallen, verschmelze, jage riesige Tomaten"
+        },
+        "es": {
+          "title": "Fusión Tomates",
+          "description": "Suelta verduras, fusiona, persigue tomates gigantes"
+        },
+        "pt": {
+          "title": "Fusão de Tomates",
+          "description": "Posicione e solte vegetais para fundir peças iguais em cadeia até criar o maior tomate do placar."
+        },
+        "ru": {
+          "title": "Слияние фруктов",
+          "description": "Бросайте и объединяйте одинаковые плоды по физике, чтобы вырастить гигантский томат и побить рекорд."
+        }
+      }
+    },
+    {
+      "slug": "air_gesture",
+      "name": "空气手势",
+      "nameEn": "Air Gestures",
+      "description": "Tap or shake your device to trigger playful prop sounds",
+      "descriptionZh": "点击或挥动设备，切换不同道具，触发有趣音效",
+      "category": "casual",
+      "controls": [
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": false,
+      "preview": "/games/previews/air_gesture.webp",
+      "locales": {
+        "en": {
+          "title": "Air Gestures",
+          "description": "Tap or shake your device to trigger playful prop sounds"
+        },
+        "zh-CN": {
+          "title": "空气手势",
+          "description": "点击或挥动设备，切换不同道具，触发有趣音效"
+        },
+        "ja": {
+          "title": "空中ジェスチャー",
+          "description": "タップまたは端末を振って、楽しい小道具サウンドを鳴らそう"
+        },
+        "ko": {
+          "title": "공중 제스처",
+          "description": "탭하거나 기기를 흔들어 재미있는 소품 소리를 재생하세요"
+        },
+        "fr": {
+          "title": "Gestes dans l’air",
+          "description": "Touchez ou secouez l’appareil pour jouer des sons amusants"
+        },
+        "de": {
+          "title": "Luftgesten",
+          "description": "Tippe oder schüttle dein Gerät für lustige Requisiten-Sounds"
+        },
+        "es": {
+          "title": "Gestos en el aire",
+          "description": "Toca o sacude el dispositivo para reproducir sonidos divertidos"
+        },
+        "pt": {
+          "title": "Gestos no Ar",
+          "description": "Toque na tela ou movimente o pulso para alternar objetos divertidos e disparar efeitos sonoros interativos."
+        },
+        "ru": {
+          "title": "Жесты на часах",
+          "description": "Касайтесь экрана или встряхивайте запястье, переключая забавные предметы со звуковыми эффектами."
+        }
+      }
+    },
+    {
+      "slug": "frogger",
+      "name": "青蛙过河",
+      "nameEn": "Frogger",
+      "description": "Tap or swipe to hop, dodge traffic, ride logs, and reach the lily pads.",
+      "descriptionZh": "点击或滑动跳跃，躲开车流，踩上木头和荷叶到达终点。",
+      "category": "arcade",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/watermelon.png"
+      "isVip": true,
+      "preview": "/games/previews/frogger.webp",
+      "locales": {
+        "en": {
+          "title": "Frogger",
+          "description": "Tap or swipe to hop, dodge traffic, ride logs, and reach the lily pads."
+        },
+        "zh-CN": {
+          "title": "青蛙过河",
+          "description": "点击或滑动跳跃，躲开车流，踩上木头和荷叶到达终点。"
+        },
+        "ja": {
+          "title": "フロッガー",
+          "description": "タップまたはスワイプでジャンプし、車をよけ、丸太に乗ってスイレンを目指します。"
+        },
+        "ko": {
+          "title": "프로그거",
+          "description": "탭하거나 스와이프해 점프하고, 차를 피하고, 통나무와 연잎에 도착하세요."
+        },
+        "fr": {
+          "title": "Frogger",
+          "description": "Touchez ou balayez pour sauter, évitez les voitures et rejoignez les nénuphars."
+        },
+        "de": {
+          "title": "Frogger",
+          "description": "Tippe oder wische zum Hüpfen, weiche Autos aus und erreiche die Seerosen."
+        },
+        "es": {
+          "title": "Frogger",
+          "description": "Toca o desliza para saltar, esquiva autos y llega a los nenúfares."
+        },
+        "pt": {
+          "title": "Frogger (Travessia do Sapo)",
+          "description": "Toque ou deslize para pular entre carros, subir em troncos no rio e alcançar as vitórias-régias em segurança."
+        },
+        "ru": {
+          "title": "Лягушка (Frogger)",
+          "description": "Перепрыгивайте оживлённые трассы и плывите по брёвнам через реку к кувшинкам короткими касаниями и свайпами."
+        }
+      }
     },
     {
       "slug": "asteroids",
       "name": "小行星",
       "nameEn": "Asteroids",
-      "description": "Asteroids for Apple Watch.",
-      "descriptionZh": "",
+      "description": "Rotate and thrust through space, auto-fire at incoming rocks, and chase a bigger score across endless waves.",
+      "descriptionZh": "控制飞船旋转与推进，自动击碎陨石，在无尽波次里挑战更高分。",
+      "category": "arcade",
+      "controls": [
+        "digital_crown",
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/asteroids.png"
+      "preview": "/games/previews/asteroids.webp",
+      "locales": {
+        "en": {
+          "title": "Asteroids",
+          "description": "Rotate and thrust through space, auto-fire at incoming rocks, and chase a bigger score across endless waves."
+        },
+        "zh-CN": {
+          "title": "小行星",
+          "description": "控制飞船旋转与推进，自动击碎陨石，在无尽波次里挑战更高分。"
+        },
+        "ja": {
+          "title": "アステロイド（Asteroids）",
+          "description": "宇宙船を回転・推進させて自動連射で飛来する隕石を撃ち砕き、無限ウェーブでハイスコアを目指す定番シューティング。"
+        },
+        "ko": {
+          "title": "아스테로이드 (Asteroids)",
+          "description": "우주선을 회전하고 추진하며 다가오는 소행성을 자동 사격으로 파괴하고 무한 웨이브에서 최고 점수를 노리세요."
+        },
+        "fr": {
+          "title": "Asteroids",
+          "description": "Faites pivoter et propulsez votre vaisseau dans l’espace, pulvérisez les astéroïdes en tir automatique et battez votre record vague après vague."
+        },
+        "de": {
+          "title": "Asteroids",
+          "description": "Drehe und beschleunige dein Raumschiff durchs All, zerstöre heranfliegende Asteroiden mit Dauerfeuer und jage den Highscore über endlose Wellen."
+        },
+        "es": {
+          "title": "Asteroids",
+          "description": "Gira e impulsa tu nave por el espacio, destruye asteroides con disparo automático y supera tu récord en oleadas infinitas."
+        },
+        "pt": {
+          "title": "Asteroids",
+          "description": "Gire e acelere sua nave espacial com a Digital Crown, destrua meteoros em ondas infinitas e busque novos recordes."
+        },
+        "ru": {
+          "title": "Астероиды (Asteroids)",
+          "description": "Разворачивайте корабль через Digital Crown, расстреливайте метеориты автоогнём и выживайте в бесконечных волнах."
+        }
+      }
     },
     {
       "slug": "lunar_lander",
       "name": "月球着陆",
       "nameEn": "Lunar Lander",
-      "description": "Lunar Lander for Apple Watch.",
-      "descriptionZh": "",
+      "description": "Control thrust and attitude, land safely, and chain successful descents for a bigger score.",
+      "descriptionZh": "控制飞船推力与姿态，安全降落并连续挑战更高分。",
+      "category": "arcade",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/lunar_lander.png"
+      "preview": "/games/previews/lunar_lander.webp",
+      "locales": {
+        "en": {
+          "title": "Lunar Lander",
+          "description": "Control thrust and attitude, land safely, and chain successful descents for a bigger score."
+        },
+        "zh-CN": {
+          "title": "月球着陆",
+          "description": "控制飞船推力与姿态，安全降落并连续挑战更高分。"
+        },
+        "ja": {
+          "title": "ムーンランダー",
+          "description": "推力と姿勢を調整し、安全に着陸して連続成功で高得点を狙いましょう。"
+        },
+        "ko": {
+          "title": "문 랜더",
+          "description": "추력과 자세를 조절해 안전하게 착륙하고, 연속 성공으로 더 높은 점수에 도전하세요."
+        },
+        "fr": {
+          "title": "Lander Lunaire",
+          "description": "Contrôlez la poussée et l'orientation, posez-vous en sécurité et enchaînez les atterrissages pour marquer plus."
+        },
+        "de": {
+          "title": "Mondlandung",
+          "description": "Steuere Schub und Ausrichtung, lande sicher und erziele mit mehreren Landungen in Folge mehr Punkte."
+        },
+        "es": {
+          "title": "Aterrizaje Lunar",
+          "description": "Controla el empuje y la orientación, aterriza con seguridad y encadena aterrizajes para lograr más puntos."
+        },
+        "pt": {
+          "title": "Pouso Lunar (Lunar Lander)",
+          "description": "Controle propulsão e inclinação com cuidado para pousar o módulo lunar suavemente e somar pousos perfeitos."
+        },
+        "ru": {
+          "title": "Посадка на Луну (Lunar Lander)",
+          "description": "Контролируйте тягу двигателя и угол наклона модуля для мягкой посадки на лунную площадку."
+        }
+      }
     },
     {
       "slug": "pipe_connect",
       "name": "接水管",
-      "nameEn": "Pipe Connect",
-      "description": "Pipe Connect for Apple Watch.",
-      "descriptionZh": "",
+      "nameEn": "Pipe Dream",
+      "description": "Rotate pipes, connect source to drain, and clear as many levels as you can.",
+      "descriptionZh": "旋转管道，连接起点和终点，挑战逐渐变难的关卡。",
+      "category": "puzzle",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/pipe_connect.png"
+      "preview": "/games/previews/pipe_connect.webp",
+      "locales": {
+        "en": {
+          "title": "Pipe Dream",
+          "description": "Rotate pipes, connect source to drain, and clear as many levels as you can."
+        },
+        "zh-CN": {
+          "title": "接水管",
+          "description": "旋转管道，连接起点和终点，挑战逐渐变难的关卡。"
+        },
+        "ja": {
+          "title": "パイプドリーム",
+          "description": "パイプを回して水源と排水口をつなぎ、難しいステージをクリアしましょう。"
+        },
+        "ko": {
+          "title": "파이프 드림",
+          "description": "파이프를 돌려 물길을 연결하고 점점 어려워지는 레벨을 클리어하세요."
+        },
+        "fr": {
+          "title": "Tuyaux",
+          "description": "Faites pivoter les tuyaux, reliez la source à l’évacuation et terminez des niveaux de plus en plus difficiles."
+        },
+        "de": {
+          "title": "Rohrtraum",
+          "description": "Drehe Rohre, verbinde Quelle und Abfluss und meistere immer schwierigere Level."
+        },
+        "es": {
+          "title": "Tuberías",
+          "description": "Gira tuberías, conecta la fuente con el desagüe y supera niveles cada vez más difíciles."
+        },
+        "pt": {
+          "title": "Conexão de Tubos",
+          "description": "Gire as conexões hidráulicas para ligar a fonte ao destino antes que o fluxo comece em fases progressivas."
+        },
+        "ru": {
+          "title": "Водопровод (Pipe Connect)",
+          "description": "Поворачивайте секции труб и соединяйте источник со стоком на всё более сложных уровнях."
+        }
+      }
     },
     {
       "slug": "doudizhu",
       "name": "斗地主",
-      "nameEn": "Dou Dizhu",
-      "description": "Dou Dizhu for Apple Watch.",
-      "descriptionZh": "",
+      "nameEn": "Landlord Game",
+      "description": "Classic Chinese card game where players compete to become the landlord by winning card combinations.",
+      "descriptionZh": "经典中国扑克牌游戏，玩家通过赢得牌型组合争夺地主位置。",
+      "category": "board",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
-      "isFeatured": false,
+      "isFeatured": true,
       "isVip": true,
-      "preview": "/games/previews/doudizhu.png"
+      "preview": "/games/previews/doudizhu.webp",
+      "locales": {
+        "en": {
+          "title": "Landlord Game",
+          "description": "Classic Chinese card game where players compete to become the landlord by winning card combinations."
+        },
+        "zh-CN": {
+          "title": "斗地主",
+          "description": "经典中国扑克牌游戏，玩家通过赢得牌型组合争夺地主位置。"
+        },
+        "ja": {
+          "title": "ドゥーディーズー",
+          "description": "プレイヤーがカードの組み合わせを勝ち取って地主になることを目指す、古典的な中国のカードゲーム。"
+        },
+        "ko": {
+          "title": "투지주",
+          "description": "플레이어가 카드 조합을 이겨서 랜드로드가 되기 위해 경쟁하는 고전적인 중국 카드 게임."
+        },
+        "fr": {
+          "title": "Jeu du Seigneur",
+          "description": "Jeu de cartes chinois classique où les joueurs se disputent pour devenir le propriétaire en gagnant des combinaisons de cartes."
+        },
+        "de": {
+          "title": "Landlord Spiel",
+          "description": "Klassisches chinesisches Kartenspiel, bei dem Spieler darum kämpfen, der Landlord zu werden, indem sie Kartenkombinationen gewinnen."
+        },
+        "es": {
+          "title": "Juego del Señor",
+          "description": "Juego de cartas chino clásico donde los jugadores compiten para convertirse en el propietario ganando combinaciones de cartas."
+        },
+        "pt": {
+          "title": "Dou Dizhu (Cartas)",
+          "description": "Clássico jogo estratégico de cartas em que você disputa combinações rápidas contra a IA offline."
+        },
+        "ru": {
+          "title": "Карточная игра Dou Dizhu",
+          "description": "Популярная стратегическая карточная игра с быстрыми раздачами против офлайн-ИИ."
+        }
+      }
     },
     {
       "slug": "sokoban",
       "name": "推箱子",
       "nameEn": "Sokoban",
-      "description": "Sokoban for Apple Watch.",
-      "descriptionZh": "",
+      "description": "Push every box onto a goal tile and clear each puzzle.",
+      "descriptionZh": "把所有箱子推到目标点上，完成每一关的谜题。",
+      "category": "puzzle",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/sokoban.png"
+      "preview": "/games/previews/sokoban.webp",
+      "locales": {
+        "en": {
+          "title": "Sokoban",
+          "description": "Push every box onto a goal tile and clear each puzzle."
+        },
+        "zh-CN": {
+          "title": "推箱子",
+          "description": "把所有箱子推到目标点上，完成每一关的谜题。"
+        },
+        "ja": {
+          "title": "倉庫番（Sokoban）",
+          "description": "すべての箱をゴールに押し込み、各パズルをクリアしましょう。"
+        },
+        "ko": {
+          "title": "소코반",
+          "description": "모든 상자를 목표 지점으로 밀어 넣어 각 퍼즐을 클리어하세요."
+        },
+        "fr": {
+          "title": "Sokoban",
+          "description": "Poussez toutes les caisses sur les cases cibles pour terminer chaque puzzle."
+        },
+        "de": {
+          "title": "Sokoban",
+          "description": "Schiebe alle Kisten auf die Zielfelder und löse jedes Rätsel."
+        },
+        "es": {
+          "title": "Sokoban",
+          "description": "Empuja todas las cajas hasta las metas y resuelve cada rompecabezas."
+        },
+        "pt": {
+          "title": "Sokoban",
+          "description": "Empurre cada caixa até os pontos marcados sem ficar preso nos cantos neste clássico quebra-cabeça de lógica."
+        },
+        "ru": {
+          "title": "Сокобан",
+          "description": "Передвигайте все ящики на целевые метки в компактных логических лабиринтах без ограничения по времени."
+        }
+      }
     },
     {
       "slug": "tetris",
-      "name": "俄罗斯方块",
+      "name": "五格消方块",
       "nameEn": "Tetris",
-      "description": "Tetris for Apple Watch.",
-      "descriptionZh": "",
+      "description": "Drop five-block pieces and clear full lines to score.",
+      "descriptionZh": "五格方块下落消除，拼满横行得分。",
+      "category": "match",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
-      "isFeatured": false,
+      "isFeatured": true,
       "isVip": false,
-      "preview": "/games/previews/tetris.png"
+      "preview": "/games/previews/tetris.webp",
+      "locales": {
+        "en": {
+          "title": "Tetris",
+          "description": "Drop five-block pieces and clear full lines to score."
+        },
+        "zh-CN": {
+          "title": "五格消方块",
+          "description": "五格方块下落消除，拼满横行得分。"
+        },
+        "ja": {
+          "title": "テトリス",
+          "description": "クラシック落ち物ブロックパズル。ラインを消して得点。"
+        },
+        "ko": {
+          "title": "테트리스",
+          "description": "클래식 떨어지는 블록 퍼즐. 라인을 클리어하여 점수를 얻으세요."
+        },
+        "fr": {
+          "title": "Tetris",
+          "description": "Puzzle blocs tombants classique. Effacez lignes pour marquer points."
+        },
+        "de": {
+          "title": "Tetris",
+          "description": "Fünf-Block-Stücke fallen lassen und volle Linien räumen."
+        },
+        "es": {
+          "title": "Tetris",
+          "description": "Rompecabezas clásico bloques cayendo. Limpia líneas para ganar puntos."
+        },
+        "pt": {
+          "title": "Tetris",
+          "description": "Encaixe blocos que caem para completar linhas horizontais e pontuar alto em partidas rápidas no pulso."
+        },
+        "ru": {
+          "title": "Тетрис",
+          "description": "Укладывайте падающие фигуры в сплошные горизонтальные линии в культовой головоломке для Apple Watch."
+        }
+      }
     },
     {
       "slug": "game2048",
       "name": "2048",
       "nameEn": "2048",
-      "description": "经典的数字合并游戏，通过滑动合并相同数字",
+      "description": "Merge numbers by swiping tiles",
       "descriptionZh": "经典的数字合并游戏，通过滑动合并相同数字",
+      "category": "match",
+      "controls": [
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
-      "isFeatured": false,
+      "isFeatured": true,
       "isVip": false,
-      "preview": "/games/previews/game2048.png"
-    },
-    {
-      "slug": "wuziqi",
-      "name": "五子棋",
-      "nameEn": "Gomoku",
-      "description": "Gomoku for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/wuziqi.png"
-    },
-    {
-      "slug": "minesweeper",
-      "name": "扫雷",
-      "nameEn": "Minesweeper",
-      "description": "Minesweeper for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/minesweeper.png"
-    },
-    {
-      "slug": "brick_breaker",
-      "name": "打砖块",
-      "nameEn": "Brick Breaker",
-      "description": "滑动底部挡板反弹小球，打掉所有砖块通关",
-      "descriptionZh": "滑动底部挡板反弹小球，打掉所有砖块通关",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/brick_breaker.png"
+      "preview": "/games/previews/game2048.webp",
+      "locales": {
+        "en": {
+          "title": "2048",
+          "description": "Merge numbers by swiping tiles"
+        },
+        "zh-CN": {
+          "title": "2048",
+          "description": "经典的数字合并游戏，通过滑动合并相同数字"
+        },
+        "ja": {
+          "title": "2048",
+          "description": "タイルをスワイプして数字を結合"
+        },
+        "ko": {
+          "title": "2048",
+          "description": "타일을 스와이프하여 숫자 합치기"
+        },
+        "fr": {
+          "title": "2048",
+          "description": "Fusionnez nombres en glissant tuiles"
+        },
+        "de": {
+          "title": "2048",
+          "description": "Zahlen durch Wischen verschmelzen"
+        },
+        "es": {
+          "title": "2048",
+          "description": "Fusiona números deslizando fichas"
+        },
+        "pt": {
+          "title": "2048",
+          "description": "Deslize os blocos numéricos para somar valores iguais e alcançar o bloco 2048 em um layout nítido para watchOS."
+        },
+        "ru": {
+          "title": "2048",
+          "description": "Сдвигайте и объединяйте числовые плитки свайпами, чтобы собрать заветное число 2048 офлайн."
+        }
+      }
     },
     {
       "slug": "dig_gold",
       "name": "挖金子",
       "nameEn": "Gold Miner",
-      "description": "Gold Miner for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/dig_gold.png"
-    },
-    {
-      "slug": "knife_hit",
-      "name": "飞刀挑战",
-      "nameEn": "Knife Hit",
-      "description": "Knife Hit for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/knife_hit.png"
-    },
-    {
-      "slug": "jump_jump",
-      "name": "跳一跳",
-      "nameEn": "Jump Jump",
-      "description": "Jump Jump for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/jump_jump.png"
-    },
-    {
-      "slug": "memory_match",
-      "name": "记忆翻牌",
-      "nameEn": "Memory Match",
-      "description": "Memory Match for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/memory_match.png"
-    },
-    {
-      "slug": "soccer_star",
-      "name": "足球之星",
-      "nameEn": "Soccer Star",
-      "description": "Soccer Star for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/soccer_star.png"
-    },
-    {
-      "slug": "ball_sort",
-      "name": "彩球排序",
-      "nameEn": "Ball Sort",
-      "description": "Ball Sort for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/ball_sort.png"
-    },
-    {
-      "slug": "racing_car",
-      "name": "都市赛车",
-      "nameEn": "City Racer",
-      "description": "City Racer for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/racing_car.png"
-    },
-    {
-      "slug": "pong",
-      "name": "经典乒乓",
-      "nameEn": "Classic Pong",
-      "description": "控制挡板反弹小球，不让球出界，打到对面获得分数",
-      "descriptionZh": "控制挡板反弹小球，不让球出界，打到对面获得分数",
+      "description": "A classic gold-digging game! Swing the claw to grab gold, diamonds and mystery bags. Your coins carry over between levels: hold enough coins when time runs out to reach the next level, then spend them in the shop on handy items.",
+      "descriptionZh": "经典的挖金子游戏！发射钩爪抓取金块、钻石和神秘袋。金币跨关累计，时间结束时持有金币达到目标即可过关；过关后进商店用金币购买道具，带到下一关使用。",
+      "category": "casual",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": false,
-      "preview": "/games/previews/pong.png"
-    },
-    {
-      "slug": "color_reaction",
-      "name": "颜色反应",
-      "nameEn": "Color Reaction",
-      "description": "快速识别颜色并点击对应按钮，考验反应速度",
-      "descriptionZh": "快速识别颜色并点击对应按钮，考验反应速度",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/color_reaction.png"
-    },
-    {
-      "slug": "dodge_blocks",
-      "name": "躲避方块",
-      "nameEn": "Dodge Blocks",
-      "description": "控制底部方块左右移动，躲避上方掉落的障碍方块",
-      "descriptionZh": "控制底部方块左右移动，躲避上方掉落的障碍方块",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/dodge_blocks.png"
-    },
-    {
-      "slug": "tictactoe",
-      "name": "井字棋",
-      "nameEn": "Tic Tac Toe",
-      "description": "Tic Tac Toe for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/tictactoe.png"
-    },
-    {
-      "slug": "sudoku",
-      "name": "数独",
-      "nameEn": "Sudoku",
-      "description": "Sudoku for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/sudoku.png"
-    },
-    {
-      "slug": "hua_rong_dao",
-      "name": "数字华容道",
-      "nameEn": "Sliding Puzzle",
-      "description": "经典数字拼图游戏，按顺序排列1-15的数字",
-      "descriptionZh": "经典数字拼图游戏，按顺序排列1-15的数字",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/hua_rong_dao.png"
-    },
-    {
-      "slug": "snake",
-      "name": "贪吃蛇",
-      "nameEn": "Snake",
-      "description": "经典贪吃蛇玩法，吃食物让自己变长，避免撞墙和撞到自己",
-      "descriptionZh": "经典贪吃蛇玩法，吃食物让自己变长，避免撞墙和撞到自己",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/snake.png"
-    },
-    {
-      "slug": "dadishu",
-      "name": "打地鼠",
-      "nameEn": "Whack-a-Mole",
-      "description": "经典打地鼠游戏，快速点击出现的地鼠获得分数",
-      "descriptionZh": "经典打地鼠游戏，快速点击出现的地鼠获得分数",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": false,
-      "preview": "/games/previews/dadishu.png"
-    },
-    {
-      "slug": "bubble_shooter",
-      "name": "泡泡消除",
-      "nameEn": "Bubble Shooter",
-      "description": "Bubble Shooter for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/bubble_shooter.png"
-    },
-    {
-      "slug": "plane_battle",
-      "name": "飞机大战",
-      "nameEn": "Plane Battle",
-      "description": "Plane Battle for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/plane_battle.png"
+      "preview": "/games/previews/dig_gold.webp",
+      "locales": {
+        "en": {
+          "title": "Gold Miner",
+          "description": "A classic gold-digging game! Swing the claw to grab gold, diamonds and mystery bags. Your coins carry over between levels: hold enough coins when time runs out to reach the next level, then spend them in the shop on handy items."
+        },
+        "zh-CN": {
+          "title": "挖金子",
+          "description": "经典的挖金子游戏！发射钩爪抓取金块、钻石和神秘袋。金币跨关累计，时间结束时持有金币达到目标即可过关；过关后进商店用金币购买道具，带到下一关使用。"
+        },
+        "ja": {
+          "title": "ゴールドマイナー",
+          "description": "定番の金掘りゲーム！ツメを飛ばして金塊やダイヤ、ミステリー袋をつかもう。コインはレベルをまたいで貯まり、時間切れの時点で目標額に届けばクリア。クリア後はショップでコインを使ってアイテムを買い、次のレベルで使おう。"
+        },
+        "ko": {
+          "title": "골드 마이너",
+          "description": "클래식 금 캐기 게임! 집게를 던져 금덩이, 다이아몬드, 미스터리 주머니를 잡으세요. 코인은 레벨이 바뀌어도 누적되며, 시간이 끝날 때 목표 코인을 보유하면 통과합니다. 통과 후 상점에서 코인으로 아이템을 사서 다음 레벨에 사용하세요."
+        },
+        "fr": {
+          "title": "Chercheur d'Or",
+          "description": "Le grand classique de la ruée vers l'or ! Lancez la pince pour attraper or, diamants et sacs mystère. Vos pièces s'accumulent d'un niveau à l'autre : ayez assez de pièces à la fin du temps pour passer au niveau suivant, puis dépensez-les en boutique."
+        },
+        "de": {
+          "title": "Goldgräber",
+          "description": "Das klassische Goldgräberspiel! Wirf die Kralle aus und schnapp dir Gold, Diamanten und Wundertüten. Deine Münzen bleiben über alle Level erhalten: Besitzt du am Ende der Zeit genug, geht es ins nächste Level. Danach kaufst du im Laden nützliche Gegenstände."
+        },
+        "es": {
+          "title": "Buscador de Oro",
+          "description": "¡El clásico juego de excavar oro! Lanza la garra para atrapar oro, diamantes y bolsas misteriosas. Tus monedas se acumulan entre niveles: ten suficientes al acabar el tiempo para avanzar y luego gástalas en la tienda."
+        },
+        "pt": {
+          "title": "Minerador de Ouro (Gold Miner)",
+          "description": "Lance a garra no ângulo certo para capturar pepitas de ouro, diamantes e sacos surpresa, acumulando moedas para a loja entre fases."
+        },
+        "ru": {
+          "title": "Золотоискатель (Gold Miner)",
+          "description": "Ловите крюком золотые самородки, алмазы и мешки с сюрпризами и покупайте улучшения между уровнями."
+        }
+      }
     },
     {
       "slug": "click_plane",
       "name": "飞机大冒险",
       "nameEn": "Plane Adventure",
-      "description": "Plane Adventure for Apple Watch.",
-      "descriptionZh": "",
+      "description": "Control the plane to avoid obstacles and collect stars for high scores",
+      "descriptionZh": "控制飞机躲避障碍物，收集星星获得高分",
+      "category": "reflex",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": false,
+      "preview": "/games/previews/click_plane.webp",
+      "locales": {
+        "en": {
+          "title": "Plane Adventure",
+          "description": "Control the plane to avoid obstacles and collect stars for high scores"
+        },
+        "zh-CN": {
+          "title": "飞机大冒险",
+          "description": "控制飞机躲避障碍物，收集星星获得高分"
+        },
+        "ja": {
+          "title": "飛行機アドベンチャー",
+          "description": "飛行機をコントロールして障害物を避け、星を集めて高得点を目指す"
+        },
+        "ko": {
+          "title": "비행기 어드벤처",
+          "description": "비행기를 조종하여 장애물을 피하고 별을 모아 높은 점수를 획득"
+        },
+        "fr": {
+          "title": "Aventure Avion",
+          "description": "Contrôlez l'avion pour éviter les obstacles et collecter des étoiles pour des scores élevés"
+        },
+        "de": {
+          "title": "Flugzeug-Abenteuer",
+          "description": "Steuere das Flugzeug um Hindernisse zu vermeiden und sammle Sterne für hohe Punktzahlen"
+        },
+        "es": {
+          "title": "Aventura de Avión",
+          "description": "Controla el avión para evitar obstáculos y recolectar estrellas para puntuaciones altas"
+        },
+        "pt": {
+          "title": "Aventura de Avião",
+          "description": "Controle a altitude do avião para desviar de obstáculos aéreos e coletar estrelas em voos rápidos."
+        },
+        "ru": {
+          "title": "Полёт самолёта",
+          "description": "Управляйте высотой самолёта, облетайте препятствия и собирайте звёзды в динамичной аркаде."
+        }
+      }
+    },
+    {
+      "slug": "qiaomuyu",
+      "name": "功德木鱼",
+      "nameEn": "Merit Wooden Fish",
+      "description": "Tap the wooden fish to accumulate merit and experience Zen meditation",
+      "descriptionZh": "点击木鱼积累功德，体验禅意修行",
+      "category": "casual",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": false,
+      "preview": "/games/previews/qiaomuyu.webp",
+      "locales": {
+        "en": {
+          "title": "Merit Wooden Fish",
+          "description": "Tap the wooden fish to accumulate merit and experience Zen meditation"
+        },
+        "zh-CN": {
+          "title": "功德木鱼",
+          "description": "点击木鱼积累功德，体验禅意修行"
+        },
+        "ja": {
+          "title": "功徳木魚",
+          "description": "木魚をタップして功徳を積み、禅の瞑想を体験"
+        },
+        "ko": {
+          "title": "공덕 목어",
+          "description": "목어를 탭하여 공덕을 쌓고 선 명상을 경험"
+        },
+        "fr": {
+          "title": "Poisson Bois Mérite",
+          "description": "Touchez poisson bois pour accumuler mérite et expérimenter méditation zen"
+        },
+        "de": {
+          "title": "Verdienst Holz-Fisch",
+          "description": "Berühre Holz-Fisch um Verdienst zu sammeln und Zen-Meditation zu erleben"
+        },
+        "es": {
+          "title": "Pez Madera Mérito",
+          "description": "Toca pez madera para acumular mérito y experimentar meditación zen"
+        },
+        "pt": {
+          "title": "Peixe de Madeira Zen",
+          "description": "Toque no tradicional bloco de madeira em ritmo relaxante para aliviar o estresse em pausas curtas."
+        },
+        "ru": {
+          "title": "Дзен-рыбка",
+          "description": "Медитативный антистресс на запястье: ритмичные касания с мягкой тактильной отдачей для короткой перезагрузки."
+        }
+      }
+    },
+    {
+      "slug": "wuziqi",
+      "name": "五子棋",
+      "nameEn": "Gomoku",
+      "description": "Place five stones in a row to win.",
+      "descriptionZh": "将五个棋子连成一线即获得胜利。",
+      "category": "board",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": false,
+      "preview": "/games/previews/wuziqi.webp",
+      "locales": {
+        "en": {
+          "title": "Gomoku",
+          "description": "Place five stones in a row to win."
+        },
+        "zh-CN": {
+          "title": "五子棋",
+          "description": "将五个棋子连成一线即获得胜利。"
+        },
+        "ja": {
+          "title": "五目並べ",
+          "description": "5つの石を一直線に並べて勝利。"
+        },
+        "ko": {
+          "title": "오목",
+          "description": "5개의 돌을 일렬로 놓아 승리하세요."
+        },
+        "fr": {
+          "title": "Gomoku",
+          "description": "Placez cinq pierres en ligne pour gagner."
+        },
+        "de": {
+          "title": "Gomoku",
+          "description": "Platziere fünf Steine in Reihe um zu gewinnen."
+        },
+        "es": {
+          "title": "Gomoku",
+          "description": "Coloca cinco piedras en línea para ganar."
+        },
+        "pt": {
+          "title": "Gomoku (Cinco em Linha)",
+          "description": "Alinhe cinco pedras consecutivas na horizontal, vertical ou diagonal antes da IA neste clássico de estratégia."
+        },
+        "ru": {
+          "title": "Гомоку (Пять в ряд)",
+          "description": "Выстройте непрерывный ряд из пяти камней по горизонтали, вертикали или диагонали раньше ИИ."
+        }
+      }
+    },
+    {
+      "slug": "minesweeper",
+      "name": "扫雷",
+      "nameEn": "Minesweeper",
+      "description": "Classic minesweeper game. Click squares to reveal, mark mines, clear all non-mine squares",
+      "descriptionZh": "经典扫雷游戏，长按方块标记地雷，清除所有非地雷方块",
+      "category": "puzzle",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": false,
+      "preview": "/games/previews/minesweeper.webp",
+      "locales": {
+        "en": {
+          "title": "Minesweeper",
+          "description": "Classic minesweeper game. Click squares to reveal, mark mines, clear all non-mine squares"
+        },
+        "zh-CN": {
+          "title": "扫雷",
+          "description": "经典扫雷游戏，长按方块标记地雷，清除所有非地雷方块"
+        },
+        "ja": {
+          "title": "マインスイーパー",
+          "description": "クラシックマインスイーパー。マスをクリックして地雷をマーク、全ての安全マスをクリア"
+        },
+        "ko": {
+          "title": "지뢰찾기",
+          "description": "클래식 지뢰찾기 게임. 사각형을 클릭하여 드러내고 지뢰를 표시하며 모든 안전 사각형을 클리어"
+        },
+        "fr": {
+          "title": "Démineur",
+          "description": "Jeu démineur classique. Cliquez cases pour révéler, marquez mines, effacez toutes cases sûres"
+        },
+        "de": {
+          "title": "Minesweeper",
+          "description": "Klassisches Minesweeper-Spiel. Klicke Felder zum Enthüllen, markiere Minen, räume alle Nicht-Minen-Felder"
+        },
+        "es": {
+          "title": "Buscaminas",
+          "description": "Juego clásico buscaminas. Haz clic cuadrados para revelar, marca minas, limpia todos cuadrados sin minas"
+        },
+        "pt": {
+          "title": "Campo Minado",
+          "description": "Revele casas seguras, marque minas ocultas e limpe todo o tabuleiro usando raciocínio lógico."
+        },
+        "ru": {
+          "title": "Сапёр",
+          "description": "Открывайте безопасные клетки, отмечайте мины долгим нажатием и полностью разминируйте поле."
+        }
+      }
+    },
+    {
+      "slug": "brick_breaker",
+      "name": "打砖块",
+      "nameEn": "Brick Breaker",
+      "description": "Bounce the ball to clear all bricks",
+      "descriptionZh": "滑动底部挡板反弹小球，打掉所有砖块通关",
+      "category": "arcade",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": false,
+      "preview": "/games/previews/brick_breaker.webp",
+      "locales": {
+        "en": {
+          "title": "Brick Breaker",
+          "description": "Bounce the ball to clear all bricks"
+        },
+        "zh-CN": {
+          "title": "打砖块",
+          "description": "滑动底部挡板反弹小球，打掉所有砖块通关"
+        },
+        "ja": {
+          "title": "ブロック崩し",
+          "description": "ボールを跳ねさせて全てのブロックを消す"
+        },
+        "ko": {
+          "title": "벽돌 깨기",
+          "description": "공을 튕겨 모든 벽돌을 깨기"
+        },
+        "fr": {
+          "title": "Casse-briques",
+          "description": "Rebondissez balle pour effacer toutes briques"
+        },
+        "de": {
+          "title": "Ziegelbrecher",
+          "description": "Lasse Ball prallen, um alle Ziegel zu räumen"
+        },
+        "es": {
+          "title": "Rompe Ladrillos",
+          "description": "Rebota pelota para limpiar todos ladrillos"
+        },
+        "pt": {
+          "title": "Quebra-Tijolos (Brick Breaker)",
+          "description": "Mova a barra com a Digital Crown ou toque para rebater a bola e destruir todos os blocos da fase."
+        },
+        "ru": {
+          "title": "Арканоид (Brick Breaker)",
+          "description": "Отбивайте мяч платформой с помощью Digital Crown или свайпов и разбивайте все кирпичи на экране."
+        }
+      }
+    },
+    {
+      "slug": "knife_hit",
+      "name": "飞刀挑战",
+      "nameEn": "Knife Hit",
+      "description": "Throw knives to hit the target",
+      "descriptionZh": "投掷飞刀击中目标",
+      "category": "reflex",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/click_plane.png"
+      "preview": "/games/previews/knife_hit.webp",
+      "locales": {
+        "en": {
+          "title": "Knife Hit",
+          "description": "Throw knives to hit the target"
+        },
+        "zh-CN": {
+          "title": "飞刀挑战",
+          "description": "投掷飞刀击中目标"
+        },
+        "ja": {
+          "title": "ナイフヒット",
+          "description": "ナイフを投げてターゲットに当てる"
+        },
+        "ko": {
+          "title": "나이프 히트",
+          "description": "나이프를 던져 목표를 맞추세요"
+        },
+        "fr": {
+          "title": "Lancer de Couteau",
+          "description": "Lancez des couteaux sur la cible"
+        },
+        "de": {
+          "title": "Messerwurf",
+          "description": "Werfen Sie Messer auf das Ziel"
+        },
+        "es": {
+          "title": "Lanzamiento de Cuchillo",
+          "description": "Lanza cuchillos al objetivo"
+        },
+        "pt": {
+          "title": "Arremesso de Facas (Knife Hit)",
+          "description": "Lance facas no alvo giratório no tempo exato sem atingir nenhuma lâmina já cravada."
+        },
+        "ru": {
+          "title": "Метание ножей (Knife Hit)",
+          "description": "Бросайте ножи во вращающуюся мишень точно в свободные промежутки, не попадая в другие лезвия."
+        }
+      }
+    },
+    {
+      "slug": "jump_jump",
+      "name": "跳一跳",
+      "nameEn": "Jump Jump",
+      "description": "Hold to charge, jump further!",
+      "descriptionZh": "按住蓄力跳得更远！",
+      "category": "reflex",
+      "controls": [
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": true,
+      "preview": "/games/previews/jump_jump.webp",
+      "locales": {
+        "en": {
+          "title": "Jump Jump",
+          "description": "Hold to charge, jump further!"
+        },
+        "zh-CN": {
+          "title": "跳一跳",
+          "description": "按住蓄力跳得更远！"
+        },
+        "ja": {
+          "title": "ジャンプジャンプ",
+          "description": "長押しで力を溜めてジャンプ！"
+        },
+        "ko": {
+          "title": "점프 점프",
+          "description": "길게 눌러 점프하세요!"
+        },
+        "fr": {
+          "title": "Jump Jump",
+          "description": "Appuyez pour sauter plus loin !"
+        },
+        "de": {
+          "title": "Jump Jump",
+          "description": "Gedrückt halten zum Springen!"
+        },
+        "es": {
+          "title": "Jump Jump",
+          "description": "¡Mantén para saltar más lejos!"
+        },
+        "pt": {
+          "title": "Salto Preciso (Jump Jump)",
+          "description": "Segure para carregar o impulso e solte no momento ideal para pousar de plataforma em plataforma."
+        },
+        "ru": {
+          "title": "Прыг-скок (Jump Jump)",
+          "description": "Удерживайте палец для накопления силы прыжка и точно приземляйтесь на следующую платформу."
+        }
+      }
+    },
+    {
+      "slug": "memory_match",
+      "name": "记忆翻牌",
+      "nameEn": "Memory Match",
+      "description": "Flip cards, remember symbols, chain combos, and clear each stage before time runs out.",
+      "descriptionZh": "翻开卡片记住图形，在限时内配对通关，连击越高得分越高。",
+      "category": "puzzle",
+      "controls": [
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/memory_match.webp",
+      "locales": {
+        "en": {
+          "title": "Memory Match",
+          "description": "Flip cards, remember symbols, chain combos, and clear each stage before time runs out."
+        },
+        "zh-CN": {
+          "title": "记忆翻牌",
+          "description": "翻开卡片记住图形，在限时内配对通关，连击越高得分越高。"
+        },
+        "ja": {
+          "title": "メモリーマッチ",
+          "description": "カードをめくって絵柄を覚え、制限時間内にそろえて次々とステージを突破しましょう。"
+        },
+        "ko": {
+          "title": "메모리 매치",
+          "description": "카드를 뒤집어 그림을 기억하고, 제한 시간 안에 짝을 맞춰 연속으로 스테이지를 클리어하세요."
+        },
+        "fr": {
+          "title": "Jeu de Memoire",
+          "description": "Retournez les cartes, retenez les symboles et enchainez les combos avant la fin du temps."
+        },
+        "de": {
+          "title": "Merkspiel",
+          "description": "Decke Karten auf, merke dir Symbole, bilde Kombos und schaffe jedes Level vor Ablauf der Zeit."
+        },
+        "es": {
+          "title": "Parejas de Memoria",
+          "description": "Voltea cartas, recuerda simbolos, encadena combos y supera cada nivel antes de que se acabe el tiempo."
+        },
+        "pt": {
+          "title": "Jogo da Memória",
+          "description": "Vire as cartas, memorize os símbolos e forme pares em sequência antes que o cronômetro zere."
+        },
+        "ru": {
+          "title": "Найди пару (Память)",
+          "description": "Открывайте карточки, запоминайте символы и собирайте комбо из пар до окончания таймера."
+        }
+      }
+    },
+    {
+      "slug": "soccer_star",
+      "name": "足球之星",
+      "nameEn": "Soccer Star",
+      "description": "Soccer Star is an exciting dodging game. Tap to speed up your player, dodge other players on the field, and survive as long as possible for a high score!",
+      "descriptionZh": "足球之星是一款刺激的躲避游戏。点击屏幕加速你的球员，灵活走位躲避场上的其他球员，坚持越久分数越高！",
+      "category": "sport",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/soccer_star.webp",
+      "locales": {
+        "en": {
+          "title": "Soccer Star",
+          "description": "Soccer Star is an exciting dodging game. Tap to speed up your player, dodge other players on the field, and survive as long as possible for a high score!"
+        },
+        "zh-CN": {
+          "title": "足球之星",
+          "description": "足球之星是一款刺激的躲避游戏。点击屏幕加速你的球员，灵活走位躲避场上的其他球员，坚持越久分数越高！"
+        },
+        "ja": {
+          "title": "サッカースター",
+          "description": "サッカースターはエキサイティングな回避ゲームです。タップしてプレイヤーを加速させ、フィールド上の他のプレイヤーをかわし、ハイスコアを目指してできるだけ長く生き残りましょう！"
+        },
+        "ko": {
+          "title": "사커 스타",
+          "description": "사커 스타는 흥미진진한 회피 게임입니다. 탭하여 선수를 가속하고, 필드의 다른 선수들을 피하며, 높은 점수를 위해 가능한 한 오래 살아남으세요!"
+        },
+        "fr": {
+          "title": "Star du Football",
+          "description": "Star du Football est un jeu d'esquive passionnant. Appuyez pour accélérer votre joueur, esquivez les autres joueurs sur le terrain et survivez aussi longtemps que possible pour obtenir un score élevé !"
+        },
+        "de": {
+          "title": "Fußballstar",
+          "description": "Fußballstar ist ein spannendes Ausweichspiel. Tippe, um deinen Spieler zu beschleunigen, weiche anderen Spielern auf dem Feld aus und überlebe so lange wie möglich für einen Highscore!"
+        },
+        "es": {
+          "title": "Estrella de Fútbol",
+          "description": "Estrella de Fútbol es un emocionante juego de esquivar. ¡Toca para acelerar a tu jugador, esquiva a otros jugadores en el campo y sobrevive tanto como sea posible para obtener una puntuación alta!"
+        },
+        "pt": {
+          "title": "Estrela do Futebol",
+          "description": "Acelere pelo gramado e gire a Digital Crown para driblar defensores e sobreviver o máximo possível."
+        },
+        "ru": {
+          "title": "Футбольная звезда",
+          "description": "Ускоряйтесь касанием и маневрируйте через Digital Crown, обходя защитников на футбольном поле."
+        }
+      }
+    },
+    {
+      "slug": "ball_sort",
+      "name": "彩球排序",
+      "nameEn": "Ball Sort",
+      "description": "Sort the colored balls in the tubes until all balls with the same color stay in the same tube.",
+      "descriptionZh": "将彩色的球在试管中分类，直到所有相同颜色的球都在同一个试管中。",
+      "category": "puzzle",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/ball_sort.webp",
+      "locales": {
+        "en": {
+          "title": "Ball Sort",
+          "description": "Sort the colored balls in the tubes until all balls with the same color stay in the same tube."
+        },
+        "zh-CN": {
+          "title": "彩球排序",
+          "description": "将彩色的球在试管中分类，直到所有相同颜色的球都在同一个试管中。"
+        },
+        "ja": {
+          "title": "ボールソート",
+          "description": "同じ色のボールが全て同じチューブに入るように、チューブ内の色付きボールを並べ替えます。"
+        },
+        "ko": {
+          "title": "볼 정렬",
+          "description": "같은 색깔의 공이 모두 같은 튜브에 들어갈 때까지 튜브 안의 색깔 공을 정렬하세요."
+        },
+        "fr": {
+          "title": "Tri de Balles",
+          "description": "Triez les balles colorées dans les tubes jusqu'à ce que toutes les balles de la même couleur soient dans le même tube."
+        },
+        "de": {
+          "title": "Ball Sortieren",
+          "description": "Sortiere die farbigen Bälle in den Röhren, bis alle Bälle der gleichen Farbe in derselben Röhre sind."
+        },
+        "es": {
+          "title": "Clasificar Bolas",
+          "description": "Clasifica las bolas de colores en los tubos hasta que todas las bolas del mismo color estén en el mismo tubo."
+        },
+        "pt": {
+          "title": "Ordenar Bolas (Ball Sort)",
+          "description": "Organize as bolas coloridas entre os tubos até que cada tubo contenha apenas uma única cor."
+        },
+        "ru": {
+          "title": "Сортировка шариков",
+          "description": "Перекладывайте цветные шарики по колбам, пока в каждой колбе не останутся шары одного цвета."
+        }
+      }
+    },
+    {
+      "slug": "racing_car",
+      "name": "都市赛车",
+      "nameEn": "Racing Car",
+      "description": "Classic racing game, control your car to dodge obstacles and aim for high scores",
+      "descriptionZh": "经典赛车游戏，控制车辆躲避障碍，挑战高分",
+      "category": "sport",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/racing_car.webp",
+      "locales": {
+        "en": {
+          "title": "Racing Car",
+          "description": "Classic racing game, control your car to dodge obstacles and aim for high scores"
+        },
+        "zh-CN": {
+          "title": "都市赛车",
+          "description": "经典赛车游戏，控制车辆躲避障碍，挑战高分"
+        },
+        "ja": {
+          "title": "レーシングカー",
+          "description": "クラシックレーシングゲーム、車をコントロールして障害物を避け、高得点を目指す"
+        },
+        "ko": {
+          "title": "레이싱 카",
+          "description": "클래식 레이싱 게임, 장애물을 피하기 위해 차를 조종하고 높은 점수를 목표로"
+        },
+        "fr": {
+          "title": "Course Automobile",
+          "description": "Jeu de course classique, contrôlez votre voiture pour éviter les obstacles et viser des scores élevés"
+        },
+        "de": {
+          "title": "Autorennen",
+          "description": "Klassisches Rennspiel, steuere dein Auto um Hindernisse zu vermeiden und ziele auf hohe Punktzahlen"
+        },
+        "es": {
+          "title": "Carrera de Autos",
+          "description": "Juego de carreras clásico, controla tu auto para esquivar obstáculos y apuntar a puntuaciones altas"
+        },
+        "pt": {
+          "title": "Corrida Urbana",
+          "description": "Troque de faixa com a Digital Crown ou toques para desviar do tráfego intenso em alta velocidade."
+        },
+        "ru": {
+          "title": "Городские гонки",
+          "description": "Перестраивайтесь между полосами с помощью Digital Crown и обгоняйте плотный поток машин без аварий."
+        }
+      }
+    },
+    {
+      "slug": "zuma",
+      "name": "祖玛消除",
+      "nameEn": "Zuma Pop",
+      "description": "Aim and shoot colored marbles to clear each level",
+      "descriptionZh": "瞄准发射彩珠，同色消除，闯过每一关",
+      "category": "match",
+      "controls": [
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/zuma.webp",
+      "locales": {
+        "en": {
+          "title": "Zuma Pop",
+          "description": "Aim and shoot colored marbles to clear each level"
+        },
+        "zh-CN": {
+          "title": "祖玛消除",
+          "description": "瞄准发射彩珠，同色消除，闯过每一关"
+        },
+        "ja": {
+          "title": "ズーマ消し",
+          "description": "カラーボールを撃ってつなげて消そう"
+        },
+        "ko": {
+          "title": "주마 팝",
+          "description": "색 구슬을 발사해 매치하고 스테이지를 클리어하세요"
+        },
+        "fr": {
+          "title": "Zuma Pop",
+          "description": "Visez et tirez des billes pour terminer chaque niveau"
+        },
+        "de": {
+          "title": "Zuma Pop",
+          "description": "Ziele und schieße Murmeln, um Level zu schaffen"
+        },
+        "es": {
+          "title": "Zuma Pop",
+          "description": "Apunta y dispara canicas de colores para superar niveles"
+        },
+        "pt": {
+          "title": "Zuma Pop",
+          "description": "Mire e dispare esferas coloridas para formar grupos de três ou mais e limpar a trilha em movimento."
+        },
+        "ru": {
+          "title": "Зума (Zuma Pop)",
+          "description": "Стреляйте цветными шарами по движущейся цепочке, собирая комбинации от трёх одинаковых цветов."
+        }
+      }
+    },
+    {
+      "slug": "klotski",
+      "name": "三国华容道",
+      "nameEn": "Three Kingdoms Klotski",
+      "description": "Slide the Three Kingdoms blocks and help Cao Cao reach the bottom exit.",
+      "descriptionZh": "移动三国棋子，让曹操从底部出口脱身。",
+      "category": "puzzle",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/klotski.webp",
+      "locales": {
+        "en": {
+          "title": "Three Kingdoms Klotski",
+          "description": "Slide the Three Kingdoms blocks and help Cao Cao reach the bottom exit."
+        },
+        "zh-CN": {
+          "title": "三国华容道",
+          "description": "移动三国棋子，让曹操从底部出口脱身。"
+        },
+        "ja": {
+          "title": "三国華容道",
+          "description": "三国の駒を動かし、曹操を下の出口へ導きましょう。"
+        },
+        "ko": {
+          "title": "삼국 화용도",
+          "description": "삼국 말을 움직여 조조가 아래 출구로 탈출하도록 도와주세요."
+        },
+        "fr": {
+          "title": "Klotski des Trois Royaumes",
+          "description": "Déplacez les pièces des Trois Royaumes et aidez Cao Cao à sortir par l'issue du bas."
+        },
+        "de": {
+          "title": "Drei-Reiche-Klotski",
+          "description": "Verschiebe die Steine der Drei Reiche und hilf Cao Cao, durch den unteren Ausgang zu entkommen."
+        },
+        "es": {
+          "title": "Klotski de los Tres Reinos",
+          "description": "Mueve las piezas de los Tres Reinos y ayuda a Cao Cao a escapar por la salida inferior."
+        },
+        "pt": {
+          "title": "Klotski dos Três Reinos",
+          "description": "Deslize os blocos estratégicos para abrir caminho e levar a peça principal até a saída inferior."
+        },
+        "ru": {
+          "title": "Клотски «Троецарствие»",
+          "description": "Передвигайте блоки разной формы в классической головоломке, чтобы вывести главный блок к выходу."
+        }
+      }
+    },
+    {
+      "slug": "pong",
+      "name": "经典乒乓",
+      "nameEn": "Classic Pong",
+      "description": "Move the paddle, bounce the ball, score points",
+      "descriptionZh": "控制挡板反弹小球，不让球出界，打到对面获得分数",
+      "category": "sport",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": false,
+      "preview": "/games/previews/pong.webp",
+      "locales": {
+        "en": {
+          "title": "Classic Pong",
+          "description": "Move the paddle, bounce the ball, score points"
+        },
+        "zh-CN": {
+          "title": "经典乒乓",
+          "description": "控制挡板反弹小球，不让球出界，打到对面获得分数"
+        },
+        "ja": {
+          "title": "クラシックポン",
+          "description": "パドルを動かし、ボールを跳ねさせ、得点"
+        },
+        "ko": {
+          "title": "클래식 퐁",
+          "description": "패들을 움직여 공을 튕기고 점수 얻기"
+        },
+        "fr": {
+          "title": "Pong Classique",
+          "description": "Déplacez raquette, rebondissez balle, marquez"
+        },
+        "de": {
+          "title": "Klassisches Pong",
+          "description": "Bewege Schläger, lasse Ball prallen, sammle Punkte"
+        },
+        "es": {
+          "title": "Pong Clásico",
+          "description": "Mueve paleta, rebota pelota, gana puntos"
+        },
+        "pt": {
+          "title": "Pong Clássico",
+          "description": "Controle sua raquete com a Digital Crown e vença duelos rápidos de reflexo no clássico Pong."
+        },
+        "ru": {
+          "title": "Классический Понг",
+          "description": "Управляйте ракеткой через Digital Crown и побеждайте соперника в стремительных розыгрышах Pong."
+        }
+      }
+    },
+    {
+      "slug": "color_reaction",
+      "name": "颜色反应",
+      "nameEn": "Color Reflex",
+      "description": "Tap the matching color fast, test your reflexes",
+      "descriptionZh": "快速识别颜色并点击对应按钮，考验反应速度",
+      "category": "reflex",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": false,
+      "preview": "/games/previews/color_reaction.webp",
+      "locales": {
+        "en": {
+          "title": "Color Reflex",
+          "description": "Tap the matching color fast, test your reflexes"
+        },
+        "zh-CN": {
+          "title": "颜色反应",
+          "description": "快速识别颜色并点击对应按钮，考验反应速度"
+        },
+        "ja": {
+          "title": "色反応",
+          "description": "一致する色を素早くタップ、反射神経テスト"
+        },
+        "ko": {
+          "title": "색상 반응",
+          "description": "일치하는 색상을 빠르게 탭하여 반응 속도 테스트"
+        },
+        "fr": {
+          "title": "Réflexe Couleur",
+          "description": "Touchez couleur correspondante rapidement, testez réflexes"
+        },
+        "de": {
+          "title": "Farbreflex",
+          "description": "Berühre passende Farbe schnell, teste deine Reflexe"
+        },
+        "es": {
+          "title": "Reflejo Color",
+          "description": "Toca color correspondiente rápido, prueba reflejos"
+        },
+        "pt": {
+          "title": "Reflexo de Cores",
+          "description": "Identifique a cor pedida e toque no botão correspondente em frações de segundo para testar seus reflexos."
+        },
+        "ru": {
+          "title": "Реакция на цвет",
+          "description": "Мгновенно распознавайте нужный цвет и жмите соответствующую кнопку в 30-секундном тесте реакции."
+        }
+      }
+    },
+    {
+      "slug": "dodge_blocks",
+      "name": "躲避方块",
+      "nameEn": "Dodge Blocks",
+      "description": "Slide to dodge falling blocks from above",
+      "descriptionZh": "控制底部方块左右移动，躲避上方掉落的障碍方块",
+      "category": "reflex",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": true,
+      "isVip": false,
+      "preview": "/games/previews/dodge_blocks.webp",
+      "locales": {
+        "en": {
+          "title": "Dodge Blocks",
+          "description": "Slide to dodge falling blocks from above"
+        },
+        "zh-CN": {
+          "title": "躲避方块",
+          "description": "控制底部方块左右移动，躲避上方掉落的障碍方块"
+        },
+        "ja": {
+          "title": "ブロック回避",
+          "description": "スライドして上から落ちるブロックを回避"
+        },
+        "ko": {
+          "title": "블록 피하기",
+          "description": "슬라이드하여 위에서 떨어지는 블록 피하기"
+        },
+        "fr": {
+          "title": "Évite Blocs",
+          "description": "Glissez pour éviter blocs tombants du dessus"
+        },
+        "de": {
+          "title": "Blöcke ausweichen",
+          "description": "Schiebe um fallenden Blöcken von oben auszuweichen"
+        },
+        "es": {
+          "title": "Esquiva Bloques",
+          "description": "Desliza para esquivar bloques cayendo arriba"
+        },
+        "pt": {
+          "title": "Desvie dos Blocos",
+          "description": "Mova-se rapidamente para a esquerda e direita para escapar da chuva de blocos que caem do topo."
+        },
+        "ru": {
+          "title": "Увернись от блоков",
+          "description": "Смещайтесь влево и вправо у нижнего края экрана, уклоняясь от падающих сверху препятствий."
+        }
+      }
+    },
+    {
+      "slug": "tictactoe",
+      "name": "井字棋",
+      "nameEn": "Tic Tac Toe",
+      "description": "Classic 3x3 Tic Tac Toe. Place X or O and try to line up three in a row.",
+      "descriptionZh": "经典 3×3 井字棋。放置 X 或 O，先连成三子者获胜。",
+      "category": "board",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": false,
+      "preview": "/games/previews/tictactoe.webp",
+      "locales": {
+        "en": {
+          "title": "Tic Tac Toe",
+          "description": "Classic 3x3 Tic Tac Toe. Place X or O and try to line up three in a row."
+        },
+        "zh-CN": {
+          "title": "井字棋",
+          "description": "经典 3×3 井字棋。放置 X 或 O，先连成三子者获胜。"
+        },
+        "ja": {
+          "title": "三目並べ（〇×ゲーム）",
+          "description": "クラシックな3x3三目並べ。XとOを並べて3つ揃えよう。"
+        },
+        "ko": {
+          "title": "틱택토",
+          "description": "클래식 3x3 틱택토. X와 O를 배치하여 3개를 일렬로 맞춰보세요."
+        },
+        "fr": {
+          "title": "Morpion",
+          "description": "Morpion classique 3x3. Placez X ou O et essayez d'aligner trois."
+        },
+        "de": {
+          "title": "Tic Tac Toe",
+          "description": "Klassisches 3x3 Tic Tac Toe. Platziere X oder O und versuche drei in Reihe zu bekommen."
+        },
+        "es": {
+          "title": "Tres en línea",
+          "description": "Clásico 3x3 Tres en línea. Coloca X u O e intenta hacer tres en línea."
+        },
+        "pt": {
+          "title": "Jogo da Velha",
+          "description": "Partidas instantâneas de 3×3 no pulso: alinhe três símbolos X ou O antes do adversário."
+        },
+        "ru": {
+          "title": "Крестики-нолики",
+          "description": "Быстрые партии 3×3 на запястье: соберите линию из трёх крестиков или ноликов за секунды."
+        }
+      }
+    },
+    {
+      "slug": "sudoku",
+      "name": "数独",
+      "nameEn": "Sudoku",
+      "description": "Classic sudoku game. Fill 9x9 grid with numbers 1-9, no repeats in rows, columns, or 3x3 boxes",
+      "descriptionZh": "经典数独游戏，在9x9网格中填入数字，每行、每列、每个3x3宫格都不能重复",
+      "category": "puzzle",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": false,
+      "preview": "/games/previews/sudoku.webp",
+      "locales": {
+        "en": {
+          "title": "Sudoku",
+          "description": "Classic sudoku game. Fill 9x9 grid with numbers 1-9, no repeats in rows, columns, or 3x3 boxes"
+        },
+        "zh-CN": {
+          "title": "数独",
+          "description": "经典数独游戏，在9x9网格中填入数字，每行、每列、每个3x3宫格都不能重复"
+        },
+        "ja": {
+          "title": "数独（ナンプレ）",
+          "description": "クラシック数独。9x9グリッドに1-9を入れ、行・列・3x3ボックスで重複なし"
+        },
+        "ko": {
+          "title": "스도쿠",
+          "description": "클래식 스도쿠 게임. 9x9 그리드에 1-9 숫자를 넣고 행, 열, 3x3 박스에 중복 없음"
+        },
+        "fr": {
+          "title": "Sudoku",
+          "description": "Sudoku classique. Remplissez grille 9x9 avec chiffres 1-9, pas de répétitions dans lignes, colonnes, blocs 3x3"
+        },
+        "de": {
+          "title": "Sudoku",
+          "description": "Klassisches Sudoku-Spiel. Fülle 9x9-Raster mit Zahlen 1-9, keine Wiederholungen in Zeilen, Spalten, 3x3-Feldern"
+        },
+        "es": {
+          "title": "Sudoku",
+          "description": "Juego clásico sudoku. Llena cuadrícula 9x9 con números 1-9, sin repeticiones en filas, columnas, cajas 3x3"
+        },
+        "pt": {
+          "title": "Sudoku",
+          "description": "Preencha a grade 9×9 com números de 1 a 9 sem repetir valores em linhas, colunas ou blocos 3×3."
+        },
+        "ru": {
+          "title": "Судоку",
+          "description": "Заполняйте классическую сетку 9×9 цифрами от 1 до 9 без повторений в строках, столбцах и блоках 3×3."
+        }
+      }
+    },
+    {
+      "slug": "hua_rong_dao",
+      "name": "数字华容道",
+      "nameEn": "Number Puzzle",
+      "description": "Slide tiles 1–15 into order",
+      "descriptionZh": "经典数字拼图游戏，按顺序排列1-15的数字",
+      "category": "puzzle",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": false,
+      "preview": "/games/previews/hua_rong_dao.webp",
+      "locales": {
+        "en": {
+          "title": "Number Puzzle",
+          "description": "Slide tiles 1–15 into order"
+        },
+        "zh-CN": {
+          "title": "数字华容道",
+          "description": "经典数字拼图游戏，按顺序排列1-15的数字"
+        },
+        "ja": {
+          "title": "15パズル（スライドパズル）",
+          "description": "タイルをスライドして1-15を並べ替え"
+        },
+        "ko": {
+          "title": "숫자 퍼즐",
+          "description": "타일을 밀어서 1-15를 순서대로"
+        },
+        "fr": {
+          "title": "Puzzle Chiffres",
+          "description": "Glissez tuiles 1-15 en ordre"
+        },
+        "de": {
+          "title": "Zahlen-Puzzle",
+          "description": "Schiebe Kacheln 1-15 in Ordnung"
+        },
+        "es": {
+          "title": "Rompecabezas números",
+          "description": "Desliza fichas 1-15 en orden"
+        },
+        "pt": {
+          "title": "Quebra-Cabeça 15 (Sliding Puzzle)",
+          "description": "Deslize as peças numeradas de 1 a 15 até colocá-las na ordem exata no menor número de movimentos."
+        },
+        "ru": {
+          "title": "Пятнашки",
+          "description": "Перемещайте костяшки с числами от 1 до 15 по полю 4×4, чтобы выстроить их строго по порядку."
+        }
+      }
+    },
+    {
+      "slug": "snake",
+      "name": "贪吃蛇",
+      "nameEn": "Snake Classic",
+      "description": "Eat food, grow longer, avoid walls and yourself",
+      "descriptionZh": "经典贪吃蛇玩法，吃食物让自己变长，避免撞墙和撞到自己",
+      "category": "arcade",
+      "controls": [
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": false,
+      "preview": "/games/previews/snake.webp",
+      "locales": {
+        "en": {
+          "title": "Snake Classic",
+          "description": "Eat food, grow longer, avoid walls and yourself"
+        },
+        "zh-CN": {
+          "title": "贪吃蛇",
+          "description": "经典贪吃蛇玩法，吃食物让自己变长，避免撞墙和撞到自己"
+        },
+        "ja": {
+          "title": "スネーク",
+          "description": "餌を食べ、長くなり、壁と自分を避ける"
+        },
+        "ko": {
+          "title": "스네이크",
+          "description": "먹이를 먹고 길어지며 벽과 자신을 피하기"
+        },
+        "fr": {
+          "title": "Serpent",
+          "description": "Mangez nourriture, grandissez, évitez murs et vous"
+        },
+        "de": {
+          "title": "Snake Classic",
+          "description": "Iss Futter, wachse, vermeide Wände und dich selbst"
+        },
+        "es": {
+          "title": "Serpiente",
+          "description": "Come comida, crece, evita paredes y a ti mismo"
+        },
+        "pt": {
+          "title": "Cobrinha Clássica (Snake)",
+          "description": "Colete comida para crescer cada vez mais sem bater nas paredes ou na própria cauda."
+        },
+        "ru": {
+          "title": "Классическая Змейка",
+          "description": "Собирайте еду и растите в длину, не врезаясь в стены и собственный хвост — полностью офлайн."
+        }
+      }
+    },
+    {
+      "slug": "dadishu",
+      "name": "打地鼠",
+      "nameEn": "Whack‑a‑Mole",
+      "description": "Tap moles quickly as they pop up",
+      "descriptionZh": "经典打地鼠游戏，快速点击出现的地鼠获得分数",
+      "category": "reflex",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": false,
+      "preview": "/games/previews/dadishu.webp",
+      "locales": {
+        "en": {
+          "title": "Whack‑a‑Mole",
+          "description": "Tap moles quickly as they pop up"
+        },
+        "zh-CN": {
+          "title": "打地鼠",
+          "description": "经典打地鼠游戏，快速点击出现的地鼠获得分数"
+        },
+        "ja": {
+          "title": "モグラたたき",
+          "description": "出てくるモグラを素早くタップ"
+        },
+        "ko": {
+          "title": "두더지 때리기",
+          "description": "튀어나오는 두더지를 빠르게 탭"
+        },
+        "fr": {
+          "title": "Tape-Taupe",
+          "description": "Touchez taupes rapidement quand elles apparaissent"
+        },
+        "de": {
+          "title": "Maulwurf-Treffen",
+          "description": "Berühre Maulwürfe schnell wenn sie auftauchen"
+        },
+        "es": {
+          "title": "Golpea Topos",
+          "description": "Toca topos rápidamente cuando aparecen"
+        },
+        "pt": {
+          "title": "Acerte a Toupeira (Whack-a-Mole)",
+          "description": "Toque rapidamente nas toupeiras assim que surgirem na tela para somar combos de pontuação."
+        },
+        "ru": {
+          "title": "Поймай крота",
+          "description": "Успевайте нажимать на выскакивающих кротов для набора максимального счёта в коротких раундах."
+        }
+      }
+    },
+    {
+      "slug": "bubble_shooter",
+      "name": "泡泡消除",
+      "nameEn": "Bubble Shooter",
+      "description": "Classic bubble shooter game. Match 3 bubbles to clear them.",
+      "descriptionZh": "经典泡泡消除游戏，三个相同颜色的泡泡即可消除",
+      "category": "match",
+      "controls": [
+        "digital_crown",
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/bubble_shooter.webp",
+      "locales": {
+        "en": {
+          "title": "Bubble Shooter",
+          "description": "Classic bubble shooter game. Match 3 bubbles to clear them."
+        },
+        "zh-CN": {
+          "title": "泡泡消除",
+          "description": "经典泡泡消除游戏，三个相同颜色的泡泡即可消除"
+        },
+        "ja": {
+          "title": "バブルシューター",
+          "description": "同じ色のバブルを3つ以上つなげて消そう。"
+        },
+        "ko": {
+          "title": "버블 슈터",
+          "description": "고전 버블 슈터 게임. 같은 색 버블 3개를 맞춰보세요."
+        },
+        "fr": {
+          "title": "Bubble Shooter",
+          "description": "Jeu de tir à bulles classique. Associez 3 bulles."
+        },
+        "de": {
+          "title": "Bubble Shooter",
+          "description": "Klassisches Bubble-Shooter-Spiel. Kombiniere 3 Blasen."
+        },
+        "es": {
+          "title": "Bubble Shooter",
+          "description": "Juego clásico de disparar burbujas. Combina 3 burbujas."
+        },
+        "pt": {
+          "title": "Bubble Shooter",
+          "description": "Mire com a Digital Crown e dispare bolhas para combinar 3 ou mais cores iguais e limpar o teto."
+        },
+        "ru": {
+          "title": "Шарики (Bubble Shooter)",
+          "description": "Прицеливайтесь через Digital Crown и лопайте группы из трёх и более одинаковых пузырей."
+        }
+      }
+    },
+    {
+      "slug": "plane_battle",
+      "name": "飞机大战",
+      "nameEn": "Plane Battle",
+      "description": "Classic Plane Battle Game",
+      "descriptionZh": "经典飞机大战游戏",
+      "category": "arcade",
+      "controls": [
+        "digital_crown",
+        "swipe"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
+      "isNew": false,
+      "isFeatured": false,
+      "isVip": true,
+      "preview": "/games/previews/plane_battle.webp",
+      "locales": {
+        "en": {
+          "title": "Plane Battle",
+          "description": "Classic Plane Battle Game"
+        },
+        "zh-CN": {
+          "title": "飞机大战",
+          "description": "经典飞机大战游戏"
+        },
+        "ja": {
+          "title": "プレーンバトル",
+          "description": "クラシックプレーンバトルゲーム"
+        },
+        "ko": {
+          "title": "비행기 전투",
+          "description": "클래식 비행기 전투 게임"
+        },
+        "fr": {
+          "title": "Bataille d'Avions",
+          "description": "Jeu de bataille d'avions classique"
+        },
+        "de": {
+          "title": "Flugzeugschlacht",
+          "description": "Klassisches Flugzeugkampfspiel"
+        },
+        "es": {
+          "title": "Batalla de Aviones",
+          "description": "Juego Clásico de Batalla de Aviones"
+        },
+        "pt": {
+          "title": "Batalha Aérea",
+          "description": "Pilote seu caça com a Digital Crown, desvie de projéteis e abata esquadrões inimigos no céu."
+        },
+        "ru": {
+          "title": "Воздушный бой",
+          "description": "Маневрируйте истребителем с помощью Digital Crown и уничтожайте волны вражеской авиации."
+        }
+      }
     },
     {
       "slug": "tap_black",
       "name": "别踩白块",
-      "nameEn": "Don't Tap White",
-      "description": "Don't Tap White for Apple Watch.",
-      "descriptionZh": "",
+      "nameEn": "Tap Black",
+      "description": "Classic Tap Black game, tap black blocks and avoid white ones to test your reaction speed",
+      "descriptionZh": "经典别踩白块游戏，点击黑色方块躲避白色方块，挑战反应速度",
+      "category": "reflex",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/tap_black.png"
+      "preview": "/games/previews/tap_black.webp",
+      "locales": {
+        "en": {
+          "title": "Tap Black",
+          "description": "Classic Tap Black game, tap black blocks and avoid white ones to test your reaction speed"
+        },
+        "zh-CN": {
+          "title": "别踩白块",
+          "description": "经典别踩白块游戏，点击黑色方块躲避白色方块，挑战反应速度"
+        },
+        "ja": {
+          "title": "黒ブロックタップ",
+          "description": "クラシック黒ブロックタップゲーム、白ブロックを避け黒ブロックをタップして反応速度をテスト"
+        },
+        "ko": {
+          "title": "검은색 블록 터치",
+          "description": "클래식 검은색 블록 터치 게임, 흰색 블록을 피하고 검은색 블록을 터치하여 반응 속도를 테스트"
+        },
+        "fr": {
+          "title": "Tap Noir",
+          "description": "Jeu classique Tap Noir, touchez les blocs noirs et évitez les blancs pour tester votre vitesse de réaction"
+        },
+        "de": {
+          "title": "Schwarzes Antippen",
+          "description": "Klassisches Schwarzes Antippen Spiel, tippe schwarze Blöcke und vermeide weiße um deine Reaktionsgeschwindigkeit zu testen"
+        },
+        "es": {
+          "title": "Toque Negro",
+          "description": "Juego clásico Toque Negro, toca bloques negros y evita los blancos para probar tu velocidad de reacción"
+        },
+        "pt": {
+          "title": "Não Toque no Branco",
+          "description": "Toque apenas nos blocos pretos em ritmo acelerado sem errar nenhuma tecla branca."
+        },
+        "ru": {
+          "title": "Не нажимай на белую плитку",
+          "description": "Быстро нажимайте только на чёрные клавиши, избегая белых плиток в ритмичном испытании скорости."
+        }
+      }
     },
     {
       "slug": "put_wood",
       "name": "堆木头",
       "nameEn": "Stack Wood",
-      "description": "Stack Wood for Apple Watch.",
-      "descriptionZh": "",
+      "description": "Stack falling wood blocks by aligning them perfectly on top of each other",
+      "descriptionZh": "木头从上方落下，尽量与下方木堆对齐，错位部分会被切掉",
+      "category": "reflex",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/put_wood.png"
+      "preview": "/games/previews/put_wood.webp",
+      "locales": {
+        "en": {
+          "title": "Stack Wood",
+          "description": "Stack falling wood blocks by aligning them perfectly on top of each other"
+        },
+        "zh-CN": {
+          "title": "堆木头",
+          "description": "木头从上方落下，尽量与下方木堆对齐，错位部分会被切掉"
+        },
+        "ja": {
+          "title": "木材積み",
+          "description": "落ちてくる木材を下の木材とぴったり重ねて積み上げる"
+        },
+        "ko": {
+          "title": "나무 쌓기",
+          "description": "떨어지는 나무 블록을 서로 완벽하게 정렬하여 쌓아 올리기"
+        },
+        "fr": {
+          "title": "Empiler Bois",
+          "description": "Empilez les blocs de bois qui tombent en les alignant parfaitement les uns sur les autres"
+        },
+        "de": {
+          "title": "Holz stapeln",
+          "description": "Stapele fallende Holzblöcke indem du sie perfekt aufeinander ausrichtest"
+        },
+        "es": {
+          "title": "Apilar Madera",
+          "description": "Apila bloques de madera que caen alineándolos perfectamente uno encima del otro"
+        },
+        "pt": {
+          "title": "Empilhar Madeira",
+          "description": "Solte cada bloco exatamente alinhado sobre a torre anterior para construir a pilha mais alta."
+        },
+        "ru": {
+          "title": "Башня из блоков",
+          "description": "Укладывайте падающие деревянные блоки ровно друг на друга, чтобы построить максимально высокую башню."
+        }
+      }
     },
     {
       "slug": "cut_fruit",
       "name": "切水果",
-      "nameEn": "Fruit Ninja",
-      "description": "Fruit Ninja for Apple Watch.",
-      "descriptionZh": "",
+      "nameEn": "Cut Fruit",
+      "description": "Classic fruit cutting game, quickly tap to cut fruits and earn points",
+      "descriptionZh": "经典水果切割游戏，快速点击切割水果获得分数",
+      "category": "reflex",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
-      "isFeatured": false,
+      "isFeatured": true,
       "isVip": true,
-      "preview": "/games/previews/cut_fruit.png"
+      "preview": "/games/previews/cut_fruit.webp",
+      "locales": {
+        "en": {
+          "title": "Cut Fruit",
+          "description": "Classic fruit cutting game, quickly tap to cut fruits and earn points"
+        },
+        "zh-CN": {
+          "title": "切水果",
+          "description": "经典水果切割游戏，快速点击切割水果获得分数"
+        },
+        "ja": {
+          "title": "フルーツカット",
+          "description": "クラシックフルーツカットゲーム、素早くタップしてフルーツを切り、ポイントを獲得"
+        },
+        "ko": {
+          "title": "과일 자르기",
+          "description": "클래식 과일 자르기 게임, 빠르게 탭하여 과일을 자르고 포인트 획득"
+        },
+        "fr": {
+          "title": "Couper Fruit",
+          "description": "Jeu classique de coupe de fruits, touchez rapidement pour couper les fruits et gagner des points"
+        },
+        "de": {
+          "title": "Früchte schneiden",
+          "description": "Klassisches Fruechte-Spiel: tippe schnell, schneide Fruechte und sammle Punkte."
+        },
+        "es": {
+          "title": "Cortar Fruta",
+          "description": "Juego clásico de cortar fruta, toca rápidamente para cortar frutas y ganar puntos"
+        },
+        "pt": {
+          "title": "Cortar Frutas",
+          "description": "Corte frutas lançadas no ar com toques rápidos para acumular combos e bater seu recorde."
+        },
+        "ru": {
+          "title": "Фруктовый ниндзя",
+          "description": "Разрезайте взлетающие фрукты быстрыми касаниями и набирайте комбо-очки на экране часов."
+        }
+      }
     },
     {
       "slug": "lianliankan",
       "name": "连连看",
-      "nameEn": "Lian Lian Kan",
-      "description": "Lian Lian Kan for Apple Watch.",
-      "descriptionZh": "",
+      "nameEn": "Connect Pairs",
+      "description": "Classic tile‑matching puzzle — connect identical tiles to clear them.",
+      "descriptionZh": "经典连连看游戏，通过点击成对的相同图案消除它们",
+      "category": "match",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/lianliankan.png"
+      "preview": "/games/previews/lianliankan.webp",
+      "locales": {
+        "en": {
+          "title": "Connect Pairs",
+          "description": "Classic tile‑matching puzzle — connect identical tiles to clear them."
+        },
+        "zh-CN": {
+          "title": "连连看",
+          "description": "经典连连看游戏，通过点击成对的相同图案消除它们"
+        },
+        "ja": {
+          "title": "ペア接続",
+          "description": "クラシックタイルマッチングパズル — 同じタイルを接続して消去。"
+        },
+        "ko": {
+          "title": "짝 연결",
+          "description": "클래식 타일 매칭 퍼즐 — 동일한 타일을 연결하여 클리어."
+        },
+        "fr": {
+          "title": "Connecte Paires",
+          "description": "Puzzle appariement tuiles classique — connectez tuiles identiques pour les effacer."
+        },
+        "de": {
+          "title": "Paare verbinden",
+          "description": "Klassisches Kachel-Passungs-Rätsel — verbinde identische Kacheln um sie zu räumen."
+        },
+        "es": {
+          "title": "Conecta Pares",
+          "description": "Rompecabezas clásico combinación fichas — conecta fichas idénticas para limpiarlas."
+        },
+        "pt": {
+          "title": "Conectar Pares",
+          "description": "Encontre e conecte pares de peças idênticas com até duas curvas para limpar todo o tabuleiro."
+        },
+        "ru": {
+          "title": "Соедини пары",
+          "description": "Находите и соединяйте одинаковые плитки линиями не более чем с двумя поворотами до очистки поля."
+        }
+      }
     },
     {
       "slug": "xiaoxiaole",
       "name": "消消乐",
-      "nameEn": "Match-3",
-      "description": "Match-3 for Apple Watch.",
-      "descriptionZh": "",
+      "nameEn": "Match-3 Puzzle",
+      "description": "Swap adjacent tiles to line up three or more matching pieces and score big.",
+      "descriptionZh": "经典三消玩法，交换相邻方块，连成三个及以上即可消除得分。",
+      "category": "match",
+      "controls": [
+        "swipe",
+        "tap"
+      ],
+      "offline": true,
+      "hasLeaderboard": true,
+      "hasWidget": true,
       "isNew": false,
       "isFeatured": false,
       "isVip": true,
-      "preview": "/games/previews/xiaoxiaole.png"
-    },
-    {
-      "slug": "qiaomuyu",
-      "name": "功德木鱼",
-      "nameEn": "Wooden Fish",
-      "description": "Wooden Fish for Apple Watch.",
-      "descriptionZh": "",
-      "isNew": false,
-      "isFeatured": false,
-      "isVip": true,
-      "preview": "/games/previews/qiaomuyu.png"
+      "preview": "/games/previews/xiaoxiaole.webp",
+      "locales": {
+        "en": {
+          "title": "Match-3 Puzzle",
+          "description": "Swap adjacent tiles to line up three or more matching pieces and score big."
+        },
+        "zh-CN": {
+          "title": "消消乐",
+          "description": "经典三消玩法，交换相邻方块，连成三个及以上即可消除得分。"
+        },
+        "ja": {
+          "title": "マッチ3パズル",
+          "description": "隣り合うタイルを入れ替えて、同じピースを3つ以上そろえて消しましょう。"
+        },
+        "ko": {
+          "title": "매치 3 퍼즐",
+          "description": "서로 이웃한 타일을 바꿔 같은 조각 3개 이상을 맞추면 제거됩니다."
+        },
+        "fr": {
+          "title": "Puzzle Match-3",
+          "description": "Échangez des tuiles adjacentes pour aligner au moins trois pièces identiques."
+        },
+        "de": {
+          "title": "Match-3-Rätsel",
+          "description": "Klassisches Match-3-Rätsel: tausche benachbarte Teile um Übereinstimmungen von drei oder mehr zu bilden."
+        },
+        "es": {
+          "title": "Rompecabezas Match-3",
+          "description": "Intercambia fichas adyacentes para juntar 3 o más piezas iguales y sumar puntos."
+        },
+        "pt": {
+          "title": "Match-3 (Combinar 3)",
+          "description": "Troque peças vizinhas para alinhar três ou mais símbolos iguais e disparar cascatas de pontos."
+        },
+        "ru": {
+          "title": "Три в ряд (Match-3)",
+          "description": "Меняйте местами соседние фишки, собирайте ряды от трёх одинаковых элементов и запускайте каскады."
+        }
+      }
     }
   ]
 }

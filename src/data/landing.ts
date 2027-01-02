@@ -80,7 +80,7 @@ export interface LandingCopy {
 
 export const appStoreUrl = getAppStoreUrl(GAMEHUB_TRACK_ID);
 
-const currentAppVersion = "1.7.1";
+const currentAppVersion = "1.7.2";
 
 export const localeAlternates = [
   { hreflang: "en", path: "/" },
@@ -108,481 +108,529 @@ const localeLanguages = (active: LandingLocale) => [
 
 export const zhCopy: LandingCopy = {
   lang: "zh-CN",
-  title: "单机游戏大全 - Apple Watch 游戏 App | watchOS 小游戏合集",
+  title:
+    "单机游戏大全 (GameHub 1.7.2) - 60+ 款 Apple Watch 离线小游戏合集 | 支持表盘小组件",
   description:
-    "单机游戏大全是一款适合 Apple Watch 的 watchOS 小游戏 App，支持 iPhone + Apple Watch 双端。包含 2048、俄罗斯方块、五子棋、泡泡龙、黄金矿工等经典玩法，支持离线游玩、排行榜共享与持续更新。",
+    "单机游戏大全（GameHub 1.7.2）内置 60+ 款专为 Apple Watch 定制的离线无广告小游戏：口袋钓鱼、吞噬黑洞、极速公路、猫咪叠叠消、口袋考古、塔防英雄、2048、俄罗斯方块等，支持表盘与桌面小组件一键开玩及全球排行榜。",
   url: "/zh/",
   nav: [
-    { title: "游戏展示", url: "#gallery" },
+    { title: "热门游戏", url: "#featured-games" },
+    { title: "1.7.2 新特性", url: "#gallery" },
     { title: "常见问题", url: "#faq" },
   ],
   languages: localeLanguages("zh-CN"),
-  eyebrow: "watchOS 小游戏与双端体验",
-  heroTitle: "真正把 Apple Watch 当主场的小游戏合集",
+  eyebrow: "60+ 款 watchOS 小游戏 · 表盘小组件一键秒开",
+  heroTitle: "60+ 款真正把 Apple Watch 当主场的离线小游戏合集",
   heroLead:
-    "Apple Watch 上打开就能快速开一局。想看更多玩法和完整列表时，再切到 iPhone。",
-  ctaPrimary: "去 App Store 下载",
-  ctaSecondary: "看看实际游戏画面",
-  heroSupport: ["Apple Watch 优先", "经典小游戏合集", "iPhone 补充浏览与排行"],
+    "1.7.2 全新升级：表盘与桌面小组件一键直达想玩的游戏，支持数码表冠微操、100% 离线无广告，以及 Game Center 日榜 / 周榜 / 总榜全球竞技。",
+  ctaPrimary: "去 App Store 免费下载",
+  ctaSecondary: "查看 1.7.2 实机画面",
+  heroSupport: [
+    "表盘/桌面小组件一秒开玩",
+    "60+ 款手表离线小游戏",
+    "Game Center 日榜/周榜/总榜",
+  ],
+  featuredCatalog: {
+    eyebrow: "60+ 款完整阵容",
+    title: "Apple Watch 上能玩什么？一个合集装齐 61 款热门玩法",
+    lead: "不用在手表里装满十几个零散图标。GameHub 1.7.2 一次性收录街机、益智、三消、竞速、棋牌与收集养成等 61 款专门针对 watchOS 调优的小游戏。",
+    categories: [
+      {
+        badge: "1.7.2 热门新游",
+        title: "街机、钓鱼、黑洞与塔防",
+        description:
+          "支持数码表冠丝滑微操与全球排行榜比拼，抬腕一两分钟就能体验高爽感对局。",
+        games: [
+          { label: "口袋钓鱼", href: "/zh/games/pocket-fishing/" },
+          { label: "吞噬黑洞", href: "/zh/games/hungry-hole/" },
+          { label: "极速公路", href: "/zh/games/speed-road/" },
+          { label: "塔防英雄", href: "/zh/games/tower-heroes/" },
+          { label: "贪吃蛇2", href: "/zh/games/snake2/" },
+        ],
+      },
+      {
+        badge: "每日挑战 & 解压",
+        title: "叠叠消、考古挖掘与跑酷",
+        description:
+          "既有每日两关高难度叠牌挑战，也有转动表冠刷出恐龙化石的收集乐趣。",
+        games: [
+          { label: "猫咪叠叠消", href: "/zh/games/cat-stack/" },
+          { label: "口袋考古", href: "/zh/games/pocket-fossil/" },
+          { label: "滚滚球", href: "/zh/games/rolling-ball/" },
+          { label: "合成西红柿", href: "/zh/games/watermelon/" },
+        ],
+      },
+      {
+        badge: "经典耐玩神作",
+        title: "脑力益智与棋牌博弈",
+        description:
+          "飞机、地铁无网环境下随时开局，进度双端自动同步，随时暂停无负担。",
+        games: [
+          { label: "2048", href: "/zh/games/game2048/" },
+          { label: "俄罗斯方块", href: "/zh/games/tetris/" },
+          { label: "数独", href: "/zh/games/sudoku/" },
+          { label: "五子棋", href: "/zh/games/wuziqi/" },
+          { label: "中国象棋", href: "/zh/games/xiangqi/" },
+        ],
+      },
+    ],
+    downloadLabel: "免费下载畅玩 60+ 款手表游戏",
+    links: [
+      { label: "浏览全部 61 款内置游戏", href: "/zh/games/" },
+      { label: "Apple Watch 游戏推荐指南", href: "/zh/apple-watch-games/" },
+      { label: "离线手表游戏专题", href: "/zh/offline-apple-watch-games/" },
+    ],
+  },
   appStoreUrl,
-  availability: "已上架 App Store，支持 iPhone + Apple Watch 双端。",
+  availability: "已上架 App Store（v1.7.2），支持 Apple Watch + iPhone + iPad。",
   trustBadges: [
     "离线可玩",
-    "无广告",
-    "每周更新新游戏",
-    "已更新 30+ 手表小游戏",
+    "零广告",
+    "表盘/桌面小组件一键开玩",
+    "60+ 款手表小游戏",
   ],
   socialProof: [
-    { value: "704", label: "公开评分数" },
+    { value: "61", label: "内置手表游戏" },
     { value: currentAppVersion, label: "当前版本" },
-    { value: "16+", label: "年龄分级" },
+    { value: "0 广告", label: "纯净体验" },
   ],
-  proofTitle: "不是只写着支持 watchOS，而是真的已经形成可信的下载理由",
+  proofTitle: "1.7.2 重磅升级：把抬腕开玩的速度与耐玩度拉满",
   proofLead:
-    "对 Apple Watch 游戏来说，用户最先在意的是是否真的能长期玩、是否轻松、是否还在维护。公开的 App Store 信息已经给出这些答案。",
+    "从表盘小组件一秒直达，到全球日榜/周榜/总榜竞技，每一项特性都围绕真实的 Apple Watch 碎片时间体验打磨。",
   proofItems: [
     {
-      title: "离线可玩",
-      description: "没有网络也能直接开玩，更适合 Apple Watch 的碎片时间场景。",
-    },
-    {
-      title: "无广告",
-      description: "打开就玩，不被插页和激励广告打断，体验更干净。",
-    },
-    {
-      title: "每周更新新游戏",
-      description: "持续加入新玩法，让手表上的小游戏合集不会很快玩腻。",
-    },
-    {
-      title: "专门为 Apple Watch 定制",
-      description: "包含表冠交互、震动反馈、双端同步和排行榜，定位很明确。",
-    },
-    {
-      title: "已更新 30+ 手表小游戏",
+      title: "表盘与桌面小组件 · 一秒开玩",
       description:
-        "不只是几个示例玩法，已经覆盖 30+ 款适合 Apple Watch 快玩的经典小游戏。",
+        "支持将任意喜爱的游戏固定到 Apple Watch 表盘/智能叠放或 iPhone 桌面小组件，轻点一下跳过菜单直接开局。",
+    },
+    {
+      title: "Game Center 全球排行榜",
+      description:
+        "内置日榜（Daily）、周榜（Weekly）与总榜（All-Time），在吞噬黑洞、极速公路、口袋钓鱼、贪吃蛇竞技场与全球玩家同台冲榜。",
+    },
+    {
+      title: "100% 离线畅玩 · 零广告",
+      description:
+        "地铁通勤、飞行模式、电梯等候无需 Wi-Fi 与手机连接，全程无弹窗和激励视频广告打断。",
+    },
+    {
+      title: "数码表冠微操 + 触感反馈",
+      description:
+        "近 30 款游戏深度适配 Digital Crown 旋钮转向、蓄力抛竿与缩放棋盘，配合细腻震动反馈手感极佳。",
+    },
+    {
+      title: "60+ 款精品持续扩充",
+      description:
+        "已收录 61 款覆盖 7 大品类的手表小游戏，10+ 款永久免费畅玩，其余全部支持免费试玩。",
     },
   ],
   marquee: [
+    "口袋钓鱼",
+    "吞噬黑洞",
+    "极速公路",
+    "猫咪叠叠消",
+    "口袋考古",
+    "塔防英雄",
+    "滚滚球",
+    "贪吃蛇竞技场",
     "2048",
     "俄罗斯方块",
-    "五子棋",
-    "泡泡龙",
-    "黄金矿工",
-    "飞刀挑战",
-    "足球之星",
-    "都市赛车",
-    "打砖块",
-    "合成西红柿",
   ],
   reasonsTitle: "为什么这类游戏更适合出现在 Apple Watch 上",
   reasonsLead:
-    "它不是把手机游戏硬塞进手表，而是把短时、轻量、容易马上开始的玩法，放到你最容易抬腕的设备上。",
+    "它不是把手机游戏硬塞进手表，而是把短时、轻量、一秒就能通过表盘小组件启动的玩法放到你抬腕即达的屏幕上。",
   reasons: [
     {
-      title: "抬腕就能开始",
-      description: "Apple Watch 本来就更接近日常高频触达场景，打开门槛更低。",
-      icon: "mdi:watch-variant",
+      title: "小组件一键直达",
+      description: "表盘复杂功能与智能叠放直接绑定常玩游戏，抬腕点一下立刻进局。",
+      icon: "mdi:widgets-outline",
     },
     {
-      title: "经典玩法天然适配",
+      title: "60+ 玩法百玩不腻",
       description:
-        "2048、俄罗斯方块、五子棋这类规则清晰的游戏，更适合 watchOS 小屏快玩。",
+        "从 30 秒反应街机到每日叠牌三消、钓鱼图鉴与化石博物馆，短局和长线收集兼顾。",
       icon: "mdi:cards-outline",
     },
     {
-      title: "双端职责很清楚",
+      title: "多端无缝协同",
       description:
-        "Apple Watch 负责快玩，iPhone 负责完整浏览、排行和沉浸一点的操作。",
+        "Apple Watch 负责随时快玩，iPhone / iPad 负责大屏浏览图鉴与查看全球日榜/周榜/总榜。",
       icon: "mdi:devices",
     },
     {
-      title: "碎片时间更有价值",
-      description: "不需要预留整段时间，几分钟也能完成一局，停下来也没有负担。",
+      title: "离线省电不焦虑",
+      description: "针对 OLED 表盘纯黑省电优化，飞行模式和地下铁全程满帧畅玩。",
       icon: "mdi:flash-outline",
     },
   ],
   scenariosTitle: "这些时刻，Apple Watch 游戏会比手机更顺手",
   scenariosLead:
-    "当你只是想打发几分钟，又不想拿出手机时，这种 watchOS 小游戏会自然成为更好的入口。",
+    "当你只是想放松两分钟，又不想掏出手机刷停不下来的信息流时，抬腕一局刚刚好。",
   scenarios: [
     {
-      label: "通勤",
-      title: "通勤路上来一局",
-      description: "不用掏手机，也能轻松消磨几分钟。",
+      label: "地铁与飞行",
+      title: "无信号也能随时开局",
+      description: "100% 离线运行，不耗流量不挑网络。",
     },
     {
-      label: "排队",
-      title: "排队时不只是刷消息",
-      description: "打开就能玩一小局，也更容易停下来。",
+      label: "排队等候",
+      title: "表盘小组件一秒进入",
+      description: "点一下小组件就能抛一竿鱼或来一局黑洞吞噬，轮到你立刻停下。",
     },
     {
-      label: "工作间隙",
-      title: "工作间隙短暂停顿",
-      description: "几分钟刚刚好，不会太沉浸。",
+      label: "工作学习间隙",
+      title: "2 分钟清爽换脑",
+      description: "零广告打扰，冲一次日榜高分迅速恢复专注。",
     },
   ],
-  experienceTitle: "Apple Watch 负责快玩，iPhone 负责补全体验",
+  experienceTitle: "Apple Watch 负责抬腕秒开，iPhone 补全大屏排行与图鉴",
   experienceLead:
-    "这不是简单的 iPhone + Apple Watch 双端支持，而是两个设备各自承担最合适的角色。",
+    "双端通过 iCloud 与 WatchConnectivity 同步最高分与图鉴进度，各司其职。",
   experience: [
     {
       platform: "watchOS",
-      title: "在手腕上快速开始",
+      title: "表盘小组件 + 数码表冠微操",
       points: [
-        "更适合几分钟一局的短时玩法",
-        "规则清晰，天然适合 Apple Watch 小屏交互",
-        "让 watchOS 小游戏真正有独立存在的价值",
+        "表盘与智能叠放小组件一键直达指定小游戏",
+        "Digital Crown 旋转控向、瞄准、抛竿、缩放棋盘",
+        "纯黑省电画面与 100% 离线单机架构",
       ],
     },
     {
       platform: "iPhone",
-      title: "在手机上看得更全",
+      title: "60+ 游戏全览与全球排行榜",
       points: [
-        "更方便浏览游戏列表和查看排行",
-        "大屏展示更舒适，也更像完整小游戏合集",
-        "让整个产品既能快玩，也能长期保留",
+        "桌面小组件同样支持一键秒开常玩游戏",
+        "查看 Game Center 日榜、周榜、总榜全球排名",
+        "在大屏上欣赏化石博物馆与 200+ 鱼类图鉴",
       ],
     },
   ],
-  galleryTitle: "真实画面，能更快说明它值不值得下载",
+  galleryTitle: "1.7.2 全新视觉与实机画面：60+ 小游戏一次看全",
   galleryLead:
-    "先看 Apple Watch 上的核心体验，再看 iPhone 如何补全列表、排行和更多浏览场景。",
-  watchGalleryTitle: "Apple Watch 上的小游戏",
-  watchGalleryLead: "先看最能体现差异化的部分。",
-  iosGalleryTitle: "iPhone 上的补充体验",
-  iosGalleryLead: "再看手机端如何补全浏览和排行。",
+    "直观预览 1.7.2 版本六大核心亮点：60+ 游戏阵容、桌面与表盘小组件一秒开玩、全新上线热门玩法、离线畅玩与全球排行榜竞技。",
+  watchGalleryTitle: "Apple Watch 上的实机画面",
+  watchGalleryLead: "专为手表小屏高对比度与表冠手感打造。",
+  iosGalleryTitle: "iPhone 端排行榜与小组件体验",
+  iosGalleryLead: "双端进度互通，随时冲刺日榜与周榜。",
   faqTitle: "常见问题",
-  faqLead: "先把用户最容易关心的几个问题说清楚，下载决策会更轻松。",
+  faqLead: "下载前最常关心的游戏数量、1.7.2 小组件、离线体验与免费规则说明。",
   faqs: [
     {
-      question: "这款 App 是真的主要给 Apple Watch 玩的吗？",
+      question: "现在一共包含多少款 Apple Watch 小游戏？",
       answer:
-        "是。Apple Watch 负责快速开玩，iPhone 更像补充浏览、收藏和排行榜的辅助入口，不是简单把手机游戏缩到手表上。",
+        "截至最新的 1.7.2 版本，合集已内置 61 款（60+）可在 Apple Watch 上直接游玩的精品小游戏，涵盖街机动作、合成消除、益智解谜、运动竞速、反应挑战、棋牌博弈与休闲收集 7 大分类。",
     },
     {
-      question: "没有网络也能玩吗？",
+      question: "1.7.2 版本有哪些重磅新功能与新游戏？",
       answer:
-        "可以。页面里已经明确强调了离线可玩，这也是它适合通勤、排队和短暂空档场景的重要原因。",
+        "1.7.2 版本新增支持「表盘与桌面小组件一键开玩（Home & Watch Widgets · Tap to Play）」与「日榜/周榜/总榜全球排行榜」，并带来《塔防英雄》《口袋考古》《滚滚球》《猫咪叠叠消》《极速公路》《吞噬黑洞》《贪吃蛇竞技场》及 200+ 鱼种的《口袋钓鱼》等热门新游。",
     },
     {
-      question: "iPhone 端主要有什么用？",
+      question: "怎么把小游戏放到 Apple Watch 表盘或智能叠放一键启动？",
       answer:
-        "iPhone 端更适合看完整游戏列表、浏览收藏和查看排行榜；同时手表端的游戏在 iPhone 上也都可以玩，游戏进度和排行榜会在双端共享。",
+        "长按 Apple Watch 表盘或进入智能叠放添加小组件，选择 GameHub（单机游戏大全）并指定任意一款你常玩的游戏（如口袋钓鱼、2048 或猫咪叠叠消），之后抬腕轻点图标即可一秒直达游戏局内。",
     },
     {
-      question: "这类游戏适合在什么场景玩？",
+      question: "没有网络、不带 iPhone 在身边也能玩吗？",
       answer:
-        "很适合通勤路上、排队等待、工作间隙这类只有几分钟空档的场景。因为 Apple Watch 抬腕就能开始，不用特意掏手机，玩一小局也更容易及时停下来，不会有太强的打扰感。",
+        "完全可以。全部 60+ 款核心游戏均支持 100% 离线运行在 Apple Watch 本地，非常适合飞机飞行模式、地下地铁通勤和电梯等候场景；联网后最高分会自动同步至 Game Center 排行榜。",
     },
     {
-      question: "现在大概有多少小游戏？",
+      question: "目前支持哪些代表性游戏？",
       answer:
-        "当前已经更新 30+ 款适合 Apple Watch 快玩的小游戏，而且还在持续加入新内容。",
+        "热门阵容包括：吞噬黑洞、口袋钓鱼、极速公路、猫咪叠叠消、口袋考古、塔防英雄、滚滚球、贪吃蛇竞技场、黑八台球、炮火对决、合成西红柿、2048、俄罗斯方块、数独、五子棋、中国象棋、围棋、国际象棋、推箱子、扫雷、打砖块、太空侵略者、黄金矿工等 61 款游戏。",
     },
     {
-      question: "最近 1.3.1 更新了什么？",
+      question: "游戏免费吗？有没有广告？",
       answer:
-        "最新 1.3.1 版本新增了 Asteroid，同时也修复了几款旧游戏的玩法问题。这类持续更新对 Apple Watch 游戏合集尤其重要，因为用户会更容易判断它不是一次性上架后就停更的产品。",
-    },
-    {
-      question: "现在支持哪些游戏？",
-      answer:
-        "当前游戏列表包括：月球着陆、记忆翻牌、推箱子、挖金子、打砖块、扫雷、合成西红柿、足球之星、彩球排序、飞刀挑战、都市赛车、泡泡消除、飞机大战、跳一跳、斗地主、飞机大冒险、别踩白块、堆木头、切水果、连连看、消消乐、功德木鱼、经典乒乓、颜色反应、躲避方块、井字棋、数独、五子棋、俄罗斯方块、2048、数字华容道、贪吃蛇、打地鼠。",
-    },
-    {
-      question: "游戏是否收费？",
-      answer:
-        "游戏内提供了 10 多款免费游戏，其余游戏可以免费试玩 5 次；同时提供买断式购买选项，也可以选择按年订阅。",
+        "App Store 免费下载，且全应用坚持零广告。内置 10 多款经典游戏永久免费无限畅玩，其余全部新游均提供免费试玩局数；如需解锁全部 60+ 款无限畅玩，可自由选择一次性买断或按年订阅。",
     },
   ],
-  closingTitle:
-    "想找一款真正适合 Apple Watch 的小游戏 App，这一款已经很接近答案",
+  closingTitle: "把 60+ 款无广告离线街机厅装进你的 Apple Watch",
   closingLead:
-    "如果你需要的是一款能在碎片时间随手开玩的 Apple Watch 游戏合集，同时又有 iPhone 端补全体验，单机游戏大全值得直接去 App Store 看看。",
+    "立即在 App Store 免费下载单机游戏大全（GameHub 1.7.2），把最爱的小游戏放上表盘小组件，抬腕一秒开玩。",
   closingSupport: [
-    "离线可玩",
-    "无广告",
-    "每周更新新游戏",
-    "已更新 30+ 手表小游戏",
+    "100% 离线可玩",
+    "零广告打扰",
+    "表盘/桌面小组件",
+    "60+ 款手表小游戏",
   ],
   footer:
-    "© 2026 Games for Watch. Apple Watch, watchOS, iPhone and App Store are trademarks of Apple Inc.",
+    "© 2027 Games for Watch. Apple Watch, watchOS, iPhone and App Store are trademarks of Apple Inc.",
 };
 
 const baseEnCopy: LandingCopy = {
   lang: "en",
-  title: "Games for Watch (GameHub) – Download 35+ Mini Games on Apple Watch",
+  title:
+    "Games for Watch (GameHub 1.7.2) – 60+ Offline Apple Watch Mini Games & Widgets",
   description:
-    "What games can you download on an Apple Watch? Get 35+ wrist-ready mini games in one watchOS app — Tetris, 2048, Sudoku, Snake & Arcade classics. Offline play, Digital Crown controls, no ads, free to try.",
+    "Download 60+ playable Apple Watch mini games in one ad-free watchOS app (v1.7.2) — Pocket Fishing, Danger Hole, Speed Road, Cat Stack, 2048, Tetris & Sudoku. One-tap Watch widgets, Digital Crown controls, offline play & global leaderboards.",
   url: "/",
   nav: [
-    { title: "Top Games", url: "#featured-games" },
-    { title: "Screenshots", url: "#gallery" },
+    { title: "60+ Games", url: "#featured-games" },
+    { title: "1.7.2 Features", url: "#gallery" },
     { title: "FAQ", url: "#faq" },
   ],
   languages: localeLanguages("en"),
-  eyebrow: "watchOS mini games with an iPhone companion",
-  heroTitle: "35+ classic mini games built for Apple Watch first",
+  eyebrow: "60+ watchOS mini games · Watch Widgets · Global Leaderboards",
+  heroTitle: "60+ mini games built for Apple Watch first",
   heroLead:
-    "Play quick rounds right on your wrist with Digital Crown controls, zero ads, and 100% offline support — then switch to iPhone for the full catalog and Game Center leaderboards.",
+    "Launch your favorite wrist games in one tap from Watch face & Home widgets, steer with the Digital Crown, play 100% offline with zero ads, and climb Daily, Weekly & All-Time Game Center leaderboards.",
   ctaPrimary: "Download Free on the App Store",
-  ctaSecondary: "See Watch screenshots",
+  ctaSecondary: "See 1.7.2 Watch screens",
   heroSupport: [
-    "Apple Watch first",
-    "35+ classic mini games",
-    "100% offline & no ads",
+    "Home & Watch Widgets · Tap to Play",
+    "60+ offline Watch mini games",
+    "Daily / Weekly / All-Time Leaderboards",
   ],
   appStoreUrl,
-  availability: "Available on the App Store for both iPhone and Apple Watch.",
+  availability:
+    "Version 1.7.2 available now on the App Store for Apple Watch, iPhone, and iPad.",
   trustBadges: [
-    "Offline play",
-    "No ads",
-    "Digital Crown controls",
-    "35+ watch mini games",
+    "100% Offline play",
+    "Zero ads",
+    "Watch & Home Widgets",
+    "60+ watch mini games",
   ],
   socialProof: [
-    { value: "704", label: "Public ratings" },
-    { value: currentAppVersion, label: "Current version" },
-    { value: "4+", label: "Age rating" },
+    { value: "61", label: "Playable Watch games" },
+    { value: currentAppVersion, label: "Latest version" },
+    { value: "Zero", label: "Ads or pop-ups" },
   ],
   proofTitle:
-    "This is more than a watchOS checkbox. The trust signals are already there.",
+    "Version 1.7.2 turns your Apple Watch into an instant, competitive pocket arcade",
   proofLead:
-    "For Apple Watch games, credibility comes from proof that the app is maintained, easy to pick up, and actually worth keeping installed. The public App Store page already supports that story.",
+    "Every detail is engineered around real 60-second wrist sessions: instant widget shortcuts, tactile Digital Crown micro-controls, 100% offline reliability, and global rankings.",
   proofItems: [
     {
-      title: "100% offline play",
+      title: "Home & Watch Widgets · Tap to Play",
       description:
-        "Jump into a quick round on flights, subways, or queues without needing Wi-Fi or your iPhone nearby.",
+        "Pin any of the 60+ mini games directly to your Apple Watch face, Smart Stack, or iPhone Home Screen to launch straight into gameplay in one tap.",
     },
     {
-      title: "Zero ads",
+      title: "Daily, Weekly & All-Time Leaderboards",
       description:
-        "Short wrist sessions stay clean and uninterrupted — no pop-ups or forced video ads.",
+        "Compete globally on Game Center across Hungry Hole (Danger Hole), Speed Road, Pocket Fishing, Snake Arena, 2048, and dozens more.",
     },
     {
-      title: "Regular new games",
+      title: "100% offline · No Wi-Fi needed",
       description:
-        "Fresh titles and gameplay updates keep the collection active instead of static.",
+        "Play seamlessly on flights, underground subways, and elevators without cellular signal or your iPhone nearby.",
     },
     {
-      title: "Digital Crown & haptics",
+      title: "Precision Digital Crown & haptics",
       description:
-        "Tactile Crown controls, crisp dark-mode visuals, iCloud sync, and Game Center leaderboards built for watchOS.",
+        "Nearly 30 games feature native Digital Crown steering, casting, aiming, and board zooming paired with crisp watchOS haptics.",
     },
     {
-      title: "35+ playable classics",
+      title: "60+ games in one lightweight app",
       description:
-        "10+ mini games are completely free to play, with 5 free trial rounds on every other title in the collection.",
+        "10+ classics are free forever with zero ads, plus 5 free trial rounds on every new arcade, puzzle, racing, and strategy hit.",
     },
   ],
   marquee: [
+    "Pocket Fishing",
+    "Hungry Hole",
+    "Speed Road",
+    "Cat Stack",
+    "Pocket Fossils",
+    "Gate Heroes",
+    "Rolling Ball",
+    "Snake Arena",
     "2048",
     "Tetris",
-    "Gomoku",
-    "Bubble Shooter",
-    "Gold Miner",
-    "Knife Challenge",
-    "Soccer Star",
-    "Racing",
-    "Brick Breaker",
-    "Merge Tomato",
   ],
-  reasonsTitle: "Why this kind of game fits Apple Watch so well",
+  reasonsTitle: "Why 60+ games in one Watch-first hub beats single-game clutter",
   reasonsLead:
-    "It is not about shrinking phone games onto a watch. It is about putting short, clear, easy-to-start play on the device you already raise throughout the day.",
+    "Instead of crowding your watchOS app grid with dozens of abandoned single-purpose icons, GameHub 1.7.2 keeps 61 polished wrist games one tap away.",
   reasons: [
     {
-      title: "Instant from your wrist",
+      title: "One-tap Widget launch",
       description:
-        "Apple Watch sits closer to high-frequency spare moments than your phone does.",
-      icon: "mdi:watch-variant",
+        "Add configurable Watch face complications or Smart Stack widgets to jump straight into your go-to game.",
+      icon: "mdi:widgets-outline",
     },
     {
-      title: "Classic formats fit naturally",
+      title: "Arcade hits + timeless puzzles",
       description:
-        "Games like 2048, Tetris, and Gomoku are clear enough to work well on a watch-sized canvas.",
+        "From 90-second Speed Road sprints and Danger Hole combos to daily Cat Stack puzzles and 200-species Pocket Fishing.",
       icon: "mdi:cards-outline",
     },
     {
-      title: "Clear dual-device roles",
+      title: "Synced Watch + iPhone roles",
       description:
-        "Apple Watch is for quick play, while iPhone covers deeper browsing and rankings.",
+        "Play instant rounds on Apple Watch, then check Daily/Weekly/All-Time rankings and collections on iPhone.",
       icon: "mdi:devices",
     },
     {
-      title: "Better for spare time",
+      title: "OLED battery friendly",
       description:
-        "A few minutes is enough for a satisfying round, without turning into a full commitment.",
+        "Dark-first watchOS visuals and zero background ad trackers keep short breaks gentle on battery life.",
       icon: "mdi:flash-outline",
     },
   ],
-  scenariosTitle:
-    "These are the moments where Apple Watch games feel more natural",
+  scenariosTitle: "Built for spare minutes where pulling out a phone feels heavy",
   scenariosLead:
-    "When you only want a few minutes of play and do not want to reach for your phone, watchOS mini games become the better entry point.",
+    "Raise your wrist, tap a widget, enjoy a complete 60-second round, and drop your arm when your train arrives.",
   scenarios: [
     {
-      label: "Commute",
-      title: "Quick play on the go",
-      description: "You do not always need to pull out your phone.",
+      label: "Flights & Subways",
+      title: "True offline play",
+      description: "Works in Airplane Mode with no Wi-Fi or iPhone tether required.",
     },
     {
-      label: "Waiting",
-      title: "Better than endless message checking",
-      description: "Open a short game, then stop easily when it is your turn.",
+      label: "Queues & Coffee",
+      title: "Tap widget, play instantly",
+      description: "Zero splash-screen ads or login walls — straight into the round.",
     },
     {
-      label: "Short breaks",
-      title: "A quick mental reset",
-      description:
-        "A few minutes is enough without losing your whole afternoon.",
+      label: "Daily Streak",
+      title: "Chase the Daily Leaderboard",
+      description: "Beat today's Cat Stack Level 2 or set a fresh Speed Road record.",
     },
   ],
   experienceTitle:
-    "Apple Watch handles fast play. iPhone completes the experience.",
+    "Apple Watch for instant wrist play. iPhone for rankings and collections.",
   experienceLead:
-    "This is not generic dual-device support. Each device has a clearer role in the overall product.",
+    "Scores, fossil museum skeletons, and fishing logs stay synced across watchOS and iOS.",
   experience: [
     {
       platform: "watchOS",
-      title: "Start fast on your wrist",
+      title: "Tap a Watch widget & turn the Crown",
       points: [
-        "Perfect for short sessions",
-        "Games like 2048 and Gomoku fit the watch naturally",
-        "It feels designed for Apple Watch instead of reduced from a phone app",
+        "Configurable Watch face & Smart Stack widgets for 1-tap launch",
+        "Tactile Digital Crown controls across arcade, racing, fishing & tower defense",
+        "100% standalone offline gameplay with zero ads",
       ],
     },
     {
       platform: "iPhone",
-      title: "See more on the phone",
+      title: "Home Screen widgets & Global Leaderboards",
       points: [
-        "Better for lists and rankings",
-        "The larger screen makes the collection feel fuller",
-        "It helps the app stay worth keeping installed",
+        "Add Home Screen game tiles to jump into any title in one tap",
+        "Track Daily, Weekly, and All-Time Game Center leaderboards",
+        "Browse all 61 games, 200+ fish species, and dinosaur fossil collections",
       ],
     },
   ],
-  galleryTitle: "Real screens make the download decision easier",
+  galleryTitle: "What’s inside GameHub 1.7.2: 60+ games, widgets & leaderboards",
   galleryLead:
-    "Start with the Apple Watch core experience, then see how iPhone fills in browsing, rankings, and the rest of the collection.",
+    "Explore the new 1.7.2 lineup on Apple Watch and iPhone — from one-tap Home & Watch widgets to offline play and global rankings.",
   watchGalleryTitle: "Mini games on Apple Watch",
-  watchGalleryLead: "Start with the strongest differentiator.",
-  iosGalleryTitle: "The iPhone companion layer",
-  iosGalleryLead: "Then see how iPhone broadens browsing and support.",
+  watchGalleryLead: "Crisp, high-contrast watchOS screens built for the wrist.",
+  iosGalleryTitle: "Widgets & Leaderboards",
+  iosGalleryLead: "Track Daily, Weekly, and All-Time scores across devices.",
   faqTitle: "FAQ",
   faqLead:
-    "Answer the biggest questions up front so the download decision feels easier.",
+    "Everything you need to know about the 60+ game lineup, 1.7.2 widgets, offline play, and free access.",
   faqs: [
     {
       question: "What games can you download on an Apple Watch right now?",
       answer:
-        "With GameHub (Games for Watch) on the App Store, you can download 35+ wrist-ready mini games in one app — including 2048, Tetris, Sudoku, Snake, Brick Breaker, Classic Pong, Space Invaders, Gomoku, Reversi, Minesweeper, Sokoban, Bubble Shooter, and Gold Miner.",
+        "With GameHub 1.7.2 (Games for Watch) on the App Store, you get 61 wrist-ready mini games in a single app — including new hits like Pocket Fishing, Hungry Hole (Danger Hole), Speed Road, Cat Stack, Pocket Fossils, Gate Heroes, Rolling Ball, Snake Arena, and Eight Ball Pool alongside classics like 2048, Tetris, Sudoku, Snake, Brick Breaker, Space Invaders, Chess, Go, and Gomoku.",
     },
     {
-      question: "Is this really built for Apple Watch first?",
+      question: "What is new in version 1.7.2?",
       answer:
-        "Yes. Apple Watch is where quick play happens with Digital Crown and single-tap controls, while iPhone supports full catalog browsing, favorites, and Game Center rankings.",
+        "Version 1.7.2 expands the catalog past 60+ playable Apple Watch mini games (adding Gate Heroes, Pocket Fossils, Rolling Ball, Cat Stack, Speed Road, Hungry Hole, Snake Arena, and 200+ fish in Pocket Fishing), introduces one-tap Home Screen & Watch Face Widgets, and upgrades Game Center with Daily, Weekly, and All-Time leaderboards.",
+    },
+    {
+      question: "How do the Apple Watch face and Home widgets work?",
+      answer:
+        "You can add GameHub widgets to your Apple Watch face, watchOS Smart Stack, or iPhone Home Screen and pick any specific game from the 60+ catalog. One tap launches directly into that mini game without opening menus.",
     },
     {
       question: "Can I play offline without Wi-Fi or my iPhone?",
       answer:
-        "Yes. Core gameplay runs 100% offline on your wrist, making it ideal for flights, underground subway commutes, waiting rooms, and quick breaks.",
+        "Yes. All 61 mini games run 100% offline directly on Apple Watch, making GameHub ideal for flights, underground subway commutes, waiting rooms, and signal-free travel. Scores sync automatically to Game Center once you reconnect.",
     },
     {
-      question: "What is the iPhone app mainly for?",
+      question: "Which games use the Apple Watch Digital Crown?",
       answer:
-        "The iPhone companion makes it comfortable to browse all 39 games, manage favorites, and check global leaderboards. Every Apple Watch game is also playable on iPhone with synced scores.",
+        "Nearly 30 games use native Digital Crown rotation — including Speed Road (lane steering), Pocket Fishing (cast power), Pocket Fossils (brushing bones), Snake Arena (360° steering), Cat Stack & Gate Heroes (board zoom), Eight Ball Pool (cue aiming), Brick Breaker, Classic Pong, Space Invaders, and Lunar Lander.",
     },
     {
-      question: "How many mini games are included now?",
+      question: "Is GameHub free to download and are there ads?",
       answer:
-        "The collection currently includes 39 playable Apple Watch mini games across puzzle, arcade, reaction, board, and casual genres, with new games added regularly.",
-    },
-    {
-      question: "What is new in version 1.7.1?",
-      answer:
-        "Version 1.7.1 adds new mini games including Pocket Fossils, Rolling Ball, and Cat Stack, expands Pocket Fishing with 200 new fish species, and polishes controls across existing watchOS titles.",
-    },
-    {
-      question: "Do I have to pay to play?",
-      answer:
-        "Downloading from the App Store is free and there are zero ads. Over 10 games are completely free to play forever, and every other game can be tried 5 times free before choosing an optional one-time unlock or annual pass.",
+        "GameHub is free to download on the App Store with strictly zero ads. Over 10 classic games are 100% free forever, and every other title includes 5 free trial plays before choosing an optional one-time lifetime unlock or annual pass.",
     },
     {
       question: "Why is the app named GameHub on the App Store?",
       answer:
-        "Games for Watch is our official website brand, and the App Store listing is published under GameHub - Watch Games (App Store ID 6752821820).",
+        "Games for Watch is our official website brand, and the App Store listing is published as GameHub - Watch Games (App Store ID 6752821820).",
     },
   ],
   closingTitle:
-    "If you want an Apple Watch game app that actually feels made for the watch, start here",
+    "Ready to put 60+ ad-free offline mini games right on your Apple Watch?",
   closingLead:
-    "Games for Watch gives you a real watchOS mini game collection first, then a broader companion experience on iPhone. That makes it easy to justify a download.",
+    "Download GameHub 1.7.2 free on the App Store, pin your favorite game widget to your Watch face, and play anywhere in seconds.",
   closingSupport: [
-    "Offline play",
-    "No ads",
-    "Digital Crown controls",
-    "35+ watch mini games",
+    "100% Offline play",
+    "Zero ads",
+    "1-Tap Watch Widgets",
+    "60+ watch mini games",
   ],
   footer:
-    "© 2026 Games for Watch. Apple Watch, watchOS, iPhone and App Store are trademarks of Apple Inc.",
+    "© 2027 Games for Watch. Apple Watch, watchOS, iPhone and App Store are trademarks of Apple Inc.",
 };
 
 export const enCopy: LandingCopy = {
   ...baseEnCopy,
   featuredCatalog: {
-    eyebrow: "Playable Lineup",
+    eyebrow: "Version 1.7.2 · 61 Playable Titles",
     title: "What games can you download on an Apple Watch?",
-    lead: "Download GameHub once to unlock 35+ bite-size watchOS classics designed for Digital Crown, quick taps, and offline play — no tiny shrunken phone UIs.",
+    lead: "Download GameHub 1.7.2 once to unlock 60+ bite-size watchOS games engineered for Digital Crown rotation, one-tap Watch face widgets, global leaderboards, and 100% offline play.",
     categories: [
       {
-        badge: "Puzzle & Brain",
-        title: "Logic & number classics",
+        badge: "New 1.7.2 Hits",
+        title: "Arcade, fishing, racing & black hole",
         description:
-          "Crisp, glanceable boards you can pause anytime and finish in one or two minutes.",
+          "Fast, tactile Digital Crown & drag hits with Daily, Weekly, and All-Time Game Center leaderboards.",
         games: [
-          { label: "2048", href: "/games/game2048/" },
-          { label: "Sudoku", href: "/games/sudoku/" },
-          { label: "Sokoban", href: "/games/sokoban/" },
-          { label: "Sliding Puzzle", href: "/games/hua_rong_dao/" },
+          { label: "Pocket Fishing", href: "/games/pocket-fishing/" },
+          { label: "Hungry Hole (Danger Hole)", href: "/games/hungry-hole/" },
+          { label: "Speed Road", href: "/games/speed-road/" },
+          { label: "Snake Arena", href: "/games/snake2/" },
+          { label: "Rolling Ball", href: "/games/rolling-ball/" },
         ],
       },
       {
-        badge: "Arcade & Action",
-        title: "Digital Crown & reflex hits",
+        badge: "Puzzle & Strategy",
+        title: "Daily match, fossils & tower defense",
         description:
-          "Tactile Crown rotation and single-tap arcade loops built specifically for the wrist.",
+          "Crisp, pause-anytime brain teasers, dinosaur fossil excavation, and wrist-sized tactical defense.",
+        games: [
+          { label: "Cat Stack", href: "/games/cat-stack/" },
+          { label: "Pocket Fossils", href: "/games/pocket-fossil/" },
+          { label: "Gate Heroes", href: "/games/tower-heroes/" },
+          { label: "2048", href: "/games/game2048/" },
+          { label: "Sudoku", href: "/games/sudoku/" },
+        ],
+      },
+      {
+        badge: "Timeless Classics",
+        title: "Retro arcade & board favorites",
+        description:
+          "Zero-tutorial legends for flights, commutes, and 1-minute breaks — 100% offline and ad-free.",
         games: [
           { label: "Tetris", href: "/games/tetris/" },
           { label: "Brick Breaker", href: "/games/brick_breaker/" },
-          { label: "Snake", href: "/games/snake/" },
           { label: "Space Invaders", href: "/games/space_invaders/" },
-        ],
-      },
-      {
-        badge: "Board & Casual",
-        title: "Quick 1-minute breaks",
-        description:
-          "Zero-tutorial favorites for commutes, queues, and waiting rooms with 100% offline play.",
-        games: [
+          { label: "Chess", href: "/games/chess/" },
           { label: "Gomoku", href: "/games/wuziqi/" },
-          { label: "Minesweeper", href: "/games/minesweeper/" },
-          { label: "Reversi", href: "/games/reversi/" },
-          { label: "Bubble Shooter", href: "/games/bubble_shooter/" },
         ],
       },
     ],
-    downloadLabel: "Get 35+ Watch Games Free",
+    downloadLabel: "Get 60+ Watch Games Free",
     links: [
+      { label: "Browse All 61 Playable Games", href: "/games/" },
       { label: "Best Apple Watch Games Guide", href: "/apple-watch-games/" },
       {
         label: "Offline Watch Games (No Phone/Wi-Fi)",
         href: "/offline-apple-watch-games/",
       },
       { label: "watchOS Game Design Guide", href: "/watchos-games/" },
-      { label: "Browse All 39 Playable Games", href: "/games/" },
     ],
   },
 };
@@ -591,67 +639,75 @@ export const jaCopy: LandingCopy = {
   ...baseEnCopy,
   lang: "ja",
   title:
-    "Apple Watch（アップルウォッチ）ゲームおすすめ無料アプリ｜35種以上のミニゲーム集",
+    "Apple Watch（アップルウォッチ）ゲームおすすめ無料アプリ｜60種以上のミニゲーム集 (v1.7.2)",
   description:
-    "Apple Watch（アップルウォッチ）でできる無料・オフライン対応のおすすめミニゲーム集「GameHub」。テトリス・2048・五目並べ・数独・スネークなど人気の暇つぶしゲーム35種以上を手首ですぐプレイ。広告なし・ランキング対応。",
+    "Apple Watch（アップルウォッチ）で遊べる無料・オフライン対応ミニゲーム集「GameHub 1.7.2」。ポケット釣り・はらぺこホール・ねこ重ねパズル・2048・テトリス・数独など60種以上を収録！文字盤ウィジェット1タップ起動・広告なし・ランキング対応。",
   url: "/ja/",
   nav: [
-    { title: "人気ゲーム", url: "#featured-games" },
-    { title: "プレイ画面", url: "#gallery" },
+    { title: "収録60+ゲーム", url: "#featured-games" },
+    { title: "1.7.2新機能", url: "#gallery" },
     { title: "よくある質問", url: "#faq" },
   ],
   languages: localeLanguages("ja"),
-  eyebrow: "Apple Watch（アップルウォッチ）向け無料・オフラインミニゲーム集",
-  heroTitle: "Apple Watchでできる定番ミニゲーム35種以上を、手首ですぐ。",
+  eyebrow: "Apple Watch向け60種以上のミニゲーム集 · 文字盤ウィジェット対応",
+  heroTitle: "Apple Watchで遊べるミニゲーム60種以上を、文字盤から1秒起動。",
   heroLead:
-    "通勤電車や待ち時間のちょっとした暇つぶしに、スマホを取り出さず手首で即プレイ。10本以上が完全無料・広告なし・オフライン対応で、対応ゲーム一覧やランキングはiPhoneとも同期します。",
+    "v1.7.2大型アップデート：文字盤＆スマートスタックのウィジェットから1タップで即プレイ！Digital Crown操作、完全オフライン、広告なし、さらに日次・週次・総合のGame Center世界ランキングに対応。",
   ctaPrimary: "App Storeで無料ダウンロード",
-  ctaSecondary: "収録ゲームと画面を見る",
+  ctaSecondary: "1.7.2の画面を見る",
+  heroSupport: [
+    "文字盤＆ホームウィジェット起動",
+    "60種以上のオフラインゲーム",
+    "日次・週次・総合ランキング",
+  ],
   featuredCatalog: {
-    eyebrow: "人気ランキング・対応ジャンル",
-    title: "Apple Watchで人気の定番ゲームランキング・対応一覧",
-    lead: "「アップルウォッチでできるゲームは何がある？」という方に人気の定番タイトルを1つのアプリ（GameHub）に収録。Digital Crownとタップ操作で快適に遊べます。",
+    eyebrow: "v1.7.2 最新ラインナップ（全61種）",
+    title: "Apple Watchで人気の新作＆定番ゲーム一覧",
+    lead: "単体ゲームを何個もインストールする必要はありません。GameHub 1.7.2なら、話題の釣り・ブラックホール・3マッチ・タワーディフェンスから定番脳トレまで61種類を1本で楽しめます。",
     categories: [
       {
-        badge: "人気No.1 ジャンル",
-        title: "パズル・脳トレ定番",
+        badge: "1.7.2 注目新作",
+        title: "釣り・ブラックホール・レース・対戦スネーク",
         description:
-          "小さな画面でも見やすく、1〜2分のスキマ時間や通勤中の暇つぶしに最適。",
+          "Digital Crown回転と直感スワイプで気持ちよく遊べ、世界ランキングでスコアを競える人気作。",
         games: [
-          { label: "2048", href: "/ja/games/game2048/" },
-          { label: "数独（ナンプレ）", href: "/ja/games/sudoku/" },
-          { label: "倉庫番", href: "/ja/games/sokoban/" },
-          { label: "15パズル", href: "/ja/games/hua_rong_dao/" },
+          { label: "ポケット釣り", href: "/ja/games/pocket-fishing/" },
+          { label: "はらぺこホール", href: "/ja/games/hungry-hole/" },
+          { label: "スピードロード", href: "/ja/games/speed-road/" },
+          { label: "スネークアリーナ", href: "/ja/games/snake2/" },
+          { label: "コロコロボール", href: "/ja/games/rolling-ball/" },
         ],
       },
       {
-        badge: "Digital Crown対応",
-        title: "定番アーケード・アクション",
+        badge: "パズル・脳トレ・戦略",
+        title: "重ね3マッチ・化石発掘・タワーディフェンス",
         description:
-          "クラウン回転と触覚フィードバックで直感的に遊べる名作アーケード集。",
+          "通勤中やスキマ時間の暇つぶし・脳トレにぴったり。途中中断もスムーズで毎日遊べます。",
+        games: [
+          { label: "ねこ重ねパズル", href: "/ja/games/cat-stack/" },
+          { label: "ポケット化石発掘", href: "/ja/games/pocket-fossil/" },
+          { label: "城門ヒーローズ", href: "/ja/games/tower-heroes/" },
+          { label: "2048", href: "/ja/games/game2048/" },
+          { label: "数独（ナンプレ）", href: "/ja/games/sudoku/" },
+        ],
+      },
+      {
+        badge: "定番アーケード＆ボード",
+        title: "オフライン・無料枠も充実の名作集",
+        description:
+          "機内や地下鉄など圏外でも通信なしでサッと1局遊べる、世代を超えた定番タイトル。",
         games: [
           { label: "テトリス", href: "/ja/games/tetris/" },
           { label: "ブロック崩し", href: "/ja/games/brick_breaker/" },
-          { label: "スネーク", href: "/ja/games/snake/" },
-          { label: "スペースインベーダー", href: "/ja/games/space_invaders/" },
-        ],
-      },
-      {
-        badge: "オフライン・無料枠充実",
-        title: "ボード＆短時間の暇つぶし",
-        description:
-          "機内や地下鉄など圏外でも通信なしでサッと1局遊べて、途中でいつでも中断可能。",
-        games: [
+          { label: "倉庫番", href: "/ja/games/sokoban/" },
           { label: "五目並べ", href: "/ja/games/wuziqi/" },
-          { label: "リバーシ（オセロ）", href: "/ja/games/reversi/" },
-          { label: "マインスイーパー", href: "/ja/games/minesweeper/" },
-          { label: "バブルシューター", href: "/ja/games/bubble_shooter/" },
+          { label: "チェス", href: "/ja/games/chess/" },
         ],
       },
     ],
-    downloadLabel: "App Storeで無料入手（GameHub）",
+    downloadLabel: "App Storeで無料入手（GameHub 1.7.2）",
     links: [
-      { label: "対応ゲーム一覧（全39種）を見る", href: "/ja/games/" },
+      { label: "対応ゲーム一覧（全61種）を見る", href: "/ja/games/" },
       {
         label: "Apple Watchおすすめゲームガイド",
         href: "/ja/apple-watch-games/",
@@ -664,371 +720,326 @@ export const jaCopy: LandingCopy = {
   },
   proofItems: [
     {
-      title: "完全オフライン対応",
+      title: "文字盤・ホームウィジェットで即起動",
       description:
-        "通信やWi-Fiがなくても手首ですぐ遊べるため、通勤電車・飛行機・待ち時間の暇つぶしに最適です。",
+        "お気に入りのミニゲームをApple Watchの文字盤（コンプリケーション）やスマートスタックに配置し、1タップで即ゲーム開始。",
     },
     {
-      title: "広告なしで快適",
+      title: "日次・週次・総合ランキング",
       description:
-        "短いプレイの途中で動画広告やバナーに邪魔されず、ストレスなく集中できます。",
+        "Game Center対応の世界ランキング（デイリー／ウィークリー／オールタイム）で全国のプレイヤーとハイスコア競争。",
     },
     {
-      title: "継続アップデートで新作追加",
+      title: "完全オフライン＆広告ゼロ",
       description:
-        "新しいミニゲームが順次追加されるため、長く入れておける定番アプリとして楽しめます。",
+        "通信やWi-Fiなしでも手首だけで即プレイ。動画広告やバナーに邪魔されず1分の休憩を快適に楽しめます。",
     },
     {
-      title: "Apple Watch専用に最適化",
+      title: "Digital Crownと触覚に最適化",
       description:
-        "Digital Crown操作、触覚フィードバック、省電力ダーク画面、Game Centerランキングに対応。",
+        "クラウンでのハンドル操作・釣り竿キャスト・化石ブラシ・盤面ズームなど約30作品がDigital Crownに対応。",
     },
     {
-      title: "35種以上収録・10本以上無料",
+      title: "60種以上収録・10本以上ずっと無料",
       description:
-        "ダウンロード無料で10本以上を制限なく無料プレイ可能。残りのゲームも各5回まで無料で試せます。",
+        "ダウンロード無料で10本以上を無制限プレイ可能。新作を含む全61タイトルも各5回まで無料でお試しできます。",
     },
   ],
-  galleryTitle: "実際のプレイ画面で見るApple Watchミニゲーム集",
+  galleryTitle: "GameHub 1.7.2 プレイ画面：文字盤ウィジェット＆60種以上の新作・定番",
   galleryLead:
-    "まずApple Watchでの見やすい画面と操作感を確認し、そのあとiPhone側の対応ゲーム一覧・ランキング画面もチェックできます。",
+    "文字盤からのワンタップ起動、60種以上のゲームラインナップ、オフライン動作、世界ランキング画面をまとめてチェックできます。",
   faqTitle: "よくある質問",
-  faqLead: "ダウンロード前に気になる無料範囲・対応ゲーム・オフライン動作をまとめました。",
+  faqLead: "収録ゲーム数（61種）、1.7.2の文字盤ウィジェット、オフライン動作、無料範囲についてまとめました。",
   faqs: [
     {
       question:
-        "Apple Watch（アップルウォッチ）に入れられるおすすめの無料ゲームはありますか？",
+        "Apple Watch（アップルウォッチ）で遊べるゲームは現在何種類ありますか？",
       answer:
-        "はい。「GameHub（Games for Watch）」をApp Storeから無料ダウンロードすると、2048・テトリス・五目並べ・数独・マインスイーパー・スネークなど10本以上の定番ミニゲームを広告なしで無料プレイできます。さらに全39種の収録タイトルもそれぞれ5回まで無料でお試し可能です。",
+        "最新のバージョン1.7.2で全61種類（60種以上）のミニゲームに対応しました。2048・テトリス・数独・五目並べ・チェス・囲碁などの定番に加え、ポケット釣り・はらぺこホール・スピードロード・ねこ重ねパズル・ポケット化石発掘・城門ヒーローズなど多彩なジャンルを1つのアプリで遊べます。",
     },
     {
-      question: "オフライン（通信なし・圏外）でも暇つぶしに遊べますか？",
+      question: "最新バージョン1.7.2の新機能は何ですか？",
       answer:
-        "はい、すべてのミニゲームがオフラインプレイに対応しています。地下鉄での通勤中や飛行機内、ちょっとした待ち時間でもスマホを取り出さずに手首だけで遊べます。",
+        "①Apple Watchの文字盤・スマートスタックおよびiPhoneホーム画面から好きなゲームを1タップで直接開ける「ウィジェット起動」、②日次・週次・総合の「Game Centerランキング」、③タワーディフェンスや化石発掘・重ね3マッチなど60種超へのラインナップ拡充です。",
     },
     {
-      question: "このアプリは本当にApple Watchメインで設計されていますか？",
+      question: "オフライン（通信なし・圏外・機内モード）でも遊べますか？",
       answer:
-        "はい。スマホ画面を無理に縮小したものではなく、Apple Watchの小さな画面・Digital Crown回転・ワンタップ操作を主役に設計されています。iPhone側はゲーム一覧の閲覧やランキング確認を補完する役割です。",
+        "はい、全61タイトルがApple Watch単体での完全オフラインプレイに対応しています。地下鉄での通勤中や飛行機内でもスマホを取り出さずに遊べます。",
     },
     {
-      question: "現在どんなゲームに対応していますか？（対応ゲーム一覧）",
+      question: "課金しなくても無料で遊べますか？広告は出ますか？",
       answer:
-        "現在39種類のミニゲームに対応しています：2048、テトリス、数独（ナンプレ）、五目並べ、リバーシ（オセロ）、倉庫番、マインスイーパー、ブロック崩し、スネーク、スペースインベーダー、バブルシューター、ゴールドマイナー、クラシックポン、15パズル、三目並べ、モグラたたき、神経衰弱、ボールソート、ムーンランダー、アステロイド、フロッガー、ナイフヒット、シティレーサー、フルーツカット、3マッチパズルなど幅広いジャンルを1本で遊べます。",
+        "ダウンロードは無料で、広告は一切表示されません。10本以上の定番ゲームは課金なしでずっと遊べ、その他の全ゲームも5回ずつ無料で試遊できます（全開放は買い切りまたは年額プランを選択可能）。",
     },
     {
-      question: "iPhoneアプリは主に何に使いますか？",
+      question: "なぜApp Storeでは「GameHub」という名前なのですか？",
       answer:
-        "iPhone側では全収録ゲームの一覧検索、お気に入り管理、Game Centerランキングの確認が見やすく行えます。また、Apple Watchと同じゲームをiPhoneの大画面でも遊べてスコアも同期されます。",
-    },
-    {
-      question: "最新バージョン（1.7.1）では何が新しくなりましたか？",
-      answer:
-        "最新のバージョン1.7.1では「ポケット化石発掘」「コロコロボール」「ねこ重ねパズル」の新作3タイトルが追加され、「ポケット釣り」にも新魚種が追加されるなど継続的にアップデートされています。",
-    },
-    {
-      question: "課金しないと遊べませんか？",
-      answer:
-        "アプリのダウンロードは無料で、10本以上の定番ゲームは課金なしでずっと遊べます。全タイトルを無制限に解放したい場合のみ、買い切り（1回払い）または年額プランから選べます。",
-    },
-    {
-      question: "なぜApp Storeでは「GameHub」という名前で表示されるのですか？",
-      answer:
-        "「Games for Watch」は公式サイトのブランド名で、App Store上のアプリ名は「GameHub: Watch Games」（App ID: 6752821820）として配信されています。",
+        "「Games for Watch」は公式サイトのブランド名で、App Store上では「GameHub: Watch Games」（App ID: 6752821820）として配信されています。",
     },
   ],
   closingTitle:
-    "Apple Watchで本当に遊べる定番ゲームアプリを探しているなら、まずは無料で体験",
+    "60種以上の広告なしミニゲームを、あなたのApple Watchの文字盤へ",
   closingLead:
-    "35種以上の定番パズル・アーケード・ボードゲームを、手首でいつでもオフライン＆広告なしで。App Storeから無料でダウンロードしてすぐ始められます。",
+    "App StoreからGameHub 1.7.2を無料ダウンロードして、スキマ時間を手首のゲームセンターに変えましょう。",
   closingSupport: [
-    "オフライン対応",
-    "広告なし",
-    "10本以上無料",
-    "35種以上のゲーム",
+    "完全オフライン",
+    "広告ゼロ",
+    "文字盤ウィジェット対応",
+    "60種以上のゲーム",
   ],
   footer:
-    "© 2026 Games for Watch. Apple Watch、watchOS、iPhone、App Store は Apple Inc. の商標です。",
+    "© 2027 Games for Watch. Apple Watch、watchOS、iPhone、App Store は Apple Inc. の商標です。",
 };
 
 export const koCopy: LandingCopy = {
   ...baseEnCopy,
   lang: "ko",
-  title: "Apple Watch 게임 앱 | watchOS 미니게임 모음 - Games for Watch",
+  title:
+    "Apple Watch 게임 추천 (GameHub 1.7.2) | 60+ 오프라인 워치 미니게임 & 위젯",
   description:
-    "Apple Watch 게임을 찾는 사람을 위한 watchOS 미니게임 앱입니다. 2048, 테트리스, 오목, 버블 슈터, 골드 마이너 등을 Apple Watch와 iPhone에서 즐길 수 있고 오프라인 플레이도 지원합니다.",
+    "Apple Watch에서 즐기는 60개 이상의 오프라인 무광고 미니게임 모음 GameHub 1.7.2! 포켓 낚시, 먹보 블랙홀, 스피드 로드, 고양이 타일 쌓기, 2048, 테트리스, 스도쿠 및 워치 페이스 위젯 원탭 실행·글로벌 랭킹 지원.",
   url: "/ko/",
   nav: [
-    { title: "화면", url: "#gallery" },
+    { title: "1.7.2 화면", url: "#gallery" },
     { title: "FAQ", url: "#faq" },
   ],
   languages: localeLanguages("ko"),
-  eyebrow: "Apple Watch 우선 미니게임 컬렉션",
-  heroTitle: "Apple Watch를 메인으로 만든 미니게임 모음",
+  eyebrow: "60+ Apple Watch 미니게임 · 위젯 원탭 실행 · 글로벌 랭킹",
+  heroTitle: "60개 이상의 Apple Watch 미니게임을 워치 위젯으로 1초 만에",
   heroLead:
-    "손목에서 바로 한 판 시작하고, 더 많은 게임과 목록은 iPhone에서 편하게 둘러볼 수 있습니다.",
-  ctaPrimary: "App Store에서 다운로드",
-  ctaSecondary: "실제 화면 보기",
+    "1.7.2 업데이트로 워치 페이스 및 홈 화면 위젯 원탭 실행, 디지털 크라운 정밀 조작, 100% 오프라인 무광고 플레이, 일간·주간·전체 Game Center 랭킹을 모두 지원합니다.",
+  ctaPrimary: "App Store에서 무료 다운로드",
+  ctaSecondary: "1.7.2 화면 보기",
   proofItems: [
     {
-      title: "오프라인 플레이",
+      title: "워치 & 홈 위젯 원탭 실행",
       description:
-        "네트워크 없이도 바로 플레이할 수 있어 짧은 빈 시간에 잘 맞습니다.",
+        "자주 하는 미니게임을 워치 페이스나 스마트 스택 위젯에 등록해 메뉴 없이 즉시 시작할 수 있습니다.",
     },
     {
-      title: "광고 없음",
-      description: "짧은 플레이 흐름이 광고로 끊기지 않아 더 깔끔합니다.",
+      title: "일간·주간·전체 글로벌 랭킹",
+      description:
+        "먹보 블랙홀, 스피드 로드, 포켓 낚시, 스네이크 아레나 등에서 전 세계 플레이어와 Game Center 기록을 겨루세요.",
     },
     {
-      title: "매주 새 게임 추가",
+      title: "100% 오프라인 & 광고 없음",
       description:
-        "새로운 게임이 계속 추가되어 컬렉션이 금방 지루해지지 않습니다.",
+        "비행기나 지하철에서도 데이터와 광고 끊김 없이 손목 위에서 쾌적하게 플레이할 수 있습니다.",
     },
     {
-      title: "Apple Watch 맞춤 설계",
+      title: "디지털 크라운 맞춤 조작",
       description:
-        "디지털 크라운, 햅틱, 동기화, 랭킹까지 Apple Watch용으로 설계되었습니다.",
+        "조향, 낚싯대 캐스팅, 화석 브러시, 보드 줌까지 Apple Watch 크라운과 햅틱에 최적화되었습니다.",
     },
     {
-      title: "30개 이상의 미니게임",
+      title: "60개 이상의 미니게임 수록",
       description:
-        "스토어용 데모가 아니라 이미 충분히 많은 게임이 들어 있습니다.",
+        "10개 이상의 클래식 게임 평생 무료 플레이 및 전 타이틀 무료 체험을 지원합니다.",
     },
   ],
-  galleryTitle: "실제 화면을 보면 다운로드할 이유가 더 분명해집니다",
+  galleryTitle: "GameHub 1.7.2 실제 화면으로 보는 60+ 미니게임과 위젯",
   galleryLead:
-    "먼저 Apple Watch의 핵심 플레이를 보고, 그다음 iPhone이 목록과 랭킹을 어떻게 보완하는지 확인할 수 있습니다.",
+    "워치 위젯 원탭 실행부터 신작 게임, 오프라인 모드, 글로벌 리더보드까지 한눈에 확인하세요.",
   faqTitle: "자주 묻는 질문",
-  faqLead: "다운로드 전에 가장 궁금한 점을 먼저 정리해 둔 섹션입니다.",
+  faqLead: "다운로드 전 궁금한 60+ 수록 게임, 1.7.2 위젯, 오프라인 및 무료 정책 안내입니다.",
   faqs: [
     {
-      question: "이 앱은 정말 Apple Watch 중심인가요?",
+      question: "현재 몇 개의 Apple Watch 게임이 들어 있나요?",
       answer:
-        "네. 빠르게 한 판 즐기는 곳은 Apple Watch이고, iPhone은 목록 확인, 즐겨찾기, 랭킹 확인을 보완하는 역할입니다.",
+        "1.7.2 버전 기준 총 61개(60+)의 Apple Watch 미니게임이 수록되어 있습니다. 성문 히어로즈, 포켓 화석 발굴, 데굴데굴 볼, 고양이 타일 쌓기, 포켓 낚시, 먹보 블랙홀, 스피드 로드, 스네이크 아레나부터 2048, 테트리스, 스도쿠, 오목, 체스, 바둑까지 한 앱에 담겼습니다.",
     },
     {
-      question: "인터넷 없이도 플레이할 수 있나요?",
+      question: "1.7.2 버전의 핵심 새 기능은 무엇인가요?",
       answer:
-        "네. 오프라인 플레이를 지원해서 출퇴근길, 대기 시간, 짧은 공백 시간에 특히 잘 맞습니다.",
+        "워치 페이스와 iPhone 홈 화면에서 원하는 게임을 한 번에 여는 '위젯 원탭 실행'과 일간·주간·전체 'Game Center 리더보드', 그리고 60개 이상으로 확장된 신규 아케이드·퍼즐 라인업입니다.",
     },
     {
-      question: "iPhone 앱은 주로 무엇에 쓰나요?",
+      question: "인터넷이나 iPhone 없이도 워치만으로 플레이할 수 있나요?",
       answer:
-        "iPhone에서는 전체 게임 목록, 즐겨찾기, 랭킹을 더 편하게 볼 수 있습니다. Apple Watch 게임은 iPhone에서도 플레이 가능하며 진행 상황과 랭킹이 공유됩니다.",
+        "네. 모든 61개 게임이 Apple Watch 단독 100% 오프라인 플레이를 지원하여 비행기 모드나 지하철 출퇴근길에 최적입니다.",
     },
     {
-      question: "어떤 상황에서 하기 좋나요?",
+      question: "무료로 플레이할 수 있나요? 광고가 나오나요?",
       answer:
-        "출퇴근 중, 줄을 서 있을 때, 업무 사이 짧은 휴식 같은 몇 분짜리 빈 시간에 잘 맞습니다. 휴대폰을 꺼내지 않고 바로 시작하고, 한 판 후 바로 멈추기 쉽기 때문입니다.",
-    },
-    {
-      question: "지금 게임은 몇 개 정도 있나요?",
-      answer:
-        "Apple Watch에 잘 맞는 미니게임이 이미 30개 이상 들어 있고 계속 추가되고 있습니다.",
-    },
-    {
-      question: "1.3.1 업데이트에는 무엇이 추가되었나요?",
-      answer:
-        "최신 1.3.1 버전에서는 Asteroid가 추가되었고, 기존 여러 게임의 플레이 문제도 함께 다듬었습니다. 이런 업데이트 흐름은 컬렉션이 계속 관리되고 있다는 신호가 됩니다.",
-    },
-    {
-      question: "현재 어떤 게임을 지원하나요?",
-      answer:
-        "현재 월구 착륙, 메모리 카드 뒤집기, 소코반, 골드 마이너, 브릭 브레이커, 지뢰찾기, 토마토 합치기, 축구 스타, 볼 정렬, 나이프 챌린지, 레이싱, 버블 슈터, 비행기 전투, 점프 점프, 두디주, 비행기 어드벤처, 화이트 타일 피하기, 나무 쌓기, 과일 자르기, 연련간, 매치3, 목어, 클래식 퐁, 컬러 반응, 블록 피하기, 틱택토, 스도쿠, 오목, 테트리스, 2048, 숫자 퍼즐, 스네이크, 두더지 잡기를 지원합니다.",
-    },
-    {
-      question: "유료 결제가 필요한가요?",
-      answer:
-        "10개 이상 게임은 무료로 플레이할 수 있습니다. 나머지 게임도 5회까지 무료 체험이 가능하며, 영구 구매와 연간 구독 둘 다 제공합니다.",
+        "다운로드는 무료이며 광고가 전혀 없습니다. 10개 이상의 인기 게임은 무제한 무료이고 나머지 모든 게임도 5회씩 무료 체험 후 평생 소장 또는 연간 구독을 선택할 수 있습니다.",
     },
   ],
-  closingTitle:
-    "Apple Watch에 정말 잘 맞는 게임 앱을 찾는다면, 여기서 시작해 볼 만합니다",
+  closingTitle: "60개 이상의 무광고 오프라인 미니게임을 손목 위에 담아보세요",
   closingLead:
-    "Games for Watch는 먼저 Apple Watch에서 빠르게 즐기는 경험을 제공하고, iPhone이 목록과 랭킹을 보완합니다. 다운로드할 이유를 만들기 좋은 구성입니다.",
+    "지금 App Store에서 GameHub 1.7.2를 무료로 다운로드하고 워치 위젯으로 바로 한 판을 시작해 보세요.",
   closingSupport: [
-    "오프라인 플레이",
+    "100% 오프라인",
     "광고 없음",
-    "매주 새 게임",
-    "30개 이상의 게임",
+    "위젯 원탭 실행",
+    "60+ 미니게임",
   ],
   footer:
-    "© 2026 Games for Watch. Apple Watch, watchOS, iPhone 및 App Store는 Apple Inc.의 상표입니다.",
+    "© 2027 Games for Watch. Apple Watch, watchOS, iPhone 및 App Store는 Apple Inc.의 상표입니다.",
 };
 
 export const frCopy: LandingCopy = {
   ...baseEnCopy,
   lang: "fr",
-  title: "Jeux Apple Watch | mini-jeux watchOS - Games for Watch",
+  title:
+    "Jeux Apple Watch (GameHub 1.7.2) – 60+ Mini-Jeux Hors Ligne & Widgets",
   description:
-    "Une app de jeux Apple Watch pour watchOS avec support iPhone. Retrouvez 2048, Tetris, Gomoku, Bubble Shooter, Gold Miner et d’autres mini-jeux jouables sur Apple Watch, meme hors ligne.",
+    "Téléchargez 60+ mini-jeux Apple Watch dans une seule app watchOS sans pub (v1.7.2) : Pêche de poche, Trou gourmand, Route Rapide, 2048, Tetris, Sudoku. Widgets cadran 1-tap, Digital Crown, hors ligne et classements.",
   url: "/fr/",
   nav: [
-    { title: "Captures", url: "#gallery" },
+    { title: "Nouveautés 1.7.2", url: "#gallery" },
     { title: "FAQ", url: "#faq" },
   ],
   languages: localeLanguages("fr"),
-  eyebrow: "Collection de mini-jeux d’abord pour Apple Watch",
-  heroTitle: "Une collection de mini-jeux pensee pour Apple Watch",
+  eyebrow: "60+ mini-jeux Apple Watch · Widgets 1-Tap · Classements mondiaux",
+  heroTitle: "60+ mini-jeux pensés d’abord pour Apple Watch",
   heroLead:
-    "Lancez une partie directement au poignet. Quand vous voulez voir plus de jeux ou la liste complete, passez sur iPhone.",
-  ctaPrimary: "Telecharger sur l’App Store",
-  ctaSecondary: "Voir les ecrans",
+    "Lancez vos jeux favoris en un geste depuis les widgets du cadran ou de l’écran d’accueil, jouez 100 % hors ligne sans publicité avec la Digital Crown et grimpez dans les classements Game Center.",
+  ctaPrimary: "Télécharger gratuitement sur l’App Store",
+  ctaSecondary: "Voir les écrans 1.7.2",
   proofItems: [
     {
-      title: "Mode hors ligne",
+      title: "Widgets cadran & accueil · 1 geste",
       description:
-        "Vous pouvez jouer sans connexion, ce qui convient bien aux moments libres tres courts.",
+        "Épinglez n’importe lequel des 60+ jeux sur votre cadran Apple Watch, pile intelligente ou iPhone pour jouer instantanément.",
     },
     {
-      title: "Sans publicite",
+      title: "Classements Jour, Semaine & Global",
       description:
-        "Les sessions restent fluides et propres, sans interruption publicitaire.",
+        "Comparez vos scores mondiaux sur Game Center dans Trou gourmand, Route Rapide, Pêche de poche, Snake Arena et plus.",
     },
     {
-      title: "Nouveaux jeux chaque semaine",
-      description: "La collection continue d’evoluer au lieu de rester figee.",
+      title: "100 % hors ligne & sans pub",
+      description:
+        "Jouez dans l’avion ou le métro sans Wi-Fi ni iPhone à proximité, sans aucune coupure publicitaire.",
     },
     {
-      title: "Concu pour Apple Watch",
+      title: "Digital Crown & retours haptiques",
       description:
-        "Couronne, retours haptiques, synchro et classements renforcent l’usage montre.",
+        "Près de 30 titres exploitent la couronne rotative pour piloter, pêcher, viser ou zoomer avec précision.",
     },
     {
-      title: "30+ mini-jeux",
+      title: "60+ mini-jeux dans une seule app",
       description:
-        "Ce n’est pas une simple demo de boutique, mais deja une collection fournie.",
+        "Plus de 10 classiques gratuits à vie et 5 parties d’essai offertes sur chaque nouveauté.",
     },
   ],
-  galleryTitle:
-    "Les vraies captures rendent le telechargement plus facile a justifier",
+  galleryTitle: "Aperçu de GameHub 1.7.2 : 60+ jeux, widgets et classements",
   galleryLead:
-    "Commencez par l’experience principale sur Apple Watch, puis voyez comment l’iPhone complete la navigation et les classements.",
+    "Découvrez les nouvelles fonctionnalités 1.7.2 sur Apple Watch et iPhone : lancement par widget, nouveautés arcade et mode hors ligne.",
   faqTitle: "FAQ",
   faqLead:
-    "Les questions les plus importantes sont rassemblees ici avant le telechargement.",
+    "Les réponses clés sur les 60+ jeux inclus, les widgets 1.7.2, le mode hors ligne et l’accès gratuit.",
   faqs: [
     {
-      question: "Cette app est-elle vraiment pensee d’abord pour Apple Watch ?",
+      question: "Combien de mini-jeux Apple Watch sont inclus dans la version 1.7.2 ?",
       answer:
-        "Oui. L’Apple Watch sert au jeu rapide, tandis que l’iPhone complete surtout avec la navigation, les favoris et les classements.",
+        "La version 1.7.2 réunit 61 mini-jeux (60+) jouables directement sur Apple Watch : Héros de la Porte, Fossiles de poche, Boule qui roule, Pile de chats, Pêche de poche, Trou gourmand, Route Rapide, Snake Arena, Billard 8, 2048, Tetris, Sudoku, Échecs, Go et bien d’autres.",
     },
     {
-      question: "Peut-on jouer sans connexion ?",
+      question: "Quelles sont les nouveautés majeures de la mise à jour 1.7.2 ?",
       answer:
-        "Oui. Le mode hors ligne est l’une des raisons pour lesquelles l’app convient bien aux trajets, aux files d’attente et aux petits moments libres.",
+        "GameHub 1.7.2 ajoute les widgets de lancement direct sur cadran Apple Watch et écran d’accueil iPhone, les classements Game Center quotidiens/hebdomadaires/globaux et franchit le cap des 60+ mini-jeux.",
     },
     {
-      question: "A quoi sert principalement l’app iPhone ?",
+      question: "Peut-on jouer sans connexion internet ni iPhone ?",
       answer:
-        "L’iPhone permet de voir plus facilement la liste complete, les favoris et les classements. Les jeux jouables sur Apple Watch le sont aussi sur iPhone, avec progression et classements partages.",
+        "Oui. Les 61 mini-jeux fonctionnent 100 % hors ligne sur votre poignet, parfait pour le métro, l’avion et les salles d’attente.",
     },
     {
-      question: "Dans quels moments est-ce le plus adapte ?",
+      question: "L’application est-elle gratuite et sans publicité ?",
       answer:
-        "C’est ideal pour les trajets, les files d’attente et les petites pauses au travail. On lance une partie sans sortir le telephone, puis on s’arrete facilement apres quelques minutes.",
-    },
-    {
-      question: "Combien de mini-jeux sont inclus actuellement ?",
-      answer:
-        "L’app propose deja plus de 30 mini-jeux adaptes a Apple Watch, et la collection continue de s’agrandir.",
-    },
-    {
-      question: "Quoi de neuf dans la version 1.3.1 ?",
-      answer:
-        "La version 1.3.1 ajoute Asteroid et apporte aussi plusieurs corrections de gameplay sur d’autres titres. Ce rythme de mise a jour aide a montrer que la collection continue d’etre entretenue.",
-    },
-    {
-      question: "Quels jeux sont actuellement disponibles ?",
-      answer:
-        "La liste actuelle comprend Moon Landing, Memory Match, Sokoban, Gold Miner, Brick Breaker, Minesweeper, Merge Tomato, Soccer Star, Ball Sort, Knife Challenge, Racing Car, Bubble Shooter, Plane Battle, Jump Jump, Dou Dizhu, Plane Adventure, Don’t Tap the White Tile, Stack Wood, Fruit Cut, Lianliankan, Match-3, Wooden Fish, Classic Pong, Color Reaction, Dodge Blocks, Tic-Tac-Toe, Sudoku, Gomoku, Tetris, 2048, Number Puzzle, Snake et Whac-A-Mole.",
-    },
-    {
-      question: "Faut-il payer pour jouer ?",
-      answer:
-        "Plus de 10 jeux sont gratuits. Les autres peuvent etre essayes 5 fois gratuitement, avec au choix un achat unique ou un abonnement annuel.",
+        "Le téléchargement est gratuit et garanti zéro publicité. Plus de 10 jeux sont gratuits sans limite, et tous les autres offrent 5 essais gratuits avant un achat unique ou abonnement annuel optionnel.",
     },
   ],
   closingTitle:
-    "Si vous cherchez une app de jeux Apple Watch vraiment adaptee a la montre, commencez ici",
+    "Emportez plus de 60 mini-jeux hors ligne et sans pub à votre poignet",
   closingLead:
-    "Games for Watch offre d’abord une vraie experience de mini-jeux sur Apple Watch, puis l’iPhone complete avec plus de navigation et de contexte. C’est une base solide pour convaincre au telechargement.",
+    "Téléchargez GameHub 1.7.2 gratuitement sur l’App Store et lancez votre première partie en un geste depuis votre cadran.",
   closingSupport: [
-    "Hors ligne",
-    "Sans pub",
-    "Nouveaux jeux chaque semaine",
-    "30+ mini-jeux",
+    "100 % Hors ligne",
+    "Zéro pub",
+    "Widgets 1-Tap",
+    "60+ mini-jeux",
   ],
   footer:
-    "© 2026 Games for Watch. Apple Watch, watchOS, iPhone et App Store sont des marques d’Apple Inc.",
+    "© 2027 Games for Watch. Apple Watch, watchOS, iPhone et App Store sont des marques d’Apple Inc.",
 };
 
 export const deCopy: LandingCopy = {
   ...baseEnCopy,
   lang: "de",
   title:
-    "Spiele für die Apple Watch – 35+ Minispiele (Kostenlos & Offline) | GameHub",
+    "Spiele für die Apple Watch – 60+ Minispiele (Kostenlos, Offline & Widgets) | GameHub 1.7.2",
   description:
-    "Welche Spiele gibt es für die Apple Watch? Spiele 35+ Klassiker wie 2048, Tetris, Sudoku, Puzzle-, Denk- & Action-Spiele direkt am Handgelenk – kostenlos testen, ohne Werbung & komplett offline.",
+    "Welche Spiele gibt es für die Apple Watch? Spiele 60+ Klassiker & neue Hits wie Taschenangeln, Hungriges Loch, Katzenstapel, 2048, Tetris & Sudoku am Handgelenk – Zifferblatt-Widgets, Digital Crown, ohne Werbung & 100 % offline.",
   url: "/de/",
   nav: [
-    { title: "Spiele-Genres", url: "#featured-games" },
-    { title: "Screenshots", url: "#gallery" },
+    { title: "60+ Spiele", url: "#featured-games" },
+    { title: "Neu in 1.7.2", url: "#gallery" },
     { title: "FAQ", url: "#faq" },
   ],
   languages: localeLanguages("de"),
-  eyebrow: "35+ Minispiele für die Apple Watch – kostenlos & offline",
+  eyebrow: "60+ Minispiele für die Apple Watch · Zifferblatt-Widgets & Offline",
   heroTitle:
-    "35+ Spiele für die Apple Watch – direkt am Handgelenk, auch offline",
+    "60+ Spiele für die Apple Watch – per Widget sofort am Handgelenk",
   heroLead:
-    "Starte kurze Runden direkt auf deiner Uhr mit Digital-Crown-Steuerung, ohne Werbung und ohne Internet. Für die komplette Spieleliste und Bestenlisten wechselst du einfach aufs iPhone.",
+    "Neu in Version 1.7.2: Starte deine Lieblingsspiele mit einem Fingertipp direkt über Zifferblatt- und Home-Widgets, steuere präzise per Digital Crown, spiele 100 % offline ohne Werbung und klettere in den Game-Center-Bestenlisten.",
   ctaPrimary: "Kostenlos im App Store laden",
-  ctaSecondary: "Echte Watch-Screens ansehen",
+  ctaSecondary: "1.7.2 Watch-Screens ansehen",
+  heroSupport: [
+    "Zifferblatt- & Home-Widgets (1-Tap)",
+    "60+ Offline-Minispiele ohne Werbung",
+    "Tages-, Wochen- & Allzeit-Bestenlisten",
+  ],
   featuredCatalog: {
-    eyebrow: "Genres & Klassiker",
-    title: "Beliebte Puzzle-, Denk- und Action-Spiele für die Apple Watch",
-    lead: "Ob für die U-Bahn, Warteschlange oder kurze Pause: GameHub bündelt über 35 speziell für watchOS optimierte Minispiele in einer einzigen werbefreien App.",
+    eyebrow: "Version 1.7.2 · Alle 61 Titel",
+    title: "Beliebte Puzzle-, Denk- und Arcade-Spiele für die Apple Watch",
+    lead: "Statt dutzender Einzel-Apps bündelt GameHub 1.7.2 über 60 speziell für watchOS entwickelte Minispiele – inklusive Zifferblatt-Schnellstart und globalen Bestenlisten.",
     categories: [
       {
-        badge: "Puzzle-Spiele",
-        title: "Schnelle Puzzle-Klassiker",
+        badge: "Neu in 1.7.2",
+        title: "Arcade, Angeln, Rennen & Black Hole",
         description:
-          "Übersichtliche Spielfelder für 1–2 Minuten zwischendurch – jederzeit pausierbar.",
+          "Direkte Digital-Crown- und Wisch-Steuerung mit globalen Tages-, Wochen- und Gesamtwertungen.",
         games: [
+          { label: "Taschenangeln", href: "/de/games/pocket-fishing/" },
+          { label: "Hungriges Loch", href: "/de/games/hungry-hole/" },
+          { label: "Tempostraße", href: "/de/games/speed-road/" },
+          { label: "Snake Arena", href: "/de/games/snake2/" },
+          { label: "Kugelrollen", href: "/de/games/rolling-ball/" },
+        ],
+      },
+      {
+        badge: "Denkspiele & Puzzle",
+        title: "Katzenstapel, Fossilien, Logik & Tower Defense",
+        description:
+          "Perfekt für kurze Denkpausen auf dem Apple-Watch-Display – jederzeit unterbrechbar.",
+        games: [
+          { label: "Katzenstapel", href: "/de/games/cat-stack/" },
+          { label: "Taschenfossilien", href: "/de/games/pocket-fossil/" },
+          { label: "Torhelden", href: "/de/games/tower-heroes/" },
           { label: "2048", href: "/de/games/game2048/" },
-          { label: "Sokoban", href: "/de/games/sokoban/" },
-          { label: "Bubble Shooter", href: "/de/games/bubble_shooter/" },
-          { label: "15er-Schiebepuzzle", href: "/de/games/hua_rong_dao/" },
-        ],
-      },
-      {
-        badge: "Denkspiele & Strategie",
-        title: "Logik & Brettspiele am Handgelenk",
-        description:
-          "Klare Regeln ohne Zeitdruck – ideal für Denksport auf dem Apple-Watch-Display.",
-        games: [
           { label: "Sudoku", href: "/de/games/sudoku/" },
-          { label: "Gomoku", href: "/de/games/wuziqi/" },
-          { label: "Minesweeper", href: "/de/games/minesweeper/" },
-          { label: "Reversi", href: "/de/games/reversi/" },
         ],
       },
       {
-        badge: "Action & Arcade",
-        title: "Digital Crown & Reaktionsspiele",
+        badge: "Zeitlose Klassiker",
+        title: "Brettspiele & Retro-Arcade komplett offline",
         description:
-          "Präzise Steuerung über die Digital Crown oder schnelles Antippen mit haptischem Feedback.",
+          "Klare Regeln ohne Internetzwang – ideal für U-Bahn, Flugmodus und Wartezimmer.",
         games: [
           { label: "Tetris", href: "/de/games/tetris/" },
-          { label: "Brick Breaker", href: "/de/games/brick_breaker/" },
-          { label: "Snake", href: "/de/games/snake/" },
-          { label: "Space Invaders", href: "/de/games/space_invaders/" },
+          { label: "Ziegelbrecher", href: "/de/games/brick_breaker/" },
+          { label: "Schach", href: "/de/games/chess/" },
+          { label: "Gomoku", href: "/de/games/wuziqi/" },
+          { label: "Minesweeper", href: "/de/games/minesweeper/" },
         ],
       },
     ],
-    downloadLabel: "Kostenlos im App Store laden",
+    downloadLabel: "60+ Watch-Spiele kostenlos laden",
     links: [
-      { label: "Alle 39 Apple-Watch-Spiele ansehen", href: "/de/games/" },
+      { label: "Alle 61 Apple-Watch-Spiele ansehen", href: "/de/games/" },
       {
         label: "Guide: Beste Apple Watch Spiele",
         href: "/de/apple-watch-games/",
@@ -1041,448 +1052,458 @@ export const deCopy: LandingCopy = {
   },
   proofItems: [
     {
-      title: "100 % offline spielbar",
+      title: "Zifferblatt- & Home-Widgets · 1-Tap-Start",
       description:
-        "Ohne WLAN oder Mobilfunk sofort loslegen – ideal für Pendler, Flüge und kurze Wartezeiten.",
+        "Lege jedes der 60+ Spiele direkt als Komplikation aufs Apple-Watch-Zifferblatt, in den Smart-Stapel oder auf den iPhone-Homescreen.",
     },
     {
-      title: "Keine Werbung",
+      title: "Tages-, Wochen- & Allzeit-Bestenlisten",
       description:
-        "Kurze Sessions am Handgelenk bleiben sauber und werden nie durch Werbevideos unterbrochen.",
+        "Miss dich weltweit im Game Center in Hungriges Loch, Tempostraße, Taschenangeln, Snake Arena und vielen weiteren Titeln.",
     },
     {
-      title: "Regelmäßig neue Spiele",
+      title: "100 % offline & garantiert werbefrei",
       description:
-        "Laufende Updates mit neuen Titeln halten die Sammlung langfristig abwechslungsreich.",
+        "Ohne WLAN, ohne Mobilfunk und ohne Werbevideos sofort losspielen – ideal für Pendler und Flugreisen.",
     },
     {
-      title: "Für die Apple Watch gebaut",
+      title: "Präzise Digital-Crown-Steuerung",
       description:
-        "Digital Crown, Haptik, akkuschonendes dunkles Design, iPhone-Sync und Game-Center-Ranglisten.",
+        "Rund 30 Spiele nutzen die Digital Crown zum Lenken, Auswerfen, Bürsten, Zielen und Zoomen mit haptischem Feedback.",
     },
     {
-      title: "Über 35 Minispiele (10+ gratis)",
+      title: "Über 60 Minispiele (10+ dauerhaft gratis)",
       description:
-        "Mehr als 10 Klassiker sind dauerhaft kostenlos spielbar, alle weiteren lassen sich 5-mal gratis testen.",
+        "Mehr als 10 Klassiker sind für immer kostenlos spielbar, alle weiteren Spiele lassen sich 5-mal gratis testen.",
     },
   ],
-  galleryTitle: "Echte Watch-Screens machen die Download-Entscheidung leicht",
+  galleryTitle: "GameHub 1.7.2 im Überblick: Widgets, 60+ Spiele & Bestenlisten",
   galleryLead:
-    "Sieh dir zuerst das Kernerlebnis auf der Apple Watch an und danach, wie das iPhone Listen, Rankings und mehr Überblick ergänzt.",
+    "Entdecke die neuen 1.7.2 Highlights auf Apple Watch und iPhone – vom Widget-Schnellstart bis zu den globalen Ranglisten.",
   faqTitle: "Häufige Fragen (FAQ)",
   faqLead:
-    "Die wichtigsten Fragen zu kostenlosen Spielen, Genres und Offline-Modus vor dem Download.",
+    "Alle Antworten zu den 60+ enthaltenen Spielen, 1.7.2 Zifferblatt-Widgets, Offline-Modus und kostenlosem Zugang.",
   faqs: [
     {
       question:
-        "Welche Puzzle- und Denkspiele kann ich auf der Apple Watch spielen?",
+        "Welche Puzzle- und Denkspiele gibt es auf der Apple Watch in GameHub 1.7.2?",
       answer:
-        "In GameHub (Games for Watch) kannst du beliebte Puzzle- und Denkspiele wie 2048, Sudoku, Sokoban, Minesweeper, Gomoku (Fünf in einer Reihe), Reversi, Ball Sort, Memory und das 15er-Schiebepuzzle direkt auf der Apple Watch spielen.",
+        "In GameHub 1.7.2 spielst du über 60 Minispiele direkt am Handgelenk – darunter Denk- und Strategie-Hits wie Katzenstapel (tägliches Schicht-Match-3), Taschenfossilien, Torhelden (Tower Defense), 2048, Sudoku, Sokoban, Minesweeper, Schach, Go, Xiangqi, Gomoku, Reversi und Ein Strich.",
     },
     {
-      question: "Welche Action-Spiele funktionieren auf der Apple Watch?",
+      question: "Was ist neu in Version 1.7.2?",
       answer:
-        "Für schnelle Action am Handgelenk bietet die Sammlung Arcade- und Reaktionsklassiker mit Digital-Crown- und Tipp-Steuerung – darunter Tetris, Brick Breaker, Space Invaders, Asteroids, Snake, Classic Pong, Knife Hit und Whack-a-Mole.",
+        "Version 1.7.2 erweitert die Sammlung auf 61 spielbare Apple-Watch-Titel, bringt konfigurierbare Zifferblatt-, Smart-Stapel- und Home-Widgets zum Direktstart mit einem Tippen sowie Tages-, Wochen- und Allzeit-Bestenlisten im Game Center.",
     },
     {
-      question: "Muss ich bezahlen oder gibt es kostenlose Spiele?",
+      question: "Kann ich ohne Internetverbindung und ohne iPhone spielen?",
       answer:
-        "Der Download im App Store ist kostenlos und komplett werbefrei. Über 10 Spiele sind dauerhaft gratis spielbar; alle übrigen Titel lassen sich 5-mal kostenlos ausprobieren. Wer alles freischalten möchte, hat die Wahl zwischen Einmalkauf und Jahresabo.",
+        "Ja. Alle 61 Minispiele laufen zu 100 % offline direkt auf der Apple Watch – perfekt für Flugmodus, U-Bahn und kurze Pausen.",
     },
     {
-      question: "Kann ich auch ohne Internetverbindung und ohne iPhone spielen?",
+      question: "Ist die App kostenlos und wirklich ohne Werbung?",
       answer:
-        "Ja. Alle Minispiele laufen offline direkt auf der Apple Watch – perfekt für Flugmodus, U-Bahn, Wartezimmer und kurze Pausen zwischendurch.",
-    },
-    {
-      question: "Ist die App wirklich zuerst für die Apple Watch gedacht?",
-      answer:
-        "Ja. Schnelle Spielrunden finden direkt auf der Apple Watch statt, während die iPhone-App vor allem die gesamte Spieleliste, Favoriten und Game-Center-Ranglisten übersichtlich ergänzt.",
-    },
-    {
-      question: "Wie viele Minispiele sind aktuell in Version 1.7.1 enthalten?",
-      answer:
-        "Aktuell umfasst die Sammlung 39 spielbare Apple-Watch-Minispiele. Version 1.7.1 hat unter anderem Taschenfossilien, Kugelrollen und Katzenstapel ergänzt sowie bestehende Spiele weiter optimiert.",
+        "Der Download im App Store ist kostenlos und komplett werbefrei. Über 10 Spiele sind dauerhaft gratis, alle übrigen Titel bieten 5 kostenlose Testrunden (optional per Einmalkauf oder Jahresabo komplett freischaltbar).",
     },
     {
       question: "Warum heißt die App im App Store „GameHub“?",
       answer:
-        "Games for Watch ist unsere Website-Marke. Im deutschen App Store findest du dieselbe App unter dem Namen „GameHub: Watch Games“ (App-ID 6752821820).",
+        "Games for Watch ist unsere Website-Marke. Im App Store findest du die App unter „GameHub: Watch Games“ (App-ID 6752821820).",
     },
   ],
   closingTitle:
-    "Bereit für über 35 Spiele direkt auf deiner Apple Watch?",
+    "Bereit für über 60 werbefreie Offline-Spiele auf deiner Apple Watch?",
   closingLead:
-    "Lade GameHub kostenlos im App Store herunter: über 10 Minispiele sofort gratis spielen, komplett offline und garantiert ohne Werbung.",
+    "Lade GameHub 1.7.2 kostenlos im App Store herunter und starte dein Lieblingsspiel per Widget mit nur einem Fingertipp.",
   closingSupport: [
-    "Offline spielbar",
+    "100 % Offline",
     "Keine Werbung",
-    "10+ Spiele gratis",
-    "Über 35 Minispiele",
+    "Zifferblatt-Widgets",
+    "60+ Minispiele",
   ],
   footer:
-    "© 2026 Games for Watch. Apple Watch, watchOS, iPhone und App Store sind Marken der Apple Inc.",
+    "© 2027 Games for Watch. Apple Watch, watchOS, iPhone und App Store sind Marken der Apple Inc.",
 };
 
 export const esCopy: LandingCopy = {
   ...baseEnCopy,
   lang: "es",
-  title: "Juegos para Apple Watch | minijuegos watchOS - Games for Watch",
+  title:
+    "Juegos para Apple Watch Gratis y Sin Internet – 60+ Minijuegos (GameHub 1.7.2)",
   description:
-    "Una app de juegos para Apple Watch en watchOS con soporte para iPhone. Juega a 2048, Tetris, Gomoku, Bubble Shooter, Gold Miner y otros minijuegos para Apple Watch incluso sin conexion.",
+    "¿Buscas juegos Apple Watch? Descarga gratis GameHub 1.7.2 con 60+ juegos para Apple Watch gratis para probar y 100 % sin internet ni anuncios: Pesca de bolsillo, Agujero voraz, Ruta Veloz, 2048, Tetris, Sudoku y Ajedrez con widgets y Digital Crown.",
   url: "/es/",
   nav: [
-    { title: "Capturas", url: "#gallery" },
-    { title: "FAQ", url: "#faq" },
+    { title: "60+ Juegos", url: "#featured-games" },
+    { title: "Novedades 1.7.2", url: "#gallery" },
+    { title: "Preguntas", url: "#faq" },
   ],
   languages: localeLanguages("es"),
-  eyebrow: "Coleccion de minijuegos para Apple Watch",
-  heroTitle: "Una coleccion de minijuegos pensada para Apple Watch",
+  eyebrow: "60+ Juegos Apple Watch · Gratis para descargar · 100 % Sin Internet",
+  heroTitle:
+    "60+ juegos para Apple Watch gratis para probar y sin internet",
   heroLead:
-    "Empieza una partida rapida desde la muneca. Cuando quieras ver mas juegos o la lista completa, pasas al iPhone.",
-  ctaPrimary: "Descargar en App Store",
-  ctaSecondary: "Ver pantallas reales",
+    "Convierte tu reloj en una consola portátil sin anuncios con GameHub 1.7.2: abre cualquier juego en un toque desde los widgets de tu esfera, controla con la Digital Crown sin Wi-Fi ni iPhone y compite en los rankings mundiales de Game Center.",
+  ctaPrimary: "Descargar gratis en App Store",
+  ctaSecondary: "Ver los 60+ juegos",
+  heroSupport: [
+    "60+ juegos Apple Watch sin internet",
+    "Widgets en la esfera · Juega en 1 toque",
+    "10+ juegos gratis para siempre y sin anuncios",
+  ],
+  featuredCatalog: {
+    eyebrow: "Catálogo 1.7.2 · 61 Juegos para Apple Watch",
+    title: "Los mejores juegos para Apple Watch gratis y sin conexión en una sola app",
+    lead: "En lugar de llenar tu reloj con apps sueltas llenas de publicidad, GameHub 1.7.2 reúne 61 minijuegos optimizados para watchOS con controles Digital Crown, modo avión 100 % offline y widgets directos.",
+    categories: [
+      {
+        badge: "Éxitos 1.7.2 · Arcade",
+        title: "Pesca, agujero negro, carreras y Snake",
+        description:
+          "Partidas rápidas con Digital Crown y tablas de clasificación diarias, semanales y globales en Game Center.",
+        games: [
+          { label: "Pesca de bolsillo", href: "/es/games/pocket-fishing/" },
+          { label: "Agujero voraz", href: "/es/games/hungry-hole/" },
+          { label: "Ruta Veloz", href: "/es/games/speed-road/" },
+          { label: "Snake Arena", href: "/es/games/snake2/" },
+          { label: "Bola Rodante", href: "/es/games/rolling-ball/" },
+        ],
+      },
+      {
+        badge: "Puzles e Ingenio",
+        title: "Retos diarios, fósiles y defensa de torres",
+        description:
+          "Juegos mentales y de colección pensados para la pantalla del Apple Watch que puedes pausar en cualquier momento.",
+        games: [
+          { label: "Pila de gatos", href: "/es/games/cat-stack/" },
+          { label: "Fósiles de bolsillo", href: "/es/games/pocket-fossil/" },
+          { label: "Héroes del Portón", href: "/es/games/tower-heroes/" },
+          { label: "2048", href: "/es/games/game2048/" },
+          { label: "Sudoku", href: "/es/games/sudoku/" },
+        ],
+      },
+      {
+        badge: "Clásicos Sin Internet",
+        title: "Arcade retro y mesa gratis para empezar",
+        description:
+          "Ideales para vuelos, metro, clases o salas de espera sin gastar datos ni depender del iPhone.",
+        games: [
+          { label: "Tetris", href: "/es/games/tetris/" },
+          { label: "Rompe Ladrillos", href: "/es/games/brick_breaker/" },
+          { label: "Ajedrez", href: "/es/games/chess/" },
+          { label: "Gomoku", href: "/es/games/wuziqi/" },
+          { label: "Buscaminas", href: "/es/games/minesweeper/" },
+        ],
+      },
+    ],
+    downloadLabel: "Descargar 60+ Juegos Apple Watch Gratis",
+    links: [
+      {
+        label: "Ver los 61 juegos para Apple Watch sin internet",
+        href: "/es/games/",
+      },
+    ],
+  },
   proofItems: [
     {
-      title: "Jugar sin conexion",
+      title: "100 % sin internet (Offline)",
       description:
-        "Puedes empezar una partida incluso sin red, ideal para ratos cortos.",
+        "Juega en el metro, en modo avión o donde no tengas cobertura sin necesidad de Wi-Fi ni llevar el iPhone encima.",
     },
     {
-      title: "Sin anuncios",
+      title: "Widgets en esfera e inicio · 1 toque",
       description:
-        "Las sesiones cortas se mantienen limpias y sin interrupciones.",
+        "Añade tus minijuegos favoritos a la esfera del Apple Watch, Grupo Inteligente o pantalla del iPhone para abrirlos al instante.",
     },
     {
-      title: "Nuevos juegos cada semana",
+      title: "Rankings mundiales Game Center",
       description:
-        "La coleccion sigue creciendo en lugar de quedarse estancada.",
+        "Supera récords en clasificaciones diarias, semanales e históricas en Agujero voraz, Ruta Veloz, Pesca de bolsillo y más.",
     },
     {
-      title: "Hecho para Apple Watch",
+      title: "Cero anuncios y descarga gratis",
       description:
-        "Corona digital, vibracion, sincronizacion y rankings refuerzan el uso en reloj.",
+        "Más de 10 juegos completos gratis para siempre y 5 partidas gratis en los 61 títulos, sin vídeos publicitarios.",
     },
     {
-      title: "30+ minijuegos",
+      title: "Control nativo con Digital Crown",
       description:
-        "No es una demo de tienda, sino una coleccion ya bastante amplia.",
+        "Gira la corona digital con respuesta háptica para conducir, lanzar la caña, apuntar en billar o hacer zoom en tableros.",
     },
   ],
-  galleryTitle: "Las pantallas reales hacen mas facil justificar la descarga",
+  galleryTitle:
+    "Pantallas reales de GameHub 1.7.2: 60+ juegos Apple Watch, widgets y rankings",
   galleryLead:
-    "Primero mira la experiencia principal en Apple Watch y luego como el iPhone completa listas, rankings y navegacion.",
-  faqTitle: "Preguntas frecuentes",
-  faqLead: "Aqui reunimos las dudas mas importantes antes de descargar.",
+    "Comprueba cómo lucen los 60+ minijuegos en la pantalla del Apple Watch, los nuevos widgets de acceso rápido y las tablas de clasificación en iPhone.",
+  faqTitle: "Preguntas frecuentes sobre juegos para Apple Watch",
+  faqLead:
+    "Resolvemos las dudas más buscadas sobre juegos Apple Watch gratis, modo sin internet y novedades de la versión 1.7.2.",
   faqs: [
     {
-      question: "Esta app esta pensada de verdad para Apple Watch?",
+      question:
+        "¿Qué juegos para Apple Watch gratis y sin internet incluye GameHub 1.7.2?",
       answer:
-        "Si. Apple Watch es el lugar para jugar rapido, mientras que el iPhone complementa con lista completa, favoritos y rankings.",
+        "GameHub 1.7.2 incluye 61 minijuegos que funcionan 100 % sin conexión en tu muñeca: éxitos como Pesca de bolsillo (200+ peces), Agujero voraz, Ruta Veloz, Pila de gatos, Fósiles de bolsillo, Héroes del Portón, Bola Rodante, Snake Arena y Billar Bola 8, junto con clásicos como 2048, Tetris, Sudoku, Ajedrez, Buscaminas, Serpiente y Rompe Ladrillos.",
     },
     {
-      question: "Puedo jugar sin conexion a internet?",
+      question: "¿Se puede jugar en el Apple Watch sin llevar el iPhone ni tener Wi-Fi?",
       answer:
-        "Si. El juego sin conexion es una de las razones por las que encaja tan bien en trayectos, colas y pequenos momentos libres.",
+        "Sí. Todos los 61 juegos se ejecutan de forma nativa y sin internet directamente en watchOS. Es perfecto para viajar en avión, metro o desconectar unos minutos sin sacar el móvil.",
     },
     {
-      question: "Para que sirve principalmente la app de iPhone?",
+      question: "¿Qué novedades trae la actualización 1.7.2?",
       answer:
-        "En iPhone es mas comodo ver la lista completa, favoritos y rankings. Los juegos del Apple Watch tambien se pueden jugar en iPhone con progreso y rankings compartidos.",
+        "La versión 1.7.2 supera los 60+ juegos para Apple Watch, estrena widgets configurables para abrir cualquier juego con un solo toque desde la esfera del reloj o la pantalla del iPhone, e incorpora rankings diarios, semanales e históricos en Game Center.",
     },
     {
-      question: "En que momentos encaja mejor?",
+      question: "¿Es gratis de verdad y tiene anuncios?",
       answer:
-        "Funciona especialmente bien en el trayecto diario, haciendo cola o en pausas cortas del trabajo. Puedes empezar al instante sin sacar el telefono y parar con facilidad tras una partida breve.",
-    },
-    {
-      question: "Cuantos minijuegos incluye ahora mismo?",
-      answer:
-        "La app ya incluye mas de 30 minijuegos aptos para Apple Watch y sigue sumando nuevos con el tiempo.",
-    },
-    {
-      question: "Que trae nuevo la version 1.3.1?",
-      answer:
-        "La version 1.3.1 anade Asteroid y tambien ajusta varios juegos ya incluidos. Esa continuidad ayuda a transmitir que la coleccion sigue activa y mantenida.",
-    },
-    {
-      question: "Que juegos estan disponibles actualmente?",
-      answer:
-        "La lista actual incluye Moon Landing, Memory Match, Sokoban, Gold Miner, Brick Breaker, Minesweeper, Merge Tomato, Soccer Star, Ball Sort, Knife Challenge, Racing Car, Bubble Shooter, Plane Battle, Jump Jump, Dou Dizhu, Plane Adventure, Don’t Tap the White Tile, Stack Wood, Fruit Cut, Lianliankan, Match-3, Wooden Fish, Classic Pong, Color Reaction, Dodge Blocks, Tic-Tac-Toe, Sudoku, Gomoku, Tetris, 2048, Number Puzzle, Snake y Whac-A-Mole.",
-    },
-    {
-      question: "Hay que pagar para jugar?",
-      answer:
-        "Mas de 10 juegos son gratuitos. El resto se puede probar 5 veces gratis y luego elegir entre compra unica o suscripcion anual.",
+        "La descarga en el App Store es totalmente gratuita y no contiene ningún anuncio. Más de 10 juegos clásicos son gratis sin límite para siempre, y el resto de los 61 juegos ofrece 5 partidas gratuitas antes de decidir si quieres el pase anual o pago único.",
     },
   ],
   closingTitle:
-    "Si buscas una app de juegos para Apple Watch que realmente encaje con el reloj, empieza aqui",
+    "Descarga gratis la colección de 60+ juegos para Apple Watch sin internet",
   closingLead:
-    "Games for Watch ofrece primero una experiencia real de minijuegos en Apple Watch y despues el iPhone amplia listas, rankings y navegacion. Es una base muy solida para convertir la descarga.",
+    "Instala GameHub 1.7.2 desde el App Store, coloca tu widget favorito en la esfera del reloj y empieza una partida en un segundo sin anuncios.",
   closingSupport: [
-    "Sin conexion",
-    "Sin anuncios",
-    "Nuevos juegos cada semana",
-    "30+ minijuegos",
+    "100 % Sin internet",
+    "Cero anuncios",
+    "Widgets 1 toque",
+    "60+ juegos Apple Watch",
   ],
   footer:
-    "© 2026 Games for Watch. Apple Watch, watchOS, iPhone y App Store son marcas de Apple Inc.",
+    "© 2027 Games for Watch. Apple Watch, watchOS, iPhone y App Store son marcas de Apple Inc.",
 };
 
 export const ptCopy: LandingCopy = {
   ...baseEnCopy,
   lang: "pt",
-  title: "Jogos para Apple Watch | minijogos watchOS - Games for Watch",
+  title:
+    "Jogos para Apple Watch Offline e Grátis – 60+ Minijogos (GameHub 1.7.2)",
   description:
-    "Um app de jogos para Apple Watch no watchOS com suporte para iPhone. Jogue 2048, Tetris, Gomoku, Bubble Shooter, Gold Miner e outros minijogos para Apple Watch, ate offline.",
+    "Baixe grátis o GameHub 1.7.2 com 60+ jogos para Apple Watch offline e sem anúncios: Pesca de Bolso, Buraco Voraz, Estrada Veloz, 2048, Tetris, Sudoku e Xadrez com widgets de 1 toque e Digital Crown.",
   url: "/pt/",
   nav: [
-    { title: "Capturas", url: "#gallery" },
+    { title: "Novidades 1.7.2", url: "#gallery" },
     { title: "FAQ", url: "#faq" },
   ],
   languages: localeLanguages("pt"),
-  eyebrow: "Colecao de minijogos para Apple Watch",
-  heroTitle: "Uma colecao de minijogos feita para Apple Watch",
+  eyebrow: "60+ Jogos para Apple Watch · Widgets 1 Toque · 100 % Offline",
+  heroTitle: "60+ minijogos feitos para jogar direto no Apple Watch",
   heroLead:
-    "Comece uma partida rapida direto no pulso. Quando quiser ver mais jogos ou a lista completa, passe para o iPhone.",
-  ctaPrimary: "Baixar na App Store",
-  ctaSecondary: "Ver telas reais",
+    "Com o GameHub 1.7.2, abra seus jogos favoritos em um toque pelos widgets do mostrador ou do iPhone, controle pela Digital Crown sem internet nem anúncios e dispute rankings globais no Game Center.",
+  ctaPrimary: "Baixar grátis na App Store",
+  ctaSecondary: "Ver telas 1.7.2",
   proofItems: [
     {
-      title: "Jogo offline",
+      title: "Widgets no mostrador e início",
       description:
-        "Da para jogar sem conexao, ideal para intervalos bem curtos.",
+        "Fixe qualquer um dos 60+ minijogos no mostrador do Apple Watch ou na tela inicial do iPhone para jogar em um toque.",
     },
     {
-      title: "Sem anuncios",
-      description: "As partidas curtas continuam limpas e sem interrupcoes.",
-    },
-    {
-      title: "Novos jogos toda semana",
-      description: "A colecao continua crescendo em vez de ficar parada.",
-    },
-    {
-      title: "Feito para Apple Watch",
+      title: "Rankings Diário, Semanal e Geral",
       description:
-        "Coroa digital, haptica, sincronizacao e rankings reforcam o uso no relogio.",
+        "Dispute pontuações globais no Game Center em Buraco Voraz, Estrada Veloz, Pesca de Bolso, Snake Arena e muito mais.",
     },
     {
-      title: "30+ minijogos",
+      title: "100 % offline e sem anúncios",
       description:
-        "Nao e apenas uma demo de loja, mas uma colecao que ja e bem ampla.",
+        "Jogue no metrô, em voos ou filas sem Wi-Fi, sem precisar do iPhone por perto e sem interrupções.",
+    },
+    {
+      title: "Precisão na Digital Crown",
+      description:
+        "Quase 30 jogos usam a coroa digital com resposta tátil para dirigir, pescar, mirar na sinuca e dar zoom.",
+    },
+    {
+      title: "60+ minijogos em um único app",
+      description:
+        "Mais de 10 clássicos grátis para sempre e 5 rodadas grátis para testar cada um dos 61 títulos.",
     },
   ],
-  galleryTitle: "As telas reais ajudam a justificar melhor o download",
+  galleryTitle: "Telas reais do GameHub 1.7.2: 60+ jogos, widgets e rankings",
   galleryLead:
-    "Veja primeiro a experiencia principal no Apple Watch e depois como o iPhone completa listas, rankings e navegacao.",
+    "Confira os destaques da versão 1.7.2 no Apple Watch e no iPhone — abertura instantânea por widget, modo offline e placares globais.",
   faqTitle: "Perguntas frequentes",
-  faqLead: "Aqui ficam reunidas as duvidas mais importantes antes do download.",
+  faqLead:
+    "Tudo sobre os 60+ jogos incluídos, widgets da versão 1.7.2, funcionamento offline e jogos gratuitos.",
   faqs: [
     {
-      question: "Este app foi mesmo pensado primeiro para Apple Watch?",
+      question: "Quantos minijogos para Apple Watch estão incluídos na versão 1.7.2?",
       answer:
-        "Sim. O Apple Watch e o lugar para jogar rapido, enquanto o iPhone complementa com lista completa, favoritos e rankings.",
+        "O GameHub 1.7.2 traz 61 minijogos (60+) prontos para jogar no pulso: Pesca de Bolso, Buraco Voraz, Estrada Veloz, Pilha de Gatos, Fósseis de Bolso, Heróis do Portão, Bola Rolante, Snake Arena, Sinuca Bola 8, 2048, Tetris, Sudoku, Xadrez, Go e dezenas de outros.",
     },
     {
-      question: "Posso jogar sem conexao com a internet?",
+      question: "O que há de novo na atualização 1.7.2?",
       answer:
-        "Sim. O modo offline e uma das razoes mais claras para o app funcionar bem em deslocamentos, filas e pequenos intervalos.",
+        "A versão 1.7.2 amplia a coleção para mais de 60 jogos, adiciona widgets configuráveis no mostrador do Apple Watch e na tela de início do iPhone e traz rankings diários, semanais e gerais no Game Center.",
     },
     {
-      question: "Para que serve principalmente o app no iPhone?",
+      question: "Posso jogar offline sem internet e sem o iPhone?",
       answer:
-        "No iPhone fica mais facil ver a lista completa, favoritos e rankings. Os jogos do Apple Watch tambem podem ser jogados no iPhone, com progresso e rankings compartilhados.",
+        "Sim! Todos os 61 jogos rodam 100 % offline direto no Apple Watch, ideal para modo avião, metrô e pausas rápidas.",
     },
     {
-      question: "Em que momentos ele combina mais?",
+      question: "Preciso pagar para jogar? Tem anúncios?",
       answer:
-        "Funciona muito bem no trajeto diario, em filas e em pausas curtas do trabalho. Voce comeca na hora sem tirar o celular do bolso e tambem para com facilidade depois de uma rodada rapida.",
-    },
-    {
-      question: "Quantos minijogos existem agora?",
-      answer:
-        "O app ja inclui mais de 30 minijogos adequados para Apple Watch e continua recebendo novos jogos com o tempo.",
-    },
-    {
-      question: "O que ha de novo na versao 1.3.1?",
-      answer:
-        "A versao 1.3.1 adiciona Asteroid e tambem melhora varios jogos que ja estavam no app. Isso reforca que a colecao continua sendo mantida com frequencia.",
-    },
-    {
-      question: "Quais jogos estao incluidos atualmente?",
-      answer:
-        "A lista atual inclui Moon Landing, Memory Match, Sokoban, Gold Miner, Brick Breaker, Minesweeper, Merge Tomato, Soccer Star, Ball Sort, Knife Challenge, Racing Car, Bubble Shooter, Plane Battle, Jump Jump, Dou Dizhu, Plane Adventure, Don’t Tap the White Tile, Stack Wood, Fruit Cut, Lianliankan, Match-3, Wooden Fish, Classic Pong, Color Reaction, Dodge Blocks, Tic-Tac-Toe, Sudoku, Gomoku, Tetris, 2048, Number Puzzle, Snake e Whac-A-Mole.",
-    },
-    {
-      question: "Preciso pagar para jogar?",
-      answer:
-        "Mais de 10 jogos sao gratuitos. Os demais podem ser testados 5 vezes gratis, com opcao de compra unica ou assinatura anual.",
+        "O download é grátis e totalmente livre de anúncios. Mais de 10 jogos são gratuitos para sempre e todos os demais oferecem 5 partidas grátis antes da opção de compra única ou assinatura anual.",
     },
   ],
   closingTitle:
-    "Se voce procura um app de jogos para Apple Watch que realmente combine com o relogio, comece por aqui",
+    "Tenha 60+ minijogos offline e sem anúncios direto no seu Apple Watch",
   closingLead:
-    "Games for Watch entrega primeiro uma experiencia real de minijogos no Apple Watch e depois amplia tudo no iPhone com listas, rankings e mais contexto. Isso ajuda bastante na conversao de download.",
+    "Baixe o GameHub 1.7.2 gratuitamente na App Store e comece uma partida em um toque pelo mostrador do relógio.",
   closingSupport: [
-    "Offline",
-    "Sem anuncios",
-    "Novos jogos toda semana",
-    "30+ minijogos",
+    "100 % Offline",
+    "Zero anúncios",
+    "Widgets 1 toque",
+    "60+ minijogos",
   ],
   footer:
-    "© 2026 Games for Watch. Apple Watch, watchOS, iPhone e App Store sao marcas da Apple Inc.",
+    "© 2027 Games for Watch. Apple Watch, watchOS, iPhone e App Store são marcas da Apple Inc.",
 };
 
 export const ruCopy: LandingCopy = {
   ...baseEnCopy,
   lang: "ru",
   title:
-    "Игры на Apple Watch (Эпл Вотч) — 35+ мини-игр офлайн и бесплатно | GameHub",
+    "Игры на Apple Watch (Эпл Вотч) — 60+ мини-игр офлайн, виджеты и рейтинги | GameHub 1.7.2",
   description:
-    "Скачайте сборник из 35+ мини-игр на Apple Watch (Эпл Вотч): 2048, Тетрис, Судоку, Гомоку, Змейка и аркады на запястье. Работают офлайн без интернета и без рекламы — более 10 игр бесплатно в App Store.",
+    "Скачайте сборник из 60+ мини-игр на Apple Watch (Эпл Вотч) в GameHub 1.7.2: Карманная рыбалка, Голодная дыра, Скоростное шоссе, 2048, Тетрис, Судоку и Шахматы. Виджеты на циферблат, офлайн без интернета и без рекламы.",
   url: "/ru/",
   nav: [
-    { title: "Подборка игр", url: "#featured-games" },
-    { title: "Скриншоты", url: "#gallery" },
+    { title: "60+ игр", url: "#featured-games" },
+    { title: "Новое в 1.7.2", url: "#gallery" },
     { title: "FAQ", url: "#faq" },
   ],
   languages: localeLanguages("ru"),
-  eyebrow: "35+ мини-игр на Apple Watch (Эпл Вотч) — офлайн и без рекламы",
-  heroTitle: "Игры на Apple Watch, в которые удобно играть прямо с запястья",
+  eyebrow: "60+ мини-игр на Apple Watch (Эпл Вотч) · Виджеты · Офлайн без рекламы",
+  heroTitle: "60+ игр на Apple Watch с запуском в одно касание с циферблата",
   heroLead:
-    "Запускайте быструю партию на часах Эпл Вотч без телефона и интернета: головоломки, аркады и настольная классика с управлением Digital Crown. Полный каталог и таблицы рекордов — на iPhone.",
+    "Обновление 1.7.2: добавляйте любимые игры в виджеты на циферблат Эпл Вотч и экран iPhone, управляйте через Digital Crown без интернета и рекламы и соревнуйтесь в дневных, недельных и общих рейтингах Game Center.",
   ctaPrimary: "Скачать бесплатно в App Store",
-  ctaSecondary: "Смотреть экраны на часах",
+  ctaSecondary: "Смотреть экраны 1.7.2",
+  heroSupport: [
+    "Виджеты на циферблат и экран «Домой»",
+    "60+ офлайн мини-игр без рекламы",
+    "Рейтинги дня, недели и за всё время",
+  ],
   featuredCatalog: {
-    eyebrow: "Популярные жанры",
-    title: "Во что поиграть на Apple Watch (Эпл Вотч): 35+ игр в одном приложении",
-    lead: "Вместо десятка мелких иконок — единая коллекция GameHub, адаптированная под экран часов, колёсико Digital Crown и игру без сети.",
+    eyebrow: "Версия 1.7.2 · Все 61 игра",
+    title: "Во что поиграть на Apple Watch (Эпл Вотч): 60+ игр в одном приложении",
+    lead: "Вместо десятков отдельных иконок — единая коллекция GameHub 1.7.2 с мгновенным запуском через виджеты, колёсиком Digital Crown и работой без сети.",
     categories: [
       {
-        badge: "Головоломки",
-        title: "Логика и цифры на запястье",
+        badge: "Хиты 1.7.2",
+        title: "Рыбалка, чёрная дыра, гонки и Snake Arena",
         description:
-          "Чёткая графика и короткие партии на 1–2 минуты, которые легко поставить на паузу.",
+          "Динамичные аркады с плавным откликом Digital Crown и мировыми таблицами рекордов Game Center.",
         games: [
+          { label: "Карманная рыбалка", href: "/ru/games/pocket-fishing/" },
+          { label: "Голодная дыра", href: "/ru/games/hungry-hole/" },
+          { label: "Скоростное шоссе", href: "/ru/games/speed-road/" },
+          { label: "Змеиная арена", href: "/ru/games/snake2/" },
+          { label: "Катящийся шар", href: "/ru/games/rolling-ball/" },
+        ],
+      },
+      {
+        badge: "Головоломки и стратегия",
+        title: "Кошачья башня, раскопки и защита ворот",
+        description:
+          "Чёткая графика и продуманные партии на 1–3 минуты, которые легко поставить на паузу.",
+        games: [
+          { label: "Кошачья башня", href: "/ru/games/cat-stack/" },
+          { label: "Палеонтология", href: "/ru/games/pocket-fossil/" },
+          { label: "Герои ворот", href: "/ru/games/tower-heroes/" },
           { label: "2048", href: "/ru/games/game2048/" },
           { label: "Судоку", href: "/ru/games/sudoku/" },
-          { label: "Сокобан", href: "/ru/games/sokoban/" },
-          { label: "Пятнашки", href: "/ru/games/hua_rong_dao/" },
         ],
       },
       {
-        badge: "Аркады и экшен",
-        title: "Управление Digital Crown",
+        badge: "Классика офлайн",
+        title: "Настольные и ретро-игры без интернета",
         description:
-          "Классические аркады с плавным откликом колёсика часов и тактильной вибрацией.",
+          "Отлично подходят для метро, полёта и очередей — работают автономно на часах.",
         games: [
           { label: "Тетрис", href: "/ru/games/tetris/" },
-          { label: "Змейка", href: "/ru/games/snake/" },
           { label: "Арканоид", href: "/ru/games/brick_breaker/" },
-          { label: "Space Invaders", href: "/ru/games/space_invaders/" },
-        ],
-      },
-      {
-        badge: "Офлайн без сети",
-        title: "Настольные и быстрые игры",
-        description:
-          "Отлично подходят для метро, полёта, очередей и коротких перерывов без интернета.",
-        games: [
+          { label: "Шахматы", href: "/ru/games/chess/" },
           { label: "Гомоку", href: "/ru/games/wuziqi/" },
           { label: "Сапёр", href: "/ru/games/minesweeper/" },
-          { label: "Реверси", href: "/ru/games/reversi/" },
-          { label: "Шарики", href: "/ru/games/bubble_shooter/" },
         ],
       },
     ],
-    downloadLabel: "Скачать GameHub бесплатно",
+    downloadLabel: "Скачать 60+ игр бесплатно",
     links: [
-      { label: "Смотреть все 39 игр в каталоге GameHub", href: "/ru/games/" },
+      { label: "Смотреть все 61 игру в каталоге GameHub", href: "/ru/games/" },
     ],
   },
   proofItems: [
     {
-      title: "100% офлайн без сети",
+      title: "Виджеты: запуск в 1 касание",
       description:
-        "Играйте в метро, самолёте и очереди без Wi-Fi и без необходимости доставать iPhone.",
+        "Закрепите любую из 60+ игр на циферблате Apple Watch, в смарт-стопке или на экране iPhone для мгновенного старта.",
     },
     {
-      title: "Никакой рекламы",
+      title: "Мировые рейтинги Game Center",
       description:
-        "Короткие игровые сессии на часах не прерываются баннерами и рекламными роликами.",
+        "Ежедневные, еженедельные и общие таблицы рекордов в Голодной дыре, Скоростном шоссе, Карманной рыбалке и других хитах.",
     },
     {
-      title: "Регулярные обновления",
+      title: "100 % офлайн и без рекламы",
       description:
-        "Коллекция постоянно пополняется новыми мини-играми для watchOS.",
+        "Играйте в самолёте, метро и очереди без Wi-Fi, без iPhone рядом и без рекламных роликов.",
     },
     {
-      title: "Создано для Apple Watch",
+      title: "Управление Digital Crown",
       description:
-        "Управление Digital Crown, тактильный отклик, экономичный тёмный экран и синхронизация рекордов.",
+        "Почти 30 игр поддерживают точное вращение колёсика часов с тактильной отдачей.",
     },
     {
-      title: "35+ игр (10+ бесплатно)",
+      title: "60+ игр (10+ бесплатно навсегда)",
       description:
-        "Более 10 игр доступны полностью бесплатно, а остальные можно протестировать по 5 бесплатных партий.",
+        "Более 10 игр доступны полностью бесплатно, а в каждой из остальных 61 игры есть по 5 бесплатных пробных партий.",
     },
   ],
   galleryTitle:
-    "Реальные экраны на часах лучше всего показывают удобство игры",
+    "Обзор GameHub 1.7.2: виджеты быстрого запуска, 60+ игр и рейтинги",
   galleryLead:
-    "Сначала оцените геймплей на экране Apple Watch, а затем посмотрите, как приложение на iPhone дополняет каталог и рейтинги.",
+    "Посмотрите реальные экраны версии 1.7.2 на Apple Watch и iPhone — от виджетов и новых аркад до таблиц рекордов.",
   faqTitle: "Частые вопросы (FAQ)",
-  faqLead: "Ответы на главные вопросы перед бесплатной загрузкой из App Store.",
+  faqLead: "Ответы на главные вопросы о 60+ играх, виджетах 1.7.2 и работе без сети.",
   faqs: [
     {
       question:
-        "Какие бесплатные игры можно скачать на Эпл Вотч (Apple Watch)?",
+        "Сколько игр входит в сборник GameHub 1.7.2 для Apple Watch?",
       answer:
-        "Скачав приложение GameHub (Games for Watch) в App Store, вы сразу получаете более 10 полностью бесплатных мини-игр без рекламы (включая классические головоломки и аркады), а также по 5 бесплатных пробных партий в каждой из остальных 39 игр коллекции.",
+        "В версии 1.7.2 доступно уже 61 мини-игра (60+): Карманная рыбалка (200+ видов рыб), Голодная дыра, Скоростное шоссе, Кошачья башня, Карманная палеонтология, Герои ворот (Tower Defense), Катящийся шар, Змеиная арена, Бильярд 8, 2048, Тетрис, Судоку, Шахматы, Го, Гомоку, Сапёр, Сокобан и другие.",
+    },
+    {
+      question: "Что нового появилось в обновлении 1.7.2?",
+      answer:
+        "Главные новинки 1.7.2 — настраиваемые виджеты на циферблат Apple Watch и экран «Домой» iPhone для запуска любой игры в одно касание, глобальные рейтинги Game Center (день / неделя / всё время) и расширение каталога до 61 игры.",
     },
     {
       question: "Можно ли играть на часах офлайн без интернета и телефона?",
       answer:
-        "Да. Все мини-игры работают автономно без подключения к интернету — удобно в метро, самолёте, очереди или на коротком перерыве.",
+        "Да. Все 61 мини-игра работают на 100 % автономно прямо на Apple Watch — идеально для перелётов и метро.",
     },
     {
-      question:
-        "Это приложение действительно создано специально для Apple Watch?",
+      question: "Приложение бесплатное? Есть ли внутри реклама?",
       answer:
-        "Да. В отличие от уменьшенных телефонных игр, здесь интерфейс, контрастность и управление через Digital Crown и касания изначально спроектированы под экран Apple Watch.",
-    },
-    {
-      question: "Какие игры входят в сборник сейчас?",
-      answer:
-        "Сейчас в коллекции 39 мини-игр: 2048, Тетрис, Судоку, Гомоку (Пять в ряд), Змейка, Сапёр, Сокобан, Реверси, Арканоид (Brick Breaker), Шарики (Bubble Shooter), Space Invaders, Астероиды, Посадка на Луну, Пятнашки, Крестики-нолики, Классический Понг, Золотоискатель, Метание ножей, Поймай крота и другие.",
-    },
-    {
-      question: "Для чего нужна версия приложения на iPhone?",
-      answer:
-        "На большом экране iPhone удобнее просматривать весь список игр, избранное и мировые таблицы рекордов Game Center. Все игры также работают на iPhone с общей синхронизацией прогресса.",
-    },
-    {
-      question: "Что нового в актуальной версии 1.7.1?",
-      answer:
-        "В версии 1.7.1 добавлены три новые мини-игры, расширена коллекция в мини-рыбалке и улучшена отзывчивость управления на watchOS.",
-    },
-    {
-      question: "Нужно ли платить, чтобы играть?",
-      answer:
-        "Загрузка бесплатна, более 10 игр открыты навсегда без оплаты и без рекламы. Для безлимитного доступа ко всем 39+ играм можно выбрать разовую покупку навсегда или годовую подписку.",
+        "Скачивание из App Store бесплатно, реклама полностью отсутствует. Более 10 классических игр открыты навсегда бесплатно, а все остальные можно попробовать по 5 партий перед разовой покупкой или подпиской.",
     },
   ],
   closingTitle:
-    "Ищете удобные игры на Apple Watch (Эпл Вотч)? Попробуйте бесплатно",
+    "Скачайте 60+ офлайн-игр на Apple Watch (Эпл Вотч) без рекламы",
   closingLead:
-    "35+ классических головоломок и аркад прямо на запястье — офлайн, без рекламы и с поддержкой Digital Crown.",
+    "Установите GameHub 1.7.2 бесплатно в App Store, добавьте любимую игру в виджет на циферблат и играйте в любую свободную минуту.",
   closingSupport: [
-    "Офлайн без интернета",
+    "100 % Офлайн",
     "Без рекламы",
-    "10+ игр бесплатно",
-    "35+ мини-игр",
+    "Виджеты на циферблат",
+    "60+ мини-игр",
   ],
   footer:
-    "© 2026 Games for Watch. Apple Watch, watchOS, iPhone и App Store являются товарными знаками Apple Inc.",
+    "© 2027 Games for Watch. Apple Watch, watchOS, iPhone и App Store являются товарными знаками Apple Inc.",
 };

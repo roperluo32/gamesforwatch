@@ -19,6 +19,7 @@ export interface ArticleUi {
   title: string;
   description: string;
   homeLabel: string;
+  gamesLabel: string;
   blogLabel: string;
   languageLabel: string;
   storeLabel: string;
@@ -27,6 +28,11 @@ export interface ArticleUi {
   readArticleLabel: string;
   backToBlogLabel: string;
   updatedLabel: string;
+  ctaEyebrow: string;
+  ctaTitle: string;
+  ctaLead: string;
+  ctaPrimary: string;
+  ctaSecondary: string;
   footerNote: string;
 }
 
@@ -114,11 +120,12 @@ const localeConfig: Record<ArticleLocale, ArticleLocaleConfig> = {
 
 export const articleUiByLocale: Record<ArticleLocale, ArticleUi> = {
   en: {
-    eyebrow: "Blog",
-    title: "Notes on Apple Watch games",
+    eyebrow: "Watch Gaming Guides & Insights",
+    title: "Guides & notes on Apple Watch mini games",
     description:
-      "Short articles about watchOS mini games, design tradeoffs, offline play, and what makes a game feel good on the wrist.",
+      "Practical guides on watchOS mini games, Watch face widgets, Digital Crown controls, offline travel play, and the 60+ games inside GameHub 1.7.2.",
     homeLabel: "Home",
+    gamesLabel: "60+ Games",
     blogLabel: "Blog",
     languageLabel: "Language",
     storeLabel: "App Store",
@@ -128,15 +135,22 @@ export const articleUiByLocale: Record<ArticleLocale, ArticleUi> = {
     readArticleLabel: "Read article",
     backToBlogLabel: "Back to blog",
     updatedLabel: "Updated",
+    ctaEyebrow: "GameHub 1.7.2 · 60+ Watch Arcade",
+    ctaTitle: "Play 60+ offline Apple Watch mini games in one ad-free app",
+    ctaLead:
+      "Pin your favorite mini games to your Watch face with 1-tap widgets, steer with the Digital Crown, and climb Daily, Weekly & All-Time Game Center leaderboards.",
+    ctaPrimary: "Download Free on the App Store",
+    ctaSecondary: "Browse All 61 Games",
     footerNote:
-      "Games for Watch is the website brand. In the App Store, the app appears as GameHub - Mini Games for Watch.",
+      "Games for Watch is the website brand. In the App Store, the app appears as GameHub - Watch Games (v1.7.2).",
   },
   "zh-CN": {
-    eyebrow: "博客",
-    title: "Apple Watch 游戏与 watchOS 小游戏笔记",
+    eyebrow: "Apple Watch 游戏专栏",
+    title: "Apple Watch 小游戏攻略、测评与体验笔记",
     description:
-      "记录 Apple Watch 小游戏、watchOS 交互、离线体验和手腕场景设计相关的文章。",
+      "深入解读 watchOS 小游戏玩法、表盘小组件一键启动、数码表冠微操、无网离线体验以及 GameHub 1.7.2 内置 60+ 款精品游戏。",
     homeLabel: "首页",
+    gamesLabel: "60+ 游戏",
     blogLabel: "博客",
     languageLabel: "语言",
     storeLabel: "App Store",
@@ -146,15 +160,22 @@ export const articleUiByLocale: Record<ArticleLocale, ArticleUi> = {
     readArticleLabel: "阅读文章",
     backToBlogLabel: "返回博客",
     updatedLabel: "更新于",
+    ctaEyebrow: "单机游戏大全 · GameHub 1.7.2",
+    ctaTitle: "一次安装畅玩 60+ 款无广告离线 Apple Watch 小游戏",
+    ctaLead:
+      "支持表盘与智能叠放小组件一键秒开、数码表冠丝滑微操、100% 离线单机畅玩与 Game Center 日榜/周榜/总榜竞技。",
+    ctaPrimary: "去 App Store 免费下载",
+    ctaSecondary: "浏览全部 61 款游戏",
     footerNote:
-      "Games for Watch 是网站品牌；在 App Store 中，这个应用显示为 GameHub - Mini Games for Watch。",
+      "Games for Watch 是网站品牌；在 App Store 中，应用名称为单机游戏大全 / GameHub - Watch Games (v1.7.2)。",
   },
   ja: {
-    eyebrow: "ブログ",
-    title: "Apple Watchゲームのメモ",
+    eyebrow: "Apple Watch ゲーム特集・ガイド",
+    title: "Apple Watchミニゲーム攻略＆おすすめ特集",
     description:
-      "watchOS向けミニゲーム、オフラインプレイ、手首で遊びやすい設計についての短い記事をまとめます。",
+      "watchOS向けミニゲーム60種以上の遊び方、文字盤ウィジェット起動、Digital Crown操作、完全オフライン活用術を詳しく解説します。",
     homeLabel: "ホーム",
+    gamesLabel: "収録60+一覧",
     blogLabel: "ブログ",
     languageLabel: "言語",
     storeLabel: "App Store",
@@ -164,15 +185,22 @@ export const articleUiByLocale: Record<ArticleLocale, ArticleUi> = {
     readArticleLabel: "記事を読む",
     backToBlogLabel: "ブログへ戻る",
     updatedLabel: "更新日",
+    ctaEyebrow: "GameHub 1.7.2 · 収録60種以上",
+    ctaTitle: "60種以上のオフライン・広告なしApple Watchミニゲームを1本で",
+    ctaLead:
+      "文字盤ウィジェットから1タップ即起動、Digital Crown操作、日次・週次・総合のGame Center世界ランキングに対応。10本以上ずっと無料で遊べます。",
+    ctaPrimary: "App Storeで無料ダウンロード",
+    ctaSecondary: "全61タイトル一覧を見る",
     footerNote:
-      "Games for Watch はWebサイト上のブランド名で、App Storeでは GameHub - Mini Games for Watch と表示されます。",
+      "Games for Watch はWebサイト上のブランド名で、App Storeでは GameHub: Watch Games (v1.7.2) と表示されます。",
   },
   de: {
-    eyebrow: "Blog",
-    title: "Notizen zu Apple-Watch-Spielen",
+    eyebrow: "Apple-Watch-Spiele Guides",
+    title: "Guides & Vergleiche zu Apple-Watch-Minispielen",
     description:
-      "Kurze Artikel über watchOS-Minispiele, Offline-Spiel, Interaktion und gutes Spieldesign am Handgelenk.",
+      "Praxisnahe Artikel über watchOS-Minispiele, Zifferblatt-Widgets, Digital-Crown-Steuerung, Offline-Spiele und die 60+ Titel in GameHub 1.7.2.",
     homeLabel: "Startseite",
+    gamesLabel: "Alle 60+ Spiele",
     blogLabel: "Blog",
     languageLabel: "Sprache",
     storeLabel: "App Store",
@@ -182,8 +210,14 @@ export const articleUiByLocale: Record<ArticleLocale, ArticleUi> = {
     readArticleLabel: "Artikel lesen",
     backToBlogLabel: "Zurück zum Blog",
     updatedLabel: "Aktualisiert",
+    ctaEyebrow: "GameHub 1.7.2 · 60+ Minispiele",
+    ctaTitle: "Über 60 werbefreie Offline-Minispiele direkt auf deiner Apple Watch",
+    ctaLead:
+      "Starte dein Lieblingsspiel per Zifferblatt-Widget mit einem Tippen, steuere präzise über die Digital Crown und klettere in den Game-Center-Bestenlisten.",
+    ctaPrimary: "Kostenlos im App Store laden",
+    ctaSecondary: "Alle 61 Spiele ansehen",
     footerNote:
-      "Games for Watch ist die Website-Marke. Im App Store erscheint die App als GameHub - Mini Games for Watch.",
+      "Games for Watch ist die Website-Marke. Im App Store erscheint die App als GameHub: Watch Games (v1.7.2).",
   },
 };
 
@@ -215,8 +249,28 @@ function sortArticles(items: ArticleEntry[]) {
   );
 }
 
+export function getPublishAsOfDate(): string {
+  const envVal = process.env.PUBLISH_AS_OF_DATE?.trim();
+  if (envVal && /^\d{4}-\d{2}-\d{2}$/.test(envVal)) {
+    return envVal;
+  }
+  return new Date().toISOString().slice(0, 10);
+}
+
+export function isArticlePublishedAsOf(
+  data: { draft?: boolean; publishDate: Date },
+  asOfDate: string = getPublishAsOfDate(),
+): boolean {
+  if (data.draft === true) return false;
+  const articleDate = data.publishDate.toISOString().slice(0, 10);
+  return articleDate <= asOfDate;
+}
+
 export async function getPublishedArticles() {
-  return getCollection("articles", ({ data }) => !data.draft);
+  const asOfDate = getPublishAsOfDate();
+  return getCollection("articles", ({ data }) =>
+    isArticlePublishedAsOf(data, asOfDate),
+  );
 }
 
 export async function getArticleListPage(

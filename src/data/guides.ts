@@ -89,8 +89,8 @@ interface LocaleConfig {
 }
 
 interface GuideCatalogEntry {
-  watchImage: { src: string; alt: Record<GuideLocale, string> };
-  phoneImage: { src: string; alt: Record<GuideLocale, string> };
+  watchImage: { src: Record<GuideLocale, string>; alt: Record<GuideLocale, string> };
+  phoneImage: { src: Record<GuideLocale, string>; alt: Record<GuideLocale, string> };
   locales: Record<GuideLocale, GuideContent>;
 }
 
@@ -254,35 +254,45 @@ const guideHubCopyByLocale: Record<GuideLocale, GuideHubCopy> = {
 const guideCatalog: Record<GuideSlug, GuideCatalogEntry> = {
   "apple-watch-games": {
     watchImage: {
-      src: "/screenshots/watchos/2048.webp",
+      src: {
+        en: "/screenshots/v172/watch-en/01-home.webp",
+        "zh-CN": "/screenshots/v172/watch-zh/01-home.webp",
+        ja: "/screenshots/v172/watch-en/01-home.webp",
+        de: "/screenshots/v172/watch-en/01-home.webp",
+      },
       alt: {
-        en: "2048 running on Apple Watch inside Games for Watch",
-        "zh-CN": "Games for Watch 中在 Apple Watch 上运行的 2048",
-        ja: "Games for Watch でApple Watch上に表示された2048",
-        de: "2048 auf der Apple Watch in Games for Watch",
+        en: "60+ Apple Watch mini games home grid in GameHub 1.7.2",
+        "zh-CN": "GameHub 1.7.2 在 Apple Watch 上的 60+ 游戏列表",
+        ja: "GameHub 1.7.2 のApple Watch 60種以上ゲーム一覧画面",
+        de: "60+ Apple-Watch-Minispiele Übersicht in GameHub 1.7.2",
       },
     },
     phoneImage: {
-      src: "/screenshots/ios/游戏列表 1.webp",
+      src: {
+        en: "/screenshots/v172/en/02-home-widgets-tap-to-play.webp",
+        "zh-CN": "/screenshots/v172/zh/02-home-widgets-tap-to-play.webp",
+        ja: "/screenshots/v172/en/02-home-widgets-tap-to-play.webp",
+        de: "/screenshots/v172/en/02-home-widgets-tap-to-play.webp",
+      },
       alt: {
-        en: "Game list on iPhone inside Games for Watch",
-        "zh-CN": "Games for Watch 在 iPhone 上的游戏列表",
-        ja: "Games for Watch のiPhoneゲーム一覧",
-        de: "Spielliste auf dem iPhone in Games for Watch",
+        en: "Home & Apple Watch Face Widgets — Tap to Play in GameHub 1.7.2",
+        "zh-CN": "GameHub 1.7.2 桌面与表盘小组件一秒开玩",
+        ja: "GameHub 1.7.2 文字盤＆ホーム画面ウィジェット1タップ起動",
+        de: "Home- & Zifferblatt-Widgets zum Sofortstart in GameHub 1.7.2",
       },
     },
     locales: {
       en: {
         linkTitle: "Apple Watch Games",
         resourceDescription:
-          "35+ best free & classic Apple Watch mini games built for Digital Crown, quick breaks, and offline wrist play.",
+          "60+ best free & classic Apple Watch mini games built for Digital Crown, quick breaks, and offline wrist play.",
         title:
-          "Apple Watch Games: 35+ Best Free & Classic watchOS Mini Games",
+          "Apple Watch Games: 60+ Best Free & Classic watchOS Mini Games",
         description:
-          "Play 35+ classic Apple Watch games right on your wrist — 2048, Tetris, Sudoku, Gomoku, Snake & Brick Breaker. Digital Crown controls, no ads, offline-ready, free download on the App Store.",
+          "Play 60+ classic Apple Watch games right on your wrist — 2048, Tetris, Sudoku, Gomoku, Snake & Brick Breaker. Digital Crown controls, no ads, offline-ready, free download on the App Store.",
         eyebrow: "Apple Watch Games Guide",
-        headline: "35+ classic Apple Watch games built for instant wrist play",
-        lead: "Games for Watch (listed on the App Store as GameHub - Mini Games for Watch) packs 35+ fast, ad-free mini games designed specifically for Apple Watch with Digital Crown controls, offline play, and an iPhone companion.",
+        headline: "60+ classic Apple Watch games built for instant wrist play",
+        lead: "Games for Watch (listed on the App Store as GameHub - Mini Games for Watch) packs 60+ fast, ad-free mini games designed specifically for Apple Watch with Digital Crown controls, offline play, and an iPhone companion.",
         bridgeNote:
           "Website brand: Games for Watch. App Store name: GameHub - Mini Games for Watch (10+ games free to play, no ads).",
         searchIntents: [
@@ -323,15 +333,18 @@ const guideCatalog: Record<GuideSlug, GuideCatalogEntry> = {
         examplesLead:
           "The strongest fits are familiar mechanics with clear rules and fast restarts.",
         exampleGames: [
+          "Pocket Fishing",
+          "Hungry Hole",
+          "Speed Road",
+          "Cat Stack",
+          "Pocket Fossils",
+          "Gate Heroes",
+          "Snake Arena",
           "2048",
           "Tetris",
           "Sudoku",
           "Gomoku",
-          "Snake",
           "Brick Breaker",
-          "Bubble Shooter",
-          "Minesweeper",
-          "Space Invaders",
         ],
         experienceTitle: "How the two-device setup helps",
         watchColumn: {
@@ -425,12 +438,16 @@ const guideCatalog: Record<GuideSlug, GuideCatalogEntry> = {
         examplesLead:
           "规则熟悉、回合短、失败后能马上重开，通常更适合手腕场景。",
         exampleGames: [
+          "口袋钓鱼",
+          "吞噬黑洞",
+          "极速公路",
+          "猫咪叠叠消",
+          "口袋考古",
+          "塔防英雄",
           "2048",
           "俄罗斯方块",
+          "数独",
           "五子棋",
-          "泡泡龙",
-          "黄金矿工",
-          "打砖块",
         ],
         experienceTitle: "双端分工为什么更合理",
         watchColumn: {
@@ -481,9 +498,9 @@ const guideCatalog: Record<GuideSlug, GuideCatalogEntry> = {
         resourceDescription:
           "Apple Watch（アップルウォッチ）で遊びやすいおすすめ無料・定番ミニゲームのガイド。",
         title:
-          "Apple Watch（アップルウォッチ）ゲームおすすめ35選＋｜無料＆オフライン対応ミニゲーム",
+          "Apple Watch（アップルウォッチ）ゲームおすすめ60選＋｜無料＆オフライン対応ミニゲーム",
         description:
-          "Apple Watch（アップルウォッチ）で遊べるおすすめゲームを探していますか？テトリス・2048・数独・五目並べ・スネークなど35種以上のミニゲームをオフライン・広告なしで楽しめるGameHubガイド。",
+          "Apple Watch（アップルウォッチ）で遊べるおすすめゲームを探していますか？テトリス・2048・数独・五目並べ・スネークなど60種以上のミニゲームをオフライン・広告なしで楽しめるGameHubガイド。",
         eyebrow: "Apple Watchゲームガイド",
         headline: "Apple Watchゲームは、すぐ始められてすぐ区切れると強い",
         lead: "Games for Watch は、手首で短く遊べることを前提にしたミニゲーム集です。App Store では GameHub - Mini Games for Watch という名前で表示されます。",
@@ -524,15 +541,17 @@ const guideCatalog: Record<GuideSlug, GuideCatalogEntry> = {
         examplesTitle: "Apple Watchで自然に遊べるジャンル",
         examplesLead: "短いラウンドで再開しやすい形式が向いています。",
         exampleGames: [
+          "ポケット釣り",
+          "はらぺこホール",
+          "スピードロード",
+          "ねこ重ねパズル",
+          "ポケット化石発掘",
+          "城門ヒーローズ",
+          "スネークアリーナ",
           "2048",
           "テトリス",
           "数独",
           "五目並べ",
-          "スネーク",
-          "倉庫番",
-          "マインスイーパー",
-          "ブロック崩し",
-          "バブルシューター",
         ],
         experienceTitle: "Apple WatchとiPhoneの役割分担",
         watchColumn: {
@@ -585,11 +604,11 @@ const guideCatalog: Record<GuideSlug, GuideCatalogEntry> = {
         title:
           "Beste Apple Watch Spiele: Puzzle-, Denk- & Arcade-Minispiele (watchOS)",
         description:
-          "Übersicht & Guide für Apple Watch Spiele: Welche Puzzle-, Denk- und Action-Spiele auf watchOS wirklich Spaß machen – 35+ Offline-Klassiker ohne Werbung im App Store.",
+          "Übersicht & Guide für Apple Watch Spiele: Welche Puzzle-, Denk- und Action-Spiele auf watchOS wirklich Spaß machen – 60+ Offline-Klassiker ohne Werbung im App Store.",
         eyebrow: "Apple Watch Spiele Guide",
         headline:
           "Apple Watch Spiele: Welche Puzzle-, Denk- und Arcade-Klassiker am Handgelenk überzeugen",
-        lead: "Games for Watch bündelt über 35 kurze, sofort spielbare Minispiele mit Digital-Crown-Steuerung und Offline-Modus. Im App Store findest du die Sammlung als GameHub - Mini Games for Watch.",
+        lead: "Games for Watch bündelt über 60 kurze, sofort spielbare Minispiele mit Digital-Crown-Steuerung und Offline-Modus. Im App Store findest du die Sammlung als GameHub - Mini Games for Watch.",
         bridgeNote:
           "Website-Marke: Games for Watch. Name im App Store: GameHub - Mini Games for Watch (10+ Spiele gratis, keine Werbung).",
         searchIntents: [
@@ -688,36 +707,46 @@ const guideCatalog: Record<GuideSlug, GuideCatalogEntry> = {
   },
   "offline-apple-watch-games": {
     watchImage: {
-      src: "/screenshots/watchos/五子棋.webp",
+      src: {
+        en: "/screenshots/v172/watch-en/02-fish.webp",
+        "zh-CN": "/screenshots/v172/watch-zh/02-fish.webp",
+        ja: "/screenshots/v172/watch-en/02-fish.webp",
+        de: "/screenshots/v172/watch-en/02-fish.webp",
+      },
       alt: {
-        en: "Gomoku running on Apple Watch inside Games for Watch",
-        "zh-CN": "Games for Watch 中在 Apple Watch 上运行的五子棋",
-        ja: "Games for Watch でApple Watch上に表示された五目並べ",
-        de: "Gomoku auf der Apple Watch in Games for Watch",
+        en: "Pocket Fishing playable 100% offline on Apple Watch in GameHub 1.7.2",
+        "zh-CN": "GameHub 1.7.2 中在 Apple Watch 上离线游玩的口袋钓鱼",
+        ja: "GameHub 1.7.2 でオフライン動作するApple Watchのポケット釣り",
+        de: "Taschenangeln komplett offline auf der Apple Watch in GameHub 1.7.2",
       },
     },
     phoneImage: {
-      src: "/screenshots/ios/2048.webp",
+      src: {
+        en: "/screenshots/v172/en/05-play-offline-no-wifi.webp",
+        "zh-CN": "/screenshots/v172/zh/05-play-offline-no-wifi.webp",
+        ja: "/screenshots/v172/en/05-play-offline-no-wifi.webp",
+        de: "/screenshots/v172/en/05-play-offline-no-wifi.webp",
+      },
       alt: {
-        en: "2048 on iPhone inside Games for Watch",
-        "zh-CN": "Games for Watch 在 iPhone 上的 2048",
-        ja: "Games for Watch のiPhone版2048",
-        de: "2048 auf dem iPhone in Games for Watch",
+        en: "Play Offline · No Wi-Fi Needed across 60+ Apple Watch games in GameHub 1.7.2",
+        "zh-CN": "GameHub 1.7.2 离线可玩无需联网",
+        ja: "GameHub 1.7.2 完全オフライン対応・Wi-Fi不要で60種以上プレイ",
+        de: "100 % offline spielen ohne WLAN in GameHub 1.7.2",
       },
     },
     locales: {
       en: {
         linkTitle: "Offline Apple Watch Games",
         resourceDescription:
-          "35+ standalone Apple Watch mini games playable on flights, commutes, and queues with no Wi-Fi or iPhone.",
+          "60+ standalone Apple Watch mini games playable on flights, commutes, and queues with no Wi-Fi or iPhone.",
         title:
-          "Offline Apple Watch Games: 35+ Watch Games (No Phone or Wi-Fi)",
+          "Offline Apple Watch Games: 60+ Watch Games (No Phone or Wi-Fi)",
         description:
-          "Play 35+ offline Apple Watch games anywhere — flights, subway commutes & queues with no Wi-Fi or iPhone needed. Includes 2048, Tetris, Sudoku, Snake & Gomoku. No ads, free to download.",
+          "Play 60+ offline Apple Watch games anywhere — flights, subway commutes & queues with no Wi-Fi or iPhone needed. Includes 2048, Tetris, Sudoku, Snake & Gomoku. No ads, free to download.",
         eyebrow: "Offline Apple Watch Games",
         headline:
-          "35+ offline Apple Watch games you can play with no phone or Wi-Fi",
-        lead: "When you only have two minutes on a flight, subway commute, or waiting line, waiting for a signal defeats the point. Games for Watch (GameHub on the App Store) gives you 35+ self-contained watchOS mini games that work 100% offline right on your wrist.",
+          "60+ offline Apple Watch games you can play with no phone or Wi-Fi",
+        lead: "When you only have two minutes on a flight, subway commute, or waiting line, waiting for a signal defeats the point. Games for Watch (GameHub on the App Store) gives you 60+ self-contained watchOS mini games that work 100% offline right on your wrist.",
         bridgeNote:
           "Games for Watch is the website brand. In the App Store, the app appears as GameHub - Mini Games for Watch.",
         searchIntents: [
@@ -757,15 +786,17 @@ const guideCatalog: Record<GuideSlug, GuideCatalogEntry> = {
         examplesLead:
           "Short puzzle and arcade loops are usually the safest bet.",
         exampleGames: [
+          "Pocket Fishing",
+          "Cat Stack",
+          "Pocket Fossils",
+          "Gate Heroes",
+          "Rolling Ball",
           "2048",
           "Tetris",
           "Sudoku",
-          "Gomoku",
-          "Snake",
+          "Chess",
           "Sokoban",
           "Minesweeper",
-          "Brick Breaker",
-          "Gold Miner",
         ],
         experienceTitle: "What offline-friendly usually means",
         watchColumn: {
@@ -1118,21 +1149,31 @@ const guideCatalog: Record<GuideSlug, GuideCatalogEntry> = {
   },
   "watchos-games": {
     watchImage: {
-      src: "/screenshots/watchos/俄罗斯方块.webp",
+      src: {
+        en: "/screenshots/v172/watch-en/03-hole.webp",
+        "zh-CN": "/screenshots/v172/watch-zh/03-hole.webp",
+        ja: "/screenshots/v172/watch-en/03-hole.webp",
+        de: "/screenshots/v172/watch-en/03-hole.webp",
+      },
       alt: {
-        en: "Tetris running on Apple Watch inside Games for Watch",
-        "zh-CN": "Games for Watch 中在 Apple Watch 上运行的俄罗斯方块",
-        ja: "Games for Watch でApple Watch上に表示されたテトリス",
-        de: "Tetris auf der Apple Watch in Games for Watch",
+        en: "Hungry Hole (Danger Hole) running on watchOS with combo score in GameHub 1.7.2",
+        "zh-CN": "GameHub 1.7.2 中在 watchOS 上运行的吞噬黑洞",
+        ja: "GameHub 1.7.2 のwatchOS向けアクション「はらぺこホール」",
+        de: "Hungriges Loch auf watchOS in GameHub 1.7.2",
       },
     },
     phoneImage: {
-      src: "/screenshots/ios/俄罗斯方块.webp",
+      src: {
+        en: "/screenshots/v172/en/06-global-leaderboards.webp",
+        "zh-CN": "/screenshots/v172/zh/06-global-leaderboards.webp",
+        ja: "/screenshots/v172/en/06-global-leaderboards.webp",
+        de: "/screenshots/v172/en/06-global-leaderboards.webp",
+      },
       alt: {
-        en: "Tetris on iPhone inside Games for Watch",
-        "zh-CN": "Games for Watch 在 iPhone 上的俄罗斯方块",
-        ja: "Games for Watch のiPhone版テトリス",
-        de: "Tetris auf dem iPhone in Games for Watch",
+        en: "Game Center Daily, Weekly & All-Time Leaderboards in GameHub 1.7.2",
+        "zh-CN": "GameHub 1.7.2 Game Center 日榜、周榜与总榜竞技",
+        ja: "GameHub 1.7.2 の日次・週次・総合Game Centerランキング",
+        de: "Game Center Tages-, Wochen- & Allzeit-Bestenlisten in GameHub 1.7.2",
       },
     },
     locales: {
@@ -1555,11 +1596,11 @@ export function getGuidePage(locale: GuideLocale, slug: GuideSlug): GuidePage {
     ogLocale: config.ogLocale,
     appStoreUrl,
     watchImage: {
-      src: entry.watchImage.src,
+      src: entry.watchImage.src[locale],
       alt: entry.watchImage.alt[locale],
     },
     phoneImage: {
-      src: entry.phoneImage.src,
+      src: entry.phoneImage.src[locale],
       alt: entry.phoneImage.alt[locale],
     },
     languages: supportedGuideLocales.map((item) => ({

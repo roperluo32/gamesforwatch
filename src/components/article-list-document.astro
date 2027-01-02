@@ -3,6 +3,7 @@ import { Icon } from "astro-icon/components";
 import PostHogAnalytics from "~/components/posthog-analytics.astro";
 import type { ArticleEntry, ArticleListPage } from "~/data/articles";
 import { getArticlePath } from "~/data/articles";
+import { getGamesIndexPathForLanding } from "~/data/games";
 import {
   getGameHubAppStoreUrl,
   getSmartAppBannerContent,
@@ -32,6 +33,7 @@ const footerStoreUrl = getGameHubAppStoreUrl({
   surface: "articles_list",
   placement: "footer",
 });
+const gamesIndexPath = getGamesIndexPathForLanding(page.locale);
 
 const formatDate = (date: Date) =>
   new Intl.DateTimeFormat(page.langAttr, {
@@ -135,6 +137,9 @@ const collectionSchema = {
           <nav class="text-black/56 hidden items-center gap-7 text-sm lg:flex">
             <a href={page.homePath} class="transition hover:text-black"
               >{page.ui.homeLabel}</a
+            >
+            <a href={gamesIndexPath} class="transition hover:text-black"
+              >{page.ui.gamesLabel}</a
             >
             <a href={page.path} class="font-semibold text-black"
               >{page.ui.blogLabel}</a

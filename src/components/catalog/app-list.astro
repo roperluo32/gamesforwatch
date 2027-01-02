@@ -63,14 +63,14 @@ function previewImagesFor(app: CatalogIndexEntry): string[] {
           />
           <div>
             <span class="inline-flex rounded-full bg-white/12 px-3 py-1 text-xs font-semibold tracking-wide text-white/90">
-              Editor’s Pick · Official 39-in-1 Watch Arcade
+              Editor’s Pick · Official {ownGames.length}-in-1 Watch Arcade (v1.7.2)
             </span>
             <h2 class="mt-2.5 text-2xl font-semibold tracking-tight sm:text-3xl">
-              Play {ownGames.length} classic Apple Watch games in one ad-free app
+              Play {ownGames.length} Apple Watch mini games in one ad-free app
             </h2>
             <p class="mt-2 max-w-2xl text-sm leading-6 text-white/72 sm:text-base">
-              Get 2048, Tetris, Sudoku, Snake, Gomoku, Space Invaders &amp; 30+ more wrist-first classics in
-              <strong class="font-semibold text-white"> GameHub</strong> — 100% offline, Digital Crown controls, zero ads, 10+ games free forever.
+              Get Pocket Fishing, Hungry Hole, Speed Road, Cat Stack, 2048, Tetris, Sudoku &amp; 50+ more wrist-first classics in
+              <strong class="font-semibold text-white"> GameHub 1.7.2</strong> — 100% offline, one-tap Watch &amp; Home widgets, Digital Crown controls, global leaderboards, zero ads.
             </p>
           </div>
         </div>
@@ -142,7 +142,7 @@ function previewImagesFor(app: CatalogIndexEntry): string[] {
                       <span class="truncate font-semibold text-black">{app.trackName}</span>
                       {app.isOwnApp ? (
                         <span class="rounded-full bg-black px-2 py-0.5 text-[10px] font-medium text-white">
-                          Our 39-in-1 App
+                          Our {ownGames.length}-in-1 App
                         </span>
                       ) : isCuratedCatalogApp(app.trackId) ? (
                         <span class="rounded-full bg-black/[0.06] px-2 py-0.5 text-[10px] font-medium text-black/65">

@@ -7,6 +7,8 @@ interface Props {
   loading?: "eager" | "lazy";
   decoding?: "sync" | "async" | "auto";
   fetchpriority?: "high" | "low" | "auto";
+  width?: number | string;
+  height?: number | string;
 }
 
 const {
@@ -17,6 +19,8 @@ const {
   loading = "lazy",
   decoding = "async",
   fetchpriority = "auto",
+  width = 422,
+  height = 514,
 } = Astro.props as Props;
 ---
 
@@ -35,6 +39,8 @@ const {
         <img
           src={src}
           alt={alt}
+          width={width}
+          height={height}
           loading={loading}
           decoding={decoding}
           fetchpriority={fetchpriority}
