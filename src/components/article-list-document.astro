@@ -1,9 +1,12 @@
 ---
 import { Icon } from "astro-icon/components";
 import PostHogAnalytics from "~/components/posthog-analytics.astro";
-import { appStoreUrl } from "~/data/landing";
 import type { ArticleEntry, ArticleListPage } from "~/data/articles";
 import { getArticlePath } from "~/data/articles";
+import {
+  getGameHubAppStoreUrl,
+  getSmartAppBannerContent,
+} from "~/lib/app-store";
 import "~/styles/index.css";
 
 interface Props {
@@ -19,6 +22,16 @@ const posthogKey =
   "phc_hts9RHJKhHUgcr0iZTWbPjbVI1dkZq4TI9DvRY9wa6V";
 const posthogHost =
   import.meta.env.PUBLIC_POSTHOG_HOST ?? "https://us.i.posthog.com";
+const headerStoreUrl = getGameHubAppStoreUrl({
+  locale: page.locale,
+  surface: "articles_list",
+  placement: "header",
+});
+const footerStoreUrl = getGameHubAppStoreUrl({
+  locale: page.locale,
+  surface: "articles_list",
+  placement: "footer",
+});
 
 const formatDate = (date: Date) =>
   new Intl.DateTimeFormat(page.langAttr, {
@@ -67,7 +80,10 @@ const collectionSchema = {
       hreflang="x-default"
       href={new URL(page.defaultPath, site).href}
     />
-    <meta name="apple-itunes-app" content="app-id=6752821820" />
+    <meta
+      name="apple-itunes-app"
+      content={getSmartAppBannerContent(pageUrl.href)}
+    />
 
     <meta property="og:title" content={page.title} />
     <meta property="og:type" content="website" />
@@ -143,6 +159,7 @@ const collectionSchema = {
                         "language-switcher__item",
                         item.active && "language-switcher__item--active",
                       ]}
+                      data-locale-target={item.locale}
                     >
                       <span>{item.title}</span>
                       {item.active && (
@@ -154,10 +171,13 @@ const collectionSchema = {
               </div>
             </details>
             <a
-              href={appStoreUrl}
+              href={headerStoreUrl}
               target="_blank"
               rel="noreferrer"
               class="hover:bg-white/82 inline-flex rounded-full border border-black/10 bg-white px-4 py-2.5 font-semibold text-black transition text-sm hover:border-black/20"
+              data-analytics-event="cta_click"
+              data-analytics-id="articles_header_download"
+              data-analytics-section="header"
             >
               {page.ui.storeLabel}
             </a>
@@ -168,6 +188,15 @@ const collectionSchema = {
       <main>
         <section>
           <div class="mx-auto max-w-5xl px-6 py-12 lg:px-8 lg:py-16">
+            <div class="mb-10 max-w-3xl">
+              <p class="section-label">{page.ui.eyebrow}</p>
+              <h1 class="mt-3 text-balance font-semibold tracking-[-0.045em] text-black text-4xl sm:text-5xl">
+                {page.ui.title}
+              </h1>
+              <p class="text-black/60 mt-4 leading-7 text-base sm:text-lg">
+                {page.ui.description}
+              </p>
+            </div>
             {
               page.articles.length > 0 ? (
                 <div class="space-y-4">
@@ -227,10 +256,13 @@ const collectionSchema = {
               {page.ui.homeLabel}
             </a>
             <a
-              href={appStoreUrl}
+              href={footerStoreUrl}
               target="_blank"
               rel="noreferrer"
               class="transition hover:text-black"
+              data-analytics-event="cta_click"
+              data-analytics-id="articles_footer_download"
+              data-analytics-section="footer"
             >
               {page.ui.storeLabel}
             </a>

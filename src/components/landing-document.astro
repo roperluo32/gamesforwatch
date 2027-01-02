@@ -4,6 +4,7 @@ import PostHogAnalytics from "~/components/posthog-analytics.astro";
 import AppLanding from "~/components/app-landing.astro";
 import type { LandingCopy } from "~/data/landing";
 import { localeAlternates } from "~/data/landing";
+import { getSmartAppBannerContent } from "~/lib/app-store";
 import "~/styles/index.css";
 
 interface Props {
@@ -39,11 +40,17 @@ const softwareSchema = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   name: softwareName,
+  alternateName: "GameHub - Mini Games for Watch",
   applicationCategory: "GameApplication",
   operatingSystem: "iOS, watchOS",
   url: pageUrl.href,
   downloadUrl: copy.appStoreUrl,
   inLanguage: langAttr,
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "USD",
+  },
 };
 
 const faqSchema = {
@@ -77,7 +84,10 @@ const faqSchema = {
       <link rel="alternate" hreflang={item.hreflang} href={item.href} />
     ))}
     <link rel="alternate" hreflang="x-default" href={new URL("/", site).href} />
-    <meta name="apple-itunes-app" content="app-id=6752821820" />
+    <meta
+      name="apple-itunes-app"
+      content={getSmartAppBannerContent(pageUrl.href)}
+    />
 
     <meta property="og:title" content={copy.title} />
     <meta property="og:type" content="website" />

@@ -6,6 +6,7 @@ import { getGuideHubCopy, getGuideResourceCards } from "~/data/guides";
 import type { LandingCopy } from "~/data/landing";
 import IPhoneDevice from "~/components/iphone-device.astro";
 import WatchDevice from "~/components/watch-device.astro";
+import { getGameHubAppStoreUrl } from "~/lib/app-store";
 import { getCatalogIndex, ownGames } from "~/lib/catalog";
 
 interface Props {
@@ -40,7 +41,7 @@ const uiTextByLang = {
     footerContact: "联系我",
   },
   en: {
-    headerTagline: "Apple Watch-first mini game collection",
+    headerTagline: "Apple Watch-first mini game collection (35+ classics)",
     downloadShort: "Download",
     contactShort: "Contact",
     blogShort: "Blog",
@@ -64,17 +65,17 @@ const uiTextByLang = {
     footerContact: "Contact",
   },
   ja: {
-    headerTagline: "Apple Watch向けミニゲーム集",
-    downloadShort: "入手",
+    headerTagline: "Apple Watch（アップルウォッチ）向け無料ミニゲーム集",
+    downloadShort: "無料入手",
     contactShort: "お問い合わせ",
     blogShort: "ブログ",
     galleryLabel: "ギャラリー",
-    galleryTitle: "収録ゲームをまとめて見る",
-    galleryMore: "もっと見る",
-    experienceTitle: "Apple Watchで素早く遊び、iPhoneで詳しく見る",
+    galleryTitle: "収録ゲームのプレイ画面をまとめて見る",
+    galleryMore: "App Storeで見る",
+    experienceTitle: "Apple Watchで素早く遊び、iPhoneで一覧・ランキングを見る",
     watchTitle: "手首ですぐ遊べる",
     phoneTitle: "一覧とランキングを見やすく",
-    faqHeading: "気になる点を先にまとめて確認",
+    faqHeading: "気になる疑問を先にまとめて確認",
     contactPrimary: "メールで連絡",
     watchPlatformLabel: "watchOS",
     phonePlatformLabel: "iPhone",
@@ -136,26 +137,26 @@ const uiTextByLang = {
     footerContact: "Contact",
   },
   de: {
-    headerTagline: "Minispiele zuerst fur Apple Watch",
-    downloadShort: "Laden",
+    headerTagline: "35+ Minispiele für die Apple Watch",
+    downloadShort: "Gratis laden",
     contactShort: "Kontakt",
     blogShort: "Blog",
     galleryLabel: "Galerie",
     galleryTitle: "Die ganze Sammlung auf einen Blick",
     galleryMore: "Mehr sehen",
     experienceTitle:
-      "Apple Watch fur schnelle Runden, iPhone fur mehr Uberblick",
+      "Apple Watch für schnelle Runden, iPhone für mehr Überblick",
     watchTitle: "Sofort am Handgelenk spielen",
     phoneTitle: "Listen und Rankings besser sehen",
-    faqHeading: "Die wichtigsten Fragen zuerst geklart",
+    faqHeading: "Die wichtigsten Fragen zuerst geklärt",
     contactPrimary: "Per E-Mail kontaktieren",
     watchPlatformLabel: "watchOS",
     phonePlatformLabel: "iPhone",
     logoAlt: "Games for Watch Logo",
-    heroAltOne: "Merge Tomato auf Apple Watch",
-    heroAltTwo: "Tetris auf Apple Watch",
-    heroAltThree: "2048 auf Apple Watch",
-    experienceWatchAlt: "Bubble Shooter auf Apple Watch",
+    heroAltOne: "Merge Tomato auf der Apple Watch",
+    heroAltTwo: "Tetris auf der Apple Watch",
+    heroAltThree: "2048 auf der Apple Watch",
+    experienceWatchAlt: "Bubble Shooter auf der Apple Watch",
     experiencePhoneAlt: "Ranking-Ansicht auf dem iPhone",
     footerStore: "App Store",
     footerContact: "Kontakt",
@@ -209,23 +210,23 @@ const uiTextByLang = {
     footerContact: "Contato",
   },
   ru: {
-    headerTagline: "Мини-игры прежде всего для Apple Watch",
+    headerTagline: "35+ мини-игр на Apple Watch (Эпл Вотч)",
     downloadShort: "Скачать",
     contactShort: "Контакт",
-    blogShort: "Blog",
+    blogShort: "Блог",
     galleryLabel: "Галерея",
-    galleryTitle: "Посмотреть всю коллекцию",
-    galleryMore: "Смотреть еще",
-    experienceTitle: "Apple Watch для быстрой игры, iPhone для большего обзора",
-    watchTitle: "Играть сразу",
-    phoneTitle: "Список и рейтинги удобнее на iPhone",
-    faqHeading: "Сначала разберем самые важные вопросы",
+    galleryTitle: "Посмотреть всю коллекцию на экранах",
+    galleryMore: "Открыть в App Store",
+    experienceTitle: "Apple Watch для быстрой игры, iPhone для полного обзора",
+    watchTitle: "Играть сразу с запястья",
+    phoneTitle: "Полный список и рейтинги на iPhone",
+    faqHeading: "Главные вопросы перед скачиванием",
     contactPrimary: "Написать по email",
     watchPlatformLabel: "watchOS",
     phonePlatformLabel: "iPhone",
     logoAlt: "Логотип Games for Watch",
     heroAltOne: "Merge Tomato на Apple Watch",
-    heroAltTwo: "Tetris на Apple Watch",
+    heroAltTwo: "Тетрис на Apple Watch",
     heroAltThree: "2048 на Apple Watch",
     experienceWatchAlt: "Bubble Shooter на Apple Watch",
     experiencePhoneAlt: "Экран рейтинга на iPhone",
@@ -253,24 +254,24 @@ const exploreCopyByLang = {
     appsNav: "Watch Apps",
     exploreEyebrow: "Explore",
     exploreTitle: "Discover more Watch games",
-    exploreLead: "Browse the GameHub collection, or explore the growing Apple Watch games directory.",
-    exploreGamesTitle: "GameHub mini games",
-    exploreGamesDesc: "30+ classic wrist games, offline and Watch-first.",
-    exploreGamesCta: "See collection",
+    exploreLead: "Browse all 39 playable titles inside GameHub, or explore the Apple Watch games directory.",
+    exploreGamesTitle: "GameHub mini games (39 titles)",
+    exploreGamesDesc: "35+ classic wrist games — offline, Digital Crown controls, zero ads.",
+    exploreGamesCta: "See full lineup",
     exploreAppsTitle: "Apple Watch games directory",
     exploreAppsDesc: "Ratings, screenshots, and version updates — find more Watch games.",
     exploreAppsCta: "Browse directory",
   },
   ja: {
-    gamesNav: "収録ゲーム",
+    gamesNav: "対応ゲーム一覧",
     appsNav: "Watchアプリ",
     exploreEyebrow: "もっと見る",
-    exploreTitle: "さらにWatchゲームを探す",
-    exploreLead: "GameHubの収録タイトル、または更新中のWatchゲームディレクトリへ。",
-    exploreGamesTitle: "GameHubのミニゲーム",
-    exploreGamesDesc: "手首向けのクラシックゲーム30本以上。オフライン対応。",
-    exploreGamesCta: "一覧を見る",
-    exploreAppsTitle: "Apple Watchゲーム一覧",
+    exploreTitle: "さらにApple Watch対応ゲームを探す",
+    exploreLead: "GameHub収録の全39タイトル一覧、または更新中のWatchゲームディレクトリへ。",
+    exploreGamesTitle: "GameHub収録ミニゲーム一覧",
+    exploreGamesDesc: "テトリス・2048・数独など手首向けの定番35種以上。オフライン＆広告なし。",
+    exploreGamesCta: "対応ゲーム一覧を見る",
+    exploreAppsTitle: "Apple Watchゲームディレクトリ",
     exploreAppsDesc: "評価・スクリーンショット・更新情報で探せます。",
     exploreAppsCta: "ディレクトリへ",
   },
@@ -305,13 +306,13 @@ const exploreCopyByLang = {
     appsNav: "Watch Apps",
     exploreEyebrow: "Entdecken",
     exploreTitle: "Mehr Watch-Spiele entdecken",
-    exploreLead: "GameHub-Sammlung oder das wachsende Apple-Watch-Spieleverzeichnis.",
-    exploreGamesTitle: "GameHub Minispiele",
-    exploreGamesDesc: "Uber 30 Klassiker furs Handgelenk, offline.",
+    exploreLead: "Alle 39 Spiele der GameHub-Sammlung oder das Apple-Watch-Spieleverzeichnis.",
+    exploreGamesTitle: "GameHub Minispiele (39 Titel)",
+    exploreGamesDesc: "Über 35 Klassiker fürs Handgelenk – offline & ohne Werbung.",
     exploreGamesCta: "Sammlung ansehen",
     exploreAppsTitle: "Apple-Watch-Spieleverzeichnis",
     exploreAppsDesc: "Bewertungen, Screenshots und Updates zum Entdecken.",
-    exploreAppsCta: "Verzeichnis offnen",
+    exploreAppsCta: "Verzeichnis öffnen",
   },
   es: {
     gamesNav: "Nuestros juegos",
@@ -340,14 +341,14 @@ const exploreCopyByLang = {
     exploreAppsCta: "Abrir diretorio",
   },
   ru: {
-    gamesNav: "Наши игры",
+    gamesNav: "Список игр",
     appsNav: "Watch Apps",
     exploreEyebrow: "Ещё",
-    exploreTitle: "Больше игр для Watch",
-    exploreLead: "Коллекция GameHub или каталог игр для Apple Watch.",
-    exploreGamesTitle: "Мини-игры GameHub",
-    exploreGamesDesc: "30+ классических игр для запястья, офлайн.",
-    exploreGamesCta: "Смотреть коллекцию",
+    exploreTitle: "Больше игр для Apple Watch",
+    exploreLead: "Полный список игр в коллекции GameHub или каталог игр для Apple Watch.",
+    exploreGamesTitle: "Мини-игры GameHub (39 игр)",
+    exploreGamesDesc: "35+ классических игр на запястье: офлайн и без рекламы.",
+    exploreGamesCta: "Смотреть все игры",
     exploreAppsTitle: "Каталог игр Apple Watch",
     exploreAppsDesc: "Оценки, скриншоты и обновления — найдите больше игр.",
     exploreAppsCta: "Открыть каталог",
@@ -365,6 +366,36 @@ const exploreCatalogApps = getCatalogIndex().slice(0, 3);
 const contactEmail = "monkey20001@126.com";
 const contactSubject = "GameHub Feedback";
 const contactMailto = `mailto:${contactEmail}?subject=${encodeURIComponent(contactSubject)}`;
+const headerStoreUrl = getGameHubAppStoreUrl({
+  locale: copy.lang,
+  surface: "home",
+  placement: "header",
+});
+const heroStoreUrl = getGameHubAppStoreUrl({
+  locale: copy.lang,
+  surface: "home",
+  placement: "hero",
+});
+const featuredStoreUrl = getGameHubAppStoreUrl({
+  locale: copy.lang,
+  surface: "home",
+  placement: "featured",
+});
+const galleryStoreUrl = getGameHubAppStoreUrl({
+  locale: copy.lang,
+  surface: "home",
+  placement: "gallery",
+});
+const closingStoreUrl = getGameHubAppStoreUrl({
+  locale: copy.lang,
+  surface: "home",
+  placement: "closing",
+});
+const footerStoreUrl = getGameHubAppStoreUrl({
+  locale: copy.lang,
+  surface: "home",
+  placement: "footer",
+});
 
 const heroWatchShots = [
   "/screenshots/watchos/合成西红柿.webp",
@@ -757,7 +788,7 @@ const proofIcons = [
           </div>
         </details>
         <a
-          href={copy.appStoreUrl}
+          href={headerStoreUrl}
           target="_blank"
           rel="noreferrer"
           class="inline-flex rounded-full border border-black/10 bg-white px-4 py-2.5 font-semibold text-black transition text-sm hover:border-black/20 hover:bg-white/80"
@@ -802,7 +833,7 @@ const proofIcons = [
             </p>
             <div class="mt-9 flex flex-wrap items-center gap-4">
               <a
-                href={copy.appStoreUrl}
+                href={heroStoreUrl}
                 target="_blank"
                 rel="noreferrer"
                 class="hover:bg-black/86 inline-flex items-center gap-2.5 rounded-full bg-black px-7 py-4 font-semibold text-white shadow-[0_18px_50px_rgba(15,23,42,0.22)] transition text-sm"
@@ -895,6 +926,95 @@ const proofIcons = [
       </div>
     </section>
 
+    {
+      copy.featuredCatalog && (
+        <section
+          id="featured-games"
+          class="border-black/6 border-y bg-white/85"
+          data-section-id="featured-games"
+        >
+          <div class="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-24">
+            <div class="max-w-3xl">
+              <p class="font-semibold uppercase tracking-[0.28em] text-[0.8rem] text-black/42">
+                {copy.featuredCatalog.eyebrow}
+              </p>
+              <h2 class="mt-4 text-balance font-semibold tracking-[-0.05em] text-3xl text-black sm:text-5xl">
+                {copy.featuredCatalog.title}
+              </h2>
+              <p class="text-black/60 mt-5 max-w-2xl leading-7 text-base">
+                {copy.featuredCatalog.lead}
+              </p>
+            </div>
+
+            <div class="mt-10 grid gap-5 lg:grid-cols-3">
+              {copy.featuredCatalog.categories.map((category) => (
+                <article class="editorial-card flex flex-col justify-between">
+                  <div>
+                    <span class="inline-flex rounded-full bg-black/[0.06] px-3 py-1 font-semibold text-black/68 text-xs">
+                      {category.badge}
+                    </span>
+                    <h3 class="mt-4 font-semibold tracking-tight text-black text-2xl">
+                      {category.title}
+                    </h3>
+                    <p class="text-black/58 mt-3 leading-6 text-sm">
+                      {category.description}
+                    </p>
+                  </div>
+                  <div class="mt-6 flex flex-wrap gap-2">
+                    {category.games.map((game) => (
+                      <a
+                        href={game.href}
+                        class="border-black/10 bg-[#f7f8fb] text-black/82 inline-flex items-center gap-1 rounded-full border px-3.5 py-2 font-medium transition text-sm hover:border-black/25 hover:bg-white hover:text-black"
+                        data-analytics-event="nav_click"
+                        data-analytics-id={`featured_game:${game.href}`}
+                        data-analytics-section="featured-games"
+                      >
+                        <span>{game.label}</span>
+                        <Icon
+                          name="mdi:arrow-top-right"
+                          class="text-black/42 size-3.5 shrink-0"
+                        />
+                      </a>
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
+
+            <div class="mt-10 flex flex-wrap items-center gap-3">
+              <a
+                href={featuredStoreUrl}
+                target="_blank"
+                rel="noreferrer"
+                class="hover:bg-black/86 inline-flex items-center gap-2 rounded-full bg-black px-6 py-3.5 font-semibold text-white shadow-[0_14px_38px_rgba(15,23,42,0.18)] transition text-sm"
+                data-analytics-event="cta_click"
+                data-analytics-id="featured_catalog_download"
+                data-analytics-section="featured-games"
+              >
+                <Icon name="mdi:apple" class="size-4 shrink-0" />
+                {copy.featuredCatalog.downloadLabel}
+              </a>
+              {copy.featuredCatalog.links.map((link) => (
+                <a
+                  href={link.href}
+                  class="inline-flex items-center gap-1.5 rounded-full border border-black/10 bg-white px-5 py-3 font-semibold text-black transition text-sm hover:border-black/22 hover:bg-[#f7f8fb]"
+                  data-analytics-event="nav_click"
+                  data-analytics-id={`featured_link:${link.href}`}
+                  data-analytics-section="featured-games"
+                >
+                  <span>{link.label}</span>
+                  <Icon
+                    name="mdi:arrow-right"
+                    class="text-black/48 size-4 shrink-0"
+                  />
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+      )
+    }
+
     <section id="gallery" class="bg-white" data-section-id="gallery">
       <div class="mx-auto max-w-7xl px-4 py-24 lg:px-6 lg:py-28">
         <div class="max-w-3xl">
@@ -936,7 +1056,7 @@ const proofIcons = [
 
         <div class="mt-12 flex justify-center">
           <a
-            href={copy.appStoreUrl}
+            href={galleryStoreUrl}
             target="_blank"
             rel="noreferrer"
             class="inline-flex items-center rounded-full border border-black/10 bg-white px-7 py-3.5 font-semibold uppercase tracking-[0.18em] text-black transition text-sm hover:border-black/20 hover:bg-black hover:text-white"
@@ -1120,7 +1240,7 @@ const proofIcons = [
         </p>
         <div class="mt-10 flex flex-wrap justify-center gap-4">
           <a
-            href={copy.appStoreUrl}
+            href={closingStoreUrl}
             target="_blank"
             rel="noreferrer"
             class="hover:bg-black/86 inline-flex items-center gap-2.5 rounded-full bg-black px-8 py-4 font-semibold text-white shadow-[0_18px_50px_rgba(15,23,42,0.22)] transition text-sm"
@@ -1196,7 +1316,7 @@ const proofIcons = [
         <a href={gamesIndexPath} class="transition hover:text-black">{exploreText.gamesNav}</a>
         <a href="/apps/" class="transition hover:text-black">{exploreText.appsNav}</a>
         <a
-          href={copy.appStoreUrl}
+          href={footerStoreUrl}
           target="_blank"
           rel="noreferrer"
           class="transition hover:text-black"
@@ -1224,7 +1344,7 @@ const proofIcons = [
         >
           {uiText.blogShort}
         </a>
-        <a href="https://gamesforwatch.com" class="transition hover:text-black">
+        <a href="https://gamesforwatch.com/" class="transition hover:text-black">
           gamesforwatch.com
         </a>
       </div>

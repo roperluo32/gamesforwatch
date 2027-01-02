@@ -2,14 +2,59 @@
 import CatalogShell from "~/components/catalog/catalog-shell.astro";
 import type { GamesListPage } from "~/data/games";
 import { getGamesPath } from "~/data/games";
-import { GAMEHUB_APP_STORE_URL } from "~/lib/catalog";
+import { getGameHubAppStoreUrl } from "~/lib/app-store";
 
 interface Props {
   page: GamesListPage;
 }
 
 const { page } = Astro.props as Props;
+const { site } = Astro;
+const pageUrl = new URL(page.path, site);
 const lead = page.ui.listLead.replace("{count}", String(page.games.length));
+const heroStoreUrl = getGameHubAppStoreUrl({
+  locale: page.locale,
+  surface: "games_list",
+  placement: "hero",
+});
+
+const collectionSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: page.title,
+  description: page.description,
+  url: pageUrl.href,
+  inLanguage: page.langAttr,
+  mainEntity: {
+    "@type": "ItemList",
+    numberOfItems: page.games.length,
+    itemListElement: page.games.map((game, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: game.title,
+      url: new URL(getGamesPath(page.locale, game.slug), site).href,
+    })),
+  },
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: page.ui.homeLabel,
+      item: new URL(page.homePath, site).href,
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: page.ui.gamesNav,
+      item: pageUrl.href,
+    },
+  ],
+};
 ---
 
 <CatalogShell
@@ -30,6 +75,16 @@ const lead = page.ui.listLead.replace("{count}", String(page.games.length));
   defaultPath={page.defaultPath}
   showLanguageSwitcher={true}
 >
+  <Fragment slot="head">
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(collectionSchema)}
+    />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(breadcrumbSchema)}
+    />
+  </Fragment>
   <section class="mx-auto max-w-7xl px-6 py-12 lg:px-8">
     <div class="max-w-2xl">
       <p class="text-black/40 text-sm font-semibold uppercase tracking-[0.2em]">
@@ -40,10 +95,13 @@ const lead = page.ui.listLead.replace("{count}", String(page.games.length));
       </h1>
       <p class="text-black/60 mt-4 text-lg">{lead}</p>
       <a
-        href={GAMEHUB_APP_STORE_URL}
+        href={heroStoreUrl}
         target="_blank"
         rel="noopener noreferrer"
         class="mt-6 inline-flex rounded-full border border-black/10 bg-white px-5 py-2.5 text-sm font-semibold text-black transition hover:border-black/20 hover:bg-white/80"
+        data-analytics-event="cta_click"
+        data-analytics-id="games_list_hero_download"
+        data-analytics-section="hero"
       >
         {page.ui.downloadCta}
       </a>

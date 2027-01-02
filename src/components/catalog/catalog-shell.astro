@@ -1,7 +1,10 @@
 ---
 import CatalogHeader from "~/components/catalog/catalog-header.astro";
 import PostHogAnalytics from "~/components/posthog-analytics.astro";
-import { GAMEHUB_APP_STORE_URL } from "~/lib/catalog";
+import {
+  getGameHubAppStoreUrl,
+  getSmartAppBannerContent,
+} from "~/lib/app-store";
 import type { GamesUi } from "~/data/games";
 import { gamesUiByLocale } from "~/data/games";
 import "~/styles/index.css";
@@ -65,6 +68,21 @@ const posthogKey =
   "phc_hts9RHJKhHUgcr0iZTWbPjbVI1dkZq4TI9DvRY9wa6V";
 const posthogHost =
   import.meta.env.PUBLIC_POSTHOG_HOST ?? "https://us.i.posthog.com";
+const isThirdPartyAppPage =
+  path.startsWith("/apps/") &&
+  path !== "/apps/" &&
+  path !== "/apps/free/" &&
+  path !== "/apps/updated/" &&
+  !path.startsWith("/apps/6752821820-");
+const bannerContent = getSmartAppBannerContent(
+  isThirdPartyAppPage ? undefined : pageUrl.href,
+);
+const surfaceName = path.startsWith("/apps/") ? "apps_catalog" : "games_catalog";
+const footerStoreUrl = getGameHubAppStoreUrl({
+  locale: langAttr,
+  surface: surfaceName,
+  placement: "footer",
+});
 ---
 
 <!doctype html>
@@ -102,13 +120,25 @@ const posthogHost =
     <meta property="og:url" content={pageUrl.href} />
     <meta property="og:image" content={image.href} />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Games for Watch" />
     <meta property="og:locale" content={ogLocale} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="apple-itunes-app" content="app-id=6752821820" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image.href} />
+    <meta name="twitter:url" content={pageUrl.href} />
+    <meta name="apple-itunes-app" content={bannerContent} />
+    <slot name="head" />
   </head>
-  <body class="min-h-full bg-[#f5f5f7] text-[#1d1d1f] antialiased">
+  <body
+    class="min-h-full bg-[#f5f5f7] text-[#1d1d1f] antialiased"
+    data-locale={langAttr}
+    data-posthog-key={posthogKey}
+    data-posthog-host={posthogHost}
+  >
     <CatalogHeader
       currentPath={path}
+      langAttr={langAttr}
       homePath={homePath}
       gamesPath={gamesPath}
       appsPath={appsPath}
@@ -131,10 +161,13 @@ const posthogHost =
           <a href={gamesPath} class="transition hover:text-black">{ui.gamesNav}</a>
           <a href={appsPath} class="transition hover:text-black">{ui.appsNav}</a>
           <a
-            href={GAMEHUB_APP_STORE_URL}
+            href={footerStoreUrl}
             target="_blank"
             rel="noopener noreferrer"
             class="transition hover:text-black"
+            data-analytics-event="cta_click"
+            data-analytics-id="catalog_footer_download"
+            data-analytics-section="footer"
           >
             {ui.storeLabel}
           </a>
@@ -144,7 +177,7 @@ const posthogHost =
         </div>
       </div>
     </footer>
-    <PostHogAnalytics apiKey={posthogKey} apiHost={posthogHost} />
+    <PostHogAnalytics />
   </body>
 </html>
 

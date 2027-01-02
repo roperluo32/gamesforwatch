@@ -3,8 +3,18 @@ import { Icon } from "astro-icon/components";
 import IPhoneDevice from "~/components/iphone-device.astro";
 import PostHogAnalytics from "~/components/posthog-analytics.astro";
 import WatchDevice from "~/components/watch-device.astro";
+import { getArticleIndexPathForLanding } from "~/data/articles";
+import {
+  gamesUiByLocale,
+  getGamesIndexPathForLanding,
+  getGamesPath,
+} from "~/data/games";
 import type { GuidePage } from "~/data/guides";
 import { appStoreListingName } from "~/data/guides";
+import {
+  getGameHubAppStoreUrl,
+  getSmartAppBannerContent,
+} from "~/lib/app-store";
 import "~/styles/index.css";
 
 interface Props {
@@ -24,6 +34,69 @@ const posthogKey =
   "phc_hts9RHJKhHUgcr0iZTWbPjbVI1dkZq4TI9DvRY9wa6V";
 const posthogHost =
   import.meta.env.PUBLIC_POSTHOG_HOST ?? "https://us.i.posthog.com";
+const gamesIndexPath = getGamesIndexPathForLanding(page.locale);
+const articlesIndexPath = getArticleIndexPathForLanding(page.locale);
+const gamesUi = gamesUiByLocale[page.locale] ?? gamesUiByLocale.en;
+const guideSurface = `guide_${page.id}`;
+const headerStoreUrl = getGameHubAppStoreUrl({
+  locale: page.locale,
+  surface: guideSurface,
+  placement: "header",
+});
+const heroStoreUrl = getGameHubAppStoreUrl({
+  locale: page.locale,
+  surface: guideSurface,
+  placement: "hero",
+});
+const closingStoreUrl = getGameHubAppStoreUrl({
+  locale: page.locale,
+  surface: guideSurface,
+  placement: "closing",
+});
+const footerStoreUrl = getGameHubAppStoreUrl({
+  locale: page.locale,
+  surface: guideSurface,
+  placement: "footer",
+});
+
+const exampleGameSlugMap: Record<string, string> = {
+  "2048": "game2048",
+  tetris: "tetris",
+  "テトリス": "tetris",
+  "俄罗斯方块": "tetris",
+  gomoku: "wuziqi",
+  "五目並べ": "wuziqi",
+  "五子棋": "wuziqi",
+  "bubble shooter": "bubble_shooter",
+  "バブルシューター": "bubble_shooter",
+  "泡泡龙": "bubble_shooter",
+  "gold miner": "dig_gold",
+  "ゴールドマイナー": "dig_gold",
+  "黄金矿工": "dig_gold",
+  "brick breaker": "brick_breaker",
+  "ブロック崩し": "brick_breaker",
+  "打砖块": "brick_breaker",
+  sokoban: "sokoban",
+  "倉庫番": "sokoban",
+  "推箱子": "sokoban",
+  "soccer star": "soccer_star",
+  "足球之星": "soccer_star",
+  sudoku: "sudoku",
+  "数独": "sudoku",
+  snake: "snake",
+  "スネーク": "snake",
+  "贪吃蛇": "snake",
+  minesweeper: "minesweeper",
+  "マインスイーパー": "minesweeper",
+  "扫雷": "minesweeper",
+  "space invaders": "space_invaders",
+  "スペースインベーダー": "space_invaders",
+};
+
+const getExampleGameHref = (label: string) => {
+  const slug = exampleGameSlugMap[label.trim().toLowerCase()] ?? exampleGameSlugMap[label.trim()];
+  return slug ? getGamesPath(page.locale, slug) : null;
+};
 
 const webPageSchema = {
   "@context": "https://schema.org",
@@ -57,11 +130,17 @@ const softwareSchema = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   name: appStoreListingName,
+  alternateName: "Games for Watch",
   applicationCategory: "GameApplication",
   operatingSystem: "iOS, watchOS",
   url: pageUrl.href,
-  downloadUrl: page.appStoreUrl,
+  downloadUrl: heroStoreUrl,
   inLanguage: page.langAttr,
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "USD",
+  },
 };
 
 const faqSchema = {
@@ -101,7 +180,10 @@ const faqSchema = {
       hreflang="x-default"
       href={new URL(page.defaultPath, site).href}
     />
-    <meta name="apple-itunes-app" content="app-id=6752821820" />
+    <meta
+      name="apple-itunes-app"
+      content={getSmartAppBannerContent(pageUrl.href)}
+    />
 
     <meta property="og:title" content={page.title} />
     <meta property="og:type" content="website" />
@@ -170,11 +252,17 @@ const faqSchema = {
             <a href={page.homePath} class="transition hover:text-black"
               >{page.ui.homeLabel}</a
             >
+            <a href={gamesIndexPath} class="transition hover:text-black"
+              >{gamesUi.gamesNav}</a
+            >
             <a href="#faq" class="transition hover:text-black"
               >{page.ui.faqLabel}</a
             >
             <a href="#related" class="transition hover:text-black"
               >{page.ui.relatedNavLabel}</a
+            >
+            <a href={articlesIndexPath} class="transition hover:text-black"
+              >{gamesUi.blogNav}</a
             >
           </nav>
 
@@ -196,6 +284,7 @@ const faqSchema = {
                         "language-switcher__item",
                         item.active && "language-switcher__item--active",
                       ]}
+                      data-locale-target={item.locale}
                     >
                       <span>{item.title}</span>
                       {item.active && (
@@ -207,10 +296,13 @@ const faqSchema = {
               </div>
             </details>
             <a
-              href={page.appStoreUrl}
+              href={headerStoreUrl}
               target="_blank"
               rel="noreferrer"
               class="hover:bg-white/82 inline-flex rounded-full border border-black/10 bg-white px-4 py-2.5 font-semibold text-black transition text-sm hover:border-black/20"
+              data-analytics-event="cta_click"
+              data-analytics-id="guide_header_download"
+              data-analytics-section="header"
             >
               {page.ui.storeLabel}
             </a>
@@ -255,13 +347,22 @@ const faqSchema = {
               </div>
               <div class="mt-9 flex flex-wrap items-center gap-4">
                 <a
-                  href={page.appStoreUrl}
+                  href={heroStoreUrl}
                   target="_blank"
                   rel="noreferrer"
                   class="hover:bg-black/86 inline-flex items-center gap-2.5 rounded-full bg-black px-7 py-4 font-semibold text-white shadow-[0_18px_50px_rgba(15,23,42,0.22)] transition text-sm"
+                  data-analytics-event="cta_click"
+                  data-analytics-id="guide_hero_download"
+                  data-analytics-section="hero"
                 >
                   <Icon name="mdi:apple" class="size-5 shrink-0" />
                   {page.ui.storeLabel}
+                </a>
+                <a
+                  href={gamesIndexPath}
+                  class="hover:bg-white/82 inline-flex rounded-full border border-black/10 bg-white px-7 py-4 font-semibold text-black transition text-sm hover:border-black/20"
+                >
+                  {gamesUi.gamesNav}
                 </a>
                 <a
                   href={page.homePath}
@@ -374,11 +475,25 @@ const faqSchema = {
             </div>
             <div class="flex flex-wrap gap-3 self-center">
               {
-                page.exampleGames.map((item) => (
-                  <span class="text-black/72 inline-flex rounded-full border border-black/10 bg-[#f7f8fb] px-4 py-3 font-medium text-sm">
-                    {item}
-                  </span>
-                ))
+                page.exampleGames.map((item) => {
+                  const href = getExampleGameHref(item);
+                  return href ? (
+                    <a
+                      href={href}
+                      class="text-black/78 inline-flex items-center gap-1.5 rounded-full border border-black/10 bg-[#f7f8fb] px-4 py-3 font-medium transition text-sm hover:border-black/25 hover:bg-white hover:text-black"
+                    >
+                      <span>{item}</span>
+                      <Icon
+                        name="mdi:arrow-top-right"
+                        class="text-black/42 size-4 shrink-0"
+                      />
+                    </a>
+                  ) : (
+                    <span class="text-black/72 inline-flex rounded-full border border-black/10 bg-[#f7f8fb] px-4 py-3 font-medium text-sm">
+                      {item}
+                    </span>
+                  );
+                })
               }
             </div>
           </div>
@@ -542,10 +657,13 @@ const faqSchema = {
             </p>
             <div class="mt-10 flex flex-wrap justify-center gap-4">
               <a
-                href={page.appStoreUrl}
+                href={closingStoreUrl}
                 target="_blank"
                 rel="noreferrer"
                 class="hover:bg-white/88 inline-flex items-center gap-2.5 rounded-full bg-white px-8 py-4 font-semibold text-black transition text-sm"
+                data-analytics-event="cta_click"
+                data-analytics-id="guide_closing_download"
+                data-analytics-section="closing"
               >
                 <Icon name="mdi:apple" class="size-5 shrink-0" />
                 {page.ui.storeLabel}
@@ -567,20 +685,29 @@ const faqSchema = {
           class="text-black/52 mx-auto flex max-w-7xl flex-col gap-4 px-6 py-8 text-sm sm:flex-row sm:items-center sm:justify-between lg:px-8"
         >
           <p>{page.ui.footerNote}</p>
-          <div class="flex items-center gap-4">
+          <div class="flex flex-wrap items-center gap-4">
             <a href={page.homePath} class="transition hover:text-black">
               {page.ui.homeLabel}
             </a>
+            <a href={gamesIndexPath} class="transition hover:text-black">
+              {gamesUi.gamesNav}
+            </a>
+            <a href={articlesIndexPath} class="transition hover:text-black">
+              {gamesUi.blogNav}
+            </a>
             <a
-              href={page.appStoreUrl}
+              href={footerStoreUrl}
               target="_blank"
               rel="noreferrer"
               class="transition hover:text-black"
+              data-analytics-event="cta_click"
+              data-analytics-id="guide_footer_download"
+              data-analytics-section="footer"
             >
               {page.ui.storeLabel}
             </a>
             <a
-              href="https://gamesforwatch.com"
+              href="https://gamesforwatch.com/"
               class="transition hover:text-black"
             >
               gamesforwatch.com

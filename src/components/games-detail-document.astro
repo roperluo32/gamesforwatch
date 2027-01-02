@@ -2,7 +2,7 @@
 import CatalogShell from "~/components/catalog/catalog-shell.astro";
 import type { GamesDetailPage } from "~/data/games";
 import { getGamesPath } from "~/data/games";
-import { GAMEHUB_APP_STORE_URL } from "~/lib/catalog";
+import { getGameHubAppStoreUrl } from "~/lib/app-store";
 
 interface Props {
   page: GamesDetailPage;
@@ -10,6 +10,56 @@ interface Props {
 
 const { page } = Astro.props as Props;
 const { game, related, ui } = page;
+const { site } = Astro;
+const pageUrl = new URL(page.path, site);
+const playStoreUrl = getGameHubAppStoreUrl({
+  locale: page.locale,
+  surface: `game_${game.slug}`,
+  placement: "hero",
+});
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: ui.homeLabel,
+      item: new URL(page.homePath, site).href,
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: ui.gamesNav,
+      item: new URL(page.gamesPath, site).href,
+    },
+    {
+      "@type": "ListItem",
+      position: 3,
+      name: game.title,
+      item: pageUrl.href,
+    },
+  ],
+};
+
+const gameSchema = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: `${game.title} (GameHub - Mini Games for Watch)`,
+  description: page.description,
+  applicationCategory: "GameApplication",
+  operatingSystem: "iOS, watchOS",
+  url: pageUrl.href,
+  downloadUrl: playStoreUrl,
+  inLanguage: page.langAttr,
+  ...(game.preview ? { image: new URL(game.preview, site).href } : {}),
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "USD",
+  },
+};
 ---
 
 <CatalogShell
@@ -31,6 +81,16 @@ const { game, related, ui } = page;
   defaultPath={page.defaultPath}
   showLanguageSwitcher={true}
 >
+  <Fragment slot="head">
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(breadcrumbSchema)}
+    />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(gameSchema)}
+    />
+  </Fragment>
   <article class="mx-auto max-w-7xl px-6 py-12 lg:px-8">
     <nav class="text-black/45 text-sm">
       <a class="hover:text-black" href={page.homePath}>{ui.homeLabel}</a>
@@ -88,10 +148,13 @@ const { game, related, ui } = page;
         <p class="text-black/70 mt-5 text-base leading-relaxed">{game.description}</p>
 
         <a
-          href={GAMEHUB_APP_STORE_URL}
+          href={playStoreUrl}
           target="_blank"
           rel="noopener noreferrer"
           class="mt-8 inline-flex rounded-full border border-black/10 bg-white px-6 py-3 text-sm font-semibold text-black transition hover:border-black/20 hover:bg-white/80"
+          data-analytics-event="cta_click"
+          data-analytics-id={`game_detail_download:${game.slug}`}
+          data-analytics-section="hero"
         >
           {ui.playCta}
         </a>
