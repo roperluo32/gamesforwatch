@@ -46,8 +46,6 @@ const staticPaths = [
   "/pt/games/",
   "/ru/games/",
   "/apps/",
-  "/apps/updated/",
-  "/apps/free/",
 ];
 
 const gamesLocalePrefixes = ["", "/zh", "/ja", "/ko", "/fr", "/de", "/es", "/pt", "/ru"];
@@ -99,11 +97,19 @@ function loadOwnGamePaths() {
   );
 }
 
-function loadAppPaths() {
-  const file = path.join(ROOT, "src/data/catalog-index.json");
-  if (!fs.existsSync(file)) return [];
-  const data = JSON.parse(fs.readFileSync(file, "utf8"));
-  return (data.apps || []).map((a) => a.path);
+function loadCuratedAppPaths() {
+  const indexFile = path.join(ROOT, "src/data/catalog-index.json");
+  const curatedFile = path.join(ROOT, "src/data/curated-apps.json");
+  if (!fs.existsSync(indexFile) || !fs.existsSync(curatedFile)) return [];
+  const indexData = JSON.parse(fs.readFileSync(indexFile, "utf8"));
+  const curatedData = JSON.parse(fs.readFileSync(curatedFile, "utf8"));
+  const curatedIds = new Set((curatedData.trackIds || []).map((id) => String(id)));
+  const byId = new Map(
+    (indexData.apps || []).map((app) => [String(app.trackId), app.path]),
+  );
+  return [...curatedIds]
+    .map((id) => byId.get(id))
+    .filter(Boolean);
 }
 
 const urls = [
@@ -111,7 +117,7 @@ const urls = [
     ...staticPaths,
     ...loadArticlePaths(),
     ...loadOwnGamePaths(),
-    ...loadAppPaths(),
+    ...loadCuratedAppPaths(),
   ]),
 ];
 const body = urls

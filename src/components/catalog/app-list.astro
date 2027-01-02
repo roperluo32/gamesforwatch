@@ -1,17 +1,36 @@
 ---
 import CatalogShell from "~/components/catalog/catalog-shell.astro";
-import type { CatalogIndexEntry } from "~/lib/catalog";
+import { getGameHubAppStoreUrl } from "~/lib/app-store";
+import {
+  isCuratedCatalogApp,
+  ownGames,
+  type CatalogIndexEntry,
+} from "~/lib/catalog";
 
 interface Props {
   title: string;
   description: string;
   path: string;
+  robots?: string;
   heading: string;
   lead: string;
   apps: CatalogIndexEntry[];
 }
 
-const { title, description, path, heading, lead, apps } = Astro.props as Props;
+const {
+  title,
+  description,
+  path,
+  robots = "index,follow",
+  heading,
+  lead,
+  apps,
+} = Astro.props as Props;
+const directoryHeroStoreUrl = getGameHubAppStoreUrl({
+  locale: "en",
+  surface: "app_catalog",
+  placement: "directory_hero",
+});
 
 function previewImagesFor(app: CatalogIndexEntry): string[] {
   const fromIndex = (app as CatalogIndexEntry & { previewImages?: string[] }).previewImages;
@@ -20,11 +39,65 @@ function previewImagesFor(app: CatalogIndexEntry): string[] {
 }
 ---
 
-<CatalogShell title={title} description={description} path={path}>
+<CatalogShell title={title} description={description} path={path} robots={robots}>
   <section class="mx-auto max-w-7xl px-6 py-12 lg:px-8">
-    <h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">{heading}</h1>
-    <p class="text-black/60 mt-4 max-w-2xl text-lg">{lead}</p>
-    <p class="text-black/40 mt-2 text-sm">{apps.length} apps</p>
+    <div class="max-w-3xl">
+      <h1 class="text-4xl font-semibold tracking-tight sm:text-5xl">{heading}</h1>
+      <p class="text-black/60 mt-4 text-lg">{lead}</p>
+      <p class="text-black/40 mt-2 text-sm">{apps.length} apps</p>
+    </div>
+
+    <aside
+      class="mt-8 overflow-hidden rounded-3xl border border-black/10 bg-[#111318] p-6 text-white shadow-[0_20px_54px_rgba(15,23,42,0.16)] sm:p-8"
+      data-section-id="directory_gamehub_banner"
+    >
+      <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+        <div class="flex items-start gap-4">
+          <img
+            src="/brand/app-logo.png"
+            alt="GameHub - Mini Games for Watch"
+            class="h-16 w-16 shrink-0 rounded-2xl border border-white/15 bg-white object-cover shadow-md"
+            width="64"
+            height="64"
+            loading="eager"
+          />
+          <div>
+            <span class="inline-flex rounded-full bg-white/12 px-3 py-1 text-xs font-semibold tracking-wide text-white/90">
+              Editor’s Pick · Official 39-in-1 Watch Arcade
+            </span>
+            <h2 class="mt-2.5 text-2xl font-semibold tracking-tight sm:text-3xl">
+              Play {ownGames.length} classic Apple Watch games in one ad-free app
+            </h2>
+            <p class="mt-2 max-w-2xl text-sm leading-6 text-white/72 sm:text-base">
+              Get 2048, Tetris, Sudoku, Snake, Gomoku, Space Invaders &amp; 30+ more wrist-first classics in
+              <strong class="font-semibold text-white"> GameHub</strong> — 100% offline, Digital Crown controls, zero ads, 10+ games free forever.
+            </p>
+          </div>
+        </div>
+        <div class="flex shrink-0 flex-wrap items-center gap-3">
+          <a
+            href={directoryHeroStoreUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-black shadow-sm transition hover:bg-white/90"
+            data-analytics-event="cta_click"
+            data-analytics-id="apps_directory_hero_download"
+            data-analytics-section="hero_banner"
+          >
+            Download GameHub Free
+          </a>
+          <a
+            href="/games/"
+            class="inline-flex items-center justify-center rounded-full border border-white/20 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+            data-analytics-event="nav_click"
+            data-analytics-id="apps_directory_see_own_games"
+            data-analytics-section="hero_banner"
+          >
+            See All {ownGames.length} Games →
+          </a>
+        </div>
+      </div>
+    </aside>
 
     <ul class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {
@@ -69,7 +142,11 @@ function previewImagesFor(app: CatalogIndexEntry): string[] {
                       <span class="truncate font-semibold text-black">{app.trackName}</span>
                       {app.isOwnApp ? (
                         <span class="rounded-full bg-black px-2 py-0.5 text-[10px] font-medium text-white">
-                          Our app
+                          Our 39-in-1 App
+                        </span>
+                      ) : isCuratedCatalogApp(app.trackId) ? (
+                        <span class="rounded-full bg-black/[0.06] px-2 py-0.5 text-[10px] font-medium text-black/65">
+                          Featured
                         </span>
                       ) : null}
                     </div>

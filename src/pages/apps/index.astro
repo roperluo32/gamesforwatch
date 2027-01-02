@@ -1,15 +1,16 @@
 ---
 import AppList from "~/components/catalog/app-list.astro";
-import { getCatalogIndex } from "~/lib/catalog";
+import { getSortedCatalogIndex } from "~/lib/catalog";
 
-const apps = getCatalogIndex();
+const apps = getSortedCatalogIndex();
 ---
 
 <AppList
   title="Apple Watch Games Directory | Games for Watch"
-  description="Browse Apple Watch games — ratings, prices, screenshots, and version updates."
+  description="Browse curated Apple Watch games — ratings, watchOS screenshots, offline capabilities, and version updates."
   path="/apps/"
-  heading="Apple Watch games"
-  lead="A growing directory of Watch-capable games. Updated daily from the App Store."
+  robots="index,follow"
+  heading="Apple Watch games directory"
+  lead="Curated watchOS-capable games compared side by side — starting with our 39-in-1 offline Watch arcade."
   apps={apps}
 />

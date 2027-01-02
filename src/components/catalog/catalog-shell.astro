@@ -25,6 +25,7 @@ interface Props {
   title: string;
   description: string;
   path: string;
+  robots?: string;
   ogImage?: string;
   langAttr?: string;
   ogLocale?: string;
@@ -45,6 +46,7 @@ const {
   title,
   description,
   path,
+  robots = "index,follow",
   ogImage,
   langAttr = "en",
   ogLocale = "en_US",
@@ -95,7 +97,7 @@ const footerStoreUrl = getGameHubAppStoreUrl({
     <meta name="generator" content={generator} />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="robots" content="index,follow" />
+    <meta name="robots" content={robots} />
     <link rel="canonical" href={pageUrl.href} />
     {
       alternatePaths.map((item) => (
@@ -158,8 +160,15 @@ const footerStoreUrl = getGameHubAppStoreUrl({
       >
         <p>{ui.footerNote}</p>
         <div class="flex flex-wrap items-center gap-4">
+          <a href={homePath} class="transition hover:text-black">{ui.homeLabel}</a>
           <a href={gamesPath} class="transition hover:text-black">{ui.gamesNav}</a>
-          <a href={appsPath} class="transition hover:text-black">{ui.appsNav}</a>
+          {
+            langAttr === "en" ? (
+              <a href={appsPath} class="transition hover:text-black">
+                {ui.appsNav}
+              </a>
+            ) : null
+          }
           <a
             href={footerStoreUrl}
             target="_blank"

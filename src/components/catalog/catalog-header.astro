@@ -41,9 +41,11 @@ const {
   showLanguageSwitcher = false,
 } = Astro.props as Props;
 const path = currentPath || Astro.url.pathname;
+const isAppsSection = path.startsWith("/apps/");
+const showEnglishAppsNav = langAttr === "en" || isAppsSection;
 const headerStoreUrl = getGameHubAppStoreUrl({
   locale: langAttr,
-  surface: path.startsWith("/apps/") ? "apps_catalog" : "games_catalog",
+  surface: isAppsSection ? "apps_catalog" : "games_catalog",
   placement: "header",
 });
 ---
@@ -67,33 +69,60 @@ const headerStoreUrl = getGameHubAppStoreUrl({
     </a>
 
     <nav class="text-black/56 hidden items-center gap-6 text-sm lg:flex">
+      <a href={homePath} class="transition hover:text-black">
+        {ui.homeLabel}
+      </a>
       <a
         href={gamesPath}
-        class:list={["transition hover:text-black", path.includes("/games") && "font-semibold text-black"]}
+        class:list={[
+          "transition hover:text-black",
+          path.includes("/games") && "font-semibold text-black",
+        ]}
       >
         {ui.gamesNav}
       </a>
-      <a
-        href={appsPath}
-        class:list={[
-          "transition hover:text-black",
-          path.includes("/apps") && !path.includes("/updated") && !path.includes("/free") && "font-semibold text-black",
-        ]}
-      >
-        {ui.appsNav}
-      </a>
-      <a
-        href={updatedPath}
-        class:list={["transition hover:text-black", path.includes("/updated") && "font-semibold text-black"]}
-      >
-        {ui.updatedNav}
-      </a>
-      <a
-        href={freePath}
-        class:list={["transition hover:text-black", path.includes("/free") && "font-semibold text-black"]}
-      >
-        {ui.freeNav}
-      </a>
+      {
+        showEnglishAppsNav ? (
+          <a
+            href={appsPath}
+            class:list={[
+              "transition hover:text-black",
+              path.includes("/apps") &&
+                !path.includes("/updated") &&
+                !path.includes("/free") &&
+                "font-semibold text-black",
+            ]}
+          >
+            {ui.appsNav}
+          </a>
+        ) : null
+      }
+      {
+        isAppsSection ? (
+          <>
+            <a
+              href={updatedPath}
+              rel="nofollow"
+              class:list={[
+                "transition hover:text-black",
+                path.includes("/updated") && "font-semibold text-black",
+              ]}
+            >
+              {ui.updatedNav}
+            </a>
+            <a
+              href={freePath}
+              rel="nofollow"
+              class:list={[
+                "transition hover:text-black",
+                path.includes("/free") && "font-semibold text-black",
+              ]}
+            >
+              {ui.freeNav}
+            </a>
+          </>
+        ) : null
+      }
       <a href={blogPath} class="transition hover:text-black">{ui.blogNav}</a>
     </nav>
 

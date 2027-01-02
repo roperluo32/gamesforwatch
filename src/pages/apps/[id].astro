@@ -1,12 +1,16 @@
 ---
 import CatalogShell from "~/components/catalog/catalog-shell.astro";
-import { GAMEHUB_TRACK_ID, getAppStoreUrl } from "~/lib/app-store";
 import {
-  GAMEHUB_APP_STORE_URL,
+  GAMEHUB_TRACK_ID,
+  getAppStoreUrl,
+  getGameHubAppStoreUrl,
+} from "~/lib/app-store";
+import {
   appLocale,
   formatBytes,
   formatDate,
   getCatalogIndex,
+  isCuratedCatalogApp,
   loadCatalogApp,
   ownGames,
 } from "~/lib/catalog";
@@ -27,20 +31,38 @@ const app = loadCatalogApp(trackId);
 if (!app) throw new Error(`Missing catalog app ${trackId}`);
 
 const loc = appLocale(app, "en");
-const title = `${loc?.trackName || app.slug} for Apple Watch`;
-const description =
-  (loc?.description || "").slice(0, 160) || `Apple Watch game: ${loc?.trackName}`;
+const appName = loc?.trackName || app.slug;
+const isOwn = app.trackId === GAMEHUB_TRACK_ID || app.isOwnApp;
+const isCurated = isOwn || isCuratedCatalogApp(app.trackId);
+const robots = isCurated ? "index,follow" : "noindex,follow";
 const watchShots = app.watchScreenshots || [];
 const phoneShots = app.phoneScreenshots || [];
 const shots = watchShots.length ? watchShots : phoneShots;
 const history = [...(app.versionHistory || [])].reverse();
-const isOwn = app.trackId === GAMEHUB_TRACK_ID || app.isOwnApp;
+const priceLabel = loc?.formattedPrice || (app.price === 0 ? "Free" : "Paid");
+const genreSummary = (loc?.genres || []).slice(0, 2).join(" / ") || "Watch Game";
+const title = `${appName} for Apple Watch`;
+const description = isCurated && !isOwn
+  ? `${appName} on Apple Watch (${priceLabel}, ★ ${(app.averageUserRating || 0).toFixed(1)}): watchOS screenshot check, compatibility specs, and how it compares with GameHub’s 39-in-1 offline Watch arcade.`
+  : (loc?.description || "").slice(0, 160) || `Apple Watch game: ${appName}`;
+
+const heroGameHubUrl = getGameHubAppStoreUrl({
+  locale: "en",
+  surface: "app_catalog",
+  placement: isOwn ? "own_hero" : "hero_banner",
+});
+const bottomGameHubUrl = getGameHubAppStoreUrl({
+  locale: "en",
+  surface: "app_catalog",
+  placement: "bottom_card",
+});
 ---
 
 <CatalogShell
   title={`${title} | Games for Watch`}
   description={description}
   path={app.path}
+  robots={robots}
   ogImage={app.artworkUrl512}
 >
   <article class="mx-auto max-w-7xl px-6 py-12 lg:px-8">
@@ -78,7 +100,12 @@ const isOwn = app.trackId === GAMEHUB_TRACK_ID || app.isOwnApp;
         <p class="mt-2 text-base text-black/70">
           {
             app.artistViewUrl ? (
-              <a href={app.artistViewUrl} target="_blank" rel="noopener noreferrer" class="hover:underline">
+              <a
+                href={app.artistViewUrl}
+                target="_blank"
+                rel={isOwn ? "noopener noreferrer" : "noopener noreferrer nofollow"}
+                class="hover:underline"
+              >
                 {loc?.sellerName || app.artistName}
               </a>
             ) : (
@@ -91,19 +118,158 @@ const isOwn = app.trackId === GAMEHUB_TRACK_ID || app.isOwnApp;
             ★ {(app.averageUserRating || 0).toFixed(1)}
             <span class="text-black/35">({app.userRatingCount || 0})</span>
           </span>
-          <span>{loc?.formattedPrice || (app.price === 0 ? "Free" : "")}</span>
+          <span>{priceLabel}</span>
           <span>v{app.version}</span>
         </div>
-        <a
-          href={getAppStoreUrl(app.trackId)}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="mt-6 inline-flex rounded-full border border-black/10 bg-white px-6 py-2.5 text-sm font-semibold text-black transition hover:border-black/20 hover:bg-white/80"
-        >
-          Get on App Store
-        </a>
+        {
+          isOwn ? (
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <a
+                href={heroGameHubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex rounded-full bg-black px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-black/85"
+                data-analytics-event="cta_click"
+                data-analytics-id="app_catalog_own_hero_download"
+                data-analytics-section="hero"
+              >
+                Download Free on App Store
+              </a>
+              <a
+                href="/games/"
+                class="inline-flex rounded-full border border-black/12 bg-white px-5 py-3 text-sm font-semibold text-black transition hover:border-black/25"
+              >
+                Browse All {ownGames.length} Included Games →
+              </a>
+            </div>
+          ) : (
+            <div class="mt-5">
+              <a
+                href={getAppStoreUrl(app.trackId)}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                class="inline-flex items-center gap-1.5 rounded-full border border-black/12 bg-transparent px-4 py-2 text-xs font-medium text-black/62 transition hover:border-black/25 hover:text-black"
+              >
+                <span>View third-party listing on App Store</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          )
+        }
       </div>
     </header>
+
+    {
+      !isOwn ? (
+        <aside
+          class="mt-8 overflow-hidden rounded-3xl border border-black/10 bg-[#111318] p-6 text-white shadow-[0_20px_54px_rgba(15,23,42,0.16)] sm:p-7"
+          data-section-id="app_detail_gamehub_hero"
+        >
+          <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+            <div class="flex items-start gap-4">
+              <img
+                src="/brand/app-logo.png"
+                alt="GameHub - Mini Games for Watch"
+                class="h-16 w-16 shrink-0 rounded-2xl border border-white/15 bg-white object-cover shadow-md"
+                width="64"
+                height="64"
+                loading="eager"
+              />
+              <div>
+                <span class="inline-flex rounded-full bg-white/12 px-3 py-1 text-xs font-semibold tracking-wide text-white/90">
+                  Official Recommendation · {ownGames.length}-in-1 Watch Arcade
+                </span>
+                <h2 class="mt-2 text-xl font-semibold tracking-tight sm:text-2xl">
+                  Play {ownGames.length} classic Apple Watch games in one ad-free app
+                </h2>
+                <p class="mt-1.5 max-w-2xl text-sm leading-6 text-white/75">
+                  Instead of installing single watch games one by one, get <strong class="font-semibold text-white">GameHub</strong> for 2048, Tetris, Sudoku, Snake, Gomoku, Brick Breaker &amp; 33 more — 100% offline, Digital Crown controls, zero ads, 10+ games free forever.
+                </p>
+              </div>
+            </div>
+            <div class="flex shrink-0 flex-wrap items-center gap-3">
+              <a
+                href={heroGameHubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-black shadow-sm transition hover:bg-white/90"
+                data-analytics-event="cta_click"
+                data-analytics-id={`app_catalog_hero_download:${app.trackId}`}
+                data-analytics-section="hero_banner"
+              >
+                Download GameHub Free
+              </a>
+              <a
+                href="/games/"
+                class="inline-flex items-center justify-center rounded-full border border-white/20 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+                data-analytics-event="nav_click"
+                data-analytics-id={`app_catalog_see_games:${app.trackId}`}
+                data-analytics-section="hero_banner"
+              >
+                See {ownGames.length} Games →
+              </a>
+            </div>
+          </div>
+        </aside>
+      ) : null
+    }
+
+    {
+      isCurated && !isOwn ? (
+        <section class="border-black/8 mt-8 rounded-2xl border bg-white p-6 shadow-[0_8px_24px_rgba(15,23,42,0.04)]">
+          <p class="text-black/42 text-xs font-semibold uppercase tracking-[0.2em]">
+            Apple Watch Compatibility Snapshot
+          </p>
+          <h2 class="mt-2 text-xl font-semibold tracking-tight sm:text-2xl">
+            {appName} vs. GameHub ({ownGames.length}-in-1 Watch Collection)
+          </h2>
+          <p class="text-black/65 mt-2 max-w-3xl text-sm leading-6">
+            {appName} is listed under <strong>{genreSummary}</strong> ({priceLabel}, {formatBytes(app.fileSizeBytes)}) with{" "}
+            {watchShots.length > 0
+              ? `${watchShots.length} dedicated watchOS screenshots verified on the App Store`
+              : "companion watchOS device support"}{" "}
+            {app.minimumOsVersion ? `and requires iOS ${app.minimumOsVersion}+` : ""}. Compare single-app scope against an all-in-one offline wrist collection:
+          </p>
+          <div class="mt-5 overflow-x-auto">
+            <table class="w-full min-w-[32rem] border-collapse text-left text-sm">
+              <thead>
+                <tr class="border-black/10 border-b text-black/50">
+                  <th class="py-2.5 pr-4 font-medium">Feature</th>
+                  <th class="py-2.5 pr-4 font-semibold text-black/80">{appName}</th>
+                  <th class="py-2.5 font-semibold text-black">GameHub (Our 39-in-1 App)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-black/8 divide-y">
+                <tr>
+                  <td class="py-2.5 pr-4 text-black/55">Included Watch Games</td>
+                  <td class="py-2.5 pr-4 text-black/80">Single title ({genreSummary})</td>
+                  <td class="py-2.5 font-medium text-black">{ownGames.length} playable mini games in 1 app</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-4 text-black/55">Watch Screenshots</td>
+                  <td class="py-2.5 pr-4 text-black/80">
+                    {watchShots.length > 0 ? `${watchShots.length} watchOS screens` : "iOS screens only"}
+                  </td>
+                  <td class="py-2.5 font-medium text-black">Native watchOS &amp; Digital Crown UI</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-4 text-black/55">Price &amp; Ads</td>
+                  <td class="py-2.5 pr-4 text-black/80">{priceLabel}</td>
+                  <td class="py-2.5 font-medium text-black">Free download · 10+ free forever · Zero ads</td>
+                </tr>
+                <tr>
+                  <td class="py-2.5 pr-4 text-black/55">Offline &amp; Leaderboards</td>
+                  <td class="py-2.5 pr-4 text-black/80">
+                    {app.isGameCenterEnabled ? "Game Center supported" : "Standard App Store build"}
+                  </td>
+                  <td class="py-2.5 font-medium text-black">100% Offline (no phone/Wi-Fi) + Game Center</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ) : null
+    }
 
     {
       shots.length ? (
@@ -252,16 +418,27 @@ const isOwn = app.trackId === GAMEHUB_TRACK_ID || app.isOwnApp;
         <section class="border-black/8 mt-12 rounded-2xl border bg-white p-6 shadow-[0_8px_24px_rgba(15,23,42,0.04)]">
           <h2 class="text-xl font-semibold tracking-tight">Looking for more Watch games?</h2>
           <p class="text-black/60 mt-2 text-sm">
-            Try GameHub — Mini Games for Watch: 30+ classics, offline, no ads, built for your wrist.
+            Try GameHub — Mini Games for Watch: {ownGames.length} classics, 100% offline, no ads, Digital Crown controls built for your wrist.
           </p>
-          <a
-            href={GAMEHUB_APP_STORE_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-4 inline-flex rounded-full border border-black/10 bg-white px-5 py-2 text-sm font-semibold text-black transition hover:border-black/20"
-          >
-            Get GameHub
-          </a>
+          <div class="mt-4 flex flex-wrap items-center gap-3">
+            <a
+              href={bottomGameHubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex rounded-full bg-black px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-black/85"
+              data-analytics-event="cta_click"
+              data-analytics-id={`app_catalog_bottom_download:${app.trackId}`}
+              data-analytics-section="bottom_card"
+            >
+              Get GameHub Free on App Store
+            </a>
+            <a
+              href="/apple-watch-games/"
+              class="inline-flex rounded-full border border-black/12 bg-white px-4 py-2.5 text-sm font-semibold text-black transition hover:border-black/25"
+            >
+              Best Apple Watch Games Guide →
+            </a>
+          </div>
         </section>
       )
     }
