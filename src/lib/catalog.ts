@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import ownGamesData from "~/data/own-games.json";
 import catalogIndex from "~/data/catalog-index.json";
+import curatedAppsData from "~/data/curated-apps.json";
 import { GAMEHUB_TRACK_ID, getAppStoreUrl } from "~/lib/app-store";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
@@ -61,8 +62,40 @@ export function getOwnGame(slug: string): OwnGame | undefined {
   return ownGames.find((g) => g.slug === slug);
 }
 
+const curatedTrackIdList = (curatedAppsData.trackIds || []).map((id) =>
+  String(id),
+);
+const curatedTrackIdOrder = new Map<string, number>(
+  curatedTrackIdList.map((id, index) => [id, index]),
+);
+
+export const CURATED_APP_TRACK_IDS = new Set<string>(curatedTrackIdList);
+
+export function isCuratedCatalogApp(trackId: string | number): boolean {
+  const id = String(trackId);
+  return id === GAMEHUB_TRACK_ID || CURATED_APP_TRACK_IDS.has(id);
+}
+
 export function getCatalogIndex(): CatalogIndexEntry[] {
   return (catalogIndex.apps || []) as CatalogIndexEntry[];
+}
+
+export function getSortedCatalogIndex(): CatalogIndexEntry[] {
+  return [...getCatalogIndex()].sort((a, b) => {
+    if (a.isOwnApp !== b.isOwnApp) return a.isOwnApp ? -1 : 1;
+    const aCurated = isCuratedCatalogApp(a.trackId);
+    const bCurated = isCuratedCatalogApp(b.trackId);
+    if (aCurated !== bCurated) return aCurated ? -1 : 1;
+    if (aCurated && bCurated) {
+      return (
+        (curatedTrackIdOrder.get(String(a.trackId)) ?? 9999) -
+        (curatedTrackIdOrder.get(String(b.trackId)) ?? 9999)
+      );
+    }
+    return String(b.currentVersionReleaseDate).localeCompare(
+      String(a.currentVersionReleaseDate),
+    );
+  });
 }
 
 export function loadCatalogApp(trackId: string): CatalogApp | null {

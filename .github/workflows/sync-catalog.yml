@@ -2,8 +2,15 @@ name: Sync Watch Games Catalog
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    # Weekly refresh of curated whitelist metadata only (Mondays 06:00 UTC; no BFS expansion)
+    - cron: "0 6 * * 1"
   workflow_dispatch:
+    inputs:
+      discover_new:
+        description: "Run seed search + BFS expansion to discover new third-party apps (default: false, refresh curated whitelist only)"
+        required: false
+        default: "false"
+        type: boolean
 
 permissions:
   contents: write
@@ -35,12 +42,12 @@ jobs:
           GAME_PREVIEWS_PATH: ${{ vars.GAME_PREVIEWS_PATH }}
         continue-on-error: true
 
-      - name: Sync catalog
+      - name: Sync catalog (curated-only by default)
         run: npm run sync:catalog
         env:
-          # storePlatformData JSON provides Watch screenshots + versionHistory;
-          # amp-api is a fallback when Watch shots are missing (optional AMP_TOKEN)
           SKIP_AMP: "0"
+          CURATED_ONLY: ${{ github.event.inputs.discover_new == 'true' && '0' || '1' }}
+          SKIP_BFS: ${{ github.event.inputs.discover_new == 'true' && '0' || '1' }}
 
       - name: Generate sitemap
         run: npm run generate:sitemap
@@ -53,6 +60,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No catalog changes"
           else
-            git commit -m "chore: sync Apple Watch games catalog"
+            git commit -m "chore: refresh curated Apple Watch games catalog"
             git push
           fi

@@ -29,6 +29,7 @@ const ROOT = path.resolve(__dirname, "..");
 const CATALOG_DIR = path.join(ROOT, "data/catalog");
 const APPS_DIR = path.join(CATALOG_DIR, "apps");
 const INDEX_PATH = path.join(CATALOG_DIR, "index.json");
+const CURATED_PATH = path.join(ROOT, "src/data/curated-apps.json");
 
 const SEED_TERMS = [
   "apple watch games",
@@ -59,7 +60,10 @@ const LOOKUP_LOCALES = process.env.CATALOG_LOCALES
 const MAX_APPS = Number(process.env.CATALOG_MAX_APPS || 500);
 const BFS_DEPTH = Number(process.env.CATALOG_BFS_DEPTH || 2);
 const SKIP_AMP = process.env.SKIP_AMP === "1";
-const SKIP_BFS = process.env.SKIP_BFS === "1";
+const CURATED_ONLY =
+  process.env.CURATED_ONLY !== "0" &&
+  process.env.CATALOG_DISCOVER_NEW !== "1";
+const SKIP_BFS = CURATED_ONLY || process.env.SKIP_BFS === "1";
 const DRY_LIMIT = process.env.CATALOG_LIMIT ? Number(process.env.CATALOG_LIMIT) : null;
 
 function readJson(file, fallback) {
@@ -264,17 +268,26 @@ async function main() {
   fs.mkdirSync(APPS_DIR, { recursive: true });
   const existingIndex = readJson(INDEX_PATH, { apps: [], generatedAt: null });
   const existingIds = new Set((existingIndex.apps || []).map((a) => String(a.trackId)));
+  const curatedConfig = readJson(CURATED_PATH, { trackIds: ["6752821820"] });
+  const curatedIds = new Set((curatedConfig.trackIds || ["6752821820"]).map((id) => String(id)));
+  curatedIds.add("6752821820");
 
-  console.log("=== discover seeds ===");
-  let ids = await discoverSeedIds();
-  console.log(`seeds: ${ids.size}`);
+  let ids;
+  if (CURATED_ONLY) {
+    console.log(`=== curated-only refresh mode (${curatedIds.size} whitelisted apps; BFS expansion disabled) ===`);
+    ids = new Set(curatedIds);
+  } else {
+    console.log("=== discover seeds ===");
+    ids = await discoverSeedIds();
+    console.log(`seeds: ${ids.size}`);
 
-  console.log("=== expand related ===");
-  ids = await expandRelated(ids);
-  console.log(`after BFS: ${ids.size}`);
+    console.log("=== expand related ===");
+    ids = await expandRelated(ids);
+    console.log(`after BFS: ${ids.size}`);
 
-  // Merge previously known ids so we keep refreshing them
-  for (const id of existingIds) ids.add(id);
+    // Merge previously known ids so we keep refreshing them
+    for (const id of existingIds) ids.add(id);
+  }
 
   let idList = [...ids];
   if (DRY_LIMIT) idList = idList.slice(0, DRY_LIMIT);
@@ -295,8 +308,9 @@ async function main() {
     }
   }
 
-  // Also load any existing apps not refreshed this run (if limit applied)
-  if (DRY_LIMIT) {
+  // Load any existing apps on disk that were not refreshed in this run (e.g. CURATED_ONLY or DRY_LIMIT)
+  // so existing noindex pages continue building cleanly without 404s and zero new IDs are added.
+  if (CURATED_ONLY || DRY_LIMIT) {
     for (const file of fs.readdirSync(APPS_DIR).filter((f) => f.endsWith(".json"))) {
       const id = file.replace(/\.json$/, "");
       if (records.some((r) => r.trackId === id)) continue;

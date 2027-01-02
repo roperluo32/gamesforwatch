@@ -736,15 +736,19 @@ const proofIcons = [
         >
           {exploreText.gamesNav}
         </a>
-        <a
-          href="/apps/"
-          class="transition hover:text-black"
-          data-analytics-event="nav_click"
-          data-analytics-id="nav:apps"
-          data-analytics-section="apps"
-        >
-          {exploreText.appsNav}
-        </a>
+        {
+          copy.lang === "en" && (
+            <a
+              href="/apps/"
+              class="transition hover:text-black"
+              data-analytics-event="nav_click"
+              data-analytics-id="nav:apps"
+              data-analytics-section="apps"
+            >
+              {exploreText.appsNav}
+            </a>
+          )
+        }
         <a
           href={articleIndexPath}
           class="transition hover:text-black"
@@ -1113,33 +1117,101 @@ const proofIcons = [
             </div>
           </a>
 
-          <a
-            href="/apps/"
-            class="border-black/8 group overflow-hidden rounded-[1.5rem] border bg-white shadow-[0_8px_24px_rgba(15,23,42,0.04)] transition hover:border-black/15 hover:shadow-[0_16px_40px_rgba(15,23,42,0.08)]"
-            data-analytics-event="nav_click"
-            data-analytics-id="explore:apps"
-            data-analytics-section="explore"
-          >
-            <div class="flex items-center justify-center gap-3 bg-[#ececef] px-6 py-8 sm:h-48">
-              {
-                exploreCatalogApps.map((app) => (
-                  <img
-                    src={app.artworkUrl512}
-                    alt=""
-                    class="border-black/8 h-20 w-20 rounded-[1.25rem] border bg-white object-cover shadow-sm sm:h-24 sm:w-24"
-                    loading="lazy"
-                  />
-                ))
-              }
-            </div>
-            <div class="p-6">
-              <h3 class="font-semibold tracking-tight text-2xl">{exploreText.exploreAppsTitle}</h3>
-              <p class="text-black/56 mt-3 text-sm leading-6">{exploreText.exploreAppsDesc}</p>
-              <span class="mt-5 inline-flex text-sm font-semibold text-black group-hover:underline">
-                {exploreText.exploreAppsCta} →
-              </span>
-            </div>
-          </a>
+          {
+            copy.lang === "en" ? (
+              <a
+                href="/apps/"
+                class="border-black/8 group overflow-hidden rounded-[1.5rem] border bg-white shadow-[0_8px_24px_rgba(15,23,42,0.04)] transition hover:border-black/15 hover:shadow-[0_16px_40px_rgba(15,23,42,0.08)]"
+                data-analytics-event="nav_click"
+                data-analytics-id="explore:apps"
+                data-analytics-section="explore"
+              >
+                <div class="flex items-center justify-center gap-3 bg-[#ececef] px-6 py-8 sm:h-48">
+                  {exploreCatalogApps.map((app) => (
+                    <img
+                      src={app.artworkUrl512}
+                      alt=""
+                      class="border-black/8 h-20 w-20 rounded-[1.25rem] border bg-white object-cover shadow-sm sm:h-24 sm:w-24"
+                      loading="lazy"
+                    />
+                  ))}
+                </div>
+                <div class="p-6">
+                  <h3 class="font-semibold tracking-tight text-2xl">
+                    {exploreText.exploreAppsTitle}
+                  </h3>
+                  <p class="text-black/56 mt-3 text-sm leading-6">
+                    {exploreText.exploreAppsDesc}
+                  </p>
+                  <span class="mt-5 inline-flex text-sm font-semibold text-black group-hover:underline">
+                    {exploreText.exploreAppsCta} →
+                  </span>
+                </div>
+              </a>
+            ) : guideCards.length > 0 ? (
+              <a
+                href={guideCards[0].url}
+                class="border-black/8 group overflow-hidden rounded-[1.5rem] border bg-white shadow-[0_8px_24px_rgba(15,23,42,0.04)] transition hover:border-black/15 hover:shadow-[0_16px_40px_rgba(15,23,42,0.08)]"
+                data-analytics-event="nav_click"
+                data-analytics-id={`explore:guide:${guideCards[0].url}`}
+                data-analytics-section="explore"
+              >
+                <div class="flex items-center justify-center gap-4 bg-[#ececef] px-6 py-6 sm:h-48">
+                  {heroWatchShots.map((shot) => (
+                    <img
+                      src={shot}
+                      alt=""
+                      class="h-28 w-auto rounded-2xl object-contain shadow-sm sm:h-32"
+                      loading="lazy"
+                    />
+                  ))}
+                </div>
+                <div class="p-6">
+                  <h3 class="font-semibold tracking-tight text-2xl">
+                    {guideCards[0].title}
+                  </h3>
+                  <p class="text-black/56 mt-3 text-sm leading-6">
+                    {guideCards[0].description}
+                  </p>
+                  <span class="mt-5 inline-flex text-sm font-semibold text-black group-hover:underline">
+                    {guideCards[0].title} →
+                  </span>
+                </div>
+              </a>
+            ) : (
+              <a
+                href={closingStoreUrl}
+                target="_blank"
+                rel="noreferrer"
+                class="border-black/8 group overflow-hidden rounded-[1.5rem] border bg-white shadow-[0_8px_24px_rgba(15,23,42,0.04)] transition hover:border-black/15 hover:shadow-[0_16px_40px_rgba(15,23,42,0.08)]"
+                data-analytics-event="cta_click"
+                data-analytics-id="explore_store_download"
+                data-analytics-section="explore"
+              >
+                <div class="flex items-center justify-center gap-4 bg-[#ececef] px-6 py-6 sm:h-48">
+                  {heroWatchShots.map((shot) => (
+                    <img
+                      src={shot}
+                      alt=""
+                      class="h-28 w-auto rounded-2xl object-contain shadow-sm sm:h-32"
+                      loading="lazy"
+                    />
+                  ))}
+                </div>
+                <div class="p-6">
+                  <h3 class="font-semibold tracking-tight text-2xl">
+                    GameHub — Watch Games
+                  </h3>
+                  <p class="text-black/56 mt-3 text-sm leading-6">
+                    {copy.availability}
+                  </p>
+                  <span class="mt-5 inline-flex text-sm font-semibold text-black group-hover:underline">
+                    {copy.ctaPrimary} →
+                  </span>
+                </div>
+              </a>
+            )
+          }
         </div>
       </div>
     </section>
@@ -1312,9 +1384,15 @@ const proofIcons = [
       class="text-black/52 mx-auto flex max-w-7xl flex-col gap-4 px-6 py-8 text-sm sm:flex-row sm:items-center sm:justify-between lg:px-8"
     >
       <p>{copy.footer}</p>
-      <div class="flex items-center gap-4">
+      <div class="flex flex-wrap items-center gap-4">
         <a href={gamesIndexPath} class="transition hover:text-black">{exploreText.gamesNav}</a>
-        <a href="/apps/" class="transition hover:text-black">{exploreText.appsNav}</a>
+        {
+          copy.lang === "en" && (
+            <a href="/apps/" class="transition hover:text-black">
+              {exploreText.appsNav}
+            </a>
+          )
+        }
         <a
           href={footerStoreUrl}
           target="_blank"
