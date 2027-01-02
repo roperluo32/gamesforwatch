@@ -209,8 +209,8 @@
   "contentAdvisoryRating": "4+",
   "minimumOsVersion": "16.6",
   "version": "1.8",
-  "currentVersionReleaseDate": "2026-12-12T12:52:51Z",
-  "releaseDate": "2026-11-03T08:00:00Z",
+  "currentVersionReleaseDate": "2026-12-17T08:00:00Z",
+  "releaseDate": "2026-12-17T08:00:00Z",
   "artistId": 6847766695,
   "artistName": "Daniel Haddad",
   "artistViewUrl": "https://apps.apple.com/de/developer/daniel-haddad/id6847766695?uo=4",
@@ -407,6 +407,6 @@
       "seenAt": "2026-12-12T12:52:51Z"
     }
   ],
-  "updatedAt": "2027-01-01T15:05:40.568Z",
+  "updatedAt": "2027-01-02T13:39:49.015Z",
   "isOwnApp": false
 }

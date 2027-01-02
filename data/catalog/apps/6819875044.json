@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Reverstar",
       "description": "Every tap is a jump. Every jump reverses your direction.\n\nReverstar is a one-touch arcade climber set in a glowing cosmic world. Land to recharge your jumps, dodge enemies, ride moving platforms, and launch through portals as you climb into space.\n\n• Master randomized climbs with one-touch controls.\n• Explore planets, changing platform materials, and new hazards.\n• Escape sinking sand and time your jumps through opening and closing gates.\n• Enter Supercharge in Arcade to turn white and power through obstacles.\n• Unlock new ball looks through play and boss victories.\n• Take on four bosses, including the Snake and Planet Hunters.\n• Unlock Boss Rush and compete for the fastest time.\n• Compare your personal bests in Arcade, Boss Rush and Daily Challenges, and see how you rank in Total.\n• Time your launches through rotating spinners, dodge red cannon shots, and collect a speed boost.\n• Play the included Apple Watch game on your wrist.\n• Race through five multiplayer rounds with up to four players. Find a quick match or invite friends with a room code or link.\n• Opt in to Daily Challenge reminders and alerts when another player takes your first-place leaderboard spot.\n\nDAILY CHALLENGES\nPlay a new course every UTC day, with the same layout for everyone. Look for the gold NEW badge, then race to the finish without a countdown. Your fastest finish counts for that day. Choose Play Previous Challenges to replay older courses for practice.\n\nSolo gameplay and bundled music work offline. Global leaderboards and multiplayer require an internet connection. Online play uses your verified player profile.\n\nAn optional one-time Remove All Ads purchase removes every advertising placement. Restore Purchases is available in Settings.",
-      "releaseNotes": "See the top player at a glance and browse more scores on the new Leaderboards screen. Your best climb and fastest finishes each get one spot. Look for the gold NEW badge on today’s Daily Challenge, or open Previous Challenges to replay a past course. Returning Game Center players can reconnect more smoothly.",
+      "releaseNotes": "Post a new Daily Challenge best directly from the results screen and see your world rank. We fixed an issue that prevented iPhone players from turning on Daily Challenge reminders and leaderboard alerts. You can enable them in Settings under Notifications.",
       "trackViewUrl": "https://apps.apple.com/us/app/reverstar/id6819875044?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Alon Boroda",
@@ -24,7 +24,7 @@
     "ja": {
       "trackName": "Reverstar",
       "description": "Every tap is a jump. Every jump reverses your direction.\n\nReverstar is a one-touch arcade climber set in a glowing cosmic world. Land to recharge your jumps, dodge enemies, ride moving platforms, and launch through portals as you climb into space.\n\n• Master randomized climbs with one-touch controls.\n• Explore planets, changing platform materials, and new hazards.\n• Escape sinking sand and time your jumps through opening and closing gates.\n• Enter Supercharge in Arcade to turn white and power through obstacles.\n• Unlock new ball looks through play and boss victories.\n• Take on four bosses, including the Snake and Planet Hunters.\n• Unlock Boss Rush and compete for the fastest time.\n• Compare your personal bests in Arcade, Boss Rush and Daily Challenges, and see how you rank in Total.\n• Time your launches through rotating spinners, dodge red cannon shots, and collect a speed boost.\n• Play the included Apple Watch game on your wrist.\n• Race through five multiplayer rounds with up to four players. Find a quick match or invite friends with a room code or link.\n• Opt in to Daily Challenge reminders and alerts when another player takes your first-place leaderboard spot.\n\nDAILY CHALLENGES\nPlay a new course every UTC day, with the same layout for everyone. Look for the gold NEW badge, then race to the finish without a countdown. Your fastest finish counts for that day. Choose Play Previous Challenges to replay older courses for practice.\n\nSolo gameplay and bundled music work offline. Global leaderboards and multiplayer require an internet connection. Online play uses your verified player profile.\n\nAn optional one-time Remove All Ads purchase removes every advertising placement. Restore Purchases is available in Settings.",
-      "releaseNotes": "See the top player at a glance and browse more scores on the new Leaderboards screen. Your best climb and fastest finishes each get one spot. Look for the gold NEW badge on today’s Daily Challenge, or open Previous Challenges to replay a past course. Returning Game Center players can reconnect more smoothly.",
+      "releaseNotes": "Post a new Daily Challenge best directly from the results screen and see your world rank. We fixed an issue that prevented iPhone players from turning on Daily Challenge reminders and leaderboard alerts. You can enable them in Settings under Notifications.",
       "trackViewUrl": "https://apps.apple.com/jp/app/reverstar/id6819875044?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Alon Boroda",
@@ -41,7 +41,7 @@
     "de": {
       "trackName": "Reverstar",
       "description": "Every tap is a jump. Every jump reverses your direction.\n\nReverstar is a one-touch arcade climber set in a glowing cosmic world. Land to recharge your jumps, dodge enemies, ride moving platforms, and launch through portals as you climb into space.\n\n• Master randomized climbs with one-touch controls.\n• Explore planets, changing platform materials, and new hazards.\n• Escape sinking sand and time your jumps through opening and closing gates.\n• Enter Supercharge in Arcade to turn white and power through obstacles.\n• Unlock new ball looks through play and boss victories.\n• Take on four bosses, including the Snake and Planet Hunters.\n• Unlock Boss Rush and compete for the fastest time.\n• Compare your personal bests in Arcade, Boss Rush and Daily Challenges, and see how you rank in Total.\n• Time your launches through rotating spinners, dodge red cannon shots, and collect a speed boost.\n• Play the included Apple Watch game on your wrist.\n• Race through five multiplayer rounds with up to four players. Find a quick match or invite friends with a room code or link.\n• Opt in to Daily Challenge reminders and alerts when another player takes your first-place leaderboard spot.\n\nDAILY CHALLENGES\nPlay a new course every UTC day, with the same layout for everyone. Look for the gold NEW badge, then race to the finish without a countdown. Your fastest finish counts for that day. Choose Play Previous Challenges to replay older courses for practice.\n\nSolo gameplay and bundled music work offline. Global leaderboards and multiplayer require an internet connection. Online play uses your verified player profile.\n\nAn optional one-time Remove All Ads purchase removes every advertising placement. Restore Purchases is available in Settings.",
-      "releaseNotes": "See the top player at a glance and browse more scores on the new Leaderboards screen. Your best climb and fastest finishes each get one spot. Look for the gold NEW badge on today’s Daily Challenge, or open Previous Challenges to replay a past course. Returning Game Center players can reconnect more smoothly.",
+      "releaseNotes": "Post a new Daily Challenge best directly from the results screen and see your world rank. We fixed an issue that prevented iPhone players from turning on Daily Challenge reminders and leaderboard alerts. You can enable them in Settings under Notifications.",
       "trackViewUrl": "https://apps.apple.com/de/app/reverstar/id6819875044?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Alon Boroda",
@@ -56,15 +56,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/13/d2/4e13d2e3-f1a2-ccc2-097b-6feb2c541b41/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/a1/d7/2ca1d736-00dd-c2da-1e7f-abe1fdf8a223/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 0,
   "userRatingCount": 0,
   "price": 0,
-  "fileSizeBytes": "65043456",
+  "fileSizeBytes": "65047552",
   "contentAdvisoryRating": "9+",
   "minimumOsVersion": "15.0",
-  "version": "4.0.2",
-  "currentVersionReleaseDate": "2026-12-31T23:48:24Z",
+  "version": "4.0.3",
+  "currentVersionReleaseDate": "2027-01-02T11:47:30Z",
   "releaseDate": "2026-11-06T08:00:00Z",
   "artistId": 6819875046,
   "artistName": "Alon Boroda",
@@ -315,8 +315,13 @@
       "version": "4.0.2",
       "releaseNotes": "See the top player at a glance and browse more scores on the new Leaderboards screen. Your best climb and fastest finishes each get one spot. Look for the gold NEW badge on today’s Daily Challenge, or open Previous Challenges to replay a past course. Returning Game Center players can reconnect more smoothly.",
       "seenAt": "2026-12-31T23:48:24Z"
+    },
+    {
+      "version": "4.0.3",
+      "releaseNotes": "Post a new Daily Challenge best directly from the results screen and see your world rank. We fixed an issue that prevented iPhone players from turning on Daily Challenge reminders and leaderboard alerts. You can enable them in Settings under Notifications.",
+      "seenAt": "2027-01-02T11:47:30Z"
     }
   ],
-  "updatedAt": "2027-01-01T15:32:48.184Z",
+  "updatedAt": "2027-01-02T14:03:45.152Z",
   "isOwnApp": false
 }

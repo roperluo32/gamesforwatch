@@ -7,7 +7,7 @@
     "en": {
       "trackName": "Sky Block: Build Up To The Sky",
       "description": "Simple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nSimple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
+      "releaseNotes": "Simple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
       "trackViewUrl": "https://apps.apple.com/us/app/sky-block-build-up-to-the-sky/id1217088932?uo=4",
       "formattedPrice": "Free",
       "sellerName": "Khang Le",
@@ -25,7 +25,7 @@
     "zh": {
       "trackName": "Sky Block: Build Up To The Sky",
       "description": "Simple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nSimple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
+      "releaseNotes": "Simple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
       "trackViewUrl": "https://apps.apple.com/cn/app/sky-block-build-up-to-the-sky/id1217088932?uo=4",
       "formattedPrice": "免费",
       "sellerName": "Khang Le",
@@ -43,7 +43,7 @@
     "ja": {
       "trackName": "Sky Block: Build Up To The Sky",
       "description": "Simple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nSimple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
+      "releaseNotes": "Simple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
       "trackViewUrl": "https://apps.apple.com/jp/app/sky-block-build-up-to-the-sky/id1217088932?uo=4",
       "formattedPrice": "無料",
       "sellerName": "Khang Le",
@@ -61,7 +61,7 @@
     "de": {
       "trackName": "Sky Block: Build Up To The Sky",
       "description": "Simple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nSimple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
+      "releaseNotes": "Simple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
       "trackViewUrl": "https://apps.apple.com/de/app/sky-block-build-up-to-the-sky/id1217088932?uo=4",
       "formattedPrice": "Gratis",
       "sellerName": "Khang Le",
@@ -77,15 +77,15 @@
       "subtitle": ""
     }
   },
-  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f6/84/79/f68479b6-fc58-d2c4-1caf-c743920957a8/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/9c/6b/dc9c6b02-7767-132c-305f-ad2965225d9f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "averageUserRating": 4.5,
   "userRatingCount": 14,
   "price": 0,
-  "fileSizeBytes": "67780608",
+  "fileSizeBytes": "8508416",
   "contentAdvisoryRating": "4+",
-  "minimumOsVersion": "11.0",
-  "version": "1.3",
-  "currentVersionReleaseDate": "2023-09-21T08:55:16Z",
+  "minimumOsVersion": "16.0",
+  "version": "2.0",
+  "currentVersionReleaseDate": "2027-01-02T11:25:15Z",
   "releaseDate": "2017-03-20T22:24:08Z",
   "artistId": 1078541780,
   "artistName": "Khang Le",
@@ -229,6 +229,25 @@
   ],
   "hasWatch": true,
   "phoneScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/57/5c/e5575c72-bb19-5c87-9b1e-30cca202b0b9/mzl.vncdwlve.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/0b/00/b10b0092-7791-b40d-d774-2f079f7b1c1f/mzl.yydtgggx.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/87/e2/6187e227-d6c2-c04f-9744-63992250ae96/mzl.fsbgyjye.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/9e/22/7d9e22b7-d496-be14-9138-f89535c8c8d9/mzl.lwdlagbu.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/3c/13/9c3c131b-78aa-7ced-7700-77dd3448d923/mzl.wsbmynhx.png/2048x2732bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/51/cf/0351cfe4-1759-82d8-8cd1-d954a19f02bc/01-Play.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/9a/cc/ba9acc7f-b569-a973-d636-acdae66006a6/02-Tap-at-Full-Square.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/8b/47/208b4795-9bf7-eb8e-dd9f-d1ac8762f547/03-Perfect-Streak.png/2064x2752bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/de/fe/6ddefe7e-7603-385a-a9a0-dc5f569686fc/01-Play.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/6f/d3/e56fd337-fe00-080e-39ff-f1f9ab14b616/02-Tap-at-Full-Square.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/c2/9a/5dc29af8-a3cc-cd46-cb1e-d831c0c66db0/03-Perfect-Streak.png/1206x2622bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/de/fe/6ddefe7e-7603-385a-a9a0-dc5f569686fc/01-Play.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/6f/d3/e56fd337-fe00-080e-39ff-f1f9ab14b616/02-Tap-at-Full-Square.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/c2/9a/5dc29af8-a3cc-cd46-cb1e-d831c0c66db0/03-Perfect-Streak.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/57/5c/e5575c72-bb19-5c87-9b1e-30cca202b0b9/mzl.vncdwlve.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/0b/00/b10b0092-7791-b40d-d774-2f079f7b1c1f/mzl.yydtgggx.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/87/e2/6187e227-d6c2-c04f-9744-63992250ae96/mzl.fsbgyjye.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/9e/22/7d9e22b7-d496-be14-9138-f89535c8c8d9/mzl.lwdlagbu.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/3c/13/9c3c131b-78aa-7ced-7700-77dd3448d923/mzl.wsbmynhx.png/576x768bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/7c/4c/57/7c4c571c-35d9-f9c2-8444-61a33fbd1753/mzl.vncdwlve.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/b0/85/a8/b085a8dd-70fc-bc93-4531-2ac89581a1bd/mzl.yydtgggx.png/2048x2732bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/19/52/49/195249ee-40ae-a422-79d1-8e777797848d/mzl.fsbgyjye.png/2048x2732bb.png",
@@ -261,6 +280,9 @@
     "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/4a/e0/8f/4ae08fb2-efc8-17d2-5055-640a073769a9/mzl.wsbmynhx.png/576x768bb.png"
   ],
   "watchScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/14/13/72141358-85eb-aec8-6305-4a8aca361123/01-Tap-at-Full-Square.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/91/60/0b916014-df88-e113-3801-36bfd396ba06/02-Perfect-Streak.png/422x514bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/a7/24/13a724a2-5cbe-a3bb-85e5-9218d13f2b4c/03-New-Best.png/422x514bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/71/da/c9/71dac922-dbcc-a055-ef71-633a8285b0cb/91473d95-3be4-48dc-b4dd-f7128672d13b_Simulator_Screenshot_-_Apple_Watch_Series_8__U002845mm_U0029_-_2023-09-20_at_14.11.31.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/a8/4b/01/a84b01d3-091a-ba06-27d1-c707db259c3c/e8cb1320-e46e-4e70-afe2-d521edfed2c2_Simulator_Screenshot_-_Apple_Watch_Series_8__U002845mm_U0029_-_2023-09-20_at_14.13.21.png/396x484bb.png",
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/52/af/9b/52af9b84-7a27-cb61-3826-ee366f45ac81/4186587e-5f7c-4e57-945c-f0f3668f31d7_Simulator_Screenshot_-_Apple_Watch_Series_8__U002845mm_U0029_-_2023-09-20_at_14.11.44.png/396x484bb.png"
@@ -285,8 +307,13 @@
       "version": "1.3",
       "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nSimple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
       "seenAt": "2023-09-21T08:55:16Z"
+    },
+    {
+      "version": "2.0",
+      "releaseNotes": "Simple and beautiful graphics designed\n\nBuild up the blocks as high as you can!\n\nReach the highest score and challenge your friends.",
+      "seenAt": "2027-01-02T11:25:15Z"
     }
   ],
-  "updatedAt": "2027-01-01T16:02:54.593Z",
+  "updatedAt": "2027-01-02T14:40:11.751Z",
   "isOwnApp": false
 }

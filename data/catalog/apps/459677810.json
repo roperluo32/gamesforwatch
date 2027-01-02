@@ -72,8 +72,8 @@
     }
   },
   "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/87/ec/e587ec3f-b138-08ad-fb55-f40229f2eb9a/BuzzerNewIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-  "averageUserRating": 4.18375,
-  "userRatingCount": 849,
+  "averageUserRating": 4.18096,
+  "userRatingCount": 851,
   "price": 0,
   "fileSizeBytes": "146714624",
   "contentAdvisoryRating": "9+",
@@ -416,6 +416,6 @@
       "seenAt": "2026-11-09T15:56:38Z"
     }
   ],
-  "updatedAt": "2027-01-01T15:02:19.120Z",
+  "updatedAt": "2027-01-02T13:36:19.496Z",
   "isOwnApp": false
 }
