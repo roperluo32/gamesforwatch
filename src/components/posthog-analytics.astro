@@ -1,10 +1,24 @@
 ---
-const posthogKey =
-  import.meta.env.PUBLIC_POSTHOG_KEY ??
-  "phc_hts9RHJKhHUgcr0iZTWbPjbVI1dkZq4TI9DvRY9wa6V";
-const posthogHost =
-  import.meta.env.PUBLIC_POSTHOG_HOST ?? "https://us.i.posthog.com";
 ---
+
+<script is:inline>
+  document.addEventListener(
+    "click",
+    (event) => {
+      const el =
+        event.target instanceof Element
+          ? event.target.closest("[data-locale-target]")
+          : null;
+      if (!el) return;
+      const nextLocale = el.getAttribute("data-locale-target");
+      if (!nextLocale) return;
+      try {
+        window.localStorage.setItem("preferred_locale", nextLocale);
+      } catch {}
+    },
+    { capture: true },
+  );
+</script>
 
 <script>
   import posthog from "posthog-js";

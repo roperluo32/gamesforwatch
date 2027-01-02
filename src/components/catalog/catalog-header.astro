@@ -1,6 +1,6 @@
 ---
 import { Icon } from "astro-icon/components";
-import { GAMEHUB_APP_STORE_URL } from "~/lib/catalog";
+import { getGameHubAppStoreUrl } from "~/lib/app-store";
 import type { GamesUi } from "~/data/games";
 import { gamesUiByLocale } from "~/data/games";
 
@@ -14,6 +14,7 @@ interface LanguageOption {
 interface Props {
   title?: string;
   currentPath?: string;
+  langAttr?: string;
   homePath?: string;
   gamesPath?: string;
   appsPath?: string;
@@ -28,6 +29,7 @@ interface Props {
 const {
   title = "Games for Watch",
   currentPath = "",
+  langAttr = "en",
   homePath = "/",
   gamesPath = "/games/",
   appsPath = "/apps/",
@@ -39,6 +41,11 @@ const {
   showLanguageSwitcher = false,
 } = Astro.props as Props;
 const path = currentPath || Astro.url.pathname;
+const headerStoreUrl = getGameHubAppStoreUrl({
+  locale: langAttr,
+  surface: path.startsWith("/apps/") ? "apps_catalog" : "games_catalog",
+  placement: "header",
+});
 ---
 
 <header
@@ -122,10 +129,13 @@ const path = currentPath || Astro.url.pathname;
         ) : null
       }
       <a
-        href={GAMEHUB_APP_STORE_URL}
+        href={headerStoreUrl}
         target="_blank"
         rel="noopener noreferrer"
         class="inline-flex rounded-full border border-black/10 bg-white px-4 py-2.5 font-semibold text-black transition text-sm hover:border-black/20 hover:bg-white/80"
+        data-analytics-event="cta_click"
+        data-analytics-id="catalog_header_download"
+        data-analytics-section="header"
       >
         {ui.downloadNav}
       </a>

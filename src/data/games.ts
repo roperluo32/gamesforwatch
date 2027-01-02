@@ -193,12 +193,12 @@ export const gamesUiByLocale: Record<GamesLocale, GamesUi> = {
     storeLabel: "App Store",
     footerNote: "Games for Watch · Discover Apple Watch games",
     listEyebrow: "GameHub collection",
-    listTitle: "Our Watch games",
+    listTitle: "All playable Watch mini games in GameHub",
     listLead:
-      "{count} mini games built for Apple Watch. Play offline in GameHub — Mini Games for Watch.",
-    listMetaTitle: "Our Apple Watch Games | Games for Watch",
+      "Browse all {count} wrist-ready mini games included inside GameHub — Mini Games for Watch, playable offline with Digital Crown & tap controls.",
+    listMetaTitle: "All 39 Playable Watch Mini Games in GameHub | Games for Watch",
     listMetaDescription:
-      "Play 30+ classic mini games on Apple Watch with GameHub — offline, no ads, Watch-first.",
+      "Browse the full lineup of 39 playable Apple Watch mini games inside GameHub — 2048, Tetris, Sudoku, Snake, Gomoku & arcade classics with offline play and no ads.",
     downloadCta: "Download on the App Store",
     badgeNew: "New",
     badgeVip: "VIP",
@@ -261,12 +261,12 @@ export const gamesUiByLocale: Record<GamesLocale, GamesUi> = {
     storeLabel: "App Store",
     footerNote: "Games for Watch · Apple Watchゲームを探す",
     listEyebrow: "GameHubコレクション",
-    listTitle: "収録Watchゲーム",
+    listTitle: "GameHub収録のApple Watch対応ゲーム一覧",
     listLead:
-      "Apple Watch向けミニゲーム{count}本。GameHub — Mini Games for Watchでオフラインプレイ。",
-    listMetaTitle: "収録Apple Watchゲーム | Games for Watch",
+      "Apple Watch（アップルウォッチ）で遊べるミニゲーム全{count}本。GameHub — Mini Games for Watchでオフライン・広告なしプレイ。",
+    listMetaTitle: "Apple Watch対応ゲーム一覧（全39種）｜GameHub収録ミニゲーム集",
     listMetaDescription:
-      "GameHubでApple Watch向けクラシックミニゲーム30本以上——オフライン、広告なし、Watch優先。",
+      "Apple Watch（アップルウォッチ）で遊べる全39種類のミニゲーム一覧。2048・テトリス・数独・五目並べ・倉庫番・スネークなど無料＆オフライン対応の定番ゲームを収録。",
     downloadCta: "App Storeでダウンロード",
     badgeNew: "新着",
     badgeVip: "VIP",
@@ -365,10 +365,10 @@ export const gamesUiByLocale: Record<GamesLocale, GamesUi> = {
     listEyebrow: "GameHub-Sammlung",
     listTitle: "Unsere Watch-Spiele",
     listLead:
-      "{count} Minispiele fur die Apple Watch. Offline spielen in GameHub — Mini Games for Watch.",
-    listMetaTitle: "Unsere Apple-Watch-Spiele | Games for Watch",
+      "{count} Minispiele für die Apple Watch. Offline spielen in GameHub — Mini Games for Watch.",
+    listMetaTitle: "Alle 39 Apple-Watch-Minispiele in GameHub | Games for Watch",
     listMetaDescription:
-      "Spiele 30+ klassische Minispiele auf der Apple Watch mit GameHub — offline, ohne Werbung, Watch-first.",
+      "Entdecke alle 39 spielbaren Minispiele für die Apple Watch in GameHub — Puzzle-, Denk- und Action-Klassiker wie 2048, Tetris, Sudoku & Snake, komplett offline und ohne Werbung.",
     downloadCta: "Im App Store laden",
     badgeNew: "Neu",
     badgeVip: "VIP",
@@ -378,11 +378,11 @@ export const gamesUiByLocale: Record<GamesLocale, GamesUi> = {
     noPreview: "Keine Vorschau",
     playCta: "In GameHub auf der Apple Watch spielen",
     playSupport:
-      "Enthalten in GameHub — Mini Games for Watch. Offline, Watch-first Steuerung.",
+      "Enthalten in GameHub — Mini Games for Watch. Offline spielbar, Steuerung für die Watch optimiert.",
     moreGames: "Weitere GameHub-Spiele",
-    detailTitleSuffix: "fur Apple Watch | Games for Watch",
+    detailTitleSuffix: "für die Apple Watch | Games for Watch",
     detailDescriptionFallback: (name) =>
-      `Spiele ${name} auf der Apple Watch mit GameHub — Offline-Minispiele am Handgelenk.`,
+      `Spiele ${name} auf der Apple Watch mit GameHub — Offline-Minispiele ohne Werbung direkt am Handgelenk.`,
   },
   es: {
     brandTagline: "Juegos para Apple Watch",
@@ -465,12 +465,12 @@ export const gamesUiByLocale: Record<GamesLocale, GamesUi> = {
     storeLabel: "App Store",
     footerNote: "Games for Watch · Открывайте игры для Apple Watch",
     listEyebrow: "Коллекция GameHub",
-    listTitle: "Наши игры для Watch",
+    listTitle: "Все мини-игры для Apple Watch в GameHub",
     listLead:
-      "{count} мини-игр для Apple Watch. Играйте офлайн в GameHub — Mini Games for Watch.",
-    listMetaTitle: "Наши игры для Apple Watch | Games for Watch",
+      "Полный список из {count} мини-игр для Apple Watch (Эпл Вотч). Играйте офлайн без интернета и рекламы в GameHub.",
+    listMetaTitle: "Все 39 игр на Apple Watch (Эпл Вотч) в GameHub | Games for Watch",
     listMetaDescription:
-      "Играйте в 30+ классических мини-игр на Apple Watch с GameHub — офлайн, без рекламы, Watch-first.",
+      "Полный каталог из 39 мини-игр для Apple Watch (Эпл Вотч) в приложении GameHub: 2048, Тетрис, Судоку, Гомоку, Змейка и аркады офлайн без рекламы.",
     downloadCta: "Скачать в App Store",
     badgeNew: "Новое",
     badgeVip: "VIP",
@@ -510,18 +510,183 @@ export function getGamesIndexPathForLanding(locale: LandingLocale | string) {
   return isGamesLocale(locale) ? getGamesIndexPath(locale) : "/games/";
 }
 
+const localizedGameTitles: Partial<
+  Record<GamesLocale, Record<string, string>>
+> = {
+  ja: {
+    space_invaders: "スペースインベーダー",
+    reversi: "リバーシ（オセロ）",
+    air_gesture: "エアジェスチャー",
+    frogger: "フロッガー",
+    watermelon: "スイカ＆トマト合体パズル",
+    asteroids: "アステロイド",
+    lunar_lander: "ムーンランダー（月面着陸）",
+    pipe_connect: "パイプつなぎ",
+    doudizhu: "闘地主（トランプ）",
+    sokoban: "倉庫番（Sokoban）",
+    tetris: "テトリス",
+    game2048: "2048",
+    wuziqi: "五目並べ",
+    minesweeper: "マインスイーパー",
+    brick_breaker: "ブロック崩し",
+    dig_gold: "ゴールドマイナー",
+    knife_hit: "ナイフヒット",
+    jump_jump: "ジャンプジャンプ",
+    memory_match: "神経衰弱（メモリーマッチ）",
+    soccer_star: "サッカースター",
+    ball_sort: "ボールソートパズル",
+    racing_car: "シティレーサー",
+    pong: "クラシックポン",
+    color_reaction: "カラー反射テスト",
+    dodge_blocks: "ブロック回避",
+    tictactoe: "三目並べ（〇×ゲーム）",
+    sudoku: "数独（ナンプレ）",
+    hua_rong_dao: "15パズル（スライドパズル）",
+    snake: "スネーク（ヘビゲーム）",
+    dadishu: "モグラたたき",
+    bubble_shooter: "バブルシューター",
+    plane_battle: "シューティング戦機",
+    click_plane: "飛行機アドベンチャー",
+    tap_black: "ピアノタイル（黒マス連打）",
+    put_wood: "タワー積み木",
+    cut_fruit: "フルーツカット",
+    lianliankan: "二角取り（ペアマッチ）",
+    xiaoxiaole: "3マッチパズル",
+    qiaomuyu: "リラックス木魚",
+  },
+  de: {
+    watermelon: "Frucht-Merge (2048-Physik)",
+    lunar_lander: "Mondlandung (Lunar Lander)",
+    pipe_connect: "Rohr-Puzzle (Pipe Connect)",
+    sokoban: "Sokoban (Kisten schieben)",
+    wuziqi: "Gomoku (Fünf in einer Reihe)",
+    minesweeper: "Minesweeper",
+    brick_breaker: "Brick Breaker",
+    dig_gold: "Goldgräber (Gold Miner)",
+    memory_match: "Memory-Paare",
+    ball_sort: "Bälle sortieren (Ball Sort)",
+    racing_car: "City Racer",
+    pong: "Klassisches Pong",
+    color_reaction: "Farbreaktion",
+    dodge_blocks: "Blöcken ausweichen",
+    tictactoe: "Tic-Tac-Toe",
+    sudoku: "Sudoku",
+    hua_rong_dao: "15er-Schiebepuzzle",
+    snake: "Snake Klassiker",
+    dadishu: "Maulwurf klopfen",
+    bubble_shooter: "Bubble Shooter",
+  },
+  ru: {
+    space_invaders: "Космические захватчики (Space Invaders)",
+    reversi: "Реверси",
+    air_gesture: "Жесты на часах",
+    frogger: "Лягушка (Frogger)",
+    watermelon: "Слияние фруктов",
+    asteroids: "Астероиды (Asteroids)",
+    lunar_lander: "Посадка на Луну",
+    pipe_connect: "Водопровод (Pipe Connect)",
+    doudizhu: "Карточная игра Dou Dizhu",
+    sokoban: "Сокобан",
+    tetris: "Тетрис",
+    game2048: "2048",
+    wuziqi: "Гомоку (Пять в ряд)",
+    minesweeper: "Сапёр",
+    brick_breaker: "Арканоид (Brick Breaker)",
+    dig_gold: "Золотоискатель (Gold Miner)",
+    knife_hit: "Метание ножей (Knife Hit)",
+    jump_jump: "Прыг-скок",
+    memory_match: "Найди пару (Память)",
+    soccer_star: "Футбольная звезда",
+    ball_sort: "Сортировка шариков",
+    racing_car: "Городские гонки",
+    pong: "Классический Понг",
+    color_reaction: "Реакция на цвет",
+    dodge_blocks: "Увернись от блоков",
+    tictactoe: "Крестики-нолики",
+    sudoku: "Судоку",
+    hua_rong_dao: "Пятнашки",
+    snake: "Змейка",
+    dadishu: "Поймай крота",
+    bubble_shooter: "Шарики (Bubble Shooter)",
+    plane_battle: "Воздушный бой",
+    click_plane: "Полёт самолёта",
+    tap_black: "Не нажимай на белую плитку",
+    put_wood: "Башня из блоков",
+    cut_fruit: "Фруктовый ниндзя",
+    lianliankan: "Соедини пары",
+    xiaoxiaole: "Три в ряд",
+    qiaomuyu: "Дзен-рыбка",
+  },
+};
+
+const englishDescriptionsBySlug: Record<string, string> = {
+  watermelon:
+    "Drop and merge matching produce to build the biggest combo score right on your Apple Watch.",
+  game2048:
+    "Slide and merge number tiles to reach 2048 in a crisp, offline-ready watchOS puzzle layout.",
+  brick_breaker:
+    "Bounce the ball with Digital Crown or touch controls to clear every brick on Apple Watch.",
+  pong:
+    "Control your paddle with smooth wrist input and outscore your opponent in classic Pong.",
+  color_reaction:
+    "Spot the target color and tap fast in quick 30-second reflex rounds built for Apple Watch.",
+  dodge_blocks:
+    "Move left and right to dodge falling obstacles in an instant arcade survival loop.",
+  hua_rong_dao:
+    "Slide numbered tiles 1–15 back into order in this classic brain-training sliding puzzle.",
+  snake:
+    "Guide the snake to grow longer without hitting walls or your own tail — offline on your wrist.",
+  dadishu:
+    "Tap popping moles quickly for high scores in short, satisfying reaction bursts on watchOS.",
+};
+
+const hasCjkChars = (text: string) => /[\u4e00-\u9fff]/.test(text);
+
 export function localizeOwnGame(
   game: OwnGame,
   locale: GamesLocale,
 ): LocalizedOwnGame {
-  const useZh = locale === "zh-CN";
+  const ui = gamesUiByLocale[locale];
+  if (locale === "zh-CN") {
+    return {
+      slug: game.slug,
+      title: game.name,
+      subtitle: game.nameEn,
+      description:
+        game.descriptionZh ||
+        (hasCjkChars(game.description)
+          ? game.description
+          : ui.detailDescriptionFallback(game.name)),
+      preview: game.preview,
+      isNew: game.isNew,
+      isVip: game.isVip,
+      isFeatured: game.isFeatured,
+    };
+  }
+
+  const localizedTitle =
+    localizedGameTitles[locale]?.[game.slug] || game.nameEn;
+  const subtitle =
+    localizedTitle !== game.nameEn ? game.nameEn : ui.brandTagline;
+
+  let description: string;
+  if (locale === "en") {
+    const cleanRaw =
+      englishDescriptionsBySlug[game.slug] ||
+      (!hasCjkChars(game.description) ? game.description : "");
+    description =
+      cleanRaw && !cleanRaw.endsWith("for Apple Watch.")
+        ? cleanRaw
+        : ui.detailDescriptionFallback(localizedTitle);
+  } else {
+    description = ui.detailDescriptionFallback(localizedTitle);
+  }
+
   return {
     slug: game.slug,
-    title: useZh ? game.name : game.nameEn,
-    subtitle: useZh ? game.nameEn : game.name,
-    description: useZh
-      ? game.descriptionZh || game.description
-      : game.description || game.descriptionZh,
+    title: localizedTitle,
+    subtitle,
+    description,
     preview: game.preview,
     isNew: game.isNew,
     isVip: game.isVip,

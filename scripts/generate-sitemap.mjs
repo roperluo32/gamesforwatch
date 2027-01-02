@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Rebuild public/sitemap.xml including games + catalog URLs.
+ * Rebuild public/sitemap.xml including landing, guides, published articles, own games + catalog URLs.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -33,13 +33,9 @@ const staticPaths = [
   "/pt/",
   "/ru/",
   "/articles/",
-  "/articles/why-apple-watch-games-work/",
   "/zh/articles/",
-  "/zh/articles/why-apple-watch-games-work/",
   "/ja/articles/",
-  "/ja/articles/why-apple-watch-games-work/",
   "/de/articles/",
-  "/de/articles/why-apple-watch-games-work/",
   "/games/",
   "/zh/games/",
   "/ja/games/",
@@ -55,6 +51,44 @@ const staticPaths = [
 ];
 
 const gamesLocalePrefixes = ["", "/zh", "/ja", "/ko", "/fr", "/de", "/es", "/pt", "/ru"];
+const articleLocaleSegment = {
+  en: "",
+  "zh-CN": "/zh",
+  zh: "/zh",
+  ja: "/ja",
+  de: "/de",
+};
+
+function loadArticlePaths() {
+  const articlesRoot = path.join(ROOT, "src/content/articles");
+  if (!fs.existsSync(articlesRoot)) return [];
+
+  const results = [];
+  for (const dirEntry of fs.readdirSync(articlesRoot, { withFileTypes: true })) {
+    if (!dirEntry.isDirectory()) continue;
+    const dirPath = path.join(articlesRoot, dirEntry.name);
+    const files = fs
+      .readdirSync(dirPath)
+      .filter((f) => f.endsWith(".md") || f.endsWith(".mdx"))
+      .sort();
+
+    for (const file of files) {
+      const raw = fs.readFileSync(path.join(dirPath, file), "utf8");
+      const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+      if (!fmMatch) continue;
+      const fm = fmMatch[1];
+      if (/^draft:\s*true\b/m.test(fm)) continue;
+
+      const localeMatch = fm.match(/^locale:\s*["']?([^"'\r\n]+)["']?/m);
+      const slugMatch = fm.match(/^articleSlug:\s*["']?([^"'\r\n]+)["']?/m);
+      const locale = (localeMatch ? localeMatch[1].trim() : dirEntry.name);
+      const slug = (slugMatch ? slugMatch[1].trim() : file.replace(/\.mdx?$/, ""));
+      const prefix = articleLocaleSegment[locale] ?? (dirEntry.name === "en" ? "" : `/${dirEntry.name}`);
+      results.push(`${prefix}/articles/${slug}/`);
+    }
+  }
+  return results;
+}
 
 function loadOwnGamePaths() {
   const file = path.join(ROOT, "src/data/own-games.json");
@@ -72,7 +106,14 @@ function loadAppPaths() {
   return (data.apps || []).map((a) => a.path);
 }
 
-const urls = [...staticPaths, ...loadOwnGamePaths(), ...loadAppPaths()];
+const urls = [
+  ...new Set([
+    ...staticPaths,
+    ...loadArticlePaths(),
+    ...loadOwnGamePaths(),
+    ...loadAppPaths(),
+  ]),
+];
 const body = urls
   .map(
     (p) => `  <url>

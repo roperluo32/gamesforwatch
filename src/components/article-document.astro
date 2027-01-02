@@ -1,9 +1,12 @@
 ---
 import { Icon } from "astro-icon/components";
 import PostHogAnalytics from "~/components/posthog-analytics.astro";
-import { appStoreUrl } from "~/data/landing";
 import type { ArticleDetailPage } from "~/data/articles";
 import { getArticlePath } from "~/data/articles";
+import {
+  getGameHubAppStoreUrl,
+  getSmartAppBannerContent,
+} from "~/lib/app-store";
 import "~/styles/index.css";
 
 interface Props {
@@ -20,6 +23,11 @@ const posthogKey =
   "phc_hts9RHJKhHUgcr0iZTWbPjbVI1dkZq4TI9DvRY9wa6V";
 const posthogHost =
   import.meta.env.PUBLIC_POSTHOG_HOST ?? "https://us.i.posthog.com";
+const headerStoreUrl = getGameHubAppStoreUrl({
+  locale: page.locale,
+  surface: "article",
+  placement: "header",
+});
 
 const formatDate = (date: Date) =>
   new Intl.DateTimeFormat(page.langAttr, {
@@ -74,7 +82,10 @@ const articleSchema = {
       hreflang="x-default"
       href={new URL(page.defaultPath, site).href}
     />
-    <meta name="apple-itunes-app" content="app-id=6752821820" />
+    <meta
+      name="apple-itunes-app"
+      content={getSmartAppBannerContent(pageUrl.href)}
+    />
 
     <meta property="og:title" content={page.entry.data.title} />
     <meta property="og:type" content="article" />
@@ -155,6 +166,7 @@ const articleSchema = {
                           "language-switcher__item",
                           item.active && "language-switcher__item--active",
                         ]}
+                        data-locale-target={item.locale}
                       >
                         <span>{item.title}</span>
                         {item.active && (
@@ -167,10 +179,13 @@ const articleSchema = {
               )
             }
             <a
-              href={appStoreUrl}
+              href={headerStoreUrl}
               target="_blank"
               rel="noreferrer"
               class="hover:bg-white/82 inline-flex rounded-full border border-black/10 bg-white px-4 py-2.5 font-semibold text-black transition text-sm hover:border-black/20"
+              data-analytics-event="cta_click"
+              data-analytics-id="article_header_download"
+              data-analytics-section="header"
             >
               {page.ui.storeLabel}
             </a>

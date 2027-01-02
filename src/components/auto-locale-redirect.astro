@@ -4,6 +4,16 @@
       return;
     }
 
+    const ua = window.navigator.userAgent || "";
+    if (
+      window.navigator.webdriver ||
+      /bot|crawl|spider|slurp|mediapartners|inspect|lighthouse|googleother|applebot|bingpreview/i.test(
+        ua,
+      )
+    ) {
+      return;
+    }
+
     const localePathMap = {
       en: "/",
       "zh-CN": "/zh/",
@@ -36,10 +46,19 @@
       return null;
     };
 
-    const preferredLocale = normalizeLocale(window.localStorage.getItem("preferred_locale"));
-    const browserLocales = Array.isArray(window.navigator.languages) && window.navigator.languages.length > 0
-      ? window.navigator.languages
-      : [window.navigator.language];
+    let preferredRaw = null;
+    try {
+      preferredRaw = window.localStorage.getItem("preferred_locale");
+    } catch {
+      preferredRaw = null;
+    }
+
+    const preferredLocale = normalizeLocale(preferredRaw);
+    const browserLocales =
+      Array.isArray(window.navigator.languages) &&
+      window.navigator.languages.length > 0
+        ? window.navigator.languages
+        : [window.navigator.language];
     const detectedLocale = browserLocales.map(normalizeLocale).find(Boolean);
     const targetLocale = preferredLocale ?? detectedLocale ?? "en";
     const targetPath = localePathMap[targetLocale] ?? "/";
