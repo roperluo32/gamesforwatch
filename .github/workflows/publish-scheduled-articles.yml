@@ -1,0 +1,129 @@
+name: Publish Scheduled SEO Articles
+
+on:
+  schedule:
+    # Runs every Tuesday and Friday at 02:00 UTC (10:00 Beijing Time), 3–4 day cadence
+    - cron: "0 2 * * 2,5"
+  workflow_dispatch:
+    inputs:
+      publish_as_of_date:
+        description: "Optional override date (YYYY-MM-DD). Defaults to current UTC date."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build site with scheduled article filter
+        env:
+          PUBLISH_AS_OF_DATE: ${{ inputs.publish_as_of_date }}
+        run: |
+          if [ -z "$PUBLISH_AS_OF_DATE" ]; then
+            export PUBLISH_AS_OF_DATE="$(date -u +%Y-%m-%d)"
+          fi
+          echo "Building site with PUBLISH_AS_OF_DATE=${PUBLISH_AS_OF_DATE}"
+          npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout for IndexNow URL list
+        uses: actions/checkout@v4
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Submit sitemap and newly unlocked articles to IndexNow
+        if: success()
+        env:
+          PUBLISH_AS_OF_DATE: ${{ inputs.publish_as_of_date }}
+        run: |
+          node - <<'EOF'
+          const fs = require("fs");
+          const path = require("path");
+
+          const KEY = "69fccaa852c5480ea81d39b6f4c8cb68q";
+          const HOST = "gamesforwatch.com";
+          const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
+          const asOf = (process.env.PUBLISH_AS_OF_DATE || new Date().toISOString().slice(0, 10)).trim();
+
+          // Collect sitemap.xml plus any articles published within the last 5 days up to asOf
+          const asOfMs = new Date(`${asOf}T00:00:00Z`).getTime();
+          const windowStartMs = asOfMs - 5 * 24 * 3600 * 1000;
+          const localePrefix = { en: "", "zh-CN": "/zh", zh: "/zh", ja: "/ja", de: "/de" };
+          const urlSet = new Set([`https://${HOST}/sitemap.xml`, `https://${HOST}/articles/`, `https://${HOST}/ja/articles/`, `https://${HOST}/de/articles/`, `https://${HOST}/zh/articles/`]);
+
+          const root = path.resolve("src/content/articles");
+          if (fs.existsSync(root)) {
+            for (const dir of fs.readdirSync(root, { withFileTypes: true })) {
+              if (!dir.isDirectory()) continue;
+              const dirPath = path.join(root, dir.name);
+              for (const file of fs.readdirSync(dirPath)) {
+                if (!file.endsWith(".md") && !file.endsWith(".mdx")) continue;
+                const raw = fs.readFileSync(path.join(dirPath, file), "utf8");
+                const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+                if (!fmMatch) continue;
+                const fm = fmMatch[1];
+                if (/^draft:\s*true\b/m.test(fm)) continue;
+                const dm = fm.match(/^publishDate:\s*["']?(\d{4}-\d{2}-\d{2})/m);
+                if (!dm) continue;
+                const dStr = dm[1];
+                const dMs = new Date(`${dStr}T00:00:00Z`).getTime();
+                if (dStr <= asOf && dMs >= windowStartMs) {
+                  const lm = fm.match(/^locale:\s*["']?([^"'\r\n]+)["']?/m);
+                  const sm = fm.match(/^articleSlug:\s*["']?([^"'\r\n]+)["']?/m);
+                  const loc = lm ? lm[1].trim() : dir.name;
+                  const slug = sm ? sm[1].trim() : file.replace(/\.mdx?$/, "");
+                  const pref = localePrefix[loc] ?? `/${dir.name}`;
+                  urlSet.add(`https://${HOST}${pref}/articles/${slug}/`);
+                }
+              }
+            }
+          }
+
+          const payload = JSON.stringify({
+            host: HOST,
+            key: KEY,
+            keyLocation: KEY_LOCATION,
+            urlList: [...urlSet],
+          });
+          fs.writeFileSync("/tmp/indexnow_payload.json", payload);
+          console.log("Submitting URLs to IndexNow:", [...urlSet]);
+          EOF
+
+          curl -sS -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            --data @/tmp/indexnow_payload.json
+          echo

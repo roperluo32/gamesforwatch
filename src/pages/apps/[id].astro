@@ -43,7 +43,7 @@ const priceLabel = loc?.formattedPrice || (app.price === 0 ? "Free" : "Paid");
 const genreSummary = (loc?.genres || []).slice(0, 2).join(" / ") || "Watch Game";
 const title = `${appName} for Apple Watch`;
 const description = isCurated && !isOwn
-  ? `${appName} on Apple Watch (${priceLabel}, ★ ${(app.averageUserRating || 0).toFixed(1)}): watchOS screenshot check, compatibility specs, and how it compares with GameHub’s 39-in-1 offline Watch arcade.`
+  ? `${appName} on Apple Watch (${priceLabel}, ★ ${(app.averageUserRating || 0).toFixed(1)}): watchOS screenshot check, compatibility specs, and how it compares with GameHub’s ${ownGames.length}-in-1 offline Watch arcade.`
   : (loc?.description || "").slice(0, 160) || `Apple Watch game: ${appName}`;
 
 const heroGameHubUrl = getGameHubAppStoreUrl({
@@ -177,13 +177,13 @@ const bottomGameHubUrl = getGameHubAppStoreUrl({
               />
               <div>
                 <span class="inline-flex rounded-full bg-white/12 px-3 py-1 text-xs font-semibold tracking-wide text-white/90">
-                  Official Recommendation · {ownGames.length}-in-1 Watch Arcade
+                  Official Recommendation · {ownGames.length}-in-1 Watch Arcade (v1.7.2)
                 </span>
                 <h2 class="mt-2 text-xl font-semibold tracking-tight sm:text-2xl">
-                  Play {ownGames.length} classic Apple Watch games in one ad-free app
+                  Play {ownGames.length} Apple Watch mini games in one ad-free app
                 </h2>
                 <p class="mt-1.5 max-w-2xl text-sm leading-6 text-white/75">
-                  Instead of installing single watch games one by one, get <strong class="font-semibold text-white">GameHub</strong> for 2048, Tetris, Sudoku, Snake, Gomoku, Brick Breaker &amp; 33 more — 100% offline, Digital Crown controls, zero ads, 10+ games free forever.
+                  Instead of installing single watch games one by one, get <strong class="font-semibold text-white">GameHub 1.7.2</strong> for Pocket Fishing, Hungry Hole, Speed Road, Cat Stack, 2048, Tetris, Sudoku &amp; 50+ more — 100% offline, one-tap Watch widgets, Digital Crown controls, global leaderboards &amp; zero ads.
                 </p>
               </div>
             </div>
@@ -236,7 +236,7 @@ const bottomGameHubUrl = getGameHubAppStoreUrl({
                 <tr class="border-black/10 border-b text-black/50">
                   <th class="py-2.5 pr-4 font-medium">Feature</th>
                   <th class="py-2.5 pr-4 font-semibold text-black/80">{appName}</th>
-                  <th class="py-2.5 font-semibold text-black">GameHub (Our 39-in-1 App)</th>
+                  <th class="py-2.5 font-semibold text-black">GameHub (Our {ownGames.length}-in-1 App · v1.7.2)</th>
                 </tr>
               </thead>
               <tbody class="divide-black/8 divide-y">
@@ -246,11 +246,11 @@ const bottomGameHubUrl = getGameHubAppStoreUrl({
                   <td class="py-2.5 font-medium text-black">{ownGames.length} playable mini games in 1 app</td>
                 </tr>
                 <tr>
-                  <td class="py-2.5 pr-4 text-black/55">Watch Screenshots</td>
+                  <td class="py-2.5 pr-4 text-black/55">Watch UI &amp; Widgets</td>
                   <td class="py-2.5 pr-4 text-black/80">
                     {watchShots.length > 0 ? `${watchShots.length} watchOS screens` : "iOS screens only"}
                   </td>
-                  <td class="py-2.5 font-medium text-black">Native watchOS &amp; Digital Crown UI</td>
+                  <td class="py-2.5 font-medium text-black">Native watchOS, Digital Crown &amp; 1-Tap Watch Widgets</td>
                 </tr>
                 <tr>
                   <td class="py-2.5 pr-4 text-black/55">Price &amp; Ads</td>
@@ -262,7 +262,7 @@ const bottomGameHubUrl = getGameHubAppStoreUrl({
                   <td class="py-2.5 pr-4 text-black/80">
                     {app.isGameCenterEnabled ? "Game Center supported" : "Standard App Store build"}
                   </td>
-                  <td class="py-2.5 font-medium text-black">100% Offline (no phone/Wi-Fi) + Game Center</td>
+                  <td class="py-2.5 font-medium text-black">100% Offline + Daily / Weekly / All-Time Leaderboards</td>
                 </tr>
               </tbody>
             </table>

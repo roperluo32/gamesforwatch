@@ -49,7 +49,9 @@ const gameSchema = {
   name: `${game.title} (GameHub - Mini Games for Watch)`,
   description: page.description,
   applicationCategory: "GameApplication",
+  applicationSubCategory: game.categoryLabel,
   operatingSystem: "iOS, watchOS",
+  softwareVersion: "1.7.2",
   url: pageUrl.href,
   downloadUrl: playStoreUrl,
   inLanguage: page.langAttr,
@@ -100,13 +102,17 @@ const gameSchema = {
       <span class="text-black/70">{game.title}</span>
     </nav>
 
-    <div class="mt-8 grid items-start gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+    <div class="mt-8 grid items-start gap-10 lg:grid-cols-[1.05fr_0.95fr]">
       <div class="border-black/8 overflow-hidden rounded-3xl border bg-white shadow-[0_12px_40px_rgba(15,23,42,0.06)]">
         {
           game.preview ? (
             <img
               src={game.preview}
-              alt={`${game.title} preview`}
+              alt={`${game.title} — ${ui.brandTagline}`}
+              width="560"
+              height="659"
+              loading="eager"
+              decoding="async"
               class="w-full object-cover"
             />
           ) : (
@@ -119,10 +125,20 @@ const gameSchema = {
 
       <div>
         <div class="flex flex-wrap gap-2">
+          <span class="rounded-full bg-black px-2.5 py-1 text-xs font-medium text-white">
+            {game.categoryLabel}
+          </span>
           {
             game.isNew ? (
-              <span class="rounded-full bg-black/[0.06] px-2.5 py-1 text-xs font-medium text-black/70">
+              <span class="rounded-full bg-emerald-600/12 px-2.5 py-1 text-xs font-semibold text-emerald-800">
                 {ui.badgeNew}
+              </span>
+            ) : null
+          }
+          {
+            game.isFeatured ? (
+              <span class="rounded-full bg-amber-500/14 px-2.5 py-1 text-xs font-semibold text-amber-900">
+                {ui.badgeFeatured}
               </span>
             ) : null
           }
@@ -133,32 +149,59 @@ const gameSchema = {
               </span>
             ) : null
           }
-          {
-            game.isFeatured ? (
-              <span class="rounded-full bg-black px-2.5 py-1 text-xs font-medium text-white">
-                {ui.badgeFeatured}
-              </span>
-            ) : null
-          }
         </div>
+
         <h1 class="mt-4 text-4xl font-semibold tracking-tight sm:text-5xl">
           {game.title}
         </h1>
         <p class="text-black/50 mt-2 text-lg">{game.subtitle}</p>
-        <p class="text-black/70 mt-5 text-base leading-relaxed">{game.description}</p>
+        <p class="text-black/75 mt-5 text-base leading-relaxed">
+          {game.description}
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-2">
+          {
+            game.controlLabels.map((label) => (
+              <span class="border-black/10 rounded-full border bg-white px-3 py-1 text-xs font-medium text-black/75">
+                {label}
+              </span>
+            ))
+          }
+          {
+            game.offline ? (
+              <span class="border-black/10 rounded-full border bg-white px-3 py-1 text-xs font-medium text-black/75">
+                {ui.offlineBadge}
+              </span>
+            ) : null
+          }
+          {
+            game.hasWidget ? (
+              <span class="border-black/10 rounded-full border bg-white px-3 py-1 text-xs font-medium text-black/75">
+                {ui.widgetBadge}
+              </span>
+            ) : null
+          }
+          {
+            game.hasLeaderboard ? (
+              <span class="border-black/10 rounded-full border bg-white px-3 py-1 text-xs font-medium text-black/75">
+                {ui.leaderboardBadge}
+              </span>
+            ) : null
+          }
+        </div>
 
         <a
           href={playStoreUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="mt-8 inline-flex rounded-full border border-black/10 bg-white px-6 py-3 text-sm font-semibold text-black transition hover:border-black/20 hover:bg-white/80"
+          class="mt-8 inline-flex rounded-full bg-black px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-black/85"
           data-analytics-event="cta_click"
           data-analytics-id={`game_detail_download:${game.slug}`}
           data-analytics-section="hero"
         >
           {ui.playCta}
         </a>
-        <p class="text-black/45 mt-3 text-sm">{ui.playSupport}</p>
+        <p class="text-black/48 mt-3 text-sm">{ui.playSupport}</p>
       </div>
     </div>
 
@@ -176,14 +219,19 @@ const gameSchema = {
                   {item.preview ? (
                     <img
                       src={item.preview}
-                      alt=""
-                      class="h-14 w-14 rounded-xl object-cover"
+                      alt={item.title}
+                      width="56"
+                      height="66"
+                      class="h-14 w-14 shrink-0 rounded-xl object-cover"
                       loading="lazy"
+                      decoding="async"
                     />
                   ) : null}
-                  <div>
-                    <div class="font-medium">{item.title}</div>
-                    <div class="text-black/45 text-sm">{item.subtitle}</div>
+                  <div class="min-w-0">
+                    <div class="truncate font-medium">{item.title}</div>
+                    <div class="text-black/45 truncate text-xs">
+                      {item.controlLabels.join(" · ")} · {ui.offlineBadge}
+                    </div>
                   </div>
                 </a>
               </li>

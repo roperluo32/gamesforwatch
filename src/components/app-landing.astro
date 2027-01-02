@@ -1,10 +1,15 @@
 ---
 import { Icon } from "astro-icon/components";
-import { getArticleIndexPathForLanding } from "~/data/articles";
+import {
+  articleUiByLocale,
+  getArticleIndexPathForLanding,
+  getArticlePath,
+  getPublishedArticles,
+  isArticleLocale,
+} from "~/data/articles";
 import { getGamesIndexPathForLanding } from "~/data/games";
 import { getGuideHubCopy, getGuideResourceCards } from "~/data/guides";
 import type { LandingCopy } from "~/data/landing";
-import IPhoneDevice from "~/components/iphone-device.astro";
 import WatchDevice from "~/components/watch-device.astro";
 import { getGameHubAppStoreUrl } from "~/lib/app-store";
 import { getCatalogIndex, ownGames } from "~/lib/catalog";
@@ -15,221 +20,315 @@ interface Props {
 
 const { copy } = Astro.props as Props;
 
+const isZh = copy.lang === "zh-CN";
+const v172AssetLocale = isZh ? "zh" : "en";
+const v172WatchLocale = isZh ? "watch-zh" : "watch-en";
+
 const uiTextByLang = {
   "zh-CN": {
-    headerTagline: "Apple Watch 优先小游戏合集",
+    headerTagline: "60+ 款 Apple Watch 离线小游戏合集 (v1.7.2)",
     downloadShort: "下载",
     contactShort: "联系我",
     blogShort: "博客",
-    galleryLabel: "游戏画面",
-    galleryTitle: "所有游戏，一次看全",
-    galleryMore: "查看更多",
-    experienceTitle: "Apple Watch 快玩，iPhone 补全",
-    watchTitle: "抬腕就玩",
-    phoneTitle: "完整浏览与排行",
+    galleryLabel: "1.7.2 全新升级",
+    galleryTitle: "60+ 小游戏、桌面与表盘小组件、全球排行榜一次看全",
+    galleryMore: "前往 App Store 查看",
+    experienceTitle: "表盘小组件一秒开玩，全球日榜 / 周榜 / 总榜随时冲刺",
+    watchTitle: "桌面与表盘小组件 · 轻点即玩",
+    watchSub: "支持将任意小游戏添加到 Apple Watch 表盘、智能叠放或 iPhone 桌面，跳过菜单一秒进局。",
+    phoneTitle: "Game Center 日榜 · 周榜 · 总榜",
+    phoneSub: "在吞噬黑洞、极速公路、口袋钓鱼、贪吃蛇竞技场与全球玩家实时比拼最高分。",
     faqHeading: "把最常问的几件事先说清楚",
     contactPrimary: "邮件联系我",
-    watchPlatformLabel: "watchOS",
-    phonePlatformLabel: "iPhone",
+    watchPlatformLabel: "watchOS & Widgets",
+    phonePlatformLabel: "Game Center Leaderboards",
     logoAlt: "Games for Watch 标志",
-    heroAltOne: "Apple Watch 上的合成西红柿",
-    heroAltTwo: "Apple Watch 上的俄罗斯方块",
-    heroAltThree: "Apple Watch 上的 2048",
-    experienceWatchAlt: "Apple Watch 上的泡泡消除",
-    experiencePhoneAlt: "iPhone 上的排行榜界面",
+    heroAltOne: "Apple Watch 上的吞噬黑洞小游戏",
+    heroAltTwo: "Apple Watch 上的 60+ 游戏大厅",
+    heroAltThree: "Apple Watch 上的口袋钓鱼小游戏",
+    experienceWatchAlt: "Apple Watch 与桌面小组件一秒开玩 60+ 小游戏",
+    experiencePhoneAlt: "GameHub 1.7.2 全球排行榜：日榜、周榜与总榜",
+    promoAlts: [
+      "手表游戏大全 1.7.2：专为 Apple Watch 打造的小游戏合集",
+      "桌面与表盘小组件一秒开玩：支持口袋钓鱼、猫咪叠叠消、2048 等快捷启动",
+      "内置 60+ 款 Apple Watch 小游戏：合成西红柿、极速公路、贪吃蛇竞技场、吞噬黑洞",
+      "1.7.2 新游上线：口袋考古恐龙化石、塔防英雄、猫咪叠叠消",
+      "100% 离线可玩无需联网：地铁、飞机与无信号场景畅玩",
+      "Game Center 排行榜竞技：支持日榜、周榜与总榜全球冲分",
+    ],
     footerStore: "App Store",
     footerContact: "联系我",
   },
   en: {
-    headerTagline: "Apple Watch-first mini game collection (35+ classics)",
+    headerTagline: "60+ Apple Watch mini games · Widgets & Offline (v1.7.2)",
     downloadShort: "Download",
     contactShort: "Contact",
     blogShort: "Blog",
-    galleryLabel: "Gallery",
-    galleryTitle: "See the full game collection",
-    galleryMore: "See more",
-    experienceTitle: "Apple Watch for quick play, iPhone for more",
-    watchTitle: "Play instantly",
-    phoneTitle: "Browse and rank on iPhone",
+    galleryLabel: "What’s New in 1.7.2",
+    galleryTitle: "60+ mini games, 1-tap Watch widgets & global leaderboards",
+    galleryMore: "View on the App Store",
+    experienceTitle: "One-tap Watch widgets + Daily, Weekly & All-Time leaderboards",
+    watchTitle: "Home & Watch Widgets · Tap to Play",
+    watchSub: "Pin any of the 60+ mini games to your Watch face, Smart Stack, or Home Screen for instant 1-tap launch.",
+    phoneTitle: "Daily, Weekly & All-Time Leaderboards",
+    phoneSub: "Climb global Game Center rankings across Hungry Hole (Danger Hole), Speed Road, Pocket Fishing & Snake Arena.",
     faqHeading: "A few questions worth answering first",
     contactPrimary: "Email me",
-    watchPlatformLabel: "watchOS",
-    phonePlatformLabel: "iPhone",
+    watchPlatformLabel: "watchOS & Widgets",
+    phonePlatformLabel: "Game Center Leaderboards",
     logoAlt: "Games for Watch logo",
-    heroAltOne: "Merge Tomato on Apple Watch",
-    heroAltTwo: "Tetris on Apple Watch",
-    heroAltThree: "2048 on Apple Watch",
-    experienceWatchAlt: "Bubble Shooter on Apple Watch",
-    experiencePhoneAlt: "Ranking screen on iPhone",
+    heroAltOne: "Hungry Hole (Danger Hole) on Apple Watch",
+    heroAltTwo: "GameHub 60+ Apple Watch mini games home grid",
+    heroAltThree: "Pocket Fishing on Apple Watch with Digital Crown cast",
+    experienceWatchAlt: "Home and Apple Watch widgets — tap once to launch any mini game",
+    experiencePhoneAlt: "GameHub 1.7.2 Daily, Weekly, and All-Time Game Center leaderboards",
+    promoAlts: [
+      "GameHub 1.7.2 Apple Watch Games showcase featuring Hungry Hole, home grid, and Pocket Fishing",
+      "Home Widgets · Tap to Play: launch Apple Watch and iPhone mini games in one tap",
+      "60+ Mini Games on Apple Watch including Tomato Merge, Speed Road, Snake Arena, and Hungry Hole",
+      "New Games in GameHub 1.7.2: Pocket Fossils T-Rex skull, Gate Heroes tower defense, and Cat Stack",
+      "Play Offline · No Wi-Fi Needed across 60+ standalone Apple Watch and iPad/iPhone mini games",
+      "Global Game Center Leaderboards with Daily, Weekly, and All-Time high score rankings",
+    ],
     footerStore: "App Store",
     footerContact: "Contact",
   },
   ja: {
-    headerTagline: "Apple Watch（アップルウォッチ）向け無料ミニゲーム集",
+    headerTagline: "Apple Watch向け60種以上の無料・オフラインミニゲーム集 (v1.7.2)",
     downloadShort: "無料入手",
     contactShort: "お問い合わせ",
     blogShort: "ブログ",
-    galleryLabel: "ギャラリー",
-    galleryTitle: "収録ゲームのプレイ画面をまとめて見る",
+    galleryLabel: "v1.7.2 最新ビジュアル",
+    galleryTitle: "60種以上の収録ゲーム・文字盤ウィジェット・ランキングを見る",
     galleryMore: "App Storeで見る",
-    experienceTitle: "Apple Watchで素早く遊び、iPhoneで一覧・ランキングを見る",
-    watchTitle: "手首ですぐ遊べる",
-    phoneTitle: "一覧とランキングを見やすく",
+    experienceTitle: "文字盤ウィジェットで1秒起動、世界ランキングでスコア競争",
+    watchTitle: "文字盤＆ホームウィジェット · 1タップ起動",
+    watchSub: "よく遊ぶミニゲームをApple Watchの文字盤やスマートスタックに配置してメニューなしで即プレイ。",
+    phoneTitle: "日次・週次・総合 Game Centerランキング",
+    phoneSub: "はらぺこホール・スピードロード・ポケット釣り・スネークアリーナで世界中のプレイヤーと競争。",
     faqHeading: "気になる疑問を先にまとめて確認",
     contactPrimary: "メールで連絡",
-    watchPlatformLabel: "watchOS",
-    phonePlatformLabel: "iPhone",
+    watchPlatformLabel: "watchOS & ウィジェット",
+    phonePlatformLabel: "Game Center ランキング",
     logoAlt: "Games for Watchのロゴ",
-    heroAltOne: "Apple Watchで遊ぶ合成トマト",
-    heroAltTwo: "Apple Watchで遊ぶテトリス",
-    heroAltThree: "Apple Watchで遊ぶ2048",
-    experienceWatchAlt: "Apple Watchで遊ぶバブルシューター",
-    experiencePhoneAlt: "iPhoneのランキング画面",
+    heroAltOne: "Apple Watchで遊ぶ「はらぺこホール」",
+    heroAltTwo: "Apple WatchのGameHub 60種以上ゲーム一覧画面",
+    heroAltThree: "Apple Watchで遊ぶ「ポケット釣り」",
+    experienceWatchAlt: "Apple Watch文字盤＆ホーム画面ウィジェットから1タップでゲーム起動",
+    experiencePhoneAlt: "GameHub 1.7.2 日次・週次・総合リーダーボード画面",
+    promoAlts: [
+      "Apple Watch向けミニゲーム集 GameHub 1.7.2 メインビジュアル",
+      "文字盤＆ホーム画面ウィジェット対応：ワンタップでお気に入りゲームを即起動",
+      "60種以上のApple Watchミニゲーム収録：トマト合体、スピードロード、スネークアリーナ、はらぺこホール",
+      "v1.7.2新作ゲーム：ポケット化石発掘、城門ヒーローズ、ねこ重ねパズル",
+      "完全オフライン対応・Wi-Fi不要で飛行機や地下鉄でもプレイ可能",
+      "Game Center世界ランキング：デイリー・ウィークリー・総合スコア対応",
+    ],
     footerStore: "App Store",
     footerContact: "お問い合わせ",
   },
   ko: {
-    headerTagline: "Apple Watch 우선 미니게임 모음",
+    headerTagline: "60+ Apple Watch 오프라인 미니게임 & 위젯 (v1.7.2)",
     downloadShort: "다운로드",
     contactShort: "문의",
-    blogShort: "Blog",
-    galleryLabel: "갤러리",
-    galleryTitle: "지원 게임을 한눈에 보기",
-    galleryMore: "더 보기",
-    experienceTitle: "Apple Watch는 빠른 플레이, iPhone은 더 넓은 보기",
-    watchTitle: "손목에서 바로 플레이",
-    phoneTitle: "목록과 랭킹을 더 편하게",
+    blogShort: "블로그",
+    galleryLabel: "1.7.2 업데이트",
+    galleryTitle: "60+ 수록 게임, 위젯 원탭 실행, 글로벌 랭킹 한눈에 보기",
+    galleryMore: "App Store에서 보기",
+    experienceTitle: "워치 위젯으로 즉시 실행하고 글로벌 랭킹에 도전하세요",
+    watchTitle: "워치 & 홈 위젯 · 탭하여 바로 플레이",
+    watchSub: "워치 페이스와 스마트 스택 위젯에 좋아하는 게임을 등록해 1초 만에 시작하세요.",
+    phoneTitle: "일간 · 주간 · 전체 글로벌 리더보드",
+    phoneSub: "먹보 블랙홀, 스피드 로드, 포켓 낚시, 스네이크 아레나에서 전 세계 기록에 도전하세요.",
     faqHeading: "자주 궁금한 점을 먼저 정리했습니다",
     contactPrimary: "이메일 보내기",
-    watchPlatformLabel: "watchOS",
-    phonePlatformLabel: "iPhone",
+    watchPlatformLabel: "watchOS & Widgets",
+    phonePlatformLabel: "Game Center Leaderboards",
     logoAlt: "Games for Watch 로고",
-    heroAltOne: "Apple Watch에서 플레이하는 토마토 합치기",
-    heroAltTwo: "Apple Watch에서 플레이하는 테트리스",
-    heroAltThree: "Apple Watch에서 플레이하는 2048",
-    experienceWatchAlt: "Apple Watch에서 플레이하는 버블 슈터",
-    experiencePhoneAlt: "iPhone 랭킹 화면",
+    heroAltOne: "Apple Watch에서 플레이하는 먹보 블랙홀",
+    heroAltTwo: "Apple Watch 60+ 미니게임 홈 화면",
+    heroAltThree: "Apple Watch에서 플레이하는 포켓 낚시",
+    experienceWatchAlt: "워치 페이스 및 홈 화면 위젯 원탭 게임 실행",
+    experiencePhoneAlt: "GameHub 1.7.2 일간·주간·전체 글로벌 리더보드",
+    promoAlts: [
+      "GameHub 1.7.2 Apple Watch 미니게임 대표 화면",
+      "홈 & 워치 위젯 원탭 실행 기능",
+      "60개 이상의 Apple Watch 미니게임 컬렉션",
+      "1.7.2 신규 게임: 포켓 화석 발굴, 성문 히어로즈, 고양이 타일 쌓기",
+      "Wi-Fi 없이 100% 오프라인 플레이 지원",
+      "일간·주간·전체 Game Center 글로벌 리더보드",
+    ],
     footerStore: "App Store",
     footerContact: "문의",
   },
   fr: {
-    headerTagline: "Mini-jeux d’abord pour Apple Watch",
-    downloadShort: "Telecharger",
+    headerTagline: "60+ mini-jeux Apple Watch hors ligne & widgets (v1.7.2)",
+    downloadShort: "Télécharger",
     contactShort: "Contact",
     blogShort: "Blog",
-    galleryLabel: "Galerie",
-    galleryTitle: "Voir toute la collection",
-    galleryMore: "Voir plus",
-    experienceTitle: "Apple Watch pour jouer vite, iPhone pour aller plus loin",
-    watchTitle: "Jouer tout de suite",
-    phoneTitle: "Mieux voir la liste et les classements",
+    galleryLabel: "Nouveautés 1.7.2",
+    galleryTitle: "60+ mini-jeux, widgets 1-tap et classements mondiaux",
+    galleryMore: "Voir sur l’App Store",
+    experienceTitle: "Widgets cadran en un geste + classements Game Center",
+    watchTitle: "Widgets Cadran & Accueil · Jouer en 1 geste",
+    watchSub: "Épinglez n’importe lequel des 60+ jeux sur votre cadran Apple Watch ou l’écran d’accueil iPhone.",
+    phoneTitle: "Classements Jour · Semaine · Global",
+    phoneSub: "Affrontez les joueurs du monde entier dans Trou gourmand, Route Rapide, Pêche de poche et Snake Arena.",
     faqHeading: "Les questions les plus importantes d’abord",
     contactPrimary: "M’envoyer un email",
-    watchPlatformLabel: "watchOS",
-    phonePlatformLabel: "iPhone",
+    watchPlatformLabel: "watchOS & Widgets",
+    phonePlatformLabel: "Game Center Leaderboards",
     logoAlt: "Logo Games for Watch",
-    heroAltOne: "Merge Tomato sur Apple Watch",
-    heroAltTwo: "Tetris sur Apple Watch",
-    heroAltThree: "2048 sur Apple Watch",
-    experienceWatchAlt: "Bubble Shooter sur Apple Watch",
-    experiencePhoneAlt: "Ecran de classement sur iPhone",
+    heroAltOne: "Trou gourmand sur Apple Watch",
+    heroAltTwo: "Grille des 60+ jeux Apple Watch dans GameHub",
+    heroAltThree: "Pêche de poche sur Apple Watch",
+    experienceWatchAlt: "Widgets Apple Watch et iPhone pour lancer un mini-jeu en un geste",
+    experiencePhoneAlt: "Classements mondiaux Game Center dans GameHub 1.7.2",
+    promoAlts: [
+      "Présentation des jeux Apple Watch dans GameHub 1.7.2",
+      "Widgets d’accueil et de cadran : touchez pour jouer instantanément",
+      "Plus de 60 mini-jeux Apple Watch inclus",
+      "Nouveaux jeux 1.7.2 : Fossiles de poche, Héros de la Porte et Pile de chats",
+      "Jouez 100 % hors ligne sans Wi-Fi requis",
+      "Classements Game Center quotidiens, hebdomadaires et globaux",
+    ],
     footerStore: "App Store",
     footerContact: "Contact",
   },
   de: {
-    headerTagline: "35+ Minispiele für die Apple Watch",
+    headerTagline: "60+ Minispiele für die Apple Watch · Offline & Widgets (v1.7.2)",
     downloadShort: "Gratis laden",
     contactShort: "Kontakt",
     blogShort: "Blog",
-    galleryLabel: "Galerie",
-    galleryTitle: "Die ganze Sammlung auf einen Blick",
-    galleryMore: "Mehr sehen",
+    galleryLabel: "Neu in Version 1.7.2",
+    galleryTitle: "60+ Spiele, Zifferblatt-Widgets & Bestenlisten auf einen Blick",
+    galleryMore: "Im App Store ansehen",
     experienceTitle:
-      "Apple Watch für schnelle Runden, iPhone für mehr Überblick",
-    watchTitle: "Sofort am Handgelenk spielen",
-    phoneTitle: "Listen und Rankings besser sehen",
+      "Per Zifferblatt-Widget sofort starten & weltweit im Game Center messen",
+    watchTitle: "Zifferblatt- & Home-Widgets · 1-Tap-Start",
+    watchSub: "Starte jedes der 60+ Spiele direkt über dein Apple-Watch-Zifferblatt, den Smart-Stapel oder den Homescreen.",
+    phoneTitle: "Tages-, Wochen- & Allzeit-Bestenlisten",
+    phoneSub: "Vergleiche deine Highscores weltweit in Hungriges Loch, Tempostraße, Taschenangeln & Snake Arena.",
     faqHeading: "Die wichtigsten Fragen zuerst geklärt",
     contactPrimary: "Per E-Mail kontaktieren",
-    watchPlatformLabel: "watchOS",
-    phonePlatformLabel: "iPhone",
+    watchPlatformLabel: "watchOS & Widgets",
+    phonePlatformLabel: "Game Center Bestenlisten",
     logoAlt: "Games for Watch Logo",
-    heroAltOne: "Merge Tomato auf der Apple Watch",
-    heroAltTwo: "Tetris auf der Apple Watch",
-    heroAltThree: "2048 auf der Apple Watch",
-    experienceWatchAlt: "Bubble Shooter auf der Apple Watch",
-    experiencePhoneAlt: "Ranking-Ansicht auf dem iPhone",
+    heroAltOne: "Hungriges Loch auf der Apple Watch",
+    heroAltTwo: "GameHub 60+ Spiele-Übersicht auf der Apple Watch",
+    heroAltThree: "Taschenangeln auf der Apple Watch",
+    experienceWatchAlt: "Apple Watch Zifferblatt- und Home-Widgets zum Sofortstart",
+    experiencePhoneAlt: "GameHub 1.7.2 Tages-, Wochen- und Allzeit-Bestenlisten",
+    promoAlts: [
+      "Apple Watch Spiele-Sammlung GameHub 1.7.2 Übersicht",
+      "Home- & Zifferblatt-Widgets: Antippen und sofort losspielen",
+      "Über 60 Minispiele für die Apple Watch in einer App",
+      "Neue Spiele in 1.7.2: Taschenfossilien, Torhelden und Katzenstapel",
+      "100 % offline spielen ohne WLAN oder Mobilfunk",
+      "Globale Game-Center-Bestenlisten (Tag, Woche, Gesamt)",
+    ],
     footerStore: "App Store",
     footerContact: "Kontakt",
   },
   es: {
-    headerTagline: "Minijuegos primero para Apple Watch",
-    downloadShort: "Descargar",
+    headerTagline: "60+ Juegos para Apple Watch Gratis y Sin Internet (v1.7.2)",
+    downloadShort: "Descargar gratis",
     contactShort: "Contacto",
     blogShort: "Blog",
-    galleryLabel: "Galeria",
-    galleryTitle: "Ver toda la coleccion",
-    galleryMore: "Ver mas",
-    experienceTitle: "Apple Watch para jugar rapido, iPhone para ver mas",
-    watchTitle: "Jugar al instante",
-    phoneTitle: "Ver lista y ranking mejor",
-    faqHeading: "Las preguntas mas importantes primero",
+    galleryLabel: "Novedades v1.7.2",
+    galleryTitle: "60+ juegos Apple Watch, widgets 1 toque y rankings mundiales",
+    galleryMore: "Ver gratis en App Store",
+    experienceTitle: "Widgets directos en tu esfera + Rankings diarios y globales",
+    watchTitle: "Widgets en Esfera e Inicio · Juega en 1 toque",
+    watchSub: "Abre cualquiera de los 60+ juegos para Apple Watch al instante desde tu esfera o Grupo Inteligente, 100 % sin internet.",
+    phoneTitle: "Rankings Diarios, Semanales e Históricos",
+    phoneSub: "Compite en Game Center en Agujero voraz, Ruta Veloz, Pesca de bolsillo y Snake Arena sin anuncios.",
+    faqHeading: "Todo sobre estos juegos para Apple Watch",
     contactPrimary: "Escribirme por email",
-    watchPlatformLabel: "watchOS",
-    phonePlatformLabel: "iPhone",
+    watchPlatformLabel: "watchOS & Widgets",
+    phonePlatformLabel: "Rankings Game Center",
     logoAlt: "Logo de Games for Watch",
-    heroAltOne: "Merge Tomato en Apple Watch",
-    heroAltTwo: "Tetris en Apple Watch",
-    heroAltThree: "2048 en Apple Watch",
-    experienceWatchAlt: "Bubble Shooter en Apple Watch",
-    experiencePhoneAlt: "Pantalla de ranking en iPhone",
+    heroAltOne: "Agujero voraz en Apple Watch sin internet",
+    heroAltTwo: "Menú de 60+ juegos para Apple Watch en GameHub",
+    heroAltThree: "Pesca de bolsillo en Apple Watch con Digital Crown",
+    experienceWatchAlt: "Widgets de juegos para Apple Watch en esfera y pantalla de inicio",
+    experiencePhoneAlt: "Tabla de clasificación mundial Game Center en GameHub 1.7.2",
+    promoAlts: [
+      "Juegos para Apple Watch en GameHub 1.7.2: colección en tu muñeca",
+      "Widgets de inicio y esfera: toca para abrir cualquier juego al instante",
+      "Más de 60 minijuegos para Apple Watch gratis para probar y sin anuncios",
+      "Nuevos juegos 1.7.2: Fósiles de bolsillo, Héroes del Portón y Pila de gatos",
+      "Juegos para Apple Watch sin internet: juega offline sin Wi-Fi",
+      "Rankings globales de Game Center: diario, semanal e histórico",
+    ],
     footerStore: "App Store",
     footerContact: "Contacto",
   },
   pt: {
-    headerTagline: "Minijogos primeiro no Apple Watch",
+    headerTagline: "60+ Jogos para Apple Watch Offline & Widgets (v1.7.2)",
     downloadShort: "Baixar",
     contactShort: "Contato",
     blogShort: "Blog",
-    galleryLabel: "Galeria",
-    galleryTitle: "Ver toda a colecao",
-    galleryMore: "Ver mais",
-    experienceTitle: "Apple Watch para jogar rapido, iPhone para explorar mais",
-    watchTitle: "Jogar na hora",
-    phoneTitle: "Ver lista e ranking melhor",
+    galleryLabel: "Novidades 1.7.2",
+    galleryTitle: "60+ minijogos, widgets de 1 toque e rankings mundiais",
+    galleryMore: "Ver na App Store",
+    experienceTitle: "Widgets no mostrador em 1 toque + Rankings Game Center",
+    watchTitle: "Widgets no Mostrador e Início · Toque para Jogar",
+    watchSub: "Abra qualquer um dos 60+ jogos direto do mostrador do Apple Watch ou da tela inicial do iPhone.",
+    phoneTitle: "Rankings Diário, Semanal e Geral",
+    phoneSub: "Dispute recordes mundiais em Buraco Voraz, Estrada Veloz, Pesca de Bolso e Snake Arena.",
     faqHeading: "As perguntas mais importantes primeiro",
     contactPrimary: "Enviar email",
-    watchPlatformLabel: "watchOS",
-    phonePlatformLabel: "iPhone",
+    watchPlatformLabel: "watchOS & Widgets",
+    phonePlatformLabel: "Game Center Rankings",
     logoAlt: "Logo do Games for Watch",
-    heroAltOne: "Merge Tomato no Apple Watch",
-    heroAltTwo: "Tetris no Apple Watch",
-    heroAltThree: "2048 no Apple Watch",
-    experienceWatchAlt: "Bubble Shooter no Apple Watch",
-    experiencePhoneAlt: "Tela de ranking no iPhone",
+    heroAltOne: "Buraco Voraz no Apple Watch",
+    heroAltTwo: "Grade com 60+ jogos no Apple Watch",
+    heroAltThree: "Pesca de Bolso no Apple Watch",
+    experienceWatchAlt: "Widgets do Apple Watch e iPhone para abrir jogos em um toque",
+    experiencePhoneAlt: "Rankings globais do Game Center no GameHub 1.7.2",
+    promoAlts: [
+      "Jogos para Apple Watch no GameHub 1.7.2",
+      "Widgets de tela inicial e mostrador: toque para jogar na hora",
+      "Mais de 60 minijogos otimizados para Apple Watch",
+      "Novos jogos 1.7.2: Fósseis de Bolso, Heróis do Portão e Pilha de Gatos",
+      "Jogue 100 % offline sem precisar de Wi-Fi",
+      "Rankings globais diários, semanais e gerais no Game Center",
+    ],
     footerStore: "App Store",
     footerContact: "Contato",
   },
   ru: {
-    headerTagline: "35+ мини-игр на Apple Watch (Эпл Вотч)",
+    headerTagline: "60+ мини-игр на Apple Watch (Эпл Вотч) · Виджеты (v1.7.2)",
     downloadShort: "Скачать",
     contactShort: "Контакт",
     blogShort: "Блог",
-    galleryLabel: "Галерея",
-    galleryTitle: "Посмотреть всю коллекцию на экранах",
+    galleryLabel: "Новое в 1.7.2",
+    galleryTitle: "60+ игр, виджеты быстрого запуска и мировые рейтинги",
     galleryMore: "Открыть в App Store",
-    experienceTitle: "Apple Watch для быстрой игры, iPhone для полного обзора",
-    watchTitle: "Играть сразу с запястья",
-    phoneTitle: "Полный список и рейтинги на iPhone",
+    experienceTitle: "Запуск в 1 касание с циферблата + Рейтинги Game Center",
+    watchTitle: "Виджеты на циферблат и экран «Домой»",
+    watchSub: "Запускайте любую из 60+ мини-игр мгновенно прямо с циферблата Apple Watch или смарт-стопки.",
+    phoneTitle: "Рейтинги дня, недели и за всё время",
+    phoneSub: "Соревнуйтесь с игроками по всему миру в Голодной дыре, Скоростном шоссе, Рыбалке и Snake Arena.",
     faqHeading: "Главные вопросы перед скачиванием",
     contactPrimary: "Написать по email",
-    watchPlatformLabel: "watchOS",
-    phonePlatformLabel: "iPhone",
+    watchPlatformLabel: "watchOS & Виджеты",
+    phonePlatformLabel: "Game Center Рейтинги",
     logoAlt: "Логотип Games for Watch",
-    heroAltOne: "Merge Tomato на Apple Watch",
-    heroAltTwo: "Тетрис на Apple Watch",
-    heroAltThree: "2048 на Apple Watch",
-    experienceWatchAlt: "Bubble Shooter на Apple Watch",
-    experiencePhoneAlt: "Экран рейтинга на iPhone",
+    heroAltOne: "Голодная дыра на Apple Watch",
+    heroAltTwo: "Каталог 60+ игр на экране Apple Watch",
+    heroAltThree: "Карманная рыбалка на Apple Watch",
+    experienceWatchAlt: "Виджеты быстрого запуска игр на Apple Watch и iPhone",
+    experiencePhoneAlt: "Таблицы рекордов Game Center в GameHub 1.7.2",
+    promoAlts: [
+      "Коллекция игр для Apple Watch в GameHub 1.7.2",
+      "Виджеты экрана и циферблата: запуск игры одним касанием",
+      "Более 60 мини-игр для Apple Watch в одном приложении",
+      "Новые игры 1.7.2: Палеонтология, Герои ворот и Кошачья башня",
+      "Играйте 100 % офлайн без Wi-Fi и интернета",
+      "Глобальные рейтинги Game Center: день, неделя и всё время",
+    ],
     footerStore: "App Store",
     footerContact: "Контакт",
   },
@@ -237,130 +336,149 @@ const uiTextByLang = {
 
 const exploreCopyByLang = {
   "zh-CN": {
-    gamesNav: "我们的游戏",
+    gamesNav: "60+ 游戏",
     appsNav: "Watch 游戏目录",
     exploreEyebrow: "继续探索",
-    exploreTitle: "发现更多 Apple Watch 游戏",
-    exploreLead: "浏览 GameHub 内置合集，或查看持续更新的手表游戏目录。",
-    exploreGamesTitle: "GameHub 内置游戏",
-    exploreGamesDesc: "30+ 专为手腕设计的经典小游戏，离线可玩。",
-    exploreGamesCta: "查看合集",
+    exploreTitle: "浏览全部 {count} 款 Apple Watch 小游戏",
+    exploreLead: "查看 GameHub 1.7.2 内置全部 {count} 款手表小游戏详情页，或阅读实用专题指南。",
+    exploreGamesTitle: "GameHub 内置游戏（全 {count} 款）",
+    exploreGamesDesc: "60+ 款专为手腕设计的单机小游戏：离线无广告、支持小组件与全球排行榜。",
+    exploreGamesCta: "查看全部 60+ 游戏",
     exploreAppsTitle: "Apple Watch 游戏目录",
-    exploreAppsDesc: "评分、截图、版本更新——发现更多手表游戏。",
+    exploreAppsDesc: "评分、截图、版本更新——横向对比更多手表游戏。",
     exploreAppsCta: "浏览目录",
   },
   en: {
-    gamesNav: "Our Games",
+    gamesNav: "60+ Games",
     appsNav: "Watch Apps",
     exploreEyebrow: "Explore",
-    exploreTitle: "Discover more Watch games",
-    exploreLead: "Browse all 39 playable titles inside GameHub, or explore the Apple Watch games directory.",
-    exploreGamesTitle: "GameHub mini games (39 titles)",
-    exploreGamesDesc: "35+ classic wrist games — offline, Digital Crown controls, zero ads.",
-    exploreGamesCta: "See full lineup",
+    exploreTitle: "Discover all {count} playable Watch games",
+    exploreLead: "Browse all {count} playable titles inside GameHub 1.7.2, or compare listings in the Apple Watch games directory.",
+    exploreGamesTitle: "GameHub mini games ({count} titles)",
+    exploreGamesDesc: "60+ wrist-first games — 100% offline, 1-tap Watch widgets, Digital Crown controls & zero ads.",
+    exploreGamesCta: "See all 60+ games",
     exploreAppsTitle: "Apple Watch games directory",
-    exploreAppsDesc: "Ratings, screenshots, and version updates — find more Watch games.",
+    exploreAppsDesc: "Ratings, watchOS screenshots, and side-by-side comparisons.",
     exploreAppsCta: "Browse directory",
   },
   ja: {
-    gamesNav: "対応ゲーム一覧",
+    gamesNav: "収録60+一覧",
     appsNav: "Watchアプリ",
     exploreEyebrow: "もっと見る",
-    exploreTitle: "さらにApple Watch対応ゲームを探す",
-    exploreLead: "GameHub収録の全39タイトル一覧、または更新中のWatchゲームディレクトリへ。",
-    exploreGamesTitle: "GameHub収録ミニゲーム一覧",
-    exploreGamesDesc: "テトリス・2048・数独など手首向けの定番35種以上。オフライン＆広告なし。",
-    exploreGamesCta: "対応ゲーム一覧を見る",
+    exploreTitle: "全{count}種のApple Watch対応ゲームを探す",
+    exploreLead: "GameHub 1.7.2収録の全{count}タイトル詳細と操作方法、またはおすすめガイドをチェック。",
+    exploreGamesTitle: "GameHub収録ミニゲーム一覧（全{count}種）",
+    exploreGamesDesc: "ポケット釣り・ねこ重ねパズル・2048・テトリスなど60種以上。オフライン＆文字盤ウィジェット対応。",
+    exploreGamesCta: "全60+ゲーム一覧を見る",
     exploreAppsTitle: "Apple Watchゲームディレクトリ",
-    exploreAppsDesc: "評価・スクリーンショット・更新情報で探せます。",
+    exploreAppsDesc: "評価・スクリーンショット・更新情報で比較。",
     exploreAppsCta: "ディレクトリへ",
   },
   ko: {
-    gamesNav: "우리 게임",
+    gamesNav: "60+ 게임",
     appsNav: "Watch 앱",
     exploreEyebrow: "더 둘러보기",
-    exploreTitle: "더 많은 Watch 게임 발견",
-    exploreLead: "GameHub 컬렉션과 업데이트되는 Watch 게임 디렉터리를 확인하세요.",
-    exploreGamesTitle: "GameHub 미니게임",
-    exploreGamesDesc: "손목용 클래식 게임 30개 이상, 오프라인 플레이.",
-    exploreGamesCta: "컬렉션 보기",
+    exploreTitle: "수록된 {count}개 Watch 게임 전체 보기",
+    exploreLead: "GameHub 1.7.2의 전체 {count}개 미니게임 상세 정보와 조작법을 확인하세요.",
+    exploreGamesTitle: "GameHub 미니게임 ({count}개 타이틀)",
+    exploreGamesDesc: "손목용 미니게임 60개 이상 — 오프라인, 워치 위젯, 디지털 크라운 & 무광고.",
+    exploreGamesCta: "60+ 컬렉션 보기",
     exploreAppsTitle: "Apple Watch 게임 디렉터리",
     exploreAppsDesc: "평점, 스크린샷, 업데이트로 더 많은 게임을 찾으세요.",
     exploreAppsCta: "디렉터리 보기",
   },
   fr: {
-    gamesNav: "Nos jeux",
+    gamesNav: "60+ Jeux",
     appsNav: "Apps Watch",
     exploreEyebrow: "Explorer",
-    exploreTitle: "Decouvrir plus de jeux Watch",
-    exploreLead: "Parcourez la collection GameHub ou le repertoire de jeux Apple Watch.",
-    exploreGamesTitle: "Mini-jeux GameHub",
-    exploreGamesDesc: "Plus de 30 classiques pour le poignet, hors ligne.",
-    exploreGamesCta: "Voir la collection",
-    exploreAppsTitle: "Repertoire de jeux Apple Watch",
-    exploreAppsDesc: "Notes, captures et mises a jour pour trouver plus de jeux.",
+    exploreTitle: "Découvrir les {count} mini-jeux Apple Watch",
+    exploreLead: "Parcourez les {count} titres jouables dans GameHub 1.7.2 avec commandes Digital Crown et mode hors ligne.",
+    exploreGamesTitle: "Mini-jeux GameHub ({count} titres)",
+    exploreGamesDesc: "Plus de 60 jeux pour le poignet — hors ligne, widgets 1-tap et zéro pub.",
+    exploreGamesCta: "Voir les 60+ jeux",
+    exploreAppsTitle: "Répertoire de jeux Apple Watch",
+    exploreAppsDesc: "Notes, captures et mises à jour pour trouver plus de jeux.",
     exploreAppsCta: "Parcourir",
   },
   de: {
-    gamesNav: "Unsere Spiele",
+    gamesNav: "60+ Spiele",
     appsNav: "Watch Apps",
     exploreEyebrow: "Entdecken",
-    exploreTitle: "Mehr Watch-Spiele entdecken",
-    exploreLead: "Alle 39 Spiele der GameHub-Sammlung oder das Apple-Watch-Spieleverzeichnis.",
-    exploreGamesTitle: "GameHub Minispiele (39 Titel)",
-    exploreGamesDesc: "Über 35 Klassiker fürs Handgelenk – offline & ohne Werbung.",
-    exploreGamesCta: "Sammlung ansehen",
+    exploreTitle: "Alle {count} Apple-Watch-Spiele entdecken",
+    exploreLead: "Durchsuche alle {count} spielbaren Titel in GameHub 1.7.2 oder lies unsere watchOS-Guides.",
+    exploreGamesTitle: "GameHub Minispiele ({count} Titel)",
+    exploreGamesDesc: "Über 60 Spiele fürs Handgelenk – 100 % offline, Zifferblatt-Widgets & ohne Werbung.",
+    exploreGamesCta: "Alle 60+ Spiele ansehen",
     exploreAppsTitle: "Apple-Watch-Spieleverzeichnis",
     exploreAppsDesc: "Bewertungen, Screenshots und Updates zum Entdecken.",
     exploreAppsCta: "Verzeichnis öffnen",
   },
   es: {
-    gamesNav: "Nuestros juegos",
+    gamesNav: "60+ Juegos",
     appsNav: "Apps Watch",
-    exploreEyebrow: "Explorar",
-    exploreTitle: "Descubre mas juegos para Watch",
-    exploreLead: "Mira la coleccion de GameHub o el directorio de juegos para Apple Watch.",
-    exploreGamesTitle: "Minijuegos de GameHub",
-    exploreGamesDesc: "Mas de 30 clasicos para la muneca, sin conexion.",
-    exploreGamesCta: "Ver coleccion",
+    exploreEyebrow: "Catálogo Completo",
+    exploreTitle: "Explora los {count} juegos para Apple Watch sin internet",
+    exploreLead: "Consulta las fichas, controles Digital Crown y modo offline de los {count} juegos incluidos en GameHub 1.7.2.",
+    exploreGamesTitle: "Juegos Apple Watch en GameHub ({count} títulos)",
+    exploreGamesDesc: "Más de 60 minijuegos sin conexión, gratis para probar, con widgets y cero anuncios.",
+    exploreGamesCta: "Ver los 60+ juegos",
     exploreAppsTitle: "Directorio de juegos Apple Watch",
-    exploreAppsDesc: "Valoraciones, capturas y actualizaciones para descubrir mas.",
+    exploreAppsDesc: "Valoraciones, capturas y actualizaciones para descubrir más.",
     exploreAppsCta: "Explorar directorio",
   },
   pt: {
-    gamesNav: "Nossos jogos",
+    gamesNav: "60+ Jogos",
     appsNav: "Apps Watch",
     exploreEyebrow: "Explorar",
-    exploreTitle: "Descubra mais jogos para Watch",
-    exploreLead: "Veja a colecao do GameHub ou o diretorio de jogos para Apple Watch.",
-    exploreGamesTitle: "Minijogos do GameHub",
-    exploreGamesDesc: "Mais de 30 classicos para o pulso, offline.",
-    exploreGamesCta: "Ver colecao",
-    exploreAppsTitle: "Diretorio de jogos Apple Watch",
-    exploreAppsDesc: "Avaliacoes, capturas e atualizacoes para descobrir mais.",
-    exploreAppsCta: "Abrir diretorio",
+    exploreTitle: "Confira todos os {count} jogos para Apple Watch",
+    exploreLead: "Veja a lista completa com {count} minijogos offline incluídos no GameHub 1.7.2.",
+    exploreGamesTitle: "Minijogos do GameHub ({count} títulos)",
+    exploreGamesDesc: "Mais de 60 jogos para o pulso — offline, widgets 1 toque e sem anúncios.",
+    exploreGamesCta: "Ver todos os 60+ jogos",
+    exploreAppsTitle: "Diretório de jogos Apple Watch",
+    exploreAppsDesc: "Avaliações, capturas e atualizações para descobrir mais.",
+    exploreAppsCta: "Abrir diretório",
   },
   ru: {
-    gamesNav: "Список игр",
+    gamesNav: "Все 60+ игр",
     appsNav: "Watch Apps",
-    exploreEyebrow: "Ещё",
-    exploreTitle: "Больше игр для Apple Watch",
-    exploreLead: "Полный список игр в коллекции GameHub или каталог игр для Apple Watch.",
-    exploreGamesTitle: "Мини-игры GameHub (39 игр)",
-    exploreGamesDesc: "35+ классических игр на запястье: офлайн и без рекламы.",
-    exploreGamesCta: "Смотреть все игры",
+    exploreEyebrow: "Каталог",
+    exploreTitle: "Все {count} мини-игр для Apple Watch",
+    exploreLead: "Полный каталог из {count} игр в коллекции GameHub 1.7.2 с описанием управления и офлайн-режима.",
+    exploreGamesTitle: "Мини-игры GameHub ({count} игр)",
+    exploreGamesDesc: "60+ игр на запястье: 100 % офлайн, виджеты быстрого запуска и без рекламы.",
+    exploreGamesCta: "Смотреть все 60+ игр",
     exploreAppsTitle: "Каталог игр Apple Watch",
     exploreAppsDesc: "Оценки, скриншоты и обновления — найдите больше игр.",
     exploreAppsCta: "Открыть каталог",
   },
 } as const;
 
-const uiText = uiTextByLang[copy.lang] ?? uiTextByLang.en;
-const exploreText = exploreCopyByLang[copy.lang] ?? exploreCopyByLang.en;
+const rawUiText = uiTextByLang[copy.lang] ?? uiTextByLang.en;
+const rawExploreText = exploreCopyByLang[copy.lang] ?? exploreCopyByLang.en;
+const totalOwnCount = String(ownGames.length);
+const uiText = rawUiText;
+const exploreText = {
+  ...rawExploreText,
+  exploreTitle: rawExploreText.exploreTitle.replace("{count}", totalOwnCount),
+  exploreLead: rawExploreText.exploreLead.replace("{count}", totalOwnCount),
+  exploreGamesTitle: rawExploreText.exploreGamesTitle.replace("{count}", totalOwnCount),
+};
 const guideHub = getGuideHubCopy(copy.lang);
 const guideCards = getGuideResourceCards(copy.lang);
 const articleIndexPath = getArticleIndexPathForLanding(copy.lang);
 const gamesIndexPath = getGamesIndexPathForLanding(copy.lang);
+const latestArticles = isArticleLocale(copy.lang)
+  ? (await getPublishedArticles())
+      .filter((entry) => entry.data.locale === copy.lang)
+      .sort(
+        (a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime(),
+      )
+      .slice(0, 3)
+  : [];
+const landingArticleUi = isArticleLocale(copy.lang)
+  ? articleUiByLocale[copy.lang]
+  : null;
 const exploreOwnGames = ownGames.filter((g) => g.preview).slice(0, 2);
 const exploreCatalogApps = getCatalogIndex().slice(0, 3);
 const contactEmail = "monkey20001@126.com";
@@ -398,292 +516,78 @@ const footerStoreUrl = getGameHubAppStoreUrl({
 });
 
 const heroWatchShots = [
-  "/screenshots/watchos/合成西红柿.webp",
-  "/screenshots/watchos/俄罗斯方块.webp",
-  "/screenshots/watchos/2048.webp",
+  `/screenshots/v172/${v172WatchLocale}/03-hole.webp`,
+  `/screenshots/v172/${v172WatchLocale}/01-home.webp`,
+  `/screenshots/v172/${v172WatchLocale}/02-fish.webp`,
 ];
 const heroEyebrow = uiText.headerTagline;
 const heroTitle = copy.heroTitle;
-const galleryLabelMap = {
-  "zh-CN": {
-    gameList: "游戏列表",
-    gomoku: "五子棋",
-    tetris: "俄罗斯方块",
-    bubbleShooter: "泡泡龙",
-    goldMiner: "黄金矿工",
-    soccerStar: "足球之星",
-    racing: "都市赛车",
-    knifeChallenge: "飞刀挑战",
-    brickBreaker: "打砖块",
-    mergeTomato: "合成西红柿",
-    welcome: "欢迎页",
-    iphoneList: "iPhone 游戏列表",
-    moreGames: "更多游戏",
-    ranking: "排行榜",
-    sokoban: "推箱子",
-  },
-  en: {
-    gameList: "Game list",
-    gomoku: "Gomoku",
-    tetris: "Tetris",
-    bubbleShooter: "Bubble Shooter",
-    goldMiner: "Gold Miner",
-    soccerStar: "Soccer Star",
-    racing: "Racing",
-    knifeChallenge: "Knife Challenge",
-    brickBreaker: "Brick Breaker",
-    mergeTomato: "Merge Tomato",
-    welcome: "Welcome",
-    iphoneList: "iPhone game list",
-    moreGames: "More games",
-    ranking: "Ranking",
-    sokoban: "Sokoban",
-  },
-  ja: {
-    gameList: "ゲーム一覧",
-    gomoku: "五目並べ",
-    tetris: "テトリス",
-    bubbleShooter: "バブルシューター",
-    goldMiner: "ゴールドマイナー",
-    soccerStar: "サッカースター",
-    racing: "レーシング",
-    knifeChallenge: "ナイフチャレンジ",
-    brickBreaker: "ブロック崩し",
-    mergeTomato: "合成トマト",
-    welcome: "ウェルカム画面",
-    iphoneList: "iPhoneゲーム一覧",
-    moreGames: "その他のゲーム",
-    ranking: "ランキング",
-    sokoban: "倉庫番",
-  },
-  ko: {
-    gameList: "게임 목록",
-    gomoku: "오목",
-    tetris: "테트리스",
-    bubbleShooter: "버블 슈터",
-    goldMiner: "골드 마이너",
-    soccerStar: "축구 스타",
-    racing: "레이싱",
-    knifeChallenge: "나이프 챌린지",
-    brickBreaker: "벽돌깨기",
-    mergeTomato: "토마토 합치기",
-    welcome: "환영 화면",
-    iphoneList: "iPhone 게임 목록",
-    moreGames: "더 많은 게임",
-    ranking: "랭킹",
-    sokoban: "소코반",
-  },
-  fr: {
-    gameList: "Liste des jeux",
-    gomoku: "Gomoku",
-    tetris: "Tetris",
-    bubbleShooter: "Bubble Shooter",
-    goldMiner: "Gold Miner",
-    soccerStar: "Soccer Star",
-    racing: "Course",
-    knifeChallenge: "Knife Challenge",
-    brickBreaker: "Brick Breaker",
-    mergeTomato: "Merge Tomato",
-    welcome: "Ecran d’accueil",
-    iphoneList: "Liste iPhone",
-    moreGames: "Plus de jeux",
-    ranking: "Classement",
-    sokoban: "Sokoban",
-  },
-  de: {
-    gameList: "Spieleliste",
-    gomoku: "Gomoku",
-    tetris: "Tetris",
-    bubbleShooter: "Bubble Shooter",
-    goldMiner: "Gold Miner",
-    soccerStar: "Soccer Star",
-    racing: "Rennspiel",
-    knifeChallenge: "Knife Challenge",
-    brickBreaker: "Brick Breaker",
-    mergeTomato: "Merge Tomato",
-    welcome: "Willkommensbildschirm",
-    iphoneList: "iPhone-Spieleliste",
-    moreGames: "Mehr Spiele",
-    ranking: "Ranking",
-    sokoban: "Sokoban",
-  },
-  es: {
-    gameList: "Lista de juegos",
-    gomoku: "Gomoku",
-    tetris: "Tetris",
-    bubbleShooter: "Bubble Shooter",
-    goldMiner: "Gold Miner",
-    soccerStar: "Soccer Star",
-    racing: "Carreras",
-    knifeChallenge: "Knife Challenge",
-    brickBreaker: "Brick Breaker",
-    mergeTomato: "Merge Tomato",
-    welcome: "Pantalla de bienvenida",
-    iphoneList: "Lista de juegos en iPhone",
-    moreGames: "Mas juegos",
-    ranking: "Ranking",
-    sokoban: "Sokoban",
-  },
-  pt: {
-    gameList: "Lista de jogos",
-    gomoku: "Gomoku",
-    tetris: "Tetris",
-    bubbleShooter: "Bubble Shooter",
-    goldMiner: "Gold Miner",
-    soccerStar: "Soccer Star",
-    racing: "Corrida",
-    knifeChallenge: "Knife Challenge",
-    brickBreaker: "Brick Breaker",
-    mergeTomato: "Merge Tomato",
-    welcome: "Tela de boas-vindas",
-    iphoneList: "Lista de jogos no iPhone",
-    moreGames: "Mais jogos",
-    ranking: "Ranking",
-    sokoban: "Sokoban",
-  },
-  ru: {
-    gameList: "Список игр",
-    gomoku: "Гомоку",
-    tetris: "Тетрис",
-    bubbleShooter: "Bubble Shooter",
-    goldMiner: "Gold Miner",
-    soccerStar: "Soccer Star",
-    racing: "Гонки",
-    knifeChallenge: "Knife Challenge",
-    brickBreaker: "Brick Breaker",
-    mergeTomato: "Merge Tomato",
-    welcome: "Экран приветствия",
-    iphoneList: "Список игр на iPhone",
-    moreGames: "Больше игр",
-    ranking: "Рейтинг",
-    sokoban: "Сокобан",
-  },
-} as const;
 
-const galleryLabels = galleryLabelMap[copy.lang] ?? galleryLabelMap.en;
-const galleryItems = [
+const promoPosters = [
   {
-    type: "watch",
-    src: "/screenshots/watchos/游戏列表 1.webp",
-    label: galleryLabels.gameList,
-    size: "lg",
+    src: `/screenshots/v172/${v172AssetLocale}/01-apple-watch-games.webp`,
+    alt: uiText.promoAlts[0],
   },
   {
-    type: "watch",
-    src: "/screenshots/watchos/2048.webp",
-    label: "2048",
-    size: "md",
+    src: `/screenshots/v172/${v172AssetLocale}/02-home-widgets-tap-to-play.webp`,
+    alt: uiText.promoAlts[1],
   },
   {
-    type: "watch",
-    src: "/screenshots/watchos/五子棋.webp",
-    label: galleryLabels.gomoku,
-    size: "md",
+    src: `/screenshots/v172/${v172AssetLocale}/03-60-plus-mini-games.webp`,
+    alt: uiText.promoAlts[2],
   },
   {
-    type: "watch",
-    src: "/screenshots/watchos/俄罗斯方块.webp",
-    label: galleryLabels.tetris,
-    size: "sm",
+    src: `/screenshots/v172/${v172AssetLocale}/04-new-games-172.webp`,
+    alt: uiText.promoAlts[3],
   },
   {
-    type: "watch",
-    src: "/screenshots/watchos/泡泡龙.webp",
-    label: galleryLabels.bubbleShooter,
-    size: "md",
+    src: `/screenshots/v172/${v172AssetLocale}/05-play-offline-no-wifi.webp`,
+    alt: uiText.promoAlts[4],
   },
   {
-    type: "watch",
-    src: "/screenshots/watchos/黄金矿工.webp",
-    label: galleryLabels.goldMiner,
-    size: "md",
-  },
-  {
-    type: "watch",
-    src: "/screenshots/watchos/足球之星.webp",
-    label: galleryLabels.soccerStar,
-    size: "sm",
-  },
-  {
-    type: "watch",
-    src: "/screenshots/watchos/都市赛车.webp",
-    label: galleryLabels.racing,
-    size: "md",
-  },
-  {
-    type: "watch",
-    src: "/screenshots/watchos/飞刀挑战.webp",
-    label: galleryLabels.knifeChallenge,
-    size: "sm",
-  },
-  {
-    type: "watch",
-    src: "/screenshots/watchos/打砖块.webp",
-    label: galleryLabels.brickBreaker,
-    size: "sm",
-  },
-  {
-    type: "watch",
-    src: "/screenshots/watchos/合成西红柿.webp",
-    label: galleryLabels.mergeTomato,
-    size: "sm",
-  },
-  {
-    type: "ios",
-    src: "/screenshots/ios/欢迎页.webp",
-    label: galleryLabels.welcome,
-    size: "lg",
-  },
-  {
-    type: "ios",
-    src: "/screenshots/ios/游戏列表 1.webp",
-    label: galleryLabels.iphoneList,
-    size: "md",
-  },
-  {
-    type: "ios",
-    src: "/screenshots/ios/游戏列表 2.webp",
-    label: galleryLabels.moreGames,
-    size: "md",
-  },
-  {
-    type: "ios",
-    src: "/screenshots/ios/排行榜.webp",
-    label: galleryLabels.ranking,
-    size: "sm",
-  },
-  {
-    type: "ios",
-    src: "/screenshots/ios/推箱子.webp",
-    label: galleryLabels.sokoban,
-    size: "sm",
-  },
-  { type: "ios", src: "/screenshots/ios/2048.webp", label: "2048", size: "md" },
-  {
-    type: "ios",
-    src: "/screenshots/ios/俄罗斯方块.webp",
-    label: galleryLabels.tetris,
-    size: "sm",
-  },
-  {
-    type: "ios",
-    src: "/screenshots/ios/黄金矿工.webp",
-    label: galleryLabels.goldMiner,
-    size: "md",
-  },
-  {
-    type: "ios",
-    src: "/screenshots/ios/合成西红柿.webp",
-    label: galleryLabels.mergeTomato,
-    size: "sm",
+    src: `/screenshots/v172/${v172AssetLocale}/06-global-leaderboards.webp`,
+    alt: uiText.promoAlts[5],
   },
 ];
+
+const watchShowcaseAltsByLang = {
+  "zh-CN": [
+    "Apple Watch 上的口袋考古恐龙化石挖掘",
+    "Apple Watch 上的极速公路竞速",
+    "Apple Watch 上的滚滚球躲避金币",
+    "Apple Watch 上的猫咪叠叠消每日挑战",
+    "Apple Watch 上的合成西红柿",
+    "Apple Watch 上的贪吃蛇竞技场",
+    "Apple Watch 上的 2048",
+  ],
+  en: [
+    "Pocket Fossils dinosaur excavation on Apple Watch",
+    "Speed Road arcade racing on Apple Watch",
+    "Rolling Ball obstacle dodge on Apple Watch",
+    "Cat Stack daily layered match-3 on Apple Watch",
+    "Watermelon Merge physics puzzle on Apple Watch",
+    "Snake Arena 360-degree battle on Apple Watch",
+    "2048 number puzzle on Apple Watch",
+  ],
+} as const;
+const watchAlts =
+  watchShowcaseAltsByLang[isZh ? "zh-CN" : "en"];
+
+const watchScreenItems = [
+  { src: `/screenshots/v172/${v172WatchLocale}/04-rex.webp`, label: watchAlts[0] },
+  { src: `/screenshots/v172/${v172WatchLocale}/05-pass.webp`, label: watchAlts[1] },
+  { src: `/screenshots/v172/${v172WatchLocale}/06-ball.webp`, label: watchAlts[2] },
+  { src: `/screenshots/v172/${v172WatchLocale}/07-cat.webp`, label: watchAlts[3] },
+  { src: `/screenshots/v172/${v172WatchLocale}/08-melon.webp`, label: watchAlts[4] },
+  { src: `/screenshots/v172/${v172WatchLocale}/09-snake.webp`, label: watchAlts[5] },
+  { src: `/screenshots/v172/${v172WatchLocale}/10-2048.webp`, label: watchAlts[6] },
+];
 const proofIcons = [
-  "mdi:controller-classic-outline",
-  "mdi:close-octagon-outline",
-  "mdi:party-popper",
-  "mdi:watch-variant",
+  "mdi:widgets-outline",
   "mdi:trophy-outline",
+  "mdi:wifi-off",
+  "mdi:watch-variant",
+  "mdi:controller-classic-outline",
 ];
 ---
 
@@ -1037,24 +941,38 @@ const proofIcons = [
           </p>
         </div>
 
-        <div class="gallery-waterfall mt-10">
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {
-            galleryItems.map((item) =>
-              item.type === "watch" ? (
-                <WatchDevice
-                  src={item.src}
-                  alt={item.label}
-                  showBands={false}
-                  className={`gallery-device gallery-device--watch gallery-device--${item.size}`}
+            promoPosters.map((poster) => (
+              <figure class="border-black/8 overflow-hidden rounded-3xl border bg-[#0d1326] shadow-[0_18px_48px_rgba(15,23,42,0.12)]">
+                <img
+                  src={poster.src}
+                  alt={poster.alt}
+                  width="1600"
+                  height="1126"
+                  loading="lazy"
+                  decoding="async"
+                  class="block h-auto w-full object-cover"
                 />
-              ) : (
-                <IPhoneDevice
-                  src={item.src}
-                  alt={item.label}
-                  className={`gallery-device gallery-device--ios gallery-device--${item.size}`}
-                />
-              ),
-            )
+              </figure>
+            ))
+          }
+        </div>
+
+        <div class="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7">
+          {
+            watchScreenItems.map((item) => (
+              <WatchDevice
+                src={item.src}
+                alt={item.label}
+                width={422}
+                height={514}
+                showBands={false}
+                loading="lazy"
+                decoding="async"
+                className="[--device-width:min(10.5rem,100%)]"
+              />
+            ))
           }
         </div>
 
@@ -1101,9 +1019,12 @@ const proofIcons = [
                 exploreOwnGames.map((game) => (
                   <img
                     src={game.preview!}
-                    alt=""
+                    alt={isZh ? game.name : game.nameEn}
+                    width="560"
+                    height="659"
                     class="h-full min-h-[7rem] w-full object-cover"
                     loading="lazy"
+                    decoding="async"
                   />
                 ))
               }
@@ -1161,8 +1082,11 @@ const proofIcons = [
                     <img
                       src={shot}
                       alt=""
+                      width="422"
+                      height="514"
                       class="h-28 w-auto rounded-2xl object-contain shadow-sm sm:h-32"
                       loading="lazy"
+                      decoding="async"
                     />
                   ))}
                 </div>
@@ -1193,8 +1117,11 @@ const proofIcons = [
                     <img
                       src={shot}
                       alt=""
+                      width="422"
+                      height="514"
                       class="h-28 w-auto rounded-2xl object-contain shadow-sm sm:h-32"
                       loading="lazy"
+                      decoding="async"
                     />
                   ))}
                 </div>
@@ -1225,21 +1152,27 @@ const proofIcons = [
             {uiText.experienceTitle}
           </h2>
         </div>
-        <div class="grid gap-6 lg:grid-cols-[0.88fr_1.12fr]">
+        <div class="grid gap-6 lg:grid-cols-[0.94fr_1.06fr]">
           <article class="device-story device-story--watch">
             <div class="device-story__visual">
-              <WatchDevice
-                src="/screenshots/watchos/泡泡龙.webp"
+              <img
+                src={`/screenshots/v172/${v172AssetLocale}/card-02-widgets.webp`}
                 alt={uiText.experienceWatchAlt}
-                showBands={false}
-                className="[--device-width:min(15rem,62vw)]"
+                width="1080"
+                height="1571"
+                loading="lazy"
+                decoding="async"
+                class="max-h-[22rem] w-auto rounded-2xl object-contain shadow-lg"
               />
             </div>
             <div class="device-story__body">
               <p class="device-story__label">{uiText.watchPlatformLabel}</p>
-              <h3 class="mt-4 font-semibold tracking-tight text-2xl">
+              <h3 class="mt-3 font-semibold tracking-tight text-2xl">
                 {uiText.watchTitle}
               </h3>
+              <p class="mt-3 text-sm leading-6 text-white/72">
+                {uiText.watchSub}
+              </p>
             </div>
           </article>
 
@@ -1248,15 +1181,22 @@ const proofIcons = [
               <p class="device-story__label device-story__label--dark">
                 {uiText.phonePlatformLabel}
               </p>
-              <h3 class="mt-4 font-semibold tracking-tight text-black text-2xl">
+              <h3 class="mt-3 font-semibold tracking-tight text-black text-2xl">
                 {uiText.phoneTitle}
               </h3>
+              <p class="text-black/62 mt-3 text-sm leading-6">
+                {uiText.phoneSub}
+              </p>
             </div>
             <div class="device-story__visual device-story__visual--right">
-              <IPhoneDevice
-                src="/screenshots/ios/排行榜.webp"
+              <img
+                src={`/screenshots/v172/${v172AssetLocale}/06-global-leaderboards.webp`}
                 alt={uiText.experiencePhoneAlt}
-                className="[--device-width:min(12.4rem,46vw)]"
+                width="1600"
+                height="1126"
+                loading="lazy"
+                decoding="async"
+                class="w-full max-w-[24rem] rounded-2xl object-cover shadow-lg"
               />
             </div>
           </article>
@@ -1373,6 +1313,43 @@ const proofIcons = [
                 </a>
               ))}
             </div>
+
+            {latestArticles.length > 0 && landingArticleUi && (
+              <div class="mt-12">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <p class="font-semibold uppercase tracking-[0.24em] text-[0.76rem] text-black/42">
+                    {landingArticleUi.eyebrow}
+                  </p>
+                  <a
+                    href={articleIndexPath}
+                    class="text-sm font-semibold text-black/72 hover:text-black hover:underline"
+                  >
+                    {uiText.blogShort} →
+                  </a>
+                </div>
+                <div class="mt-5 grid gap-5 md:grid-cols-3">
+                  {latestArticles.map((entry) => (
+                    <a
+                      href={getArticlePath(
+                        entry.data.locale,
+                        entry.data.articleSlug,
+                      )}
+                      class="editorial-card group block"
+                    >
+                      <h3 class="font-semibold tracking-tight text-black text-xl">
+                        {entry.data.title}
+                      </h3>
+                      <p class="text-black/56 mt-3 line-clamp-3 leading-6 text-sm">
+                        {entry.data.description}
+                      </p>
+                      <span class="mt-5 inline-flex text-sm font-semibold text-black group-hover:underline">
+                        {landingArticleUi.readArticleLabel} →
+                      </span>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         </section>
       )
